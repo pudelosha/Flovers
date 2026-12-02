@@ -40,7 +40,10 @@
           "hi": "तेज़ सीधी धूप",
           "zh": "强光直射",
           "ja": "明るい直射日光",
-          "ko": "강한 직사광"
+          "ko": "강한 직사광",
+          "id": "Sinar matahari langsung yang cerah",
+          "ru": "Яркое прямое солнце",
+          "tr": "Parlak doğrudan güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "रेतीली कैक्टस मिट्टी",
           "zh": "排水佳仙人掌土",
           "ja": "水はけ良い多肉土",
-          "ko": "배수 좋은 선인장흙"
+          "ko": "배수 좋은 선인장흙",
+          "id": "Media kaktus berbutir",
+          "ru": "Крупнозернистая смесь для кактусов",
+          "tr": "İri taneli kaktüs harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "सूखे फिर भिगोएँ",
           "zh": "干透再浇透",
           "ja": "乾いてからたっぷり",
-          "ko": "완전 건조 후 흠뻑"
+          "ko": "완전 건조 후 흠뻑",
+          "id": "Rendam setelah media kering",
+          "ru": "Замачивать после просыхания грунта",
+          "tr": "Harç kuruyunca suya daldırın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान, धीमी बढ़त",
           "zh": "易养，生长慢",
           "ja": "簡単、成長ゆっくり",
-          "ko": "쉬움, 성장 느림"
+          "ko": "쉬움, 성장 느림",
+          "id": "Mudah; tumbuh lambat",
+          "ru": "Простой уход; медленный рост",
+          "tr": "Kolay; yavaş büyür"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "18-29°C, पाला नहीं",
           "zh": "18-29°C，防霜冻",
           "ja": "18-29°C、霜はNG",
-          "ko": "18-29°C, 서리 금지"
+          "ko": "18-29°C, 서리 금지",
+          "id": "18-29°C; tidak ada embun beku",
+          "ru": "18-29°C; нет мороза",
+          "tr": "18-29°C; don yok"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "कम नमी",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमा, स्तंभाकार",
           "zh": "缓慢，柱状",
           "ja": "遅い、柱状",
-          "ko": "느림, 기둥형"
+          "ko": "느림, 기둥형",
+          "id": "Lambat, berbentuk kolom",
+          "ru": "Медленный, столбчатый",
+          "tr": "Yavaş, sütunlu"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी से सड़न",
           "zh": "浇水过多易腐烂",
           "ja": "過湿で腐りやすい",
-          "ko": "과습 시 부패"
+          "ko": "과습 시 부패",
+          "id": "Membusuk jika terlalu banyak air",
+          "ru": "Гниль при чрезмерном поливе",
+          "tr": "Aşırı sulanırsa çürür"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "मिलीबग, स्केल",
           "zh": "粉蚧、介壳虫",
           "ja": "コナカイガラムシ",
-          "ko": "깍지벌레, 솜깍지"
+          "ko": "깍지벌레, 솜깍지",
+          "id": "Kutu putih, kutu perisai",
+          "ru": "Мучнистые червецы, щитовки",
+          "tr": "Unlu bit, kabuklu bit"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "노인선인장",
       "description": "Cephalocereus senilis 는 긴 흰 털이 특징인 느리게 자라는 기둥형 선인장입니다. 매우 밝은 빛과 약간의 직사광, 배수가 좋은 선인장용 흙이 필요합니다. 흙이 완전히 마른 뒤에만 물을 주고, 겨울에는 훨씬 더 건조하게 관리하세요."
+    },
+    "id": {
+      "common_name": "Kaktus orang tua",
+      "description": "Cephalocereus senilis adalah kaktus berbentuk kolom yang tumbuh lambat dan ditutupi bulu putih panjang yang membantu melindunginya dari sinar matahari dan suhu ekstrem. Berikan cahaya yang sangat terang dengan sedikit sinar matahari langsung dan gunakan campuran kaktus yang cepat kering. Siram hanya setelah campuran pot benar-benar kering, dan jaga agar tetap kering di musim dingin."
+    },
+    "ru": {
+      "common_name": "Кактус старика",
+      "description": "Cephalocereus senilis — медленнорастущий столбчатый кактус, покрытый длинными белыми волосками, которые помогают защитить его от солнца и экстремальных температур. Дайте ему очень яркий свет с прямыми солнечными лучами и используйте быстро дренируемую смесь для кактусов. Поливайте только после того, как почвенная смесь полностью высохнет, и зимой держите ее более сухой."
+    },
+    "tr": {
+      "common_name": "Yaşlı adam kaktüs",
+      "description": "Cephalocereus senilis, güneşten ve aşırı sıcaklıklardan korunmasına yardımcı olan uzun beyaz tüylerle kaplı, yavaş büyüyen, sütunlu bir kaktüstür. Biraz doğrudan güneş ışığı ile çok parlak bir ışık verin ve hızlı boşalan bir kaktüs karışımı kullanın. Sadece saksı karışımı tamamen kuruduktan sonra sulayın ve kışın daha kuru kalmasını sağlayın."
     }
   },
   "sources": {

@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "良好排水土壤",
           "ja": "排水の良い土",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等护理",
           "ja": "中程度のケア",
-          "ko": "중간 관리"
+          "ko": "중간 관리",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेजी से बढ़ने वाला",
           "zh": "生长快速",
           "ja": "成長が速い",
-          "ko": "빠르게 자라는"
+          "ko": "빠르게 자라는",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避けてください",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "मौसमी कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "나무 필로덴드론",
       "description": "나무 필로덴드론은 윤기 있고 깊게 갈라진 잎을 가진 큰 열대 관엽식물입니다. 밝거나 중간 정도의 간접광, 따뜻함, 일정한 습도를 좋아합니다."
+    },
+    "id": {
+      "common_name": "Philodendron Pohon Berenda",
+      "description": "Philodendron Pohon Berenda adalah tanaman dedaunan tropis besar dengan daun mengkilap dan terbelah. Ia lebih menyukai cahaya tidak langsung yang terang hingga sedang, kehangatan, dan kelembapan yang stabil."
+    },
+    "ru": {
+      "common_name": "Лейси Древовидный Филодендрон",
+      "description": "Филодендрон кружевного дерева — большое тропическое лиственное растение с блестящими, глубоко рассеченными листьями. Предпочитает яркий или умеренный непрямой свет, тепло и постоянную влажность."
+    },
+    "tr": {
+      "common_name": "Dantelli Ağaç Philodendron",
+      "description": "Dantelli Ağaç Philodendron, parlak, derinden bölünmüş yaprakları olan büyük bir tropikal bitkidir. Parlak ila orta dereceli dolaylı ışığı, sıcaklığı ve sabit nemi tercih eder."
     }
   },
   "sources": {

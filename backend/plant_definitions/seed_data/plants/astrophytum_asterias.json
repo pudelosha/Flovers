@@ -41,7 +41,10 @@
           "hi": "तेज़ धूप",
           "zh": "强光",
           "ja": "強い日光",
-          "ko": "강한 햇빛"
+          "ko": "강한 햇빛",
+          "id": "Matahari cerah",
+          "ru": "Яркое солнце",
+          "tr": "Parlak güneş"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "जल-निकासी मिट्टी",
           "zh": "排水良好基质",
           "ja": "水はけ良い用土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media kaktus berbutir",
+          "ru": "Крупнозернистая смесь для кактусов",
+          "tr": "İri taneli kaktüs harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水",
-          "ko": "완전 건조 후 물"
+          "ko": "완전 건조 후 물",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等难度",
           "ja": "中程度",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18–30°C; ठंडा सूखा",
           "zh": "18–30°C；冬季偏干",
           "ja": "18–30°C；冬は乾燥",
-          "ko": "18–30°C; 겨울 건조"
+          "ko": "18–30°C; 겨울 건조",
+          "id": "18–30°C; dingin kering",
+          "ru": "18–30°C; прохладно, сухо",
+          "tr": "18–30°C; serin kuru"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "कम नमी",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमी वृद्धि",
           "zh": "生长缓慢",
           "ja": "生長が遅い",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अधिक पानी न दें",
           "zh": "避免积水烂根",
           "ja": "過湿は腐敗",
-          "ko": "과습 주의"
+          "ko": "과습 주의",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "मिलीबग, माइट्स",
           "zh": "粉蚧与螨",
           "ja": "カイガラムシ・ダニ",
-          "ko": "깍지벌레, 응애"
+          "ko": "깍지벌레, 응애",
+          "id": "Kutu putih, tungau",
+          "ru": "Мучнистые червецы, клещи",
+          "tr": "Unlu bit, akar"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "별선인장",
       "description": "미국 남부 텍사스와 멕시코 북동부 원산의 작은 선인장으로 성장 속도가 느립니다. 강한 빛과 배수가 매우 좋은 흙을 선호합니다. 흙이 완전히 마른 뒤에만 물을 주고, 겨울에는 더 건조하게 관리해 부패를 예방하세요."
+    },
+    "id": {
+      "common_name": "Kaktus bintang",
+      "description": "Kaktus kecil yang tumbuh lambat berasal dari Texas selatan dan Meksiko timur laut. Ia lebih menyukai cahaya yang sangat terang dan substrat berpasir yang cepat kering. Biarkan campuran pot mengering sepenuhnya di antara penyiraman dan jaga agar lebih kering di musim dingin untuk mengurangi risiko pembusukan."
+    },
+    "ru": {
+      "common_name": "Звездный кактус",
+      "description": "Небольшой медленнорастущий кактус, произрастающий на юге Техаса и на северо-востоке Мексики. Предпочитает очень яркий свет и песчанистый, быстро дренируемый субстрат. Дайте почвенной смеси полностью высохнуть между поливами и держите ее более сухой зимой, чтобы снизить риск гниения."
+    },
+    "tr": {
+      "common_name": "Yıldız kaktüs",
+      "description": "Güney Teksas ve kuzeydoğu Meksika'ya özgü küçük, yavaş büyüyen bir kaktüs. Çok parlak ışığı ve kumlu, hızlı akan bir alt tabakayı tercih eder. Saksı karışımının sulamalar arasında tamamen kurumasını bekleyin ve çürüme riskini azaltmak için kışın daha kuru kalmasını sağlayın."
     }
   },
   "sources": {

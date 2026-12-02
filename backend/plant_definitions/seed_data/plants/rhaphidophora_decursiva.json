@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "एरॉइड मिश्रण",
           "zh": "海芋土壤混合",
           "ja": "アロイドミックス",
-          "ko": "아로이드 혼합 토양"
+          "ko": "아로이드 혼합 토양",
+          "id": "Media aroid gembur, drainase baik",
+          "ru": "Рыхлая дренажная смесь для ароидных",
+          "tr": "Havadar, drenajlı aroid harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नियमित पानी देना",
           "zh": "定期浇水",
           "ja": "定期的な水やり",
-          "ko": "정기적인 물주기"
+          "ko": "정기적인 물주기",
+          "id": "Penyiraman secara teratur",
+          "ru": "Регулярный полив",
+          "tr": "Düzenli sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम कठिनाई",
           "zh": "中等难度",
           "ja": "中程度の難易度",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "中等湿度",
           "ja": "中程度の湿度",
-          "ko": "중간 습도"
+          "ko": "중간 습도",
+          "id": "Kelembapan sedang",
+          "ru": "Умеренная влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम वृद्धि दर",
           "zh": "适度的生长速度",
           "ja": "中程度の成長速度",
-          "ko": "적당한 성장 속도"
+          "ko": "적당한 성장 속도",
+          "id": "Tingkat pertumbuhan moderat",
+          "ru": "Умеренные темпы роста",
+          "tr": "Orta büyüme oranı"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "水やり過多を避ける",
-          "ko": "과도한 물 주기를 피하십시오"
+          "ko": "과도한 물 주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधिक कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "드래곤테일 식물",
       "description": "Rhaphidophora decursiva(드래곤테일 식물)는 잎을/를 위해 기르는 덩굴성 천남성과 식물입니다. 밝은 간접광 또는 여과광에 두세요. 통기성 좋은 천남성과 배합토을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 18-24°C의 온도를 선호합니다. 과습을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Tanaman Ekor Naga",
+      "description": "Rhaphidophora decursiva, biasa disebut Tanaman Ekor Naga, merupakan tanaman merambat yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran aroid dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan sedang dan suhu sekitar 18-24°C. Hindari menyiram secara berlebihan; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Завод «Хвост дракона»",
+      "description": "Rhaphidophora decursiva, обычно называемое растением «Драконий хвост», представляет собой вьющийся ароид, выращиваемый из-за его листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте смесь ароидов и воду, когда верхний слой почвенной смеси начнет высыхать. Предпочитает умеренную влажность и температуру около 18-24°C. Избегайте чрезмерного полива; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Ejderha Kuyruğu Bitkisi",
+      "description": "Yaygın olarak Ejderha Kuyruğu Bitkisi olarak adlandırılan Rhaphidophora decursiva, yaprakları için yetiştirilen bir tırmanma aroididir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında aroid karışımı ve su kullanın. Orta düzeyde nemi ve 18-24°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

@@ -40,7 +40,10 @@
           "hi": "पूरा सूरज",
           "zh": "全日照",
           "ja": "日なた",
-          "ko": "강한 햇빛"
+          "ko": "강한 햇빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "अच्छी जलनिकासी",
           "zh": "排水良好",
           "ja": "水はけ良い",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "ऊपर सूखने दें",
           "zh": "表土干再浇",
           "ja": "表土が乾いて",
-          "ko": "겉흙 마르면"
+          "ko": "겉흙 마르면",
+          "id": "Siram saat permukaan media kering",
+          "ru": "Поливать после подсыхания верха грунта",
+          "tr": "Harç yüzeyi kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "ठंडा से गर्म",
           "zh": "凉爽到温暖",
           "ja": "涼しい〜暖かい",
-          "ko": "서늘~따뜻"
+          "ko": "서늘~따뜻",
+          "id": "Dinginkan hingga hangat",
+          "ru": "От прохладного до теплого",
+          "tr": "Isınmak için serin"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "मध्यम",
           "zh": "一般",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Rata-rata",
+          "ru": "Средний",
+          "tr": "Ortalama"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "गुच्छेदार बहुवर्षीय",
           "zh": "丛生多年生",
           "ja": "株立ち多年草",
-          "ko": "포기형 다년생"
+          "ko": "포기형 다년생",
+          "id": "Menggumpal abadi",
+          "ru": "Комкующийся многолетник",
+          "tr": "Çok yıllık topaklanma"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "कीचड़ से बचें",
           "zh": "忌积水",
           "ja": "過湿に弱い",
-          "ko": "과습 주의"
+          "ko": "과습 주의",
+          "id": "Tidak menyukai tanah yang basah",
+          "ru": "Ненавидит сырую почву",
+          "tr": "Islak topraktan nefret eder"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "एफिड, फफूंदी",
           "zh": "蚜虫, 白粉病",
           "ja": "アブラムシ, うどんこ",
-          "ko": "진딧물, 흰가루"
+          "ko": "진딧물, 흰가루",
+          "id": "Kutu daun, penyakit embun",
+          "ru": "Тля, грибковые болезни",
+          "tr": "Yaprak biti, mantar hastalıkları"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "자주천인국",
       "description": "Echinacea purpurea 는 보라빛 분홍 꽃이 피는 강한 다년생입니다. 매우 밝은 빛(가능하면 직사광)과 배수 좋은 흙이 필요합니다. 겉흙이 마르면 물을 주고 과습은 피하세요."
+    },
+    "id": {
+      "common_name": "Bunga kerucut ungu",
+      "description": "Echinacea purpurea adalah tanaman keras abadi yang terkenal dengan bunga seperti bunga aster berwarna ungu-merah muda. Berikan cahaya yang sangat terang (idealnya sinar matahari penuh) dan campuran pot yang memiliki drainase yang baik. Siram saat lapisan atas mengering dan hindari tanah yang selalu basah."
+    },
+    "ru": {
+      "common_name": "Эхинацея фиолетовая",
+      "description": "Echinacea purpurea — выносливое многолетнее растение, известное пурпурно-розовыми цветками, похожими на ромашки. Обеспечьте ему очень яркий свет (в идеале полное солнце) и хорошо дренированную почвенную смесь. Поливайте, когда верхний слой высохнет, и избегайте постоянно сырой почвы."
+    },
+    "tr": {
+      "common_name": "Mor koni çiçeği",
+      "description": "Echinacea purpurea, mor-pembe papatya benzeri çiçeklerle tanınan dayanıklı, çok yıllık bir bitkidir. Çok parlak bir ışık (ideal olarak tam güneş) ve iyi drenajlı bir saksı karışımı verin. Üst katman kuruduğunda sulayın ve sürekli ıslak topraktan kaçının."
     }
   },
   "sources": {

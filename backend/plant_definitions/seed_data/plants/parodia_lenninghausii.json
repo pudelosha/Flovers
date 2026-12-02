@@ -41,7 +41,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中くらいの光",
-          "ko": "중간 정도의 빛"
+          "ko": "중간 정도의 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अच्छी तरह से जल निकासी वाली मिट्टी",
           "zh": "排水良好的土壤",
           "ja": "排水性の良い土",
-          "ko": "배수가 좋은 흙"
+          "ko": "배수가 좋은 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "जब सूखा हो तो पानी दें",
           "zh": "干时浇水",
           "ja": "乾いたら水やり",
-          "ko": "건조하면 물 주기"
+          "ko": "건조하면 물 주기",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等护理",
           "ja": "中程度の世話",
-          "ko": "중간 정도의 관리"
+          "ko": "중간 정도의 관리",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "20-30°C",
           "zh": "20-30°C",
           "ja": "20-30°C",
-          "ko": "20-30°C"
+          "ko": "20-30°C",
+          "id": "20-30°C",
+          "ru": "20-30°C",
+          "tr": "20-30°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "निम्न आर्द्रता",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमा वृद्धि",
           "zh": "生长缓慢",
           "ja": "成長が遅い",
-          "ko": "성장이 느림"
+          "ko": "성장이 느림",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "अवधि अवधि में कीट",
           "zh": "偶尔有害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "골든 볼 선인장",
       "description": "밝은 노란색 구형으로 알려진 작은 가시가 있는 선인장. 밝은 간접광과 배수가 좋은 토양을 선호합니다."
+    },
+    "id": {
+      "common_name": "Kaktus Bola Emas",
+      "description": "Kaktus kecil berduri yang terkenal dengan bentuknya yang bulat berwarna kuning cerah. Lebih menyukai cahaya terang, tidak langsung, dan tanah berdrainase baik."
+    },
+    "ru": {
+      "common_name": "Золотой мяч кактуса",
+      "description": "Небольшой колючий кактус, известный своей ярко-желтой сферической формой. Предпочитает яркий, непрямой свет и хорошо дренированную почву."
+    },
+    "tr": {
+      "common_name": "Altın Top Kaktüs",
+      "description": "Parlak sarı küresel şekliyle bilinen küçük, dikenli bir kaktüs. Parlak, dolaylı ışık ve iyi drenajlı toprağı tercih eder."
     }
   },
   "sources": {

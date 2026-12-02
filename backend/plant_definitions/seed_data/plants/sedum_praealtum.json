@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 밝기"
+          "ko": "중간 밝기",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好的排水",
           "ja": "排水良好",
-          "ko": "배수 좋음"
+          "ko": "배수 좋음",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "कम",
           "zh": "低",
           "ja": "低い",
-          "ko": "낮은"
+          "ko": "낮은",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "आसान",
           "zh": "简单",
           "ja": "簡単",
-          "ko": "쉬운"
+          "ko": "쉬운",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–24°C",
           "zh": "18–24°C",
           "ja": "18–24°C",
-          "ko": "18–24°C"
+          "ko": "18–24°C",
+          "id": "18–24°C",
+          "ru": "18–24°C",
+          "tr": "18–24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम",
           "zh": "低",
           "ja": "低い",
-          "ko": "낮은"
+          "ko": "낮은",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा",
           "zh": "慢",
           "ja": "遅い",
-          "ko": "느림"
+          "ko": "느림",
+          "id": "Lambat",
+          "ru": "Медленно",
+          "tr": "Yavaş"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "水のやりすぎを避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶尔出现害虫",
           "ja": "時々害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "고산 세덤",
       "description": "Sedum praealtum(고산 세덤)는 잎을/를 위해 기르는 다육식물입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 다시 물 주기 전에 흙이 충분히 마르게 하세요. 낮은 습도와 약 18–24°C의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Sedum Ketinggian Tinggi",
+      "description": "Sedum praealtum, biasa disebut Sedum Ketinggian Tinggi, merupakan tanaman sukulen yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang memiliki drainase yang baik dan biarkan campuran pot mengering dengan baik sebelum disiram lagi. Ia lebih menyukai kelembapan dan suhu rendah sekitar 18–24°C. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Высотный очиток",
+      "description": "Sedum praealtum, обычно называемый высокогорным седумом, представляет собой суккулент, выращиваемый из-за его листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте хорошо дренируемую почвенную смесь и дайте ей хорошо высохнуть, прежде чем снова поливать. Предпочитает низкую влажность и температуру около 18–24°C. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Yüksek İrtifa Sedum",
+      "description": "Yaygın olarak Yüksek İrtifa Sedum olarak adlandırılan Sedum praealtum, yaprakları için yetiştirilen etli bir bitkidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. İyi drenajlı bir saksı karışımı kullanın ve tekrar sulamadan önce saksı karışımının iyice kurumasını bekleyin. Düşük nemi ve 18–24°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

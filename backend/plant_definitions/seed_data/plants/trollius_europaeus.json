@@ -42,7 +42,10 @@
           "hi": "मध्यम धूप",
           "zh": "中等阳光",
           "ja": "中程度の日光",
-          "ko": "중간 햇빛"
+          "ko": "중간 햇빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "排水良好的土壤",
           "ja": "良く排水された土壌",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम कठिनाई",
           "zh": "中等难度",
           "ja": "中程度の難しさ",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "ठंडा से मध्यम",
           "zh": "寒冷至适中",
           "ja": "寒冷から中程度",
-          "ko": "차가운에서 중간 온도"
+          "ko": "차가운에서 중간 온도",
+          "id": "Dingin hingga sedang",
+          "ru": "От прохладного до умеренного",
+          "tr": "Orta ila soğuk"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "中等湿度",
           "ja": "中程度の湿度",
-          "ko": "중간 습도"
+          "ko": "중간 습도",
+          "id": "Kelembaban sedang",
+          "ru": "Средняя влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम वृद्धि",
           "zh": "中等生长",
           "ja": "中程度の成長",
-          "ko": "중간 성장"
+          "ko": "중간 성장",
+          "id": "Pertumbuhan sedang",
+          "ru": "Умеренный рост",
+          "tr": "Orta büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अत्यधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶尔的害虫",
           "ja": "時折害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "글로브플라워",
       "description": "Trollius europaeus는 유럽 원산의 다년생 식물로, 노란색 공 모양의 꽃으로 알려져 있습니다. 시원하고 습한 환경에서 자랍니다."
+    },
+    "id": {
+      "common_name": "Bunga Globe",
+      "description": "Trollius europaeus adalah ramuan abadi asli Eropa, terkenal dengan bunganya yang berwarna kuning berbentuk bola. Ini tumbuh subur di lingkungan yang lebih sejuk dan lembab."
+    },
+    "ru": {
+      "common_name": "Шаровидный цветок",
+      "description": "Trollius europaeus — многолетнее травянистое растение родом из Европы, известное своими желтыми цветками шаровидной формы. Он процветает в более прохладной и влажной среде."
+    },
+    "tr": {
+      "common_name": "Küre çiçeği",
+      "description": "Trollius europaeus, sarı, küre şeklindeki çiçekleriyle bilinen, Avrupa'ya özgü çok yıllık bir bitkidir. Daha serin ve nemli ortamlarda gelişir."
     }
   },
   "sources": {

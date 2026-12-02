@@ -40,7 +40,10 @@
           "hi": "तेज़ धूप",
           "zh": "强光直射",
           "ja": "強い日光",
-          "ko": "강한 햇빛"
+          "ko": "강한 햇빛",
+          "id": "Matahari cerah",
+          "ru": "Яркое солнце",
+          "tr": "Parlak güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "जलनिकासी मिट्टी",
           "zh": "排水好颗粒土",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media kaktus berbutir",
+          "ru": "Крупнозернистая смесь для кактусов",
+          "tr": "İri taneli kaktüs harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水",
-          "ko": "마르면 물"
+          "ko": "마르면 물",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "10–30°C",
           "zh": "10–30°C",
           "ja": "10–30°C",
-          "ko": "10–30°C"
+          "ko": "10–30°C",
+          "id": "10–30°C",
+          "ru": "10–30°C",
+          "tr": "10–30°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "कम नमी ठीक",
           "zh": "低湿度也行",
           "ja": "低湿度に耐えます",
-          "ko": "낮은 습도를 견딥니다"
+          "ko": "낮은 습도를 견딥니다",
+          "id": "Menoleransi kelembaban rendah",
+          "ru": "Переносит низкую влажность",
+          "tr": "Düşük nemi tolere eder"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "डंठल पर रोसेट",
           "zh": "枝端莲座",
           "ja": "枝先ロゼット",
-          "ko": "줄기 끝 로제트"
+          "ko": "줄기 끝 로제트",
+          "id": "Mawar semak",
+          "ru": "Кустарниковые розетки",
+          "tr": "Çalı rozetler"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी न दें",
           "zh": "忌积水烂根",
           "ja": "過湿で腐りやすい",
-          "ko": "과습 주의"
+          "ko": "과습 주의",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "मिलीबग, स्केल",
           "zh": "粉蚧、介壳虫",
           "ja": "コナカイガラムシ",
-          "ko": "깍지벌레, 깍지"
+          "ko": "깍지벌레, 깍지",
+          "id": "Kutu putih, kutu perisai",
+          "ru": "Мучнистые червецы, щитовки",
+          "tr": "Unlu bit, kabuklu bit"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "에오니움 아르보레움",
       "description": "Aeonium arboreum 은 가지가 갈라지는 다육으로 줄기 끝에 로제트를 만듭니다. 매우 밝은 빛과 배수 좋은 흙에서 키우고, 흙이 완전히 마른 뒤에 물을 주세요. 생장이 느리면 물을 줄이고 서리와 저온을 피하세요."
+    },
+    "id": {
+      "common_name": "Aeonium pohon",
+      "description": "Aeonium arboreum merupakan tanaman sukulen bercabang dengan daun berdaging berbentuk mawar. Berikan cahaya yang sangat terang dan campuran yang cepat kering, siram hanya setelah pot mengering. Kurangi penyiraman jika pertumbuhan melambat dan pertahankan kondisi dingin dan beku."
+    },
+    "ru": {
+      "common_name": "Дерево эониум",
+      "description": "Aeonium arboreum — ветвящийся суккулент с розетками мясистых листьев. Обеспечьте очень яркий свет и быстро дренируемую смесь, поливайте только после высыхания горшка. Уменьшите полив, если рост замедляется, и не допускайте холодных и морозных условий."
+    },
+    "tr": {
+      "common_name": "Ağaç aeonyumu",
+      "description": "Aeonium arboreum, etli yaprakların rozetlerine sahip, dallanan, etli bir bitkidir. Çok parlak ışık ve hızlı akan bir karışım sağlayın; yalnızca saksı kuruduktan sonra sulayın. Büyüme yavaşlarsa sulamayı azaltın ve soğuk, donlu koşulların üzerinde tutun."
     }
   },
   "sources": {

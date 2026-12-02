@@ -40,7 +40,10 @@
           "hi": "तेज़ रोशनी",
           "zh": "明亮光照",
           "ja": "明るい光",
-          "ko": "밝은 빛"
+          "ko": "밝은 빛",
+          "id": "Cahaya terang",
+          "ru": "Яркий свет",
+          "tr": "Parlak ışık"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "अच्छी जल-निकासी",
           "zh": "排水良好",
           "ja": "水はけ良い",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media yang cepat mengalirkan air",
+          "ru": "Быстро просыхающий субстрат",
+          "tr": "Hızlı drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水",
-          "ko": "마르면 물주기"
+          "ko": "마르면 물주기",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "10–27°C",
           "zh": "10–27°C",
           "ja": "10–27°C",
-          "ko": "10–27°C"
+          "ko": "10–27°C",
+          "id": "10–27°C",
+          "ru": "10–27°C",
+          "tr": "10–27°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सामान्य घरेलू",
           "zh": "室内常规",
           "ja": "室内普通",
-          "ko": "일반 실내"
+          "ko": "일반 실내",
+          "id": "Rata-rata di dalam ruangan",
+          "ru": "Средний в помещении",
+          "tr": "Ortalama iç mekan"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "गुच्छेदार वृद्धि",
           "zh": "丛生茎",
           "ja": "株立ち",
-          "ko": "군생"
+          "ko": "군생",
+          "id": "Batang menggumpal",
+          "ru": "Комкующиеся стебли",
+          "tr": "Topaklanma sapları"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "सड़न से बचें",
           "zh": "易烂根",
           "ja": "過湿で腐りやすい",
-          "ko": "과습 시 부패"
+          "ko": "과습 시 부패",
+          "id": "Rawan membusuk",
+          "ru": "Склонен к гниению",
+          "tr": "Çürümeye eğilimli"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "मिलीबग",
           "zh": "粉蚧",
           "ja": "コナカイガラムシ",
-          "ko": "깍지벌레"
+          "ko": "깍지벌레",
+          "id": "Kutu putih",
+          "ru": "Мучнистые червецы",
+          "tr": "Unlu bit"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "드래곤 플라워",
       "description": "Huernia macrocarpa는 협죽도과의 군생형 줄기 다육식물입니다. 밝은 빛과 배수가 좋은 선인장·다육 배합토에서 기르세요. 흙이 완전히 마른 뒤 물을 주고, 겨울에는 물 주기를 크게 줄이세요."
+    },
+    "id": {
+      "common_name": "Bunga naga",
+      "description": "Huernia macrocarpa merupakan sukulen batang penggumpal dalam famili Apocynaceae. Tumbuhkan dalam cahaya terang dengan campuran kaktus yang cepat kering. Siram hanya setelah campuran mengering, dan jaga agar periode musim dingin lebih sejuk agar lebih kering."
+    },
+    "ru": {
+      "common_name": "Цветок дракона",
+      "description": "Huernia macrocarpa — комковатый стеблевой суккулент семейства Apocynaceae. Выращивайте его при ярком свете с помощью быстроосушающей смеси кактусов. Поливайте только после того, как смесь высохнет, и держите более прохладные зимние периоды намного суше."
+    },
+    "tr": {
+      "common_name": "Ejderha çiçeği",
+      "description": "Huernia macrocarpa, Apocynaceae familyasından topaklaşan, saplı bir sukulenttir. Hızlı süzülen kaktüs karışımıyla parlak ışıkta büyütün. Sadece karışım kuruduktan sonra sulayın ve daha serin kış dönemlerini daha kuru tutun."
     }
   },
   "sources": {

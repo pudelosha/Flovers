@@ -40,7 +40,10 @@
           "hi": "तेज, अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "झरझरी, जलनिकासी",
           "zh": "颗粒感排水土",
           "ja": "水はけの良い土",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media berbutir, drainase baik",
+          "ru": "Крупнозернистый дренированный грунт",
+          "tr": "İri taneli, iyi drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干后再浇",
           "ja": "乾いてから水やり",
-          "ko": "마른 뒤 물주기"
+          "ko": "마른 뒤 물주기",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "15–30°C, पाला नहीं",
           "zh": "15–30°C，怕霜",
           "ja": "15–30°C 霜に弱い",
-          "ko": "15–30°C, 서리 금지"
+          "ko": "15–30°C, 서리 금지",
+          "id": "15–30°C, tanpa embun beku",
+          "ru": "15–30°C, без инея",
+          "tr": "15–30°C, donma yok"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सामान्य नमी",
           "zh": "普通室内湿度",
           "ja": "普通の湿度",
-          "ko": "보통 실내 습도"
+          "ko": "보통 실내 습도",
+          "id": "Rata-rata di dalam ruangan",
+          "ru": "Средний в помещении",
+          "tr": "Ortalama iç mekan"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमा, काउडेक्स",
           "zh": "缓慢，块茎状",
           "ja": "遅い、塊根状",
-          "ko": "느림, 코덱스형"
+          "ko": "느림, 코덱스형",
+          "id": "Lambat, berbentuk caudex",
+          "ru": "Медленная, каудексная форма.",
+          "tr": "Yavaş, kaudex şeklinde"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी से सड़न",
           "zh": "易因积水腐烂",
           "ja": "過湿で腐りやすい",
-          "ko": "과습 시 부패"
+          "ko": "과습 시 부패",
+          "id": "Membusuk jika terlalu banyak air",
+          "ru": "Гниль при чрезмерном поливе",
+          "tr": "Aşırı sulanırsa çürür"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶有虫害",
           "ja": "害虫は時々",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "도르스테니아 포에티다",
       "description": "Dorstenia foetida 는 뽕나무과(Moraceae)의 코덱스형 다육식물로, 북동아프리카와 아라비아 반도 원산입니다. 밝은 빛과 배수가 매우 좋은 다육/선인장용 흙을 사용하고, 흙이 어느 정도 마른 뒤 물을 주세요. 겨울에는 물을 크게 줄이며, 유백색 수액은 피부 자극을 일으킬 수 있습니다."
+    },
+    "id": {
+      "common_name": "Dorstenia janin",
+      "description": "Dorstenia foetida adalah sukulen berekor dalam keluarga murbei (Moraceae) dari Afrika timur laut dan Semenanjung Arab. Berikan cahaya terang dan campuran kaktus/sukulen yang cepat kering, siram hanya setelah campuran mengering sebagian. Kurangi penyiraman secara berlebihan di musim dingin; getah lateks susu dapat mengiritasi kulit."
+    },
+    "ru": {
+      "common_name": "Зловонная дорстения",
+      "description": "Dorstenia foetida — каудивидный суккулент семейства тутовых (Moraceae) из северо-восточной Африки и Аравийского полуострова. Дайте ему яркий свет и очень быстро дренируемую смесь кактусов и суккулентов, поливайте только после того, как смесь частично высохнет. Зимой сильно сократить полив; млечный сок латекса может раздражать кожу."
+    },
+    "tr": {
+      "common_name": "kokuşmuş dorstenia",
+      "description": "Dorstenia foetida, kuzeydoğu Afrika ve Arap Yarımadası'ndaki dut ailesinden (Moraceae) kaudiciform bir sukulenttir. Parlak ışık ve çok hızlı akan bir kaktüs/sukulent karışımı verin; yalnızca karışım kısmen kuruduktan sonra sulayın. Kışın sulamayı güçlü bir şekilde azaltın; sütlü lateks özsuyu cildi tahriş edebilir."
     }
   },
   "sources": {

@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "排水が良い",
-          "ko": "배수 좋은"
+          "ko": "배수 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नियमित पानी",
           "zh": "定期浇水",
           "ja": "定期的な水やり",
-          "ko": "정기적인 물주기"
+          "ko": "정기적인 물주기",
+          "id": "Penyiraman secara teratur",
+          "ru": "Регулярный полив",
+          "tr": "Düzenli sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "中等湿度",
           "ja": "中程度の湿度",
-          "ko": "중간 습도"
+          "ko": "중간 습도",
+          "id": "Kelembaban sedang",
+          "ru": "Средняя влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम विकास",
           "zh": "中等生长",
           "ja": "中くらいの成長",
-          "ko": "중간 성장"
+          "ko": "중간 성장",
+          "id": "Pertumbuhan sedang",
+          "ru": "Средний рост",
+          "tr": "Orta büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرो पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰水やりを避ける",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "시트로넬라 제라늄",
       "description": "Pelargonium citrosum은 시트로넬라 향으로 유명한 향기로운 식물입니다. 중간 정도의 빛에서 잘 자라며 정기적인 물주기가 필요합니다."
+    },
+    "id": {
+      "common_name": "Sereh Geranium",
+      "description": "Pelargonium citrosum merupakan tanaman wangi yang terkenal dengan aroma serai wangi. Ini tumbuh subur dalam cahaya sedang dan membutuhkan penyiraman secara teratur."
+    },
+    "ru": {
+      "common_name": "Цитронелла Герань",
+      "description": "Pelargonium citrosum — ароматное растение, известное своим ароматом цитронеллы. Хорошо растет при умеренном освещении и требует регулярного полива."
+    },
+    "tr": {
+      "common_name": "Sitronella Sardunya",
+      "description": "Pelargonium citrosum, citronella kokusuyla bilinen hoş kokulu bir bitkidir. Orta ışıkta gelişir ve düzenli sulama gerektirir."
     }
   },
   "sources": {

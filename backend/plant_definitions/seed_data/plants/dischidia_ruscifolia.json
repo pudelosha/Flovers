@@ -41,7 +41,10 @@
           "hi": "तेज़ अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "हवादार, जलनिकासी",
           "zh": "疏松排水好",
           "ja": "通気・排水よく",
-          "ko": "통기·배수 좋게"
+          "ko": "통기·배수 좋게",
+          "id": "Media gembur, drainase baik",
+          "ru": "Рыхлый дренированный субстрат",
+          "tr": "Havadar, iyi drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "थोड़ा सूखने दें",
           "zh": "稍干再浇",
           "ja": "少し乾かす",
-          "ko": "약간 말린 뒤"
+          "ko": "약간 말린 뒤",
+          "id": "Biarkan media agak kering",
+          "ru": "Давать грунту слегка подсохнуть",
+          "tr": "Harç hafifçe kurusun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18–30°C",
           "zh": "18–30°C",
           "ja": "18–30°C",
-          "ko": "18–30°C"
+          "ko": "18–30°C",
+          "id": "18–30°C",
+          "ru": "18–30°C",
+          "tr": "18–30°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "मध्यम-उच्च",
           "zh": "中到高湿度",
           "ja": "中〜高湿度",
-          "ko": "중~높은 습도"
+          "ko": "중~높은 습도",
+          "id": "Sedang – tinggi",
+          "ru": "Средне-высокий",
+          "tr": "Orta-yüksek"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "लटकने वाला एपिफाइट",
           "zh": "下垂附生",
           "ja": "垂れる着生",
-          "ko": "늘어지는 착생"
+          "ko": "늘어지는 착생",
+          "id": "Epifit tertinggal",
+          "ru": "Висячий эпифит",
+          "tr": "Sondaki epifit"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "सड़न का जोखिम",
           "zh": "易烂根",
           "ja": "過湿で腐りやすい",
-          "ko": "과습 시 썩음"
+          "ko": "과습 시 썩음",
+          "id": "Rawan membusuk",
+          "ru": "Склонен к гниению",
+          "tr": "Çürümeye eğilimli"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶见虫害",
           "ja": "まれに害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "밀리언 하츠",
       "description": "Dischidia ruscifolia 는 작은 하트 모양 잎이 달린 늘어지는 착생 식물입니다. 밝은 간접광과 배수가 좋은 흙을 사용하고, 약간 마른 뒤 물을 주세요. 따뜻하게 유지하고 과습을 피하면 썩음 위험을 줄일 수 있습니다."
+    },
+    "id": {
+      "common_name": "Jutaan Hati",
+      "description": "Dischidia ruscifolia merupakan tumbuhan epifit dengan daun kecil berbentuk hati. Berikan cahaya terang dan tidak langsung serta campuran yang cepat kering, siram jika sudah agak kering. Jaga agar tetap hangat dan hindari kondisi basah yang berkepanjangan untuk mengurangi risiko pembusukan."
+    },
+    "ru": {
+      "common_name": "Миллион сердец",
+      "description": "Dischidia ruscifolia — стелющееся эпифитное растение с небольшими сердцевидными листьями. Обеспечьте яркий, непрямой свет и быстро дренируемую смесь, поливайте, когда она слегка высохнет. Держите его в тепле и избегайте длительной сырости, чтобы снизить риск гниения."
+    },
+    "tr": {
+      "common_name": "Milyon Kalp",
+      "description": "Dischidia ruscifolia, küçük kalp şeklinde yaprakları olan, takip eden bir epifitik bitkidir. Parlak, dolaylı ışık ve hızlı süzülebilen bir karışım sağlayın, hafifçe kuruduğunda sulayın. Çürüme riskini azaltmak için sıcak tutun ve uzun süreli ıslak koşullardan kaçının."
     }
   },
   "sources": {

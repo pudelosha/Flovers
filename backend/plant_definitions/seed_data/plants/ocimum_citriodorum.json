@@ -42,7 +42,10 @@
           "hi": "पूर्ण सूर्य",
           "zh": "全日照",
           "ja": "完全な日光",
-          "ko": "완전한 햇볕"
+          "ko": "완전한 햇볕",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी तरह से जल निकासी वाली मिट्टी",
           "zh": "排水良好的土壤",
           "ja": "排水の良い土",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी देना",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 급수"
+          "ko": "적당한 급수",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "20-30°C",
           "zh": "20-30°C",
           "ja": "20-30°C",
-          "ko": "20-30°C"
+          "ko": "20-30°C",
+          "id": "20-30°C",
+          "ru": "20-30°C",
+          "tr": "20-30°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "适度湿度",
           "ja": "適度な湿度",
-          "ko": "적당한 습도"
+          "ko": "적당한 습도",
+          "id": "Kelembapan sedang",
+          "ru": "Умеренная влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज वृद्धि",
           "zh": "快速生长",
           "ja": "速い成長",
-          "ko": "빠른 성장"
+          "ko": "빠른 성장",
+          "id": "Pertumbuhan cepat",
+          "ru": "Быстрый рост",
+          "tr": "Hızlı büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرत पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "水やりのしすぎに注意",
-          "ko": "과도한 물주기 금지"
+          "ko": "과도한 물주기 금지",
+          "id": "Tidak ada penyiraman yang berlebihan",
+          "ru": "Нет чрезмерного полива",
+          "tr": "Aşırı sulama yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधिक कीट",
           "zh": "偶尔害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "레몬 바질",
       "description": "Ocimum citriodorum, 일반적으로 레몬 바질로 알려진 이 식물은 아시아 원산지의 향긋한 허브입니다. 완전한 햇볕과 적당한 물주기, 배수가 좋은 토양에서 잘 자랍니다."
+    },
+    "id": {
+      "common_name": "kemangi lemon",
+      "description": "Ocimum citriodorum, umumnya dikenal sebagai lemon basil, adalah ramuan wangi asli Asia. Tanaman ini tumbuh subur di bawah sinar matahari penuh dengan penyiraman sedang dan tanah berdrainase baik."
+    },
+    "ru": {
+      "common_name": "Лимонный базилик",
+      "description": "Ocimum citriodorum, широко известный как лимонный базилик, — ароматная трава, произрастающая в Азии. Он хорошо растет на солнце, при умеренном поливе и хорошо дренированной почве."
+    },
+    "tr": {
+      "common_name": "Limonlu Fesleğen",
+      "description": "Yaygın olarak limon fesleğeni olarak bilinen Ocimum citriodorum, Asya'ya özgü hoş kokulu bir bitkidir. Orta derecede sulama ve iyi drenajlı toprakla tam güneşte büyür."
     }
   },
   "sources": {

@@ -42,7 +42,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकास मिट्टी",
           "zh": "排水良好土壤",
           "ja": "水はけの良い土",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम सिंचाई",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "आसान देखभाल",
           "zh": "易于养护",
           "ja": "育てやすい",
-          "ko": "관리 쉬움"
+          "ko": "관리 쉬움",
+          "id": "Perawatan mudah",
+          "ru": "Легкий уход",
+          "tr": "Kolay bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–27°C सीमा",
           "zh": "18–27°C范围",
           "ja": "18～27℃",
-          "ko": "18–27°C 범위"
+          "ko": "18–27°C 범위",
+          "id": "Kisaran 18–27°C",
+          "ru": "Диапазон 18–27°C",
+          "tr": "18–27°C aralığı"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "औसत आर्द्रता",
           "zh": "中等湿度",
           "ja": "普通の湿度",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Kelembaban rata-rata",
+          "ru": "Средняя влажность",
+          "tr": "Ortalama nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमी वृद्धि",
           "zh": "生长缓慢",
           "ja": "成長が遅い",
-          "ko": "성장 느림"
+          "ko": "성장 느림",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 주의"
+          "ko": "과습 주의",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶发害虫",
           "ja": "まれに害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "메탈릭 야자",
       "description": "Chamaedorea metallica는 금속광택의 청록색 잎을 가진 소형 야자입니다. 실내의 중간 광도에서 잘 자랍니다. 성장 속도가 느리고 관리가 쉽습니다."
+    },
+    "id": {
+      "common_name": "Telapak Metalik",
+      "description": "Chamaedorea metallica adalah pohon palem kompak dengan daun khas berwarna biru kehijauan metalik. Ini sangat cocok untuk pertumbuhan di dalam ruangan dan mentolerir cahaya sedang. Tanaman ini tumbuh lambat dan mudah perawatannya."
+    },
+    "ru": {
+      "common_name": "Металлическая ладонь",
+      "description": "Chamaedorea metallica — компактная пальма с характерными металлическими сине-зелеными листьями. Он хорошо подходит для выращивания в помещении и переносит умеренный свет. Растение медленно растет и за ним легко ухаживать."
+    },
+    "tr": {
+      "common_name": "Metalik Palmiye",
+      "description": "Chamaedorea metallica, kendine özgü metalik mavi-yeşil yaprakları olan kompakt bir avuç içidir. İç mekan yetiştiriciliğine çok uygundur ve orta derecede ışığı tolere eder. Bitki yavaş büyüyor ve bakımı kolaydır."
     }
   },
   "sources": {

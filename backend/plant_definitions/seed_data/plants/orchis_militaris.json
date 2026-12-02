@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "良好的排水土壤",
           "ja": "良好な排水性の土",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम जल पान",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम कठिनाई",
           "zh": "中等难度",
           "ja": "中程度の難易度",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-22°C",
           "zh": "18-22°C",
           "ja": "18-22°C",
-          "ko": "18-22°C"
+          "ko": "18-22°C",
+          "id": "18-22°C",
+          "ru": "18-22°C",
+          "tr": "18-22°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा विकास",
           "zh": "生长缓慢",
           "ja": "遅い成長",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرापानी से बचें",
           "zh": "避免过度浇水",
           "ja": "水のやりすぎを避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶尔有害虫",
           "ja": "たまに害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "군사 난초",
       "description": "Orchis militaris는 유럽 원산의 지상 난초입니다. 봄 끝에서 여름 초기에 독특한 꽃을 만듭니다."
+    },
+    "id": {
+      "common_name": "Anggrek Militer",
+      "description": "Orchis militaris adalah anggrek terestrial asli Eropa. Ini menghasilkan bunga khas di akhir musim semi hingga awal musim panas."
+    },
+    "ru": {
+      "common_name": "Военная Орхидея",
+      "description": "Orchis militaris — наземная орхидея, произрастающая в Европе. Цветет характерно с конца весны до начала лета."
+    },
+    "tr": {
+      "common_name": "Askeri Orkide",
+      "description": "Orchis militaris, Avrupa'ya özgü bir karasal orkidedir. İlkbaharın sonlarından yazın başlarına kadar kendine özgü çiçekler üretir."
     }
   },
   "sources": {

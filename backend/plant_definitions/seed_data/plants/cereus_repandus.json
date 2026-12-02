@@ -40,7 +40,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "日当たり良好",
-          "ko": "강한 빛"
+          "ko": "강한 빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "जलनिकासी कैक्टस मिक्स",
           "zh": "排水良好仙人掌土",
           "ja": "水はけ良い用土",
-          "ko": "배수 좋은 선인장흙"
+          "ko": "배수 좋은 선인장흙",
+          "id": "Media kaktus berbutir",
+          "ru": "Крупнозернистая смесь для кактусов",
+          "tr": "İri taneli kaktüs harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "भिगोएं, फिर सुखाएं",
           "zh": "浇透后干透",
           "ja": "乾いてからたっぷり",
-          "ko": "흠뻑 후 완전 건조"
+          "ko": "흠뻑 후 완전 건조",
+          "id": "Rendam, lalu biarkan media kering",
+          "ru": "Замачивать, затем давать просохнуть",
+          "tr": "Suya daldırıp kurumaya bırakın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "10–30°C",
           "zh": "10–30°C",
           "ja": "10–30°C",
-          "ko": "10–30°C"
+          "ko": "10–30°C",
+          "id": "10–30°C",
+          "ru": "10–30°C",
+          "tr": "10–30°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सूखी हवा ठीक",
           "zh": "耐干燥空气",
           "ja": "乾燥に強い",
-          "ko": "건조한 공기를 견딥니다"
+          "ko": "건조한 공기를 견딥니다",
+          "id": "Menoleransi udara kering",
+          "ru": "Переносит сухой воздух",
+          "tr": "Kuru havayı tolere eder"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "स्तंभाकार, मध्यम",
           "zh": "柱状，中等生长",
           "ja": "柱状で中程度",
-          "ko": "기둥형, 보통"
+          "ko": "기둥형, 보통",
+          "id": "Kolumnar, sedang",
+          "ru": "Столбчатый, умеренный",
+          "tr": "Sütunlu, orta"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी से सड़न",
           "zh": "浇水过多易烂根",
           "ja": "過湿で腐りやすい",
-          "ko": "과습 시 썩음"
+          "ko": "과습 시 썩음",
+          "id": "Membusuk jika terlalu banyak air",
+          "ru": "Гниль при чрезмерном поливе",
+          "tr": "Aşırı sulanırsa çürür"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "मिलीबग/स्केल",
           "zh": "粉蚧、介壳虫",
           "ja": "カイガラムシ類",
-          "ko": "깍지벌레, 깃털벌레"
+          "ko": "깍지벌레, 깃털벌레",
+          "id": "Kutu putih, kutu perisai",
+          "ru": "Мучнистые червецы, щитовки",
+          "tr": "Unlu bit, kabuklu bit"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "페루 애플 선인장",
       "description": "남아메리카 북부와 카리브해의 계절성 건조 지역 원산의 기둥형 선인장입니다. 강한 빛과 배수 좋은 선인장용 흙이 필요하며, 흙이 완전히 마른 뒤에만 물을 주세요. 일반적으로 무독으로 여겨지지만 가시에 다칠 수 있습니다."
+    },
+    "id": {
+      "common_name": "Kaktus apel Peru",
+      "description": "Kaktus berbentuk kolom dari daerah kering musiman di Amerika Selatan bagian utara dan Karibia. Berikan cahaya yang sangat terang dan campuran kaktus yang cepat kering, siram hanya setelah campuran pot mengering sepenuhnya. Umumnya dianggap tidak beracun, namun durinya dapat melukai kulit dan hewan peliharaan."
+    },
+    "ru": {
+      "common_name": "Перуанский яблочный кактус",
+      "description": "Колончатый кактус из сезонно засушливых регионов северной части Южной Америки и Карибского бассейна. Обеспечьте очень яркий свет и быстро дренируемую смесь для кактусов, поливайте только после того, как почвенная смесь полностью высохнет. Обычно он считается нетоксичным, но шипы могут поранить кожу и домашних животных."
+    },
+    "tr": {
+      "common_name": "Peru elma kaktüsü",
+      "description": "Kuzey Güney Amerika ve Karayipler'in mevsimsel olarak kurak bölgelerinden gelen sütunlu bir kaktüs. Çok parlak ışık ve hızlı süzülen bir kaktüs karışımı sağlayın; yalnızca saksı karışımı tamamen kuruduktan sonra sulayın. Genellikle toksik olmadığı kabul edilir, ancak dikenler cilde ve evcil hayvanlara zarar verebilir."
     }
   },
   "sources": {

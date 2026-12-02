@@ -42,7 +42,10 @@
           "hi": "मध्यम धूप",
           "zh": "中等阳光",
           "ja": "中程度の日光",
-          "ko": "중간 햇빛"
+          "ko": "중간 햇빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी तरह से जल निकासी वाली मिट्टी",
           "zh": "良好的排水土壤",
           "ja": "良く排水された土",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम कठिनाई",
           "zh": "中等难度",
           "ja": "中等の難易度",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "适度湿度",
           "ja": "中程度の湿度",
-          "ko": "중간 습도"
+          "ko": "중간 습도",
+          "id": "Kelembaban sedang",
+          "ru": "Средняя влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज़ विकास",
           "zh": "快速生长",
           "ja": "速い成長",
-          "ko": "빠른 성장"
+          "ko": "빠른 성장",
+          "id": "Pertumbuhan cepat",
+          "ru": "Быстрый рост",
+          "tr": "Hızlı büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過水を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶尔出现害虫",
           "ja": "時々害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "꽃담배",
       "description": "Nicotiana alata는 트럼펫 모양의 꽃으로 유명한 빠르게 자라는 관상용 식물입니다. 중간 햇빛에서 잘 자라며 배수가 좋은 토양을 필요로 합니다."
+    },
+    "id": {
+      "common_name": "Tembakau Berbunga",
+      "description": "Nicotiana alata merupakan tanaman hias cepat tumbuh yang terkenal dengan bunganya yang berbentuk terompet. Ini tumbuh subur di bawah sinar matahari sedang dan membutuhkan tanah yang dikeringkan dengan baik."
+    },
+    "ru": {
+      "common_name": "Цветущий табак",
+      "description": "Nicotiana alata — быстрорастущее декоративное растение, известное своими цветками трубчатой формы. Он хорошо растет при умеренном солнечном свете и требует хорошо дренированной почвы."
+    },
+    "tr": {
+      "common_name": "Çiçekli Tütün",
+      "description": "Nicotiana alata, trompet şeklindeki çiçekleriyle tanınan, hızlı büyüyen bir süs bitkisidir. Orta derecede güneş ışığında gelişir ve iyi drenajlı toprak gerektirir."
     }
   },
   "sources": {

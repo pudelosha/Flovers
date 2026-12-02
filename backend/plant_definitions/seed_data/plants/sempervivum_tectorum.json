@@ -42,7 +42,10 @@
           "hi": "पूर्ण सूर्य",
           "zh": "完全日照",
           "ja": "完全な日光",
-          "ko": "완전한 햇볕"
+          "ko": "완전한 햇볕",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好的排水",
           "ja": "良好な排水",
-          "ko": "잘 배수되는"
+          "ko": "잘 배수되는",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "अल्पकालिक",
           "zh": "很少",
           "ja": "まれ",
-          "ko": "드물게"
+          "ko": "드물게",
+          "id": "Jarang",
+          "ru": "Нечасто",
+          "tr": "seyrek"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "आसान",
           "zh": "简单",
           "ja": "簡単",
-          "ko": "쉬운"
+          "ko": "쉬운",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "10–24°C",
           "zh": "10–24°C",
           "ja": "10–24°C",
-          "ko": "10–24°C"
+          "ko": "10–24°C",
+          "id": "10–24°C",
+          "ru": "10–24°C",
+          "tr": "10–24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम",
           "zh": "低",
           "ja": "低",
-          "ko": "낮은"
+          "ko": "낮은",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा",
           "zh": "缓慢",
           "ja": "遅い",
-          "ko": "느린"
+          "ko": "느린",
+          "id": "Lambat",
+          "ru": "Медленно",
+          "tr": "Yavaş"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि में कीट",
           "zh": "偶尔害虫",
           "ja": "時折の害虫",
-          "ko": "가끔씩 발생하는 해충"
+          "ko": "가끔씩 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "하우스리크",
       "description": "Sempervivum tectorum, 일반적으로 하우스리크로 알려져 있는 이 식물은 강인한 다육식물입니다. 매력적인 로제트와 건조한 환경에 대한 내성 때문에 자주 재배됩니다."
+    },
+    "id": {
+      "common_name": "Rumah Tangga Biasa",
+      "description": "Sempervivum tectorum, umumnya dikenal sebagai houseleek, adalah tanaman sukulen yang kuat. Tanaman ini sering ditanam karena mawarnya yang menarik dan toleransi terhadap kondisi kering."
+    },
+    "ru": {
+      "common_name": "Обыкновенный Хауслик",
+      "description": "Sempervivum tectorum, широко известный как домашний лук, — выносливый суккулент. Его часто выращивают из-за красивых розеток и устойчивости к засушливым условиям."
+    },
+    "tr": {
+      "common_name": "Ortak Ev Arkadaşı",
+      "description": "Yaygın olarak ev pırasa olarak bilinen Sempervivum tectorum, dayanıklı bir etlidir. Çekici rozetleri ve kuru koşullara toleransı nedeniyle sıklıkla yetiştirilir."
     }
   },
   "sources": {

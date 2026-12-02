@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간광"
+          "ko": "중간광",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "良好排水的土壤",
           "ja": "排水性の良い土",
-          "ko": "배수가 잘되는 흙"
+          "ko": "배수가 잘되는 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "उच्च जल आवश्यकताएँ",
           "zh": "高水分需求",
           "ja": "水分要求が高い",
-          "ko": "높은 물 필요"
+          "ko": "높은 물 필요",
+          "id": "Kebutuhan air yang tinggi",
+          "ru": "Высокая потребность в воде",
+          "tr": "Yüksek su ihtiyaçları"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等护理",
           "ja": "中程度のケア",
-          "ko": "중간 난이도 관리"
+          "ko": "중간 난이도 관리",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "中等湿度",
           "ja": "中程度の湿度",
-          "ko": "중간 습도"
+          "ko": "중간 습도",
+          "id": "Kelembaban sedang",
+          "ru": "Средняя влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम वृद्धि",
           "zh": "适度生长",
           "ja": "中程度の成長",
-          "ko": "중간 성장"
+          "ko": "중간 성장",
+          "id": "Pertumbuhan sedang",
+          "ru": "Умеренный рост",
+          "tr": "Orta büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過度の水やりを避けて",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔的害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "선페이션스",
       "description": "Impatiens hawkeri(선페이션스)는 관상 가치을/를 위해 기르는 관상식물입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 흙을 살짝 촉촉하게 유지하되 물이 고이지 않게 하세요. 높은 습도와 약 18-24°C의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "pasien berjemur",
+      "description": "Impatiens hawkeri biasa disebut Sunpatiens merupakan tanaman hias yang ditanam untuk pertumbuhan hiasnya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan tanah yang memiliki drainase yang baik dan jaga agar campuran pot tetap lembab tanpa membiarkannya tergenang air. Ia lebih menyukai kelembapan sedang dan suhu sekitar 18-24°C. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Солнечные пациенты",
+      "description": "Impatiens hawkeri, обычно называемый Sunpatiens, представляет собой декоративное растение, выращиваемое для декоративного роста. Поместите его в яркий, непрямой или фильтрованный свет. Используйте хорошо дренированную почву и держите почвенную смесь слегка влажной, не оставляя ее переувлажненной. Предпочитает умеренную влажность и температуру около 18-24°C. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Güneş Hastaları",
+      "description": "Yaygın olarak Sunpatiens olarak adlandırılan Impatiens hawkeri, süs bitkisi olarak yetiştirilen bir süs bitkisidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. İyi drenajlı toprak kullanın ve saksı karışımını suyla dolu bırakmadan hafif nemli tutun. Orta düzeyde nemi ve 18-24°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

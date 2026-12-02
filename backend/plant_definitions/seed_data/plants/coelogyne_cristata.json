@@ -40,7 +40,10 @@
           "hi": "तेज़, अप्रत्यक्ष",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "ऑर्किड बार्क मिक्स",
           "zh": "兰花树皮基质",
           "ja": "バーク培地",
-          "ko": "난초 바크 배지"
+          "ko": "난초 바크 배지",
+          "id": "Media kulit kayu untuk anggrek",
+          "ru": "Смесь коры для орхидей",
+          "tr": "Orkideler için kabuklu harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "हल्का नम",
           "zh": "保持微湿",
           "ja": "軽く湿らせる",
-          "ko": "약간 촉촉하게"
+          "ko": "약간 촉촉하게",
+          "id": "Jaga agar tetap lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "ठंडी सर्दी चाहिए",
           "zh": "需凉爽冬季",
           "ja": "涼しい冬の休眠",
-          "ko": "서늘한 겨울 휴면"
+          "ko": "서늘한 겨울 휴면",
+          "id": "Perlu dormansi musim dingin sejuk",
+          "ru": "Нужен прохладный зимний отдых",
+          "tr": "Serin kış dinlenmesine ihtiyaç var"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "ठंडा 10–24°C",
           "zh": "凉爽 10–24°C",
           "ja": "涼しい 10–24°C",
-          "ko": "서늘 10–24°C"
+          "ko": "서늘 10–24°C",
+          "id": "Dingin 10–24°C",
+          "ru": "Холодный 10–24°C",
+          "tr": "Harika 10–24°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "अधिक नमी",
           "zh": "较高湿度",
           "ja": "高めの湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembapan lebih tinggi",
+          "ru": "Повышенная влажность",
+          "tr": "Daha yüksek nem"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "गुच्छेदार स्यूडोबल्ब",
           "zh": "丛生假鳞茎",
           "ja": "株立ちの偽球茎",
-          "ko": "군생 가짜구근"
+          "ko": "군생 가짜구근",
+          "id": "Pseudobulb yang menggumpal",
+          "ru": "Слипание псевдобульб",
+          "tr": "Topaklanan sahte ampuller"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "गर्मी व भीगापन नहीं",
           "zh": "避高温与积水",
           "ja": "高温と過湿を避ける",
-          "ko": "고온·과습 피하기"
+          "ko": "고온·과습 피하기",
+          "id": "Hindari panas dan media tergenang",
+          "ru": "Избегать жары и переувлажнения",
+          "tr": "Sıcak ve aşırı ıslaklıktan koruyun"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶见虫害",
           "ja": "害虫は時々",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "코엘로지네 크리스타타",
       "description": "히말라야 원산의 서늘한 환경을 좋아하는 난초로, 가짜구근이 있고 겨울~봄에 향기로운 흰 꽃이 핍니다. 밝은 간접광을 주고 생장기에는 배지를 약간 촉촉하게 유지하되 겨울에는 물주기를 줄이세요. 서늘한 겨울 환경이 개화에 도움이 됩니다."
+    },
+    "id": {
+      "common_name": "Coelogyne jambul",
+      "description": "Anggrek Himalaya yang tumbuh sejuk dengan bunga putih harum dari musim dingin hingga musim semi dan pseudobulb. Berikan cahaya terang dan tidak langsung dan jaga agar campuran anggrek tetap lembab selama pertumbuhan aktif, kemudian kurangi penyiraman di musim dingin. Kondisi musim dingin yang lebih sejuk membantu memicu pembungaan."
+    },
+    "ru": {
+      "common_name": "Хохлатая целигина",
+      "description": "Холоднорастущая гималайская орхидея с ароматными белыми цветками и псевдобульбами, зимне-весенними. Дайте яркий непрямой свет и поддерживайте смесь орхидей слегка влажной во время активного роста, а зимой уменьшите полив. Прохладные зимние условия способствуют цветению."
+    },
+    "tr": {
+      "common_name": "Tepeli koeloji",
+      "description": "Kıştan ilkbahara kadar hoş kokulu beyaz çiçekleri ve sahte ampulleri olan, serin büyüyen bir Himalaya orkidesi. Parlak, dolaylı ışık verin ve aktif büyüme sırasında orkide karışımını hafif nemli tutun, ardından kışın sulamayı azaltın. Daha serin kış koşulları çiçeklenmeyi tetiklemeye yardımcı olur."
     }
   },
   "sources": {

@@ -122,7 +122,7 @@ REST_FRAMEWORK = {
         "contact_invitation_day": "100/day",
         "plant_sharing_write": "20/min",
     },
-    "DEFAULT_RENDERER_CLASSES": ["rest_framework.renderers.JSONRenderer"],
+    "DEFAULT_RENDERER_CLASSES": ["core.renderers.LocalizedJSONRenderer"],
     # Middleware resolves a client address only from an explicitly trusted proxy.
     "NUM_PROXIES": 0,
 }

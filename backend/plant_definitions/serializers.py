@@ -1,26 +1,7 @@
 from rest_framework import serializers
 from django.conf import settings
+from core.languages import request_language as _pick_language
 from .models import PlantDefinition, PlantDefinitionTranslation
-
-
-def _pick_language(request) -> str:
-    """
-    Pick the language from the request, either from query parameters or the Accept-Language header.
-    Defaults to 'en' if no language is provided.
-    """
-    if request is None:
-        return "en"
-    
-    lang = (request.query_params.get("lang") or "").strip().lower()
-    if lang:
-        return lang
-    
-    accept = (request.headers.get("Accept-Language") or "").strip().lower()
-    if accept:
-        first = accept.split(",")[0].strip()
-        return first.split("-")[0] if first else "en"
-    
-    return "en"
 
 
 def _get_translation(obj: PlantDefinition, lang: str) -> PlantDefinitionTranslation | None:
@@ -32,6 +13,15 @@ def _get_translation(obj: PlantDefinition, lang: str) -> PlantDefinitionTranslat
     if tr:
         return tr
     return obj.translations.filter(language_code="en").first()
+
+
+def _translated_field(obj: PlantDefinition, lang: str, field: str) -> str:
+    translation = _get_translation(obj, lang)
+    value = getattr(translation, field, "").strip() if translation else ""
+    if not value and lang != "en":
+        english = _get_translation(obj, "en")
+        value = getattr(english, field, "").strip() if english else ""
+    return value
 
 
 def _abs_media_url(request, value) -> str | None:
@@ -93,10 +83,7 @@ class PopularPlantDefinitionSerializer(serializers.ModelSerializer):
     def get_display_name(self, obj: PlantDefinition):
         request = self.context.get("request")
         lang = self.context.get("lang", "en")
-        tr = _get_translation(obj, lang)
-        if tr and tr.common_name.strip():
-            return tr.common_name.strip()
-        return obj.name.strip() or obj.latin
+        return _translated_field(obj, lang, "common_name") or obj.name.strip() or obj.latin
 
 
 class PlantDefinitionSuggestionSerializer(serializers.ModelSerializer):
@@ -109,10 +96,7 @@ class PlantDefinitionSuggestionSerializer(serializers.ModelSerializer):
     def get_display_name(self, obj: PlantDefinition):
         request = self.context.get("request")
         lang = _pick_language(request)
-        tr = _get_translation(obj, lang)
-        if tr and tr.common_name.strip():
-            return tr.common_name.strip()
-        return obj.name.strip() or obj.latin
+        return _translated_field(obj, lang, "common_name") or obj.name.strip() or obj.latin
 
 
 class PlantDefinitionProfileSerializer(serializers.ModelSerializer):
@@ -148,19 +132,9 @@ class PlantDefinitionProfileSerializer(serializers.ModelSerializer):
     def get_display_name(self, obj: PlantDefinition):
         request = self.context.get("request")
         lang = _pick_language(request)
-        tr = _get_translation(obj, lang)
-        if tr and tr.common_name.strip():
-            return tr.common_name.strip()
-        else:
-            print(f"Warning: Missing translation for {obj.id} in {lang}, using fallback.")
-            return obj.name.strip() or obj.latin
+        return _translated_field(obj, lang, "common_name") or obj.name.strip() or obj.latin
 
     def get_description(self, obj: PlantDefinition):
         request = self.context.get("request")
         lang = _pick_language(request)
-        tr = _get_translation(obj, lang)
-        if tr and tr.description.strip():
-            return tr.description.strip()
-        else:
-            print(f"Warning: Missing description translation for {obj.id} in {lang}, using fallback.")
-            return ""
+        return _translated_field(obj, lang, "description")

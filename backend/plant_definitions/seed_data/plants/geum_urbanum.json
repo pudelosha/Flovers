@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好",
           "ja": "排水良好",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等护理",
           "ja": "中程度のケア",
-          "ko": "중간 관리"
+          "ko": "중간 관리",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "10-20°C",
           "zh": "10-20°C",
           "ja": "10-20°C",
-          "ko": "10-20°C"
+          "ko": "10-20°C",
+          "id": "10-20°C",
+          "ru": "10-20°C",
+          "tr": "10-20°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "中等湿度",
           "ja": "中程度の湿度",
-          "ko": "중간 습도"
+          "ko": "중간 습도",
+          "id": "Kelembaban sedang",
+          "ru": "Средняя влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा विकास",
           "zh": "生长缓慢",
           "ja": "成長が遅い",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔害虫",
           "ja": "たまに害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "우드 에이븐스",
       "description": "Geum urbanum은 우드 에이븐스로 알려져 있으며, 유럽과 아시아가 원산지인 다년생 식물입니다. 그늘에서 자라며 물 요구량은 중간입니다."
+    },
+    "id": {
+      "common_name": "Kayu Aven",
+      "description": "Geum urbanum, umumnya dikenal sebagai Wood Avens, merupakan tanaman tahunan asli Eropa dan Asia. Ini tumbuh subur di daerah teduh dengan kebutuhan air sedang."
+    },
+    "ru": {
+      "common_name": "Вуд Авенс",
+      "description": "Geum urbanum, широко известный как Вуд Авенс, — многолетнее растение, произрастающее в Европе и Азии. Он хорошо себя чувствует в затененных местах с умеренной потребностью в воде."
+    },
+    "tr": {
+      "common_name": "Ahşap Avens",
+      "description": "Yaygın olarak Wood Avens olarak bilinen Geum urbanum, Avrupa ve Asya'ya özgü çok yıllık bir bitkidir. Orta derecede su ihtiyacı olan gölgeli alanlarda yetişir."
     }
   },
   "sources": {

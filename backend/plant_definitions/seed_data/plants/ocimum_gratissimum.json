@@ -42,7 +42,10 @@
           "hi": "पूरा सूरज",
           "zh": "全日照",
           "ja": "完全な太陽",
-          "ko": "완전한 태양"
+          "ko": "완전한 태양",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "排水良好的土壤",
           "ja": "排水性の良い土",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "सूखा होने पर पानी दें",
           "zh": "干燥时浇水",
           "ja": "乾いたら水やり",
-          "ko": "마르면 물 주기"
+          "ko": "마르면 물 주기",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–30°C",
           "zh": "18–30°C",
           "ja": "18–30°C",
-          "ko": "18–30°C"
+          "ko": "18–30°C",
+          "id": "18–30°C",
+          "ru": "18–30°C",
+          "tr": "18–30°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "中くらい",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज वृद्धि",
           "zh": "快速生长",
           "ja": "速成",
-          "ko": "빠르게 성장"
+          "ko": "빠르게 성장",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔出现害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "클로브 바질",
       "description": "Ocimum gratissimum, 클로브 바질로 알려진 이 식물은 요리와 전통 의학에 자주 사용되는 열대 허브입니다. 완전한 햇빛과 배수가 좋은 토양을 선호합니다."
+    },
+    "id": {
+      "common_name": "Kemangi Cengkih",
+      "description": "Ocimum gratissimum, yang dikenal dengan nama Clove Basil, merupakan ramuan tropis yang sering digunakan dalam masakan dan pengobatan tradisional. Ia lebih menyukai sinar matahari penuh dan tanah yang memiliki drainase yang baik."
+    },
+    "ru": {
+      "common_name": "Гвоздика Базилик",
+      "description": "Ocimum gratissimum, известный как гвоздичный базилик, представляет собой тропическую траву, часто используемую в кулинарии и традиционной медицине. Предпочитает полный солнечный свет и хорошо дренированную почву."
+    },
+    "tr": {
+      "common_name": "Karanfil Fesleğen",
+      "description": "Karanfil Fesleğeni olarak bilinen Ocimum gratissimum, yemek pişirmede ve geleneksel tıpta sıklıkla kullanılan tropikal bir bitkidir. Tam güneş ışığını ve iyi drenajlı toprağı tercih eder."
     }
   },
   "sources": {

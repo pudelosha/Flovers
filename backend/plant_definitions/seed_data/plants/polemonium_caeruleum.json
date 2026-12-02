@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 정도의 빛"
+          "ko": "중간 정도의 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "良好的排水土壤",
           "ja": "良好な排水土壌",
-          "ko": "잘 배수되는 토양"
+          "ko": "잘 배수되는 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी देना",
           "zh": "适量浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 급수"
+          "ko": "적당한 급수",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम कठिनाई",
           "zh": "中等难度",
           "ja": "中程度の難易度",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15-25°C",
           "zh": "15-25°C",
           "ja": "15-25°C",
-          "ko": "15-25°C"
+          "ko": "15-25°C",
+          "id": "15-25°C",
+          "ru": "15-25°C",
+          "tr": "15-25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "适中湿度",
           "ja": "適度な湿度",
-          "ko": "적당한 습도"
+          "ko": "적당한 습도",
+          "id": "Kelembapan sedang",
+          "ru": "Умеренная влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम वृद्धि",
           "zh": "适中生长",
           "ja": "適度な成長",
-          "ko": "적당한 성장"
+          "ko": "적당한 성장",
+          "id": "Pertumbuhan sedang",
+          "ru": "Умеренный рост",
+          "tr": "Orta büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰水やりを避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "야곱의 사다리",
       "description": "Polemonium caeruleum, 또는 야곱의 사다리로 알려진 이 식물은 높은 줄기와 파란 꽃을 가진 다년생 식물입니다. 중간 정도의 빛과 잘 배수되는 토양에서 자랍니다."
+    },
+    "id": {
+      "common_name": "Tangga Yakub",
+      "description": "Polemonium caeruleum, dikenal sebagai Tangga Yakub, merupakan tanaman tahunan dengan batang tinggi dan bunga berwarna biru. Ia tumbuh subur di tanah yang ringan dan memiliki drainase yang baik."
+    },
+    "ru": {
+      "common_name": "Лестница Иакова",
+      "description": "Polemonium caeruleum, известный как Лестница Иакова, представляет собой многолетнее растение с высокими стеблями и голубыми цветками. Хорошо растет на среднелегкой и хорошо дренированной почве."
+    },
+    "tr": {
+      "common_name": "Yakup'un Merdiveni",
+      "description": "Yakup'un Merdiveni olarak bilinen Polemonium caeruleum, uzun saplı ve mavi çiçekleri olan çok yıllık bir bitkidir. Orta derecede hafif ve iyi drenajlı topraklarda gelişir."
     }
   },
   "sources": {

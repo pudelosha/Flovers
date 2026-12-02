@@ -41,7 +41,10 @@
           "hi": "तेज़ परोक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "हवादार एरॉइड मिक्स",
           "zh": "疏松天南星土",
           "ja": "通気性の良い土",
-          "ko": "통기성 좋은 토양"
+          "ko": "통기성 좋은 토양",
+          "id": "Media aroid gembur, drainase baik",
+          "ru": "Рыхлая дренажная смесь для ароидных",
+          "tr": "Havadar, drenajlı aroid harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "नम, पर जलभराव नहीं",
           "zh": "保持微湿",
           "ja": "常に軽く湿らせる",
-          "ko": "항상 약간 촉촉"
+          "ko": "항상 약간 촉촉",
+          "id": "Lembab secara merata",
+          "ru": "Равномерно влажный",
+          "tr": "Eşit derecede nemli"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等难度",
           "ja": "中程度",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "16–30°C",
           "zh": "16–30°C",
           "ja": "16–30°C",
-          "ko": "16–30°C"
+          "ko": "16–30°C",
+          "id": "16–30°C",
+          "ru": "16–30°C",
+          "tr": "16–30°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "सीधा, गुच्छेदार",
           "zh": "直立丛生",
           "ja": "直立して株立ち",
-          "ko": "직립성 군생"
+          "ko": "직립성 군생",
+          "id": "Penggumpalan tegak",
+          "ru": "Вертикальное слипание",
+          "tr": "Dik topaklanma"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "जड़ सड़न का जोखिम",
           "zh": "易根腐",
           "ja": "根腐れに注意",
-          "ko": "뿌리썩음 주의"
+          "ko": "뿌리썩음 주의",
+          "id": "Rawan busuk akar",
+          "ru": "Склонен к корневой гнили",
+          "tr": "Kök çürümesine eğilimli"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "स्पाइडर माइट्स, मिलीबग",
           "zh": "红蜘蛛、粉蚧",
           "ja": "ハダニ、コナカイガラ",
-          "ko": "응애, 깍지벌레"
+          "ko": "응애, 깍지벌레",
+          "id": "Tungau laba-laba, kutu putih",
+          "ru": "Паутинные клещи, мучнистые червецы",
+          "tr": "Örümcek akarı, unlu bit"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "그린 벨벳 알로카시아",
       "description": "필리핀 원산의 천남성과 식물로, 벨벳 같은 화살촉 잎과 뚜렷한 잎맥이 특징입니다. 밝은 간접광을 주고 약 7일마다 물을 주되 흙은 촉촉하게 유지하고 과습은 피하세요. 16°C 이상에서 따뜻하게, 습도는 높게 유지하며 섭취 시 유독합니다."
+    },
+    "id": {
+      "common_name": "Alocasia Beludru Hijau",
+      "description": "Aroid tropis dari Filipina ditanam untuk menghasilkan daun beludru berbentuk panah dengan urat kontras. Berikan cahaya terang dan tidak langsung serta air setiap minggu, jaga agar campuran tetap lembab tetapi jangan sampai tergenang air. Jaga agar tetap hangat (di atas 16°C) dengan kelembapan lebih tinggi, dan perhatikan bahwa ini beracun jika tertelan."
+    },
+    "ru": {
+      "common_name": "Зеленая бархатная алоказия",
+      "description": "Тропический ароид с Филиппин, выращиваемый ради бархатистых стреловидных листьев с контрастными жилками. Обеспечьте яркий непрямой свет и поливайте примерно еженедельно, сохраняя смесь слегка влажной, но не переувлажненной. Храните его в тепле (выше 16°C) с более высокой влажностью и помните, что при проглатывании он токсичен."
+    },
+    "tr": {
+      "common_name": "Yeşil Kadife Alocasia",
+      "description": "Kontrast oluşturan damarlara sahip, kadifemsi, ok şeklindeki yaprakları için yetiştirilen Filipinler'den tropikal bir aroid. Karışımı hafif nemli tutarak ancak asla suyla tıkanmadan, yaklaşık haftada bir parlak, dolaylı ışık ve su verin. Daha yüksek nem ile sıcak tutun (16°C'nin üzerinde) ve yutulması halinde toksik olduğunu unutmayın."
     }
   },
   "sources": {

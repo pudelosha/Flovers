@@ -41,7 +41,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "हवादार एरॉइड मिक्स",
           "zh": "疏松天南星土",
           "ja": "排水よいアロイド土",
-          "ko": "통기성 아로이드 흙"
+          "ko": "통기성 아로이드 흙",
+          "id": "Media aroid gembur, drainase baik",
+          "ru": "Рыхлая дренажная смесь для ароидных",
+          "tr": "Havadar, drenajlı aroid harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "हल्का नम रखें",
           "zh": "保持微湿",
           "ja": "やや湿り気",
-          "ko": "약간 촉촉하게"
+          "ko": "약간 촉촉하게",
+          "id": "Jaga agar tetap sedikit lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等养护",
           "ja": "手入れ普通",
-          "ko": "관리 보통"
+          "ko": "관리 보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "बड़ा, तेज़ विकास",
           "zh": "大型生长快",
           "ja": "大型で成長早い",
-          "ko": "크고 빠른 생장"
+          "ko": "크고 빠른 생장",
+          "id": "Pertumbuhan besar dan cepat",
+          "ru": "Большой, быстрый рост",
+          "tr": "Büyük, hızlı büyüme"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "जलभराव नहीं",
           "zh": "避免积水",
           "ja": "過湿にしない",
-          "ko": "과습 금지"
+          "ko": "과습 금지",
+          "id": "Tidak ada tanah yang basah",
+          "ru": "Никакой сырой почвы",
+          "tr": "Islak toprak yok"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "स्पाइडर माइट, मिलीबग",
           "zh": "红蜘蛛, 粉蚧",
           "ja": "ハダニ・コナカイ",
-          "ko": "응애, 깍지벌레"
+          "ko": "응애, 깍지벌레",
+          "id": "Tungau laba-laba, kutu putih",
+          "ru": "Паутинные клещи, мучнистые червецы",
+          "tr": "Örümcek akarı, unlu bit"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "자이언트 알로카시아",
       "description": "Alocasia macrorrhizos(자이언트 알로카시아)는 잎을/를 위해 기르는 열대 천남성과 식물입니다. 밝은 간접광 또는 여과광에 두세요. 통기성 좋은 천남성과 배합토을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 18–27°C의 온도를 선호합니다. 젖어 있는 무거운 흙을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Talas raksasa",
+      "description": "Alocasia macrorrhizos, biasa disebut Giant taro, adalah aroid tropis yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran aroid kental dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 18–27°C. Hindari tanah yang basah; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Гигантское таро",
+      "description": "Alocasia macrorrhizos, обычно называемый Гигантским таро, представляет собой тропический ароид, выращиваемый из-за его листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте густую ароидную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает более высокую влажность и температуру около 18 – 27°C. Избегайте сырой почвы; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Dev taro",
+      "description": "Yaygın olarak Dev taro olarak adlandırılan Alocasia macrorrhizos, yaprakları için yetiştirilen tropikal bir aroiddir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında iri bir aroid karışımı ve su kullanın. Daha yüksek nemi ve 18–27°C civarındaki sıcaklıkları tercih eder. Islak topraktan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

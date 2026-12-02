@@ -42,7 +42,10 @@
           "hi": "अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जलनिकास",
           "zh": "疏松肥沃",
           "ja": "水はけ良い",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media subur, drainase baik",
+          "ru": "Питательный дренированный субстрат",
+          "tr": "Besinli, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "लगातार नमी",
           "zh": "保持湿润",
           "ja": "常に湿り気",
-          "ko": "항상 촉촉"
+          "ko": "항상 촉촉",
+          "id": "Jaga agar tetap lembab secara merata",
+          "ru": "Держите равномерно влажным",
+          "tr": "Eşit derecede nemli tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "बड़ा विकास",
           "zh": "大型生长",
           "ja": "大型成長",
-          "ko": "대형 성장"
+          "ko": "대형 성장",
+          "id": "Tegak besar",
+          "ru": "Большой вертикальный",
+          "tr": "Büyük dik"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "सूखने से बचें",
           "zh": "避免干燥",
           "ja": "乾燥注意",
-          "ko": "건조 주의"
+          "ko": "건조 주의",
+          "id": "Hindari tanah kering",
+          "ru": "Избегайте сухой почвы",
+          "tr": "Kuru topraktan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶发害虫",
           "ja": "時々害虫",
-          "ko": "간헐적 해충"
+          "ko": "간헐적 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "칼라데아 루테아",
       "description": "Calathea lutea는 크고 직립한 잎을 가진 열대 식물입니다. 밝은 간접광과 꾸준한 수분을 선호합니다. 따뜻한 환경에서 잘 자랍니다."
+    },
+    "id": {
+      "common_name": "Cerutu Calathea",
+      "description": "Calathea lutea merupakan tanaman dedaunan tropis berukuran besar dengan daun tegak lebar. Ia lebih menyukai cahaya terang, tidak langsung, dan tanah yang selalu lembab. Kehangatan yang stabil dan kelembapan tinggi mendukung pertumbuhan yang sehat."
+    },
+    "ru": {
+      "common_name": "Сигарная Калатея",
+      "description": "Calathea lutea — большое тропическое лиственное растение с широкими вертикальными листьями. Предпочитает яркий, непрямой свет и постоянно влажную почву. Стабильное тепло и высокая влажность способствуют здоровому росту."
+    },
+    "tr": {
+      "common_name": "Puro Calathea",
+      "description": "Calathea lutea geniş dik yaprakları olan büyük bir tropikal bitkidir. Parlak, dolaylı ışığı ve sürekli nemli toprağı tercih eder. Sabit sıcaklık ve yüksek nem, sağlıklı büyümeyi destekler."
     }
   },
   "sources": {

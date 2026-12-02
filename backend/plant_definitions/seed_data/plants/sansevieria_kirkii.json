@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간광"
+          "ko": "중간광",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好",
           "ja": "排水性の良い土",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "कम पानी की आवश्यकता",
           "zh": "低水需求",
           "ja": "少ない水分",
-          "ko": "물 필요량 적음"
+          "ko": "물 필요량 적음",
+          "id": "Kebutuhan air rendah",
+          "ru": "Низкая потребность в воде",
+          "tr": "Düşük su ihtiyacı"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等护理",
           "ja": "中程度の手入れ",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम आर्द्रता",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमे से बढ़ता है",
           "zh": "生长缓慢",
           "ja": "成長が遅い",
-          "ko": "성장 느림"
+          "ko": "성장 느림",
+          "id": "Tumbuh lambat",
+          "ru": "Медленнорастущий",
+          "tr": "Yavaş büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避けて",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि की कीट समस्याएं",
           "zh": "偶尔有害虫",
           "ja": "時折の害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "커크 산세베리아",
       "description": "Sansevieria kirkii, 즉 커크 산세베리아는 성장 속도가 느리고 중간 정도의 빛과 적은 물을 필요로 하는 식물입니다. 반려동물에게 독성이 있으니 주의하세요."
+    },
+    "id": {
+      "common_name": "Sansevieria Kirk",
+      "description": "Sansevieria kirkii, juga dikenal sebagai Kirk's Sansevieria, adalah tanaman yang tumbuh lambat, ringan, dan membutuhkan air rendah. Ini beracun bagi hewan peliharaan, jadi berhati-hatilah saat menyimpannya di dekat hewan."
+    },
+    "ru": {
+      "common_name": "Сансевиерия Кирка",
+      "description": "Sansevieria kirkii, также известный как Сансевиерия Кирка, представляет собой медленнорастущее растение со средним освещением и низкими потребностями в воде. Он токсичен для домашних животных, поэтому будьте осторожны, держа его рядом с животными."
+    },
+    "tr": {
+      "common_name": "Kirk'ün Sansevieria'sı",
+      "description": "Kirk's Sansevieria olarak da bilinen Sansevieria kirkii, düşük su ihtiyacı olan, yavaş büyüyen, orta hafiflikte bir bitkidir. Evcil hayvanlar için zehirlidir, bu nedenle onu hayvanların yakınında tutarken dikkatli olun."
     }
   },
   "sources": {

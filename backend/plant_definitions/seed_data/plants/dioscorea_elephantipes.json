@@ -40,7 +40,10 @@
           "hi": "तेज़ रोशनी",
           "zh": "明亮光照",
           "ja": "明るい光",
-          "ko": "밝은 빛"
+          "ko": "밝은 빛",
+          "id": "Cahaya terang",
+          "ru": "Яркий свет",
+          "tr": "Parlak ışık"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "अच्छी जलनिकास",
           "zh": "排水良好",
           "ja": "水はけ良い",
-          "ko": "배수 우수"
+          "ko": "배수 우수",
+          "id": "Media yang cepat mengalirkan air",
+          "ru": "Быстро просыхающий субстрат",
+          "tr": "Hızlı drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "कम पानी",
           "zh": "少量浇水",
           "ja": "控えめ給水",
-          "ko": "물 적게"
+          "ko": "물 적게",
+          "id": "Penyiraman yang jarang",
+          "ru": "Редкий полив",
+          "tr": "Seyrek sulama"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "कठिन",
           "zh": "高难度",
           "ja": "上級者向け",
-          "ko": "고난이도"
+          "ko": "고난이도",
+          "id": "Tingkat ahli",
+          "ru": "Экспертный уровень",
+          "tr": "Uzman seviyesi"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "गर्म",
           "zh": "温暖",
           "ja": "暖かい",
-          "ko": "따뜻함"
+          "ko": "따뜻함",
+          "id": "Suhu hangat",
+          "ru": "Теплая температура",
+          "tr": "Sıcak zamanlar"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "कम नमी",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमी वृद्धि",
           "zh": "生长缓慢",
           "ja": "成長遅い",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी नहीं",
           "zh": "避免积水",
           "ja": "過湿不可",
-          "ko": "과습 주의"
+          "ko": "과습 주의",
+          "id": "Hindari tanah basah",
+          "ru": "Избегайте влажной почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶有害虫",
           "ja": "害虫まれ",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "엘리펀트 풋",
       "description": "Dioscorea elephantipes는 남아프리카 원산의 느리게 자라는 괴근 식물입니다. 굵은 괴근에 수분을 저장하며 서늘한 계절에 성장합니다. 과습을 피해야 합니다."
+    },
+    "id": {
+      "common_name": "Kaki Gajah",
+      "description": "Dioscorea elephantipes adalah tanaman merambat berekor yang tumbuh lambat yang berasal dari Afrika Selatan. Ia menyimpan air dalam caudex berkayu dan menumbuhkan daun terutama di musim dingin. Penyiraman yang berlebihan adalah penyebab utama kegagalan."
+    },
+    "ru": {
+      "common_name": "Слоновья нога",
+      "description": "Dioscorea elephantipes — медленнорастущая каудивидная лоза, произрастающая в Южной Африке. Он запасает воду в древесном каудексе и отращивает листья преимущественно в прохладное время года. Чрезмерный полив – основная причина неудач."
+    },
+    "tr": {
+      "common_name": "Fil Ayağı",
+      "description": "Dioscorea elephantipes, Güney Afrika'ya özgü, yavaş büyüyen kaudiciform bir asmadır. Suyu odunsu bir kuyrukta depolar ve çoğunlukla serin mevsimlerde yaprak yetiştirir. Aşırı sulama başarısızlığın ana nedenidir."
     }
   },
   "sources": {

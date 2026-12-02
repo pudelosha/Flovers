@@ -40,7 +40,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "日なた",
-          "ko": "직사광"
+          "ko": "직사광",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "अच्छी जलनिकासी",
           "zh": "排水良好",
           "ja": "水はけ良い",
-          "ko": "배수 잘됨"
+          "ko": "배수 잘됨",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "ऊपर सूखने दें",
           "zh": "表土干再浇",
           "ja": "表土乾いてから",
-          "ko": "겉흙 마르면"
+          "ko": "겉흙 마르면",
+          "id": "Siram saat permukaan media kering",
+          "ru": "Поливать после подсыхания верха грунта",
+          "tr": "Harç yüzeyi kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "18–30°C",
           "zh": "18–30°C",
           "ja": "18–30°C",
-          "ko": "18–30°C"
+          "ko": "18–30°C",
+          "id": "18–30°C",
+          "ru": "18–30°C",
+          "tr": "18–30°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सूखी हवा ठीक",
           "zh": "耐干燥空气",
           "ja": "乾燥した空気に耐えます",
-          "ko": "건조해도 됨"
+          "ko": "건조해도 됨",
+          "id": "Menoleransi udara kering",
+          "ru": "Переносит сухой воздух",
+          "tr": "Kuru havayı tolere eder"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "वार्षिक जड़ी",
           "zh": "一年生香草",
           "ja": "一年草",
-          "ko": "한해살이 허브"
+          "ko": "한해살이 허브",
+          "id": "Ramuan tahunan",
+          "ru": "Однолетняя трава",
+          "tr": "Yıllık bitki"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "जमाव पानी नहीं",
           "zh": "避免积水",
           "ja": "過湿にしない",
-          "ko": "과습 금지"
+          "ko": "과습 금지",
+          "id": "Tidak ada tanah basah",
+          "ru": "Никакой влажной почвы",
+          "tr": "Islak toprak yok"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "कभी-कभी माहू",
           "zh": "偶有蚜虫",
           "ja": "アブラムシ時々",
-          "ko": "가끔 진딧물"
+          "ko": "가끔 진딧물",
+          "id": "Kadang: kutu daun",
+          "ru": "Иногда: тля",
+          "tr": "Bazen: yaprak biti"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "쿠민",
       "description": "Cuminum cyminum은 향이 강한 씨앗을 얻기 위해 키우는 따뜻한 계절의 한해살이 허브입니다. 직사광과 배수가 좋은 흙을 주고, 겉흙이 마르면 물을 줍니다. 서리에 약해 따뜻한 환경에서 잘 자랍니다."
+    },
+    "id": {
+      "common_name": "Jinten",
+      "description": "Cuminum cyminum adalah ramuan tahunan musim hangat yang ditanam untuk biji aromatiknya. Sediakan sinar matahari penuh dan campuran pot yang dikeringkan dengan baik, siram saat permukaan tanah mengering. Ini sensitif terhadap embun beku dan bekerja paling baik dalam kondisi hangat."
+    },
+    "ru": {
+      "common_name": "Тмин",
+      "description": "Cuminum cyminum — однолетнее растение теплого сезона, выращиваемое ради ароматных семян. Обеспечьте полное солнце и хорошо дренированную почвенную смесь, поливайте по мере высыхания поверхности почвы. Он чувствителен к морозу и лучше всего работает в теплых условиях."
+    },
+    "tr": {
+      "common_name": "Kimyon",
+      "description": "Cuminum cyminum, aromatik tohumları için yetiştirilen, sıcak mevsimde yetişen yıllık bir bitkidir. Tam güneş ve iyi drenajlı bir saksı karışımı sağlayın, yüzey toprağı kuruduğunda sulayın. Donmaya karşı hassastır ve sıcak koşullarda en iyi performansı gösterir."
     }
   },
   "sources": {

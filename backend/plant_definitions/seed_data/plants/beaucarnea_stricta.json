@@ -40,7 +40,10 @@
           "hi": "तेज़ रोशनी",
           "zh": "明亮光照",
           "ja": "明るい光",
-          "ko": "밝은 빛"
+          "ko": "밝은 빛",
+          "id": "Cahaya terang",
+          "ru": "Яркий свет",
+          "tr": "Parlak ışık"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "अच्छी निकासी",
           "zh": "排水良好",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media yang cepat mengalirkan air",
+          "ru": "Быстро просыхающий субстрат",
+          "tr": "Hızlı drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "कम पानी",
           "zh": "少量浇水",
           "ja": "控えめに水やり",
-          "ko": "물 적게"
+          "ko": "물 적게",
+          "id": "Air secukupnya",
+          "ru": "Поливайте экономно",
+          "tr": "Az miktarda su"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "10–30°C",
           "zh": "10–30°C",
           "ja": "10–30°C",
-          "ko": "10–30°C"
+          "ko": "10–30°C",
+          "id": "10–30°C",
+          "ru": "10–30°C",
+          "tr": "10–30°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सामान्य नमी",
           "zh": "普通室内湿度",
           "ja": "通常の湿度",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Udara rumah normal",
+          "ru": "Обычный домашний воздух",
+          "tr": "Normal ev havası"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमी बढ़त",
           "zh": "生长缓慢",
           "ja": "成長ゆっくり",
-          "ko": "성장 느림"
+          "ko": "성장 느림",
+          "id": "Penumbuh lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüyen"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी नहीं",
           "zh": "避免浇水过多",
           "ja": "水のやり過ぎ注意",
-          "ko": "과습 주의"
+          "ko": "과습 주의",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "स्केल कीट",
           "zh": "介壳虫",
           "ja": "カイガラムシ",
-          "ko": "깍지벌레"
+          "ko": "깍지벌레",
+          "id": "Kutu perisai",
+          "ru": "Щитовки",
+          "tr": "Kabuklu bit"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "토크리란",
       "description": "Beaucarnea stricta 는 부푼 기부에 물을 저장해 건조에 강합니다. 밝은 빛과 배수 좋은 흙이 필요합니다. 물은 흙이 충분히 마른 뒤에 주고 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Telapak tangan ekor kuda",
+      "description": "Beaucarnea stricta adalah tanaman berekor tahan kekeringan yang sering ditanam seperti pohon palem kuncir kuda. Berikan cahaya terang dan biarkan pot mengering dengan baik di antara penyiraman. Tumbuh lambat dan tidak suka basah."
+    },
+    "ru": {
+      "common_name": "Ладонь с хвостиком",
+      "description": "Beaucarnea stricta — засухоустойчивое каудивидное растение, которое часто выращивают как пальму с хвостиком. Обеспечьте яркий свет и дайте почвенной смеси хорошо высохнуть между поливами. Он растет медленно и не любит оставаться влажным."
+    },
+    "tr": {
+      "common_name": "At kuyruğu palmiyesi",
+      "description": "Beaucarnea stricta, genellikle at kuyruğu palmiyesi gibi yetiştirilen, kuraklığa dayanıklı kaudiciform bir bitkidir. Parlak ışık verin ve saksı karışımının sulamalar arasında iyice kurumasını bekleyin. Yavaş büyür ve ıslak kalmaktan hoşlanmaz."
     }
   },
   "sources": {

@@ -42,7 +42,10 @@
           "hi": "आंशिक धूप",
           "zh": "部分阳光",
           "ja": "部分日光",
-          "ko": "부분 일광"
+          "ko": "부분 일광",
+          "id": "Matahari sebagian hari",
+          "ru": "Солнце часть дня",
+          "tr": "Günün bir bölümünde güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好",
           "ja": "排水性が良い",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 급수"
+          "ko": "적당한 급수",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬운"
+          "ko": "쉬운",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15-20°C",
           "zh": "15-20°C",
           "ja": "15-20°C",
-          "ko": "15-20°C"
+          "ko": "15-20°C",
+          "id": "15-20°C",
+          "ru": "15-20°C",
+          "tr": "15-20°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中くらい",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Средний",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "सघन",
           "zh": "紧凑",
           "ja": "コンパクト",
-          "ko": "콤팩트"
+          "ko": "콤팩트",
+          "id": "Kompak",
+          "ru": "Компактный",
+          "tr": "Kompakt"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرु को पानी न दें",
           "zh": "避免过度浇水",
           "ja": "水やりすぎを避けてください",
-          "ko": "과도한 급수를 피하세요"
+          "ko": "과도한 급수를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि के कीट",
           "zh": "偶尔出现害虫",
           "ja": "時折害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "베이비 블루 아이즈",
       "description": "Nemophila menziesii, 일반적으로 베이비 블루 아이즈로 알려진 이 식물은 캘리포니아 원산의 작은 일년생 식물입니다. 배수가 좋은 토양에서 자라며, 적당한 물주기가 필요합니다."
+    },
+    "id": {
+      "common_name": "Mata Biru Bayi",
+      "description": "Nemophila menziesii, umumnya dikenal sebagai Baby Blue Eyes, adalah tanaman berbunga tahunan kecil yang berasal dari California. Ia tumbuh subur di tanah yang memiliki drainase baik dan menyukai penyiraman sedang."
+    },
+    "ru": {
+      "common_name": "Детские голубые глаза",
+      "description": "Nemophila menziesii, широко известный как Baby Blue Eyes, — небольшое однолетнее цветущее растение, произрастающее в Калифорнии. Он хорошо растет на хорошо дренированной почве и требует умеренного полива."
+    },
+    "tr": {
+      "common_name": "Bebek Mavisi Gözler",
+      "description": "Yaygın olarak Bebek Mavisi Gözler olarak bilinen Nemophila menziesii, Kaliforniya'ya özgü küçük, yıllık çiçekli bir bitkidir. İyi drenajlı topraklarda gelişir ve orta derecede sulamadan hoşlanır."
     }
   },
   "sources": {

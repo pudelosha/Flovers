@@ -41,7 +41,10 @@
           "hi": "तेज़ अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "नम, अच्छा जलनिकास",
           "zh": "湿润且排水好",
           "ja": "湿り気と排水良",
-          "ko": "촉촉·배수 좋게"
+          "ko": "촉촉·배수 좋게",
+          "id": "Media lembap, drainase baik",
+          "ru": "Влажный дренированный субстрат",
+          "tr": "Nemli, iyi drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "मिट्टी नम रखें",
           "zh": "保持均匀湿润",
           "ja": "均一に湿らせる",
-          "ko": "흙을 촉촉하게"
+          "ko": "흙을 촉촉하게",
+          "id": "Jaga agar tetap lembab secara merata",
+          "ru": "Держите равномерно влажным",
+          "tr": "Eşit derecede nemli tutun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等难度",
           "ja": "中程度",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "मौसमी सुप्तावस्था",
           "zh": "季节性休眠",
           "ja": "季節的な休眠",
-          "ko": "계절 휴면"
+          "ko": "계절 휴면",
+          "id": "Dormansi musiman",
+          "ru": "Сезонный покой",
+          "tr": "Mevsimsel hareketsizlik"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "जलभराव से बचें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari tanah yang basah",
+          "ru": "Избегайте сырой почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "स्पाइडर माइट्स, मीलीबग",
           "zh": "红蜘蛛、粉蚧",
           "ja": "ハダニ、コナカイガラ",
-          "ko": "응애, 깍지벌레"
+          "ko": "응애, 깍지벌레",
+          "id": "Tungau laba-laba, kutu putih",
+          "ru": "Паутинные клещи, мучнистые червецы",
+          "tr": "Örümcek akarı, unlu bit"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "칼라디움",
       "description": "Caladium bicolor 는 괴경을 가진 식물로, 화려한 하트 모양 잎을 감상합니다. 밝은 간접광과 배수가 잘되는 흙을 좋아하며 생장기에는 흙을 고르게 촉촉하게 유지합니다. 반려동물에게 유독하고 계절적으로 휴면기에 들어가 물주기를 줄이는 경우가 있습니다."
+    },
+    "id": {
+      "common_name": "keladi",
+      "description": "Caladium bicolor adalah aroid tuberous yang ditanam karena daunnya yang berwarna-warni dan berbentuk hati. Ia lebih menyukai cahaya yang terang dan tidak langsung serta tanah yang lembab dan memiliki drainase yang baik selama pertumbuhan aktif. Ini beracun bagi hewan peliharaan dan biasanya tidak aktif secara musiman dengan berkurangnya penyiraman."
+    },
+    "ru": {
+      "common_name": "Каладиум",
+      "description": "Caladium bicolor — клубневидный ароид, выращиваемый ради красочных листьев сердцевидной формы. Во время активного роста предпочитает яркий, непрямой свет и равномерно влажную, хорошо дренированную почву. Он токсичен для домашних животных и обычно сезонно переходит в спячку при сокращении полива."
+    },
+    "tr": {
+      "common_name": "Kaladyum",
+      "description": "Caladium bicolor, renkli, kalp şeklindeki yaprakları için yetiştirilen yumrulu bir aroiddir. Aktif büyüme sırasında parlak, dolaylı ışık ve eşit derecede nemli, iyi drenajlı toprağı tercih eder. Evcil hayvanlar için zehirlidir ve genellikle mevsimsel olarak sulamanın azalmasıyla birlikte hareketsiz kalır."
     }
   },
   "sources": {

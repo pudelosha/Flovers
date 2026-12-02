@@ -40,7 +40,10 @@
           "hi": "तेज़ रोशनी",
           "zh": "强光照",
           "ja": "明るい光",
-          "ko": "강한 빛"
+          "ko": "강한 빛",
+          "id": "Matahari cerah",
+          "ru": "Яркое солнце",
+          "tr": "Parlak güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "अच्छी जलनिकासी",
           "zh": "排水良好土",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media yang cepat mengalirkan air",
+          "ru": "Быстро просыхающий субстрат",
+          "tr": "Hızlı drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "भिगोकर सुखाएँ",
           "zh": "浇透再干",
           "ja": "乾いてから水",
-          "ko": "마르면 물주기"
+          "ko": "마르면 물주기",
+          "id": "Rendam, lalu biarkan media kering",
+          "ru": "Замачивать, затем давать просохнуть",
+          "tr": "Suya daldırıp kurumaya bırakın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सूखी हवा ठीक",
           "zh": "干燥环境可",
           "ja": "乾燥した空気に耐えます",
-          "ko": "건조해도 됨"
+          "ko": "건조해도 됨",
+          "id": "Menoleransi udara kering",
+          "ru": "Переносит сухой воздух",
+          "tr": "Kuru havayı tolere eder"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमी रोसेट",
           "zh": "生长缓慢",
           "ja": "成長ゆっくり",
-          "ko": "느리게 자람"
+          "ko": "느리게 자람",
+          "id": "Roset lambat",
+          "ru": "Медленная розетка",
+          "tr": "Yavaş rozet"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "सड़न का खतरा",
           "zh": "易烂根",
           "ja": "過湿で腐る",
-          "ko": "과습에 부패"
+          "ko": "과습에 부패",
+          "id": "Rawan membusuk",
+          "ru": "Склонен к гниению",
+          "tr": "Çürümeye eğilimli"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "मिलीबग्स",
           "zh": "粉蚧",
           "ja": "コナカイガラムシ",
-          "ko": "깍지벌레"
+          "ko": "깍지벌레",
+          "id": "Kutu putih",
+          "ru": "Мучнистые червецы",
+          "tr": "Unlu bit"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "고스트 에케베리아",
       "description": "Echeveria lilacina 는 성장 속도가 느린 다육으로 옅은 분가루가 있는 로제트를 형성합니다. 강한 빛과 배수가 좋은 다육/선인장 흙이 필요합니다. 흙이 완전히 마른 뒤 물을 주고, 겨울에는 물주기를 줄이세요."
+    },
+    "id": {
+      "common_name": "Echeveria hantu",
+      "description": "Echeveria lilacina adalah sukulen yang tumbuh lambat yang membentuk roset pucat dan berbentuk tepung. Berikan cahaya yang sangat terang dan campuran kaktus yang cepat kering. Siram hanya setelah tanah benar-benar kering, dan kurangi penyiraman pada bulan-bulan yang lebih dingin dan gelap."
+    },
+    "ru": {
+      "common_name": "Призрачная эхеверия",
+      "description": "Echeveria lilacina — медленнорастущий суккулент, образующий бледную мучнистую розетку. Дайте очень яркий свет и быстроосушаемую смесь кактусов. Поливайте только после полного высыхания почвы и сокращайте полив в более прохладные и темные месяцы."
+    },
+    "tr": {
+      "common_name": "Hayalet ekheveria",
+      "description": "Echeveria lilacina soluk, pudramsı bir rozet oluşturan, yavaş büyüyen bir sukkulenttir. Çok parlak ışık ve hızlı süzülen bir kaktüs karışımı verin. Yalnızca toprak tamamen kuruduktan sonra sulayın ve daha serin, karanlık aylarda sulamayı azaltın."
     }
   },
   "sources": {

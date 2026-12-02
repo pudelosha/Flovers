@@ -42,7 +42,10 @@
           "hi": "पूरा सूरज",
           "zh": "全日照",
           "ja": "完全日光",
-          "ko": "완전한 햇빛"
+          "ko": "완전한 햇빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी तरह से नालियों वाला",
           "zh": "良好排水",
           "ja": "排水良好",
-          "ko": "배수가 잘 되는"
+          "ko": "배수가 잘 되는",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "適度",
-          "ko": "적당한"
+          "ko": "적당한",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15-25°C",
           "zh": "15-25°C",
           "ja": "15-25°C",
-          "ko": "15-25°C"
+          "ko": "15-25°C",
+          "id": "15-25°C",
+          "ru": "15-25°C",
+          "tr": "15-25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Средний",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेजी से बढ़ने वाला",
           "zh": "快速生长",
           "ja": "速成",
-          "ko": "빠르게 자라는"
+          "ko": "빠르게 자라는",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過水を避ける",
-          "ko": "과잉 급수를 피하세요"
+          "ko": "과잉 급수를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि-आधारित कीट",
           "zh": "偶尔有害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "중국 윈스터리",
       "description": "Wisteria sinensis는 자주 자주 보라색 꽃이 떨어지는 덩굴 식물로, 완전한 햇빛과 잘 배수되는 토양에서 잘 자랍니다."
+    },
+    "id": {
+      "common_name": "Wisteria Cina",
+      "description": "Wisteria sinensis adalah tanaman merambat yang tumbuh cepat dan terkenal dengan rangkaian bunga ungunya yang berjenjang. Tanaman ini tumbuh subur di bawah sinar matahari penuh dan membutuhkan tanah yang dikeringkan dengan baik."
+    },
+    "ru": {
+      "common_name": "Китайская Глициния",
+      "description": "Wisteria sinensis — быстрорастущая лиана, известная своими каскадными гроздьями фиолетовых цветов. Он хорошо растет на солнце и требует хорошо дренированной почвы."
+    },
+    "tr": {
+      "common_name": "Çin Morsalkımı",
+      "description": "Wisteria sinensis, basamaklı mor çiçek kümeleriyle tanınan, hızla büyüyen bir asmadır. Tam güneşte büyür ve iyi drenajlı toprak gerektirir."
     }
   },
   "sources": {

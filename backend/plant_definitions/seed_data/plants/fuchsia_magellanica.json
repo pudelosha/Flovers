@@ -42,7 +42,10 @@
           "hi": "तेज, आंशिक छाया",
           "zh": "明亮半阴",
           "ja": "明るい半日陰",
-          "ko": "밝은 반그늘"
+          "ko": "밝은 반그늘",
+          "id": "Cahaya terang, teduh sebagian",
+          "ru": "Яркий свет, полутень",
+          "tr": "Aydınlık, yarı gölge"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "उपजाऊ, जलनिकासी",
           "zh": "肥沃排水好",
           "ja": "肥沃で水はけ",
-          "ko": "비옥, 배수 좋음"
+          "ko": "비옥, 배수 좋음",
+          "id": "Media subur, drainase baik",
+          "ru": "Питательный дренированный субстрат",
+          "tr": "Besinli, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "लगातार नम रखें",
           "zh": "保持均匀湿润",
           "ja": "均一に湿らせる",
-          "ko": "항상 촉촉하게"
+          "ko": "항상 촉촉하게",
+          "id": "Jaga agar tetap lembab secara merata",
+          "ru": "Держите равномерно влажным",
+          "tr": "Eşit derecede nemli tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "养护中等",
           "ja": "手入れは普通",
-          "ko": "관리 보통"
+          "ko": "관리 보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "ठंडा 10–20°C",
           "zh": "凉爽10–20°C",
           "ja": "涼しい10–20°C",
-          "ko": "서늘 10–20°C"
+          "ko": "서늘 10–20°C",
+          "id": "Dingin 10–20°C",
+          "ru": "Холодный 10–20°C",
+          "tr": "Harika 10–20°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम–अधिक",
           "zh": "中到较高",
           "ja": "普通〜高め",
-          "ko": "보통~높음"
+          "ko": "보통~높음",
+          "id": "Rata-rata – tinggi",
+          "ru": "Средний–высокий",
+          "tr": "Ortalama-yüksek"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "झाड़ीदार, तेज",
           "zh": "灌木状，生长快",
           "ja": "低木状で早い",
-          "ko": "관목형, 빠름"
+          "ko": "관목형, 빠름",
+          "id": "Semak, cepat",
+          "ru": "Кустистый, быстрый",
+          "tr": "Çalı, hızlı"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "गर्मी/सूखापन से बचें",
           "zh": "避免高温干燥",
           "ja": "高温と乾燥NG",
-          "ko": "고온·건조 피함"
+          "ko": "고온·건조 피함",
+          "id": "Hindari panas dan kekeringan",
+          "ru": "Избегать жары и пересыхания",
+          "tr": "Sıcak ve kurumadan koruyun"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "एफिड, व्हाइटफ्लाई",
           "zh": "蚜虫、粉虱",
           "ja": "アブラムシ・コナジラミ",
-          "ko": "진딧물·가루이"
+          "ko": "진딧물·가루이",
+          "id": "Kutu daun, kutu kebul",
+          "ru": "Тля, белокрылки",
+          "tr": "Yaprak biti, beyazsinek"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "마젤란 푸크시아",
       "description": "Fuchsia magellanica(마젤란 푸크시아)는 잎을/를 위해 기르는 관목입니다. 밝은 간접광 또는 여과광에 두세요. 비옥하고 배수가 좋은 흙을 사용하고 흙을 살짝 촉촉하게 유지하되 물이 고이지 않게 하세요. 높은 습도와 약 Cool 10–20°C의 온도를 선호합니다. 흙이 완전히 마르지 않게 하세요."
+    },
+    "id": {
+      "common_name": "Fuchsia yang kuat",
+      "description": "Fuchsia magellanica, biasa disebut Hardy fuchsia, adalah semak yang ditanam karena struktur dan dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang kaya dan memiliki drainase yang baik dan jaga agar campuran pot tetap lembab tanpa membiarkannya tergenang air. Ia lebih menyukai kelembapan dan suhu ruangan rata-rata sekitar 10–20°C Dingin. Hindari panas & pengeringan."
+    },
+    "ru": {
+      "common_name": "Харди фуксия",
+      "description": "Fuchsia magellanica, обычно называемый выносливой фуксией, представляет собой кустарник, выращиваемый из-за его структуры и листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте богатую, хорошо дренированную почвенную смесь и держите почвенную смесь слегка влажной, не оставляя ее заболоченной. Предпочитает среднюю влажность в помещении и температуру около Cool 10–20°C. Избегайте нагрева и сушки."
+    },
+    "tr": {
+      "common_name": "Dayanıklı fuşya",
+      "description": "Yaygın olarak Hardy fuşya olarak adlandırılan Fuchsia magellanica, yapısı ve yaprakları nedeniyle yetiştirilen bir çalıdır. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Zengin, iyi drenajlı bir saksı karışımı kullanın ve saksı karışımını suyla dolu bırakmadan hafif nemli tutun. Ortalama oda nemini ve Soğuk 10–20°C civarındaki sıcaklıkları tercih eder. Isı ve kurutmadan kaçının."
     }
   },
   "sources": {

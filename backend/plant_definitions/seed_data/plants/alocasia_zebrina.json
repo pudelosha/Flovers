@@ -42,7 +42,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "हवादार, जलनिकासी",
           "zh": "疏松排水好",
           "ja": "通気性・排水性",
-          "ko": "통기성 배수"
+          "ko": "통기성 배수",
+          "id": "Media gembur, drainase baik",
+          "ru": "Рыхлый дренированный субстрат",
+          "tr": "Havadar, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नम, पर जलभराव नहीं",
           "zh": "保持微湿勿积水",
           "ja": "湿り気、過湿NG",
-          "ko": "촉촉, 과습 금지"
+          "ko": "촉촉, 과습 금지",
+          "id": "Lembab, tidak basah",
+          "ru": "Влажный, не сырой",
+          "tr": "Nemli, ıslak değil"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "घर में संवेदनशील",
           "zh": "室内较娇气",
           "ja": "室内で繊細",
-          "ko": "실내서 예민"
+          "ko": "실내서 예민",
+          "id": "Sensitif di dalam ruangan",
+          "ru": "Чувствительный в помещении",
+          "tr": "İç mekanlarda hassas"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "喜高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम, मौसमी वृद्धि",
           "zh": "中等，季节性",
           "ja": "中程度・季節性",
-          "ko": "중간, 계절성"
+          "ko": "중간, 계절성",
+          "id": "Sedang, musiman",
+          "ru": "Умеренный, сезонный",
+          "tr": "Orta, mevsimsel"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "जलभराव से बचें",
           "zh": "避免积水烂根",
           "ja": "過湿・根腐れ注意",
-          "ko": "과습·뿌리썩음"
+          "ko": "과습·뿌리썩음",
+          "id": "Hindari genangan air",
+          "ru": "Избегайте заболачивания",
+          "tr": "Su basmasını önleyin"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "स्पाइडर माइट्स, मिलीबग",
           "zh": "红蜘蛛、粉蚧",
           "ja": "ハダニ・カイガラムシ",
-          "ko": "거미진드기·깍지"
+          "ko": "거미진드기·깍지",
+          "id": "Tungau laba-laba, kutu putih",
+          "ru": "Паутинные клещи, мучнистые червецы",
+          "tr": "Örümcek akarı, unlu bit"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "제브라 알로카시아",
       "description": "Alocasia zebrina 는 줄무늬 잎자루와 화살촉 모양 잎이 특징인 열대 아로이드입니다. 밝은 간접광에서 키우고 겉흙이 살짝 마르면 물을 줍니다. 따뜻함과 높은 습도를 좋아하므로 과습과 고인 물은 피하세요."
+    },
+    "id": {
+      "common_name": "Tanaman zebra",
+      "description": "Alocasia zebrina adalah aroid tropis yang ditanam karena batangnya yang bergaris zebra dan daunnya yang berbentuk panah. Simpan di tempat yang terang dan tidak langsung, serta air saat lapisan atas campuran sedikit mengering. Berikan kehangatan dan kelembapan yang lebih tinggi, serta hindari tanah yang basah."
+    },
+    "ru": {
+      "common_name": "Зебра завод",
+      "description": "Alocasia zebrina — тропический ароид, выращиваемый из-за его полосатых стеблей и стреловидных листьев. Держите его на ярком непрямом свете и поливайте, когда верхний слой смеси слегка подсохнет. Обеспечьте тепло и повышенную влажность и избегайте сырой почвы."
+    },
+    "tr": {
+      "common_name": "Zebra bitkisi",
+      "description": "Alocasia zebrina, zebra çizgili sapları ve ok şeklindeki yapraklarıyla yetiştirilen tropikal bir aroiddir. Karışımın üst tabakası hafifçe kuruduğunda parlak, dolaylı ışık ve su altında tutun. Sıcaklık ve daha yüksek nem sağlayın ve ıslak topraktan kaçının."
     }
   },
   "sources": {

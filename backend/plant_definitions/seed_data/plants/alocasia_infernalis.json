@@ -42,7 +42,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "हवादार मिट्टी मिश्रण",
           "zh": "疏松透气土",
           "ja": "通気の良い用土",
-          "ko": "통기성 좋은 흙"
+          "ko": "통기성 좋은 흙",
+          "id": "Media aroid gembur, drainase baik",
+          "ru": "Рыхлая дренажная смесь для ароидных",
+          "tr": "Havadar, drenajlı aroid harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "हल्की नमी रखें",
           "zh": "保持微湿",
           "ja": "軽く湿らせる",
-          "ko": "촉촉하게 유지"
+          "ko": "촉촉하게 유지",
+          "id": "Jaga agar tetap lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "नियमित देखभाल",
           "zh": "需稳定养护",
           "ja": "安定管理が必要",
-          "ko": "꾸준한 관리 필요"
+          "ko": "꾸준한 관리 필요",
+          "id": "Perlu perawatan teratur",
+          "ru": "Нужен регулярный уход",
+          "tr": "Düzenli bakım gerekir"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "गरम: 16–30°C",
           "zh": "温暖：16–30°C",
           "ja": "温暖: 16–30°C",
-          "ko": "따뜻함: 16–30°C"
+          "ko": "따뜻함: 16–30°C",
+          "id": "Hangat: 16–30°C",
+          "ru": "Теплый: 16–30°C",
+          "tr": "Sıcak: 16–30°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च नमी पसंद",
           "zh": "喜高湿",
           "ja": "高湿度が好み",
-          "ko": "높은 습도 선호"
+          "ko": "높은 습도 선호",
+          "id": "Lebih menyukai udara lembab",
+          "ru": "Предпочитает влажный воздух",
+          "tr": "Nemli havayı tercih eder"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम वृद्धि",
           "zh": "中等生长",
           "ja": "生長は中程度",
-          "ko": "중간 속도 성장"
+          "ko": "중간 속도 성장",
+          "id": "Pertumbuhan sedang",
+          "ru": "Умеренный рост",
+          "tr": "Orta büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "जलभराव न करें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari genangan air",
+          "ru": "Избегайте заболачивания",
+          "tr": "Su basmasını önleyin"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "स्पाइडर माइट संभव",
           "zh": "可能有红蜘蛛",
           "ja": "ハダニが出ることも",
-          "ko": "응애 발생 가능"
+          "ko": "응애 발생 가능",
+          "id": "Mungkin: tungau laba-laba",
+          "ru": "Возможны: паутинные клещи",
+          "tr": "Görülebilir: örümcek akarı"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "블랙 알로카시아",
       "description": "Alocasia infernalis 는 천남성과의 열대 관엽식물로, 매우 어두운 금속광택 잎이 특징입니다. 밝은 간접광과 따뜻한 온도를 유지하고, 겉흙이 약간 마르면 물을 주세요. 섭취 시 유독합니다."
+    },
+    "id": {
+      "common_name": "Alokasia hitam",
+      "description": "Alocasia infernalis adalah aroid tropis yang ditanam karena dedaunannya yang sangat gelap dan tampak metalik. Berikan cahaya terang dan tidak langsung serta suhu hangat, dan sirami saat lapisan atas campuran sedikit mengering. Seperti alokasia lainnya, ia beracun jika tertelan."
+    },
+    "ru": {
+      "common_name": "Черная алоказия",
+      "description": "Alocasia infernalis — тропический ароид, выращиваемый из-за его очень темной, металлической листвы. Обеспечьте яркий, непрямой свет и теплую температуру, а также поливайте, когда верхний слой смеси слегка подсохнет. Как и другие алоказии, он токсичен при проглатывании."
+    },
+    "tr": {
+      "common_name": "Siyah alocasia",
+      "description": "Alocasia infernalis, çok koyu, metalik görünümlü yapraklarıyla yetiştirilen tropikal bir aroiddir. Parlak, dolaylı ışık ve sıcak sıcaklıklar sağlayın ve karışımın üst tabakası hafifçe kuruduğunda su sağlayın. Diğer alokaziler gibi yutulması halinde zehirlidir."
     }
   },
   "sources": {

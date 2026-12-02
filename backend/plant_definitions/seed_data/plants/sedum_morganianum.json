@@ -42,7 +42,10 @@
           "hi": "पूरा सूरज",
           "zh": "完全日照",
           "ja": "完全日光",
-          "ko": "완전한 햇볕"
+          "ko": "완전한 햇볕",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी तरह से जल निकासी",
           "zh": "良好排水",
           "ja": "良好な排水",
-          "ko": "잘 배수된"
+          "ko": "잘 배수된",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "कम पानी की आवश्यकता",
           "zh": "低水需求",
           "ja": "水やり少なめ",
-          "ko": "적은 물 요구"
+          "ko": "적은 물 요구",
+          "id": "Kebutuhan air rendah",
+          "ru": "Низкая потребность в воде",
+          "tr": "Düşük su ihtiyacı"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "20-30°C",
           "zh": "20-30°C",
           "ja": "20-30°C",
-          "ko": "20-30°C"
+          "ko": "20-30°C",
+          "id": "20-30°C",
+          "ru": "20-30°C",
+          "tr": "20-30°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम आर्द्रता",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा विकास",
           "zh": "生长缓慢",
           "ja": "成長が遅い",
-          "ko": "성장 느림"
+          "ko": "성장 느림",
+          "id": "Tumbuh lambat",
+          "ru": "Медленнорастущий",
+          "tr": "Yavaş büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अत्यधिक पानी न दें",
           "zh": "避免过度浇水",
           "ja": "過度な水やりを避ける",
-          "ko": "과도한 물주기 금지"
+          "ko": "과도한 물주기 금지",
+          "id": "Tidak ada penyiraman yang berlebihan",
+          "ru": "Нет чрезмерного полива",
+          "tr": "Aşırı sulama yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "당나귀 꼬리",
       "description": "Sedum morganianum, 또한 당나귀 꼬리로 알려져 있는 이 식물은 작은 육즙 있는 잎이 달린 처진 줄기가 특징인 다육 식물입니다. 밝은 빛과 적은 물을 선호합니다."
+    },
+    "id": {
+      "common_name": "Ekor Keledai",
+      "description": "Sedum morganianum, juga dikenal sebagai Ekor Keledai, adalah tanaman sukulen dengan batang memanjang yang ditutupi daun kecil berdaging. Sangat cocok untuk cahaya terang dan penyiraman rendah."
+    },
+    "ru": {
+      "common_name": "Ослиный хвост",
+      "description": "Sedum morganianum, также известный как «Ослиный хвост», представляет собой суккулент с висячими стеблями, покрытыми маленькими мясистыми листьями. Хорошо приспособлен к яркому освещению и умеренному поливу."
+    },
+    "tr": {
+      "common_name": "Eşeğin Kuyruğu",
+      "description": "Eşek Kuyruğu olarak da bilinen Sedum morganianum, küçük, etli yapraklarla kaplı sapları olan etli bir bitkidir. Parlak ışığa ve az sulamaya çok uygundur."
     }
   },
   "sources": {

@@ -42,7 +42,10 @@
           "hi": "अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल-निकासी",
           "zh": "疏松排水好",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media yang cepat mengalirkan air",
+          "ru": "Быстро просыхающий субстрат",
+          "tr": "Hızlı drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "ऊपर सूखने दें",
           "zh": "表土干再浇",
           "ja": "表土が乾いたら",
-          "ko": "겉흙 마르면"
+          "ko": "겉흙 마르면",
+          "id": "Siram saat permukaan media kering",
+          "ru": "Поливать после подсыхания верха грунта",
+          "tr": "Harç yüzeyi kuruyunca sulayın"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "10–27°C",
           "zh": "10–27°C",
           "ja": "10～27°C",
-          "ko": "10–27°C"
+          "ko": "10–27°C",
+          "id": "10–27°C",
+          "ru": "10–27°C",
+          "tr": "10–27°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "साप्ताहिक मिस्टिंग",
           "zh": "每周喷雾",
           "ja": "週1回霧吹き",
-          "ko": "주 1회 분무"
+          "ko": "주 1회 분무",
+          "id": "Kabut setiap minggu",
+          "ru": "Туман еженедельно",
+          "tr": "Haftalık sis"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमी वृद्धि",
           "zh": "生长缓慢",
           "ja": "生長ゆっくり",
-          "ko": "성장 느림"
+          "ko": "성장 느림",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी न दें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 주의"
+          "ko": "과습 주의",
+          "id": "Hindari tanah yang basah",
+          "ru": "Избегайте сырой почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "माइट्स, स्केल",
           "zh": "红蜘蛛、介壳虫",
           "ja": "ハダニ、カイガラムシ",
-          "ko": "응애, 깍지벌레"
+          "ko": "응애, 깍지벌레",
+          "id": "Tungau laba-laba, kutu perisai",
+          "ru": "Паутинные клещи, щитовки",
+          "tr": "Örümcek akarı, kabuklu bit"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "테이블야자",
       "description": "성장이 느린 실내 야자로, 밝은 간접광이 좋고 낮은 광량도 어느 정도 견디지만 직사광은 피해야 합니다. 겉흙이 마르면 물을 주고 배수를 유지해 뿌리썩음을 예방하세요. 적당한 습도가 도움이 되며, 주 1회 분무는 잎끝 마름과 응애 발생을 줄이는 데 도움이 될 수 있습니다."
+    },
+    "id": {
+      "common_name": "Telapak tangan di ruang tamu",
+      "description": "Pohon palem dalam ruangan yang tumbuh lambat dan tahan terhadap cahaya sedang hingga rendah jika dijauhkan dari sinar matahari langsung. Siram saat permukaan mengering dan biarkan pot mengalir dengan bebas untuk mencegah busuk akar. Kelembapan sedang membantu; gerimis dapat mengurangi ujung coklat dan mencegah tungau laba-laba."
+    },
+    "ru": {
+      "common_name": "Салонная пальма",
+      "description": "Медленно растущая комнатная пальма, переносящая средний и слабый свет, если ее хранить вдали от прямых солнечных лучей. Поливайте, когда поверхность высохнет, и обеспечьте свободный слив воды из горшка, чтобы предотвратить корневую гниль. Умеренная влажность помогает; опрыскивание может уменьшить коричневые кончики и отпугнуть паутинных клещей."
+    },
+    "tr": {
+      "common_name": "Salon palmiyesi",
+      "description": "Doğrudan güneş ışığından uzak tutulduğunda orta ila düşük ışığı tolere edebilen, yavaş büyüyen bir iç mekan palmiyesi. Yüzey kuruduğunda sulayın ve kök çürümesini önlemek için saksının serbestçe akmasını sağlayın. Orta nem yardımcı olur; buğulama kahverengi uçları azaltabilir ve örümcek akarlarını caydırabilir."
     }
   },
   "sources": {

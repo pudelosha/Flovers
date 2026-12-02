@@ -41,7 +41,10 @@
           "hi": "तेज धूप",
           "zh": "全日照/强光",
           "ja": "日当たり良い",
-          "ko": "강한 빛/햇빛"
+          "ko": "강한 빛/햇빛",
+          "id": "Sinar matahari penuh/cerah",
+          "ru": "Полное солнце / яркий",
+          "tr": "Tam güneş / parlak"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "जल-निकासी वाली",
           "zh": "排水好土",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media yang cepat mengalirkan air",
+          "ru": "Быстро просыхающий субстрат",
+          "tr": "Hızlı drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "भिगोएँ, फिर सुखाएँ",
           "zh": "浇透再干",
           "ja": "乾いてから水",
-          "ko": "흠뻑 후 완전 건조"
+          "ko": "흠뻑 후 완전 건조",
+          "id": "Rendam, lalu biarkan media kering",
+          "ru": "Замачивать, затем давать просохнуть",
+          "tr": "Suya daldırıp kurumaya bırakın"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "10°C से ऊपर",
           "zh": "保持>10°C",
           "ja": "10°C以上",
-          "ko": "10°C 이상 유지"
+          "ko": "10°C 이상 유지",
+          "id": "Jaga >10°C",
+          "ru": "Сохранить >10°C",
+          "tr": ">10°C'yi koruyun"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "सूखी हवा ठीक",
           "zh": "干燥空气可",
           "ja": "乾燥した空気に耐えます",
-          "ko": "건조한 공기를 견딥니다"
+          "ko": "건조한 공기를 견딥니다",
+          "id": "Menoleransi udara kering",
+          "ru": "Переносит сухой воздух",
+          "tr": "Kuru havayı tolere eder"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमी, ऑफसेट बनाती",
           "zh": "生长慢，会分株",
           "ja": "ゆっくり子株",
-          "ko": "느림, 자구 생김"
+          "ko": "느림, 자구 생김",
+          "id": "Tumbuh lambat, menghasilkan anakan",
+          "ru": "Медленный рост; образует детки",
+          "tr": "Yavaş büyür, yavru verir"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免积水",
           "ja": "水のやりすぎ注意",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "मिलीबग, एफिड",
           "zh": "粉蚧、蚜虫",
           "ja": "コナカイガラムシ",
-          "ko": "깍지벌레/진딧물"
+          "ko": "깍지벌레/진딧물",
+          "id": "Kutu putih, kutu daun",
+          "ru": "Мучнистые червецы, тля",
+          "tr": "Unlu bit, yaprak biti"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "멕시칸 스노우볼(에케베리아)",
       "description": "Echeveria elegans 는 멕시코 북동부 원산의 로제트형 다육식물입니다. 매우 밝은 빛과 배수가 좋은 다육/선인장용 흙이 필요합니다. 흙이 완전히 마른 뒤에만 물을 주고, 가능하면 10°C 이상에서 키우세요."
+    },
+    "id": {
+      "common_name": "Bola salju Meksiko",
+      "description": "Echeveria elegans adalah sukulen pembentuk roset kompak yang berasal dari timur laut Meksiko. Berikan cahaya yang sangat terang dan campuran kaktus/sukulen yang cepat kering. Siram hanya setelah tanah benar-benar kering, dan jaga agar tetap hangat (idealnya di atas 10°C)."
+    },
+    "ru": {
+      "common_name": "Мексиканский снежок",
+      "description": "Echeveria elegans — компактный суккулент, образующий розетку, произрастающий на северо-востоке Мексики. Обеспечьте очень яркий свет и быстроосушаемую смесь кактусов и суккулентов. Поливайте только после полного высыхания почвы и держите ее в тепле (в идеале выше 10°C)."
+    },
+    "tr": {
+      "common_name": "Meksika kartopu",
+      "description": "Echeveria elegans, kuzeydoğu Meksika'ya özgü, kompakt, rozet oluşturan, etli bir bitkidir. Çok parlak ışık ve hızlı süzülen bir kaktüs/sukulent karışımı sağlayın. Yalnızca toprak tamamen kuruduktan sonra sulayın ve sıcak tutun (ideal olarak 10°C'nin üzerinde)."
     }
   },
   "sources": {

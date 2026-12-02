@@ -41,7 +41,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "आर्किड मिश्रण",
           "zh": "兰花土壤",
           "ja": "蘭花の土",
-          "ko": "난초 혼합"
+          "ko": "난초 혼합",
+          "id": "Campuran anggrek",
+          "ru": "Орхидея микс",
+          "tr": "Orkide karışımı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "नियमित रूप से पानी देना",
           "zh": "定期浇水",
           "ja": "定期的に水やり",
-          "ko": "정기적으로 물주기"
+          "ko": "정기적으로 물주기",
+          "id": "Siram secara teratur",
+          "ru": "Регулярно поливайте",
+          "tr": "Düzenli olarak su"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमा विकास",
           "zh": "缓慢生长",
           "ja": "遅い成長",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अفرत पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過度の水やりを避けてください",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶尔出现害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "원숭이 난초",
       "description": "Orchis simia는 원숭이 모양의 독특한 꽃으로 유명한 난초 속 식물입니다. 중간 정도의 빛과 높은 습도를 선호하며 성장 속도가 느립니다."
+    },
+    "id": {
+      "common_name": "Anggrek Monyet",
+      "description": "Orchis simia merupakan salah satu jenis anggrek yang terkenal dengan keunikan bunganya yang menyerupai monyet. Ia lebih menyukai cahaya sedang dan kelembapan tinggi, dengan tingkat pertumbuhan yang lambat."
+    },
+    "ru": {
+      "common_name": "Обезьяна Орхидея",
+      "description": "Orchis simia — вид орхидей, известный своими уникальными цветами, напоминающими обезьян. Предпочитает средний свет и высокую влажность, имеет медленную скорость роста."
+    },
+    "tr": {
+      "common_name": "Maymun Orkide",
+      "description": "Orchis simia, maymunlara benzeyen eşsiz çiçekleriyle bilinen bir orkide türüdür. Yavaş büyüme hızıyla orta ışık ve yüksek nemi tercih eder."
     }
   },
   "sources": {

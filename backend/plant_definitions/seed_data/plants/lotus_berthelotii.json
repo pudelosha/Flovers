@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "良好な排水",
-          "ko": "배수 좋은"
+          "ko": "배수 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "適度",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15-25°C",
           "zh": "15-25°C",
           "ja": "15-25°C",
-          "ko": "15-25°C"
+          "ko": "15-25°C",
+          "id": "15-25°C",
+          "ru": "15-25°C",
+          "tr": "15-25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "適度",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "संकुचित",
           "zh": "紧凑",
           "ja": "コンパクト",
-          "ko": "콤팩트"
+          "ko": "콤팩트",
+          "id": "Kompak",
+          "ru": "Компактный",
+          "tr": "Kompakt"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過度な水やりを避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔的害虫",
           "ja": "時々の害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "앵무새 부리",
       "description": "Lotus berthelotii는 밝은 주황색 꽃이 새 부리처럼 보이는 덩굴 식물입니다. 배수가 좋은 토양과 적당한 물주기를 선호합니다."
+    },
+    "id": {
+      "common_name": "Paruh Burung Beo",
+      "description": "Lotus berthelotii merupakan tanaman merambat dengan bunga berwarna jingga cerah menyerupai paruh burung. Ia tumbuh subur di tanah yang memiliki drainase baik dan penyiraman sedang."
+    },
+    "ru": {
+      "common_name": "Клюв попугая",
+      "description": "Lotus berthelotii — висячее растение с ярко-оранжевыми цветками, напоминающими птичий клюв. Он хорошо себя чувствует на хорошо дренированных почвах и умеренном поливе."
+    },
+    "tr": {
+      "common_name": "Papağan Gagası",
+      "description": "Lotus berthelotii, kuş gagasını andıran parlak turuncu çiçekleri olan, takip eden bir bitkidir. İyi drenajlı topraklarda ve orta derecede sulamada gelişir."
     }
   },
   "sources": {

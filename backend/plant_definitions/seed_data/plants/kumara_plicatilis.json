@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好",
           "ja": "良好な排水",
-          "ko": "잘 배수되는"
+          "ko": "잘 배수되는",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "कम पानी",
           "zh": "少量浇水",
           "ja": "少ない水",
-          "ko": "적은 물"
+          "ko": "적은 물",
+          "id": "Air rendah",
+          "ru": "Низкая вода",
+          "tr": "Düşük su"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "16-24°C",
           "zh": "16-24°C",
           "ja": "16-24°C",
-          "ko": "16-24°C"
+          "ko": "16-24°C",
+          "id": "16-24°C",
+          "ru": "16-24°C",
+          "tr": "16-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "नमीयां कम",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा वृद्धि",
           "zh": "生长缓慢",
           "ja": "成長遅い",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرो पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "Kumara plicatilis",
       "description": "Kumara plicatilis는 조형적인 형태을/를 위해 기르는 다육식물입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 다시 물 주기 전에 흙이 충분히 마르게 하세요. 낮은 습도와 약 16-24°C의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Kumara plicatilis",
+      "description": "Kumara plicatilis adalah tanaman sukulen yang ditanam karena bentuk pahatannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang memiliki drainase yang baik dan biarkan campuran pot mengering dengan baik sebelum disiram lagi. Ia lebih menyukai kelembapan dan suhu rendah sekitar 16-24°C. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Kumara plicatilis",
+      "description": "Kumara plicatilis — суккулент, выращиваемый ради своей скульптурной формы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте хорошо дренируемую почвенную смесь и дайте ей хорошо высохнуть, прежде чем снова поливать. Предпочитает низкую влажность и температуру около 16-24°C. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Kumara plicatilis",
+      "description": "Kumara plicatilis, heykelsi formu nedeniyle yetiştirilen etli bir bitkidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. İyi drenajlı bir saksı karışımı kullanın ve tekrar sulamadan önce saksı karışımının iyice kurumasını bekleyin. Düşük nemi ve 16-24°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

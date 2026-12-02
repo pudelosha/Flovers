@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好",
           "ja": "排水良好",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी देना",
           "zh": "中等浇水",
           "ja": "中程度の水やり",
-          "ko": "중간 물주기"
+          "ko": "중간 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Средний полив",
+          "tr": "Orta sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम वृद्धि",
           "zh": "适中生长",
           "ja": "中程度の成長",
-          "ko": "중간 성장"
+          "ko": "중간 성장",
+          "id": "Pertumbuhan sedang",
+          "ru": "Умеренный рост",
+          "tr": "Orta büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرाफ पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "水やり過多を避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "크리스마스 선인장",
       "description": "Schlumbergera × buckleyi, 흔히 크리스마스 선인장으로 알려진 이 식물은 인기 있는 휴일 식물입니다. 겨울에 밝고 화려한 꽃을 피우는 것으로 유명합니다."
+    },
+    "id": {
+      "common_name": "Kaktus Natal",
+      "description": "Schlumbergera × buckleyi, umumnya dikenal sebagai Kaktus Natal, adalah tanaman liburan yang populer. Dikenal karena bunganya yang cerah dan berwarna-warni selama musim dingin."
+    },
+    "ru": {
+      "common_name": "Рождественский кактус",
+      "description": "Schlumbergera × buckleyi, широко известный как Рождественский кактус, — популярное праздничное растение. Он известен своими яркими красочными цветами в зимний сезон."
+    },
+    "tr": {
+      "common_name": "Noel Kaktüs",
+      "description": "Yaygın olarak Noel Kaktüsü olarak bilinen Schlumbergera × buckleyi, popüler bir tatil bitkisidir. Kış mevsiminde parlak, rengarenk çiçekleriyle tanınır."
     }
   },
   "sources": {

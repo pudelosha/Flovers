@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好",
           "ja": "良く排水される土壌",
-          "ko": "배수가 잘 되는 토양"
+          "ko": "배수가 잘 되는 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी",
           "zh": "适量浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "10-20°C",
           "zh": "10-20°C",
           "ja": "10-20°C",
-          "ko": "10-20°C"
+          "ko": "10-20°C",
+          "id": "10-20°C",
+          "ru": "10-20°C",
+          "tr": "10-20°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "适中湿度",
           "ja": "中程度の湿度",
-          "ko": "적당한 습도"
+          "ko": "적당한 습도",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम वृद्धि",
           "zh": "中等生长",
           "ja": "中程度の成長",
-          "ko": "중간 성장"
+          "ko": "중간 성장",
+          "id": "Pertumbuhan sedang",
+          "ru": "Средний рост",
+          "tr": "Orta büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि-आधारित कीट",
           "zh": "偶尔有害虫",
           "ja": "時折発生する害虫",
-          "ko": "간헐적인 해충"
+          "ko": "간헐적인 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "초원Rue",
       "description": "Thalictrum aquilegiifolium(초원Rue)는 향기 나는 잎이나 씨앗을/를 위해 기르는 꽃피는 여러해살이입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 중간 정도의 습도와 약 10-20°C의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Jalan Padang Rumput",
+      "description": "Thalictrum aquilegiifolium, biasa disebut Meadow Rue, merupakan tanaman berbunga abadi yang ditanam untuk diambil daun atau biji aromatiknya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan tanah dan air yang dikeringkan dengan baik ketika lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu sedang sekitar 10-20°C. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Луговая улица",
+      "description": "Thalictrum aquilegiifolium, обычно называемый луговой рутой, представляет собой многолетнее цветущее растение, выращиваемое ради ароматных листьев или семян. Поместите его в яркий, непрямой или фильтрованный свет. Используйте хорошо дренированную почву и поливайте, когда верхний слой почвенной смеси начнет высыхать. Предпочитает умеренную влажность и температуру около 10-20°C. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Çayır Sokağı",
+      "description": "Yaygın olarak Meadow Rue olarak adlandırılan Thalictrum aquilegiifolium, aromatik yapraklar veya tohumlar için yetiştirilen çok yıllık çiçekli bir bitkidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında iyi drenajlı toprak ve su kullanın. Orta düzeyde nemi ve 10-20°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

@@ -40,7 +40,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "日当たり良好",
-          "ko": "강한 햇빛"
+          "ko": "강한 햇빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "सिट्रस मिट्टी",
           "zh": "柑橘盆栽土",
           "ja": "柑橘用培養土",
-          "ko": "감귤용 흙"
+          "ko": "감귤용 흙",
+          "id": "Media jeruk berdrainase baik",
+          "ru": "Дренированная смесь для цитрусовых",
+          "tr": "Drenajlı narenciye harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "ऊपर सूखने दें",
           "zh": "表土干再浇",
           "ja": "表土が乾いたら",
-          "ko": "겉흙 마르면 물"
+          "ko": "겉흙 마르면 물",
+          "id": "Siram saat permukaan media kering",
+          "ru": "Поливать после подсыхания верха грунта",
+          "tr": "Harç yüzeyi kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "10–30°C",
           "zh": "10–30°C",
           "ja": "10–30°C",
-          "ko": "10–30°C"
+          "ko": "10–30°C",
+          "id": "10–30°C",
+          "ru": "10–30°C",
+          "tr": "10–30°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "मध्यम-उच्च",
           "zh": "中到高",
           "ja": "普通〜高め",
-          "ko": "보통~높음"
+          "ko": "보통~높음",
+          "id": "Rata-rata hingga tinggi",
+          "ru": "От среднего до высокого",
+          "tr": "Ortalamadan yükseğe"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "छोटा पेड़",
           "zh": "小乔木",
           "ja": "小さな木",
-          "ko": "작은 나무"
+          "ko": "작은 나무",
+          "id": "Pohon kecil",
+          "ru": "Маленькое дерево",
+          "tr": "Küçük ağaç"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "जलभराव न हो",
           "zh": "避免积水",
           "ja": "過湿に注意",
-          "ko": "과습 금지"
+          "ko": "과습 금지",
+          "id": "Tidak ada genangan air",
+          "ru": "Нет заболачивания",
+          "tr": "Su basması yok"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "स्केल, मिलीबग, माइट",
           "zh": "介壳虫、粉蚧、螨",
           "ja": "カイガラムシ・ダニ",
-          "ko": "깍지벌레·진딧물·응애"
+          "ko": "깍지벌레·진딧물·응애",
+          "id": "Kutu perisai, kutu putih, tungau",
+          "ru": "Щитовки, мучнистые червецы, клещи",
+          "tr": "Kabuklu bit, unlu bit, akar"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "스위트 오렌지",
       "description": "Citrus sinensis(스위트 오렌지)는 수형과 잎을/를 위해 기르는 나무입니다. 매우 밝고 약간의 직사광이 드는 곳에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 10–30°C의 온도를 선호합니다. 젖어 있는 무거운 흙을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Jeruk manis",
+      "description": "Citrus sinensis, biasa disebut Jeruk manis, merupakan pohon yang ditanam untuk wadah panen. Tempatkan di tempat yang sangat terang dengan sedikit sinar matahari langsung. Gunakan campuran pot jeruk dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu ruangan rata-rata sekitar 10–30°C. Hindari genangan air; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Сладкий апельсин",
+      "description": "Citrus sinensis, обычно называемый сладким апельсином, — это дерево, выращиваемое для сбора урожая в контейнерах. Поместите его на очень яркий свет, под прямые солнечные лучи. Используйте почвенную смесь для цитрусовых и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает среднюю комнатную влажность и температуру около 10–30°C. Избегайте заболачивания; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Tatlı portakal",
+      "description": "Yaygın olarak Tatlı portakal olarak adlandırılan Citrus sinensis, konteyner hasadı için yetiştirilen bir ağaçtır. Doğrudan güneş ışığı alan, çok parlak bir ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında narenciye saksı karışımı ve su kullanın. Ortalama oda nemini ve 10–30°C civarındaki sıcaklıkları tercih eder. Su basmasını önleyin; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

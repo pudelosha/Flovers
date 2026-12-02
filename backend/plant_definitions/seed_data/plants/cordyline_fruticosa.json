@@ -42,7 +42,10 @@
           "hi": "तेज, परोक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जलनिकासी",
           "zh": "排水良好土",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम सिंचाई",
           "zh": "适度浇水",
           "ja": "適度に水やり",
-          "ko": "적당히 물주기"
+          "ko": "적당히 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "养护中等",
           "ja": "手入れ普通",
-          "ko": "관리 보통"
+          "ko": "관리 보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "गरम 18–29°C",
           "zh": "温暖 18–29°C",
           "ja": "18–29°C推奨",
-          "ko": "따뜻 18–29°C"
+          "ko": "따뜻 18–29°C",
+          "id": "18–29°C hangat",
+          "ru": "Теплый 18–29°C",
+          "tr": "Sıcak 18–29°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "अधिक नमी",
           "zh": "较高湿度",
           "ja": "高めの湿度",
-          "ko": "습도 높게"
+          "ko": "습도 높게",
+          "id": "Kelembapan lebih tinggi",
+          "ru": "Повышенная влажность",
+          "tr": "Daha yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "सीधी, गुच्छेदार",
           "zh": "直立丛生",
           "ja": "直立・株立ち",
-          "ko": "직립, 군생"
+          "ko": "직립, 군생",
+          "id": "Tegak, menggumpal",
+          "ru": "Прямостоячий, слипающийся",
+          "tr": "Dik, topaklaşan"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari tanah yang basah",
+          "ru": "Избегайте сырой почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "माइट्स, मिलीबग्स",
           "zh": "红蜘蛛、粉蚧",
           "ja": "ハダニ、カイガラムシ",
-          "ko": "응애, 깍지벌레"
+          "ko": "응애, 깍지벌레",
+          "id": "Tungau, kutu putih",
+          "ru": "Клещи, мучнистые червецы",
+          "tr": "Akar, unlu bit"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "티플랜트(코르딜리네)",
       "description": "Cordyline fruticosa 는 화려한 띠 모양 잎을 가진 열대 관엽식물입니다. 밝은 간접광에서 키우고 흙 윗부분이 약간 마르면 물을 주세요. 따뜻함과 높은 습도를 좋아하며, 고양이와 개에게 유독합니다."
+    },
+    "id": {
+      "common_name": "tanaman itu",
+      "description": "Cordyline fruticosa adalah tanaman dedaunan tropis yang ditanam di dalam ruangan karena daunnya yang berwarna-warni seperti tali. Berikan cahaya terang yang disaring dan air saat bagian atas campuran sedikit mengering. Ia lebih menyukai kehangatan dan kelembapan yang lebih tinggi, dan beracun bagi kucing dan anjing."
+    },
+    "ru": {
+      "common_name": "Ти-завод",
+      "description": "Cordyline fruticosa — тропическое лиственное растение, выращиваемое в помещении из-за его красочных ремневидных листьев. Дайте ему яркий фильтрованный свет и полейте, когда верхняя часть смеси слегка подсохнет. Он предпочитает тепло и повышенную влажность и токсичен для кошек и собак."
+    },
+    "tr": {
+      "common_name": "Ti bitkisi",
+      "description": "Cordyline fruticosa, renkli, şerit benzeri yaprakları nedeniyle iç mekanda yetiştirilen tropikal bir bitkidir. Karışımın üst kısmı hafifçe kuruduğunda ona parlak filtrelenmiş ışık ve su verin. Sıcaklığı ve yüksek nemi tercih eder ve kediler ve köpekler için zehirlidir."
     }
   },
   "sources": {

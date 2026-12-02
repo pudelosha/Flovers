@@ -42,7 +42,10 @@
           "hi": "अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "हवादार, जलनिकासी",
           "zh": "疏松排水好",
           "ja": "水はけ良い",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media aroid gembur, drainase baik",
+          "ru": "Рыхлая дренажная смесь для ароидных",
+          "tr": "Havadar, drenajlı aroid harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "ऊपर सूखने पर",
           "zh": "表土干再浇",
           "ja": "表土乾いてから",
-          "ko": "겉흙 마르면 물"
+          "ko": "겉흙 마르면 물",
+          "id": "Siram saat permukaan media kering",
+          "ru": "Поливать после подсыхания верха грунта",
+          "tr": "Harç yüzeyi kuruyunca sulayın"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C di dalam ruangan",
+          "ru": "18–27°C в помещении",
+          "tr": "18–27°C iç mekan"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम नमी",
           "zh": "普通室内湿度",
           "ja": "普通の湿度",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Kelembaban rata-rata",
+          "ru": "Средняя влажность",
+          "tr": "Ortalama nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज़ लता",
           "zh": "快速蔓生",
           "ja": "つる性で速い",
-          "ko": "빠른 덩굴성"
+          "ko": "빠른 덩굴성",
+          "id": "Pohon anggur yang tumbuh cepat",
+          "ru": "Быстро тянущаяся лоза",
+          "tr": "Hızlı takip eden asma"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी नहीं",
           "zh": "忌积水",
           "ja": "過湿に注意",
-          "ko": "과습 주의"
+          "ko": "과습 주의",
+          "id": "Hindari tanah yang basah",
+          "ru": "Избегайте сырой почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "माइट्स, मिलीबग",
           "zh": "红蜘蛛,粉蚧",
           "ja": "ハダニ,カイガラムシ",
-          "ko": "응애,깍지벌레"
+          "ko": "응애,깍지벌레",
+          "id": "Tungau, kutu putih",
+          "ru": "Клещи, мучнистые червецы",
+          "tr": "Akar, unlu bit"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "포토스",
       "description": "실내에서 흔히 키우는 덩굴성 천남성과 식물로, 비교적 약한 빛도 어느 정도 견딥니다. 밝은 간접광에서 가장 잘 자라며 겉흙이 마르면 물을 줍니다. 반려동물이 먹으면 유독합니다."
+    },
+    "id": {
+      "common_name": "sirih gading emas",
+      "description": "Aroid tertinggal yang ditanam di dalam ruangan karena daunnya yang berbentuk hati dan toleransi terhadap cahaya rendah. Simpan di tempat yang terang dan tidak langsung untuk pertumbuhan terbaik dan biarkan bagian atas campuran mengering sebelum disiram. Beracun jika tertelan oleh hewan peliharaan."
+    },
+    "ru": {
+      "common_name": "Золотой потос",
+      "description": "Висячий ароид, выращиваемый в помещении из-за его сердцевидных листьев и устойчивости к слабому освещению. Для лучшего роста держите при ярком непрямом свете и дайте верхней части смеси высохнуть перед поливом. Токсичен при проглатывании домашними животными."
+    },
+    "tr": {
+      "common_name": "Altın potolar",
+      "description": "Kalp şeklindeki yaprakları ve düşük ışığa toleransı nedeniyle iç mekanda yetiştirilen sondaki bir aroid. En iyi büyüme için parlak, dolaylı ışıkta tutun ve sulamadan önce karışımın üst kısmının kurumasını bekleyin. Evcil hayvanlar tarafından yutulursa zehirlidir."
     }
   },
   "sources": {

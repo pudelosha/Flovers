@@ -42,7 +42,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "हवादार, जलनिकास",
           "zh": "疏松排水好",
           "ja": "通気・排水良",
-          "ko": "통기·배수 좋게"
+          "ko": "통기·배수 좋게",
+          "id": "Media gembur, drainase baik",
+          "ru": "Рыхлый дренированный субстрат",
+          "tr": "Havadar, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "हल्की नम रखें",
           "zh": "保持微湿",
           "ja": "軽く湿らせる",
-          "ko": "약간 촉촉하게"
+          "ko": "약간 촉촉하게",
+          "id": "Jaga agar tetap lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "养护中等",
           "ja": "管理は普通",
-          "ko": "관리 보통"
+          "ko": "관리 보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "16–29°C",
           "zh": "16–29°C",
           "ja": "16–29°C",
-          "ko": "16–29°C"
+          "ko": "16–29°C",
+          "id": "16–29°C",
+          "ru": "16–29°C",
+          "tr": "16–29°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम से अधिक",
           "zh": "中到高湿度",
           "ja": "湿度は中〜高",
-          "ko": "중~높은 습도"
+          "ko": "중~높은 습도",
+          "id": "Sedang hingga tinggi",
+          "ru": "От среднего до высокого",
+          "tr": "Orta ila yüksek"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमी से मध्यम",
           "zh": "生长慢到中等",
           "ja": "生長は遅め〜中",
-          "ko": "느림~보통"
+          "ko": "느림~보통",
+          "id": "Lambat hingga sedang",
+          "ru": "От медленного до умеренного",
+          "tr": "Yavaştan orta seviyeye"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "जमाव न होने दें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari tanah yang basah",
+          "ru": "Избегайте сырой почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "माइट्स, मिलीबग्स",
           "zh": "红蜘蛛、粉蚧",
           "ja": "ハダニ・コナカイガ",
-          "ko": "응애, 깍지벌레"
+          "ko": "응애, 깍지벌레",
+          "id": "Tungau laba-laba, kutu putih",
+          "ru": "Паутинные клещи, мучнистые червецы",
+          "tr": "Örümcek akarı, unlu bit"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "드래곤 스케일 알로카시아",
       "description": "Alocasia baginda 는 보르네오 원산의 천남성과 식물로 두껍고 질감 있는 잎이 특징입니다. 밝은 간접광에서 키우고 흙 윗부분이 마르면 물을 주세요. 따뜻하게 유지하고 찬바람을 피하세요; 섭취 시 유독합니다."
+    },
+    "id": {
+      "common_name": "Alocasia Skala Naga",
+      "description": "Alocasia baginda adalah aroid tropis dari Kalimantan yang ditanam untuk menghasilkan daun yang tebal dan bertekstur. Sediakan cahaya terang dan tidak langsung serta air ketika lapisan atas campuran sudah kering. Jaga agar tetap hangat dan hindari angin dingin; itu beracun jika tertelan."
+    },
+    "ru": {
+      "common_name": "Алоказия чешуйчатая дракона",
+      "description": "Alocasia baginda — тропический ароид с острова Борнео, выращиваемый ради толстых текстурированных листьев. Обеспечьте яркий непрямой свет и поливайте, когда верхний слой смеси высохнет. Держите его в тепле и избегайте холодных сквозняков; он токсичен при проглатывании."
+    },
+    "tr": {
+      "common_name": "Ejderha Pulu Alocasia",
+      "description": "Alocasia baginda, kalın, dokulu yapraklar için yetiştirilen Borneo'lu tropikal bir aroiddir. Karışımın üst tabakası kuruduğunda parlak, dolaylı ışık ve su sağlayın. Sıcak tutun ve soğuk hava akımlarından kaçının; yutulması halinde zehirlidir."
     }
   },
   "sources": {

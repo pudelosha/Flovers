@@ -42,7 +42,10 @@
           "hi": "पूरा सूर्य",
           "zh": "完全阳光",
           "ja": "完全な日光",
-          "ko": "완전한 햇볕"
+          "ko": "완전한 햇볕",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "良好的排水土壤",
           "ja": "排水性の良い土壌",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नियमित पानी देना",
           "zh": "定期浇水",
           "ja": "定期的な水やり",
-          "ko": "정기적인 급수"
+          "ko": "정기적인 급수",
+          "id": "Penyiraman secara teratur",
+          "ru": "Регулярный полив",
+          "tr": "Düzenli sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等护理",
           "ja": "中程度のケア",
-          "ko": "중간 난이도 관리"
+          "ko": "중간 난이도 관리",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "10-20°C",
           "zh": "10-20°C",
           "ja": "10-20°C",
-          "ko": "10-20°C"
+          "ko": "10-20°C",
+          "id": "10-20°C",
+          "ru": "10-20°C",
+          "tr": "10-20°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "适度湿度",
           "ja": "適度な湿度",
-          "ko": "적당한 습도"
+          "ko": "적당한 습도",
+          "id": "Kelembapan sedang",
+          "ru": "Умеренная влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम वृद्धि",
           "zh": "适度生长",
           "ja": "適度な成長",
-          "ko": "적당한 성장"
+          "ko": "적당한 성장",
+          "id": "Pertumbuhan sedang",
+          "ru": "Умеренный рост",
+          "tr": "Orta büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 급수를 피하십시오"
+          "ko": "과도한 급수를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "다년생 아마",
       "description": "Linum perenne, 또는 다년생 아마는 유럽 원산의 내한성 식물입니다. 아름다운 파란 꽃과 완전한 햇볕에서 자랄 수 있는 능력 때문에 자주 재배됩니다."
+    },
+    "id": {
+      "common_name": "Rami Abadi",
+      "description": "Linum perenne, atau rami abadi, adalah tanaman kuat asli Eropa. Tanaman ini sering ditanam karena bunganya yang biru indah dan kemampuannya tumbuh subur di bawah sinar matahari penuh."
+    },
+    "ru": {
+      "common_name": "Многолетний лен",
+      "description": "Linum perenne, или лен многолетний, — выносливое растение, произрастающее в Европе. Его часто выращивают из-за его красивых синих цветов и способности расти на ярком солнце."
+    },
+    "tr": {
+      "common_name": "Çok Yıllık Keten",
+      "description": "Linum perenne veya çok yıllık keten, Avrupa'ya özgü dayanıklı bir bitkidir. Genellikle güzel mavi çiçekleri ve tam güneşte gelişebilme yeteneği nedeniyle yetiştirilir."
     }
   },
   "sources": {

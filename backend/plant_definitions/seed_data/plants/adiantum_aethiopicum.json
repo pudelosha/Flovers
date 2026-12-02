@@ -41,7 +41,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "उपजाऊ, जलनिकासी",
           "zh": "疏松、排水好",
           "ja": "肥沃で水はけ",
-          "ko": "비옥, 배수 좋음"
+          "ko": "비옥, 배수 좋음",
+          "id": "Media subur, drainase baik",
+          "ru": "Питательный дренированный субстрат",
+          "tr": "Besinli, iyi drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "लगातार नम रखें",
           "zh": "保持微湿",
           "ja": "常にやや湿らせる",
-          "ko": "항상 촉촉하게"
+          "ko": "항상 촉촉하게",
+          "id": "Jaga agar tetap lembab secara merata",
+          "ru": "Держите равномерно влажным",
+          "tr": "Eşit derecede nemli tutun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "घर में नाज़ुक",
           "zh": "室内较挑剔",
           "ja": "室内で繊細",
-          "ko": "실내에서 예민"
+          "ko": "실내에서 예민",
+          "id": "Sulit dirawat di dalam ruangan",
+          "ru": "Требователен в помещении",
+          "tr": "İç mekânda bakımı zor"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18–24°C",
           "zh": "18–24°C",
           "ja": "18–24°C",
-          "ko": "18–24°C"
+          "ko": "18–24°C",
+          "id": "18–24°C",
+          "ru": "18–24°C",
+          "tr": "18–24°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "गुच्छेदार फ़र्न",
           "zh": "丛生蕨类",
           "ja": "株立ちのシダ",
-          "ko": "군생 양치"
+          "ko": "군생 양치",
+          "id": "Pakis yang menggumpal",
+          "ru": "Комкующийся папоротник",
+          "tr": "Topaklanan eğreltiotu"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "सूखी मिट्टी नापसंद",
           "zh": "怕干燥",
           "ja": "乾燥に弱い",
-          "ko": "건조에 약함"
+          "ko": "건조에 약함",
+          "id": "Tidak menyukai tanah kering",
+          "ru": "Ненавидит сухую почву",
+          "tr": "Kuru topraktan nefret eder"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "स्केल व मिलीबग",
           "zh": "介壳虫、粉蚧",
           "ja": "カイガラムシ等",
-          "ko": "깍지벌레·깍지진딧물"
+          "ko": "깍지벌레·깍지진딧물",
+          "id": "Kutu perisai, kutu putih",
+          "ru": "Щитовки, мучнистые червецы",
+          "tr": "Kabuklu bit, unlu bit"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "아디안텀(마이든헤어 고사리)",
       "description": "가늘고 어두운 줄기와 부채 모양 잎을 가진 섬세한 상록 양치식물입니다. 밝은 간접광과 배수가 좋으면서도 항상 촉촉한 흙, 높은 습도를 선호합니다. 흙이 마르거나 물이 고이지 않게 하세요."
+    },
+    "id": {
+      "common_name": "Pakis rambut gadis biasa",
+      "description": "Pakis hijau halus dengan batang gelap kurus dan daun berbentuk kipas. Tumbuh paling baik dalam cahaya terang dan tidak langsung dengan tanah yang selalu lembab, memiliki drainase yang baik, dan kelembapan tinggi. Hindari membiarkan pot mengering atau terendam air."
+    },
+    "ru": {
+      "common_name": "Папоротник адиантитический обыкновенный",
+      "description": "Нежный вечнозеленый папоротник с жесткими темными стеблями и веерообразными листочками. Лучше всего растет при ярком, непрямом освещении, с постоянно влажной, хорошо дренированной почвой и высокой влажностью. Не позволяйте горшку высыхать или оставаться в воде."
+    },
+    "tr": {
+      "common_name": "Ortak kızlık kılı eğreltiotu",
+      "description": "İnce koyu gövdeli ve yelpaze şeklinde yaprakçıklı, narin, yaprak dökmeyen bir eğreltiotu. Sürekli nemli, iyi drenajlı toprak ve yüksek nem ile parlak, dolaylı ışıkta en iyi şekilde büyür. Tencerenin kurumasına veya suya girmesine izin vermeyin."
     }
   },
   "sources": {

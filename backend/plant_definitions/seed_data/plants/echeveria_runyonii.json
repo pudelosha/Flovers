@@ -41,7 +41,10 @@
           "hi": "तेज़ रोशनी",
           "zh": "明亮光照",
           "ja": "明るい光",
-          "ko": "밝은 빛"
+          "ko": "밝은 빛",
+          "id": "Cahaya terang",
+          "ru": "Яркий свет",
+          "tr": "Parlak ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "कैैक्टस मिट्टी",
           "zh": "颗粒多肉土",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media kaktus berbutir",
+          "ru": "Крупнозернистая смесь для кактусов",
+          "tr": "İri taneli kaktüs harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水",
-          "ko": "마르면 흠뻑"
+          "ko": "마르면 흠뻑",
+          "id": "Rendam, lalu biarkan media kering",
+          "ru": "Замачивать, затем давать просохнуть",
+          "tr": "Suya daldırıp kurumaya bırakın"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "15–27°C",
           "zh": "15–27°C",
           "ja": "15–27°C",
-          "ko": "15–27°C"
+          "ko": "15–27°C",
+          "id": "15–27°C",
+          "ru": "15–27°C",
+          "tr": "15–27°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "सूखी हवा ठीक",
           "zh": "干燥空气可",
           "ja": "乾燥した空気に耐えます",
-          "ko": "건조한 공기를 견딥니다"
+          "ko": "건조한 공기를 견딥니다",
+          "id": "Udara normal dan kering",
+          "ru": "Нормальный, сухой воздух",
+          "tr": "Normal, kuru hava"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमी, ऑफसेट",
           "zh": "缓慢，易分株",
           "ja": "ゆっくり子株",
-          "ko": "느림, 자구"
+          "ko": "느림, 자구",
+          "id": "Tumbuh lambat, menghasilkan anakan",
+          "ru": "Медленный рост; образует детки",
+          "tr": "Yavaş büyür, yavru verir"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अधिक पानी नहीं",
           "zh": "怕积水烂根",
           "ja": "過湿で腐りやすい",
-          "ko": "과습 주의"
+          "ko": "과습 주의",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶有虫害",
           "ja": "たまに害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "톱시 터비 에케베리아",
       "description": "잎이 바깥으로 말리는 로제트형 다육식물입니다. 매우 밝은 빛과 배수가 좋은 다육용 흙, 배수구가 있는 화분이 필요합니다. 흙이 완전히 마른 뒤에 흠뻑 주고, 겨울에는 더 서늘하고 건조하게 관리하세요."
+    },
+    "id": {
+      "common_name": "Echeveria kacau-balau",
+      "description": "Sukulen berbentuk roset kompak dengan daun melengkung. Berikan cahaya yang sangat terang dan gunakan campuran kaktus yang cepat kering dalam pot dengan drainase. Siram secara menyeluruh hanya setelah tanah mengering; tetap dingin dan kering di musim dingin."
+    },
+    "ru": {
+      "common_name": "Перевернутая эхеверия",
+      "description": "Компактный суккулент, образующий розетку, с изогнутыми листьями. Дайте очень яркий свет и используйте быстро дренируемую смесь для кактусов в горшке с дренажем. Обильно поливайте только после высыхания почвы; зимой сохранять прохладу и сухость."
+    },
+    "tr": {
+      "common_name": "Altüst olmuş echeveria",
+      "description": "Kavisli yaprakları olan kompakt, rozet oluşturan etli bir bitkidir. Çok parlak ışık verin ve drenajlı bir tencerede hızlı boşalan bir kaktüs karışımı kullanın. Yalnızca toprak kuruduktan sonra iyice sulayın; kışın serin ve kuru tutun."
     }
   },
   "sources": {

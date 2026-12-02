@@ -41,7 +41,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अच्छी जलनिकासी मिट्टी",
           "zh": "排水良好土",
           "ja": "水はけの良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media yang cepat mengalirkan air",
+          "ru": "Быстро просыхающий субстрат",
+          "tr": "Hızlı drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "मिट्टी सूखने दें",
           "zh": "干透再浇",
           "ja": "乾いてから水やり",
-          "ko": "말랐을 때 물"
+          "ko": "말랐을 때 물",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "15–30°C",
           "zh": "15–30°C",
           "ja": "15–30°C",
-          "ko": "15–30°C"
+          "ko": "15–30°C",
+          "id": "15–30°C",
+          "ru": "15–30°C",
+          "tr": "15–30°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "सामान्य नमी",
           "zh": "普通室内湿度",
           "ja": "普通の室内湿度",
-          "ko": "일반 실내 습도"
+          "ko": "일반 실내 습도",
+          "id": "Rata-rata di dalam ruangan",
+          "ru": "Средний в помещении",
+          "tr": "Ortalama iç mekan"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "सीधा, झाड़ीदार",
           "zh": "直立灌木状",
           "ja": "直立して低木状",
-          "ko": "직립성 관목형"
+          "ko": "직립성 관목형",
+          "id": "Tegak, semak",
+          "ru": "Прямостоячий, кустарниковый",
+          "tr": "Dik, çalı"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अधिक पानी से सड़न",
           "zh": "易因积水烂根",
           "ja": "過湿で根腐れ",
-          "ko": "과습 시 썩음"
+          "ko": "과습 시 썩음",
+          "id": "Membusuk jika terlalu banyak air",
+          "ru": "Гниль при чрезмерном поливе",
+          "tr": "Aşırı sulanırsa çürür"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶有虫害",
           "ja": "害虫は時々",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "데블스 백본",
       "description": "지그재그 줄기가 특징인 다육성 유포르비아입니다. 밝은 빛에서 키우고 흙이 충분히 마른 뒤 물을 줍니다. 하얀 수액은 자극성이 있으며 섭취 시 독성이 있을 수 있습니다."
+    },
+    "id": {
+      "common_name": "Tulang punggung iblis",
+      "description": "Tanaman sukulen yang ditanam karena batangnya yang zigzag dan daunnya yang kecil. Berikan cahaya terang dan biarkan pot mengering dengan baik di antara penyiraman. Getah susu bersifat iritasi dan dianggap beracun jika tertelan."
+    },
+    "ru": {
+      "common_name": "Хребет дьявола",
+      "description": "Сочный молочай, выращиваемый из-за зигзагообразных стеблей и маленьких листьев. Обеспечьте яркий свет и дайте почвенной смеси хорошо высохнуть между поливами. Млечный сок вызывает раздражение и считается токсичным при проглатывании."
+    },
+    "tr": {
+      "common_name": "Şeytanın omurgası",
+      "description": "Zikzak sapları ve küçük yaprakları için yetiştirilen etli bir sütleğen. Parlak ışık sağlayın ve saksı karışımının sulamalar arasında iyice kurumasını bekleyin. Sütlü özsu tahriş edicidir ve yutulması halinde zehirli kabul edilir."
     }
   },
   "sources": {

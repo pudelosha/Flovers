@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी नालियों वाली मिट्टी",
           "zh": "良好排水的土壤",
           "ja": "排水性の良い土壌",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी दें",
           "zh": "适量浇水",
           "ja": "適度に水を与える",
-          "ko": "적당히 물을 주다"
+          "ko": "적당히 물을 주다",
+          "id": "Siram secukupnya",
+          "ru": "Поливайте умеренно",
+          "tr": "Orta derecede su"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "20-24°C",
           "zh": "20-24°C",
           "ja": "20-24°C",
-          "ko": "20-24°C"
+          "ko": "20-24°C",
+          "id": "20-24°C",
+          "ru": "20-24°C",
+          "tr": "20-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा से मध्यम",
           "zh": "缓慢到适中",
           "ja": "遅いから中程度",
-          "ko": "느림에서 중간"
+          "ko": "느림에서 중간",
+          "id": "Lambat hingga sedang",
+          "ru": "От медленного до умеренного",
+          "tr": "Yavaştan orta seviyeye"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرोवरवाटिंग से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰水やりを避ける",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "글록시니아",
       "description": "Sinningia speciosa(글록시니아)는 관상 가치을/를 위해 기르는 관상식물입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 20-24°C의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Gloxinia",
+      "description": "Sinningia speciosa biasa disebut Gloxinia merupakan tanaman hias yang ditanam untuk pertumbuhan hiasnya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan tanah dan air yang memiliki drainase baik ketika lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 20-24°C. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Глоксиния",
+      "description": "Sinningia speciosa, обычно называемая глоксинией, представляет собой декоративное растение, выращиваемое для декоративного роста. Поместите его в яркий, непрямой или фильтрованный свет. Используйте хорошо дренированную почву и поливайте, когда верхний слой почвенной смеси начнет высыхать. Предпочитает более высокую влажность и температуру около 20-24°C. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Gloksinya",
+      "description": "Yaygın olarak Gloxinia olarak adlandırılan Sinningia speciosa, süs bitkisi olarak yetiştirilen bir süs bitkisidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında iyi drenajlı toprak ve su kullanın. 20-24°C civarında daha yüksek nem ve sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

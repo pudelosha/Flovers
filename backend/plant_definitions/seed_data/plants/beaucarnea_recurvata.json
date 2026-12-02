@@ -41,7 +41,10 @@
           "hi": "तेज़ रोशनी",
           "zh": "明亮光照",
           "ja": "明るい光",
-          "ko": "밝은 빛"
+          "ko": "밝은 빛",
+          "id": "Cahaya terang",
+          "ru": "Яркий свет",
+          "tr": "Parlak ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "जल-निकासी मिट्टी",
           "zh": "排水良好",
           "ja": "水はけ良い",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media yang cepat mengalirkan air",
+          "ru": "Быстро просыхающий субстрат",
+          "tr": "Hızlı drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水",
-          "ko": "마르면 물"
+          "ko": "마르면 물",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "गरम, ठंड नहीं",
           "zh": "温暖怕冷",
           "ja": "暖かく寒さNG",
-          "ko": "따뜻, 추위 주의"
+          "ko": "따뜻, 추위 주의",
+          "id": "Hangat, tidak dingin",
+          "ru": "Тепло, не холодно",
+          "tr": "Sıcak, soğuk yok"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "सामान्य नमी",
           "zh": "普通湿度",
           "ja": "普通の湿度",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Rata-rata rumah",
+          "ru": "Средний дом",
+          "tr": "Ortalama ev"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमी वृद्धि",
           "zh": "生长缓慢",
           "ja": "成長ゆっくり",
-          "ko": "성장 느림"
+          "ko": "성장 느림",
+          "id": "Penumbuh lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüyen"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अधिक पानी न दें",
           "zh": "忌积水",
           "ja": "水のやり過ぎ注意",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "माइट्स, मीलिबग",
           "zh": "红蜘蛛、粉蚧",
           "ja": "ハダニ・カイガラム",
-          "ko": "응애, 깍지벌레"
+          "ko": "응애, 깍지벌레",
+          "id": "Tungau, kutu putih",
+          "ru": "Клещи, мучнистые червецы",
+          "tr": "Akar, unlu bit"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "포니테일야자",
       "description": "물 저장을 하는 비대한 밑동(카우덱스)과 길게 늘어지는 잎을 가진 느리게 자라는 식물입니다. 매우 밝은 빛과 배수 좋은 흙이 필요합니다. 흙이 거의 완전히 마른 뒤 물을 주세요."
+    },
+    "id": {
+      "common_name": "Telapak tangan ekor kuda",
+      "description": "Tanaman berekor yang tumbuh lambat dengan pangkal bengkak yang menyimpan air dan daun melengkung seperti tali. Berikan cahaya yang sangat terang dan campuran yang cepat kering. Siram hanya setelah pot hampir kering seluruhnya."
+    },
+    "ru": {
+      "common_name": "Ладонь с хвостиком",
+      "description": "Медленнорастущее каудивидное растение с раздутым основанием, удерживающим воду, и изогнутыми, ремнеобразными листьями. Дайте ему очень яркий свет и быстро истощающуюся смесь. Поливайте только после того, как горшок почти полностью высохнет."
+    },
+    "tr": {
+      "common_name": "At kuyruğu palmiyesi",
+      "description": "Suyu depolayan şişkin bir tabana ve kavisli, şerit benzeri yapraklara sahip, yavaş büyüyen kaudiciform bir bitki. Çok parlak bir ışık ve hızlı akan bir karışım verin. Sadece tencere neredeyse tamamen kuruduktan sonra su."
     }
   },
   "sources": {

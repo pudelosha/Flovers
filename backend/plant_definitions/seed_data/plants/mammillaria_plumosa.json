@@ -42,7 +42,10 @@
           "hi": "उच्च प्रकाश",
           "zh": "高光",
           "ja": "強い光",
-          "ko": "강한 빛"
+          "ko": "강한 빛",
+          "id": "Cahaya sangat terang",
+          "ru": "Интенсивное освещение",
+          "tr": "Yoğun ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "कैक्टस मिश्रण",
           "zh": "仙人掌土壤",
           "ja": "サボテン用土",
-          "ko": "선인장 혼합토"
+          "ko": "선인장 혼합토",
+          "id": "Media kaktus dan sukulen",
+          "ru": "Смесь для кактусов и суккулентов",
+          "tr": "Kaktüs ve sukulent harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "सूखा होने पर पानी देना",
           "zh": "干时浇水",
           "ja": "乾いたら水をやる",
-          "ko": "마르면 물주기"
+          "ko": "마르면 물주기",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम नमी",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमी वृद्धि",
           "zh": "生长缓慢",
           "ja": "遅い成長",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "मौसमी कीट",
           "zh": "偶尔的害虫",
           "ja": "時々の害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "깃털 선인장",
       "description": "Mammillaria plumosa는 느리게 자라는 선인장으로 부드럽고 깃털 같은 가시로 알려져 있습니다. 밝은 빛과 배수가 좋은 토양이 필요합니다."
+    },
+    "id": {
+      "common_name": "Kaktus Bulu",
+      "description": "Mammillaria plumosa adalah kaktus yang tumbuh lambat, terkenal dengan durinya yang lembut dan berbulu. Ini membutuhkan cahaya terang dan tanah yang memiliki drainase yang baik."
+    },
+    "ru": {
+      "common_name": "Перо Кактуса",
+      "description": "Mammillaria plumosa — медленнорастущий кактус, известный своими мягкими перистыми колючками. Требует яркого света и хорошо дренируемой почвы."
+    },
+    "tr": {
+      "common_name": "Tüy Kaktüs",
+      "description": "Mammillaria plumosa, yumuşak, tüylü dikenleriyle tanınan, yavaş büyüyen bir kaktüstür. Parlak ışık ve iyi drenajlı toprak gerektirir."
     }
   },
   "sources": {

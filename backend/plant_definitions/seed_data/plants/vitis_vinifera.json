@@ -42,7 +42,10 @@
           "hi": "पूरा सूरज",
           "zh": "充足阳光",
           "ja": "日光浴",
-          "ko": "햇빛"
+          "ko": "햇빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好的排水",
           "ja": "良く排水される",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "適度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15–25°C",
           "zh": "15–25°C",
           "ja": "15–25°C",
-          "ko": "15–25°C"
+          "ko": "15–25°C",
+          "id": "15–25°C",
+          "ru": "15–25°C",
+          "tr": "15–25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Средний",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज़ी से बढ़ने वाला",
           "zh": "快速生长",
           "ja": "急速に成長",
-          "ko": "빠르게 성장"
+          "ko": "빠르게 성장",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyor"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفر मात्रा में पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰水やりを避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी कभी कीट",
           "zh": "偶尔出现害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "포도덩굴",
       "description": "Vitis vinifera(포도덩굴)는 줄기와 자라는 모습을/를 위해 기르는 늘어지는 덩굴식물입니다. 매우 밝고 약간의 직사광이 드는 곳에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 중간 정도의 습도와 약 15–25°C의 온도를 선호합니다. 과습을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Anggur Anggur",
+      "description": "Vitis vinifera, biasa disebut Grape Vine, adalah tanaman merambat yang ditanam untuk wadah panen. Tempatkan di tempat yang sangat terang dengan sedikit sinar matahari langsung. Gunakan tanah dan air yang dikeringkan dengan baik ketika lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu sedang sekitar 15–25°C. Hindari menyiram secara berlebihan; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Виноградная лоза",
+      "description": "Vitis vinifera, обычно называемая виноградной лозой, представляет собой вьющуюся или висячую лозу, выращиваемую для сбора урожая в контейнерах. Поместите его на очень яркий свет, под прямые солнечные лучи. Используйте хорошо дренированную почву и поливайте, когда верхний слой почвенной смеси начнет высыхать. Предпочитает умеренную влажность и температуру около 15 – 25°C. Избегайте чрезмерного полива; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Üzüm Asması",
+      "description": "Yaygın olarak Üzüm Asması olarak adlandırılan Vitis vinifera, konteyner hasadı için yetiştirilen tırmanıcı veya takip eden bir asmadır. Doğrudan güneş ışığı alan, çok parlak bir ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında iyi drenajlı toprak ve su kullanın. Orta düzeyde nemi ve 15–25°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

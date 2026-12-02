@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中くらいの光",
-          "ko": "중간 정도의 빛"
+          "ko": "중간 정도의 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "排水良好",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी देना",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당히 물주기"
+          "ko": "적당히 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "उगाने में आसान",
           "zh": "易于生长",
           "ja": "育てやすい",
-          "ko": "기르기 쉬움"
+          "ko": "기르기 쉬움",
+          "id": "Mudah tumbuh",
+          "ru": "Легко выращивать",
+          "tr": "Büyümesi kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15-25°C",
           "zh": "15-25°C",
           "ja": "15-25°C",
-          "ko": "15-25°C"
+          "ko": "15-25°C",
+          "id": "15-25°C",
+          "ru": "15-25°C",
+          "tr": "15-25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम आर्द्रता",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमी वृद्धि",
           "zh": "生长缓慢",
           "ja": "成長が遅い",
-          "ko": "성장 느림"
+          "ko": "성장 느림",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰水やりを避ける",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवसरिक कीट",
           "zh": "偶尔害虫",
           "ja": "時折の害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "리리오페",
       "description": "Liriope muscari(리리오페 무스카리)는 내구성이 뛰어난 다년생 땅덮개 식물로 풀과 같은 잎과 보라색 꽃을 가지고 있습니다. 조경에 인기가 있으며 다양한 빛과 토양 조건을 견딜 수 있습니다."
+    },
+    "id": {
+      "common_name": "rumput lili",
+      "description": "Liriope muscari, umumnya dikenal sebagai lilyturf, adalah tanaman penutup tanah yang kuat dan abadi dengan dedaunan seperti rumput dan paku bunga ungu. Ini populer untuk lansekap dan dapat mentolerir berbagai kondisi cahaya dan tanah."
+    },
+    "ru": {
+      "common_name": "Лилитурф",
+      "description": "Liriope muscari, широко известный как кувшинка, представляет собой выносливое многолетнее почвопокровное растение с травянистой листвой и фиолетовыми цветочными колосьями. Он популярен в ландшафтном дизайне и может переносить различные условия освещения и почвы."
+    },
+    "tr": {
+      "common_name": "Zambak çimi",
+      "description": "Yaygın olarak lilyturf olarak bilinen Liriope muscari, çim benzeri yaprakları ve mor çiçek sivri uçları olan dayanıklı, çok yıllık bir yer örtücü bitkidir. Peyzaj için popülerdir ve çeşitli ışık ve toprak koşullarını tolere edebilir."
     }
   },
   "sources": {

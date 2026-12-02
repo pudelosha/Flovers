@@ -40,7 +40,10 @@
           "hi": "आंशिक छाया–धूप",
           "zh": "半阴至阳光",
           "ja": "半日陰〜日向",
-          "ko": "반그늘~햇빛"
+          "ko": "반그늘~햇빛",
+          "id": "Matahari penuh hingga teduh sebagian",
+          "ru": "Солнце или полутень",
+          "tr": "Güneş veya yarı gölge"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "ह्यूमस, जलनिकासी",
           "zh": "腐殖质, 排水好",
           "ja": "腐植質で排水良",
-          "ko": "부식질, 배수 좋게"
+          "ko": "부식질, 배수 좋게",
+          "id": "Media kaya humus, drainase baik",
+          "ru": "Перегнойный дренированный субстрат",
+          "tr": "Humuslu, iyi drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "वृद्धि में नम",
           "zh": "生长期保持湿润",
           "ja": "生育期は湿り気",
-          "ko": "성장기 촉촉하게"
+          "ko": "성장기 촉촉하게",
+          "id": "Lembab dalam pertumbuhan",
+          "ru": "Влажный в росте",
+          "tr": "Büyümede nemli"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मौसमी देखभाल",
           "zh": "季节性养护",
           "ja": "季節管理が必要",
-          "ko": "계절 관리 필요"
+          "ko": "계절 관리 필요",
+          "id": "Perawatan musiman",
+          "ru": "Сезонный уход",
+          "tr": "Mevsimsel bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "ठंडा मौसम पसंद",
           "zh": "喜凉爽",
           "ja": "涼しい環境向き",
-          "ko": "서늘함 선호"
+          "ko": "서늘함 선호",
+          "id": "Tanaman musim dingin",
+          "ru": "Растение прохладного сезона",
+          "tr": "Serin mevsim bitkisi"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सामान्य आर्द्रता",
           "zh": "普通湿度即可",
           "ja": "普通の湿度で可",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Kelembapan normal",
+          "ru": "Нормальная влажность",
+          "tr": "Normal nem"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "वसंत अल्पजीवी",
           "zh": "春季短命植物",
           "ja": "春のスプリングエフェ",
-          "ko": "봄철 단명"
+          "ko": "봄철 단명",
+          "id": "Musim semi bersifat sementara",
+          "ru": "Весенний эфемер",
+          "tr": "Bahar geçici"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "जलभराव से बचें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari genangan air",
+          "ru": "Избегайте заболачивания",
+          "tr": "Su basmasını önleyin"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶有虫害",
           "ja": "害虫はまれ",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "겨울 에란티스",
       "description": "Eranthis hyemalis(겨울 에란티스)는 잎을/를 위해 기르는 관상식물입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도를 선호합니다. 젖어 있는 무거운 흙을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Aconite musim dingin",
+      "description": "Eranthis hyemalis, biasa disebut Winter aconite, merupakan tanaman tahunan yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot humus yang dikeringkan dengan baik dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembaban ruangan rata-rata. Hindari genangan air; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Зимний аконит",
+      "description": "Eranthis hyemalis, обычно называемый зимним аконитом, представляет собой многолетнее растение, выращиваемое из-за его листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте перегной, хорошо дренированную почвенную смесь и поливайте, когда верхний слой почвенной смеси начнет высыхать. Предпочитает среднюю комнатную влажность. Избегайте заболачивания; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Kış akoniti",
+      "description": "Yaygın olarak Kış akoniti olarak adlandırılan Eranthis hyemalis, yaprakları için yetiştirilen çok yıllık bir bitkidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında humuslu, iyi drenajlı bir saksı karışımı ve su kullanın. Ortalama oda nemini tercih eder. Su basmasını önleyin; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

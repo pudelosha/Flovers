@@ -42,7 +42,10 @@
           "hi": "कम रोशनी",
           "zh": "低光",
           "ja": "低い光",
-          "ko": "약한 빛"
+          "ko": "약한 빛",
+          "id": "Cahaya redup",
+          "ru": "Слабое освещение",
+          "tr": "Az ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好的排水",
           "ja": "良好な排水",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "適度",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬운"
+          "ko": "쉬운",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–24°C",
           "zh": "18–24°C",
           "ja": "18–24°C",
-          "ko": "18–24°C"
+          "ko": "18–24°C",
+          "id": "18–24°C",
+          "ru": "18–24°C",
+          "tr": "18–24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中くらい",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Sedang",
+          "ru": "Средний",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा",
           "zh": "缓慢",
           "ja": "遅い",
-          "ko": "느림"
+          "ko": "느림",
+          "id": "Lambat",
+          "ru": "Медленно",
+          "tr": "Yavaş"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि-कालिक कीट",
           "zh": "偶尔害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "실버 스퀼",
       "description": "Ledebouria socialis(실버 스퀼)는 잎을/를 위해 기르는 다육식물입니다. 낮거나 중간 정도의 간접광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 중간 정도의 습도와 약 18–24°C의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Squill Perak",
+      "description": "Ledebouria socialis, biasa disebut Silver Squill, merupakan tanaman sukulen yang ditanam untuk diambil dedaunannya. Tempatkan di tempat dengan cahaya tidak langsung rendah hingga sedang. Gunakan campuran pot yang memiliki drainase yang baik dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu sedang sekitar 18–24°C. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Серебряный перец",
+      "description": "Ledebouria socialis, обычно называемый Серебряным Squill, — это суккулент, выращиваемый из-за его листвы. Поместите его в слабое или среднее непрямое освещение. Используйте хорошо дренируемую почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает умеренную влажность и температуру около 18 – 24°C. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Gümüş Adaçayı",
+      "description": "Genellikle Silver Squill olarak adlandırılan Ledebouria socialis, yaprakları için yetiştirilen etli bir bitkidir. Düşük ila orta derecede dolaylı ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında, iyi drenajlı bir saksı karışımı ve su kullanın. Orta düzeyde nemi ve 18–24°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

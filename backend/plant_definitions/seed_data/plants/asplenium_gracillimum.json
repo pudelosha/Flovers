@@ -41,7 +41,10 @@
           "hi": "अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "नम, जलनिकासी",
           "zh": "湿润排水好",
           "ja": "湿潤で排水良",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media lembap, drainase baik",
+          "ru": "Влажный дренированный субстрат",
+          "tr": "Nemli, iyi drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "समान नमी",
           "zh": "保持湿润",
           "ja": "均一に湿らす",
-          "ko": "항상 촉촉"
+          "ko": "항상 촉촉",
+          "id": "Jaga agar tetap lembab secara merata",
+          "ru": "Держите равномерно влажным",
+          "tr": "Eşit derecede nemli tutun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "15–24°C",
           "zh": "15–24°C",
           "ja": "15–24°C",
-          "ko": "15–24°C"
+          "ko": "15–24°C",
+          "id": "15–24°C",
+          "ru": "15–24°C",
+          "tr": "15–24°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "नमी पसंद",
           "zh": "喜高湿度",
           "ja": "湿度を好む",
-          "ko": "습도 선호"
+          "ko": "습도 선호",
+          "id": "Lebih menyukai kelembapan",
+          "ru": "Предпочитает влажность",
+          "tr": "Nemi tercih eder"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमी वृद्धि",
           "zh": "生长缓慢",
           "ja": "成長は遅い",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Lambat, menggumpal",
+          "ru": "Медленно, сбивчиво",
+          "tr": "Yavaş, topaklanıyor"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "सूखापन न हो",
           "zh": "避免干燥",
           "ja": "乾燥注意",
-          "ko": "건조 피하기"
+          "ko": "건조 피하기",
+          "id": "Hindari tanah kering",
+          "ru": "Избегайте сухой почвы",
+          "tr": "Kuru topraktan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶见害虫",
           "ja": "まれに害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "가는아스플레니움",
       "description": "Asplenium gracillimum(가는아스플레니움)는 잎줄기을/를 위해 기르는 고사리류입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 15–24°C의 온도를 선호합니다. 흙이 완전히 마르지 않게 하세요."
+    },
+    "id": {
+      "common_name": "Limpa ramping",
+      "description": "Asplenium gracillimum, biasa disebut Slender spleenwort, merupakan tanaman pakis yang ditanam untuk diambil daunnya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang lembab dan memiliki drainase yang baik serta air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 15–24°C. Hindari tanah kering."
+    },
+    "ru": {
+      "common_name": "Стройная селезенка",
+      "description": "Asplenium gracillimum, обычно называемый «Слендер селезенка», — это папоротник, выращиваемый ради листьев. Поместите его в яркий, непрямой или фильтрованный свет. Используйте влажную, хорошо дренированную почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает более высокую влажность и температуру около 15 – 24°C. Избегайте сухой почвы."
+    },
+    "tr": {
+      "common_name": "İnce dalak otu",
+      "description": "Yaygın olarak İnce dalak otu olarak adlandırılan Asplenium gracillimum, yaprakları için yetiştirilen bir eğrelti otudur. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında nemli, iyi drenajlı bir saksı karışımı ve su kullanın. Daha yüksek nemi ve 15–24°C civarındaki sıcaklıkları tercih eder. Kuru topraktan kaçının."
     }
   },
   "sources": {

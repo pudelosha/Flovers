@@ -42,7 +42,10 @@
           "hi": "आंशिक सूर्य",
           "zh": "部分阳光",
           "ja": "部分的な太陽",
-          "ko": "부분적인 햇빛"
+          "ko": "부분적인 햇빛",
+          "id": "Matahari sebagian hari",
+          "ru": "Солнце часть дня",
+          "tr": "Günün bir bölümünde güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अम्लीय, अच्छे जल निकासी वाले",
           "zh": "酸性，良好排水",
           "ja": "酸性、排水良好",
-          "ko": "산성, 잘 배수"
+          "ko": "산성, 잘 배수",
+          "id": "Media asam, drainase baik",
+          "ru": "Кислый дренированный субстрат",
+          "tr": "Asidik, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नियमित पानी देना",
           "zh": "定期浇水",
           "ja": "定期的な水やり",
-          "ko": "정기적인 급수"
+          "ko": "정기적인 급수",
+          "id": "Penyiraman secara teratur",
+          "ru": "Регулярный полив",
+          "tr": "Düzenli sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等护理",
           "ja": "中程度のケア",
-          "ko": "중간 난이도 관리"
+          "ko": "중간 난이도 관리",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "ठंडा से मध्यम",
           "zh": "凉爽到适中",
           "ja": "涼しい〜適度",
-          "ko": "서늘한에서 보통"
+          "ko": "서늘한에서 보통",
+          "id": "Dingin hingga sedang",
+          "ru": "От прохладного до умеренного",
+          "tr": "Orta ila soğuk"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "适度湿度",
           "ja": "適度な湿度",
-          "ko": "적당한 습도"
+          "ko": "적당한 습도",
+          "id": "Kelembapan sedang",
+          "ru": "Умеренная влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेजी से वृद्धि",
           "zh": "快速生长",
           "ja": "速い成長",
-          "ko": "빠른 성장"
+          "ko": "빠른 성장",
+          "id": "Pertumbuhan cepat",
+          "ru": "Быстрый рост",
+          "tr": "Hızlı büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過水を避ける",
-          "ko": "과잉 급수를 피하세요"
+          "ko": "과잉 급수를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि में कीट",
           "zh": "偶尔有害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "노르웨이 전나무",
       "description": "유럽 원산지의 큰 상록 침엽수. 종종 장식용 나무로 사용되며 빠르게 자라며 차가운 기후에서 잘 자랍니다."
+    },
+    "id": {
+      "common_name": "Cemara Norwegia",
+      "description": "Tumbuhan runjung tinggi yang selalu hijau dan berasal dari Eropa. Sering digunakan sebagai pohon hias, tumbuh pesat dan tumbuh subur di daerah beriklim sejuk."
+    },
+    "ru": {
+      "common_name": "Ель европейская",
+      "description": "Высокое вечнозеленое хвойное дерево, произрастающее в Европе. Часто используется как декоративное дерево, оно быстро растет и хорошо себя чувствует в прохладном климате."
+    },
+    "tr": {
+      "common_name": "Norveç Ladin",
+      "description": "Avrupa'ya özgü uzun, yaprak dökmeyen kozalaklı ağaç. Çoğunlukla süs ağacı olarak kullanılan bu ağaç, hızla büyür ve serin iklimlerde gelişir."
     }
   },
   "sources": {

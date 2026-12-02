@@ -42,7 +42,10 @@
           "hi": "पूरा सूरज",
           "zh": "全日照",
           "ja": "直射日光",
-          "ko": "직사광선"
+          "ko": "직사광선",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "良好排水土壤",
           "ja": "排水性の良い土",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "सूखा होने पर पानी देना",
           "zh": "干时浇水",
           "ja": "乾いたら水をやる",
-          "ko": "마르면 물주기"
+          "ko": "마르면 물주기",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "25-30°C",
           "zh": "25-30°C",
           "ja": "25-30°C",
-          "ko": "25-30°C"
+          "ko": "25-30°C",
+          "id": "25-30°C",
+          "ru": "25-30°C",
+          "tr": "25-30°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम आर्द्रता",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमी वृद्धि",
           "zh": "生长缓慢",
           "ja": "成長遅い",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Tumbuh lambat",
+          "ru": "Медленнорастущий",
+          "tr": "Yavaş büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔出现害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "달빛 선인장",
       "description": "Gymnocalycium mihanovichii(달빛 선인장)는 조형적인 형태을/를 위해 기르는 선인장입니다. 매우 밝고 약간의 직사광이 드는 곳에 두세요. 배수가 좋은 흙을 사용하고 다시 물 주기 전에 흙이 충분히 마르게 하세요. 낮은 습도와 약 25-30°C의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Kaktus Bulan",
+      "description": "Gymnocalycium mihanovichii, biasa disebut Kaktus Bulan, merupakan kaktus yang ditanam untuk bentuk pahatannya. Tempatkan di tempat yang sangat terang dengan sedikit sinar matahari langsung. Gunakan tanah yang memiliki drainase yang baik dan biarkan campuran pot mengering dengan baik sebelum disiram kembali. Ia lebih menyukai kelembapan dan suhu rendah sekitar 25-30°C. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Лунный кактус",
+      "description": "Gymnocalycium mihanovichii, обычно называемый лунным кактусом, — это кактус, выращиваемый из-за его скульптурной формы. Поместите его на очень яркий свет, под прямые солнечные лучи. Используйте хорошо дренированную почву и дайте почвенной смеси хорошо высохнуть, прежде чем снова поливать. Предпочитает низкую влажность и температуру около 25-30°C. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Ay Kaktüs",
+      "description": "Genellikle Ay Kaktüsü olarak adlandırılan Gymnocalycium mihanovichii, heykelsi formu nedeniyle yetiştirilen bir kaktüstür. Doğrudan güneş ışığı alan, çok parlak bir ışığa yerleştirin. İyi drenajlı toprak kullanın ve tekrar sulamadan önce saksı karışımının iyice kurumasını bekleyin. Düşük nemi ve 25-30°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 광선"
+          "ko": "중간 광선",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "良く排水",
-          "ko": "잘 배수"
+          "ko": "잘 배수",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नियमित पानी देना",
           "zh": "定期浇水",
           "ja": "定期的に水をやる",
-          "ko": "정기적인 물주기"
+          "ko": "정기적인 물주기",
+          "id": "Penyiraman secara teratur",
+          "ru": "Регулярный полив",
+          "tr": "Düzenli sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "आसान",
           "zh": "简单",
           "ja": "簡単",
-          "ko": "쉬운"
+          "ko": "쉬운",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15-25°C",
           "zh": "15-25°C",
           "ja": "15-25°C",
-          "ko": "15-25°C"
+          "ko": "15-25°C",
+          "id": "15-25°C",
+          "ru": "15-25°C",
+          "tr": "15-25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "中等湿度",
           "ja": "中程度の湿度",
-          "ko": "중간 습도"
+          "ko": "중간 습도",
+          "id": "Kelembaban sedang",
+          "ru": "Средняя влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम वृद्धि दर",
           "zh": "中等生长速度",
           "ja": "中程度の成長速度",
-          "ko": "중간 성장률"
+          "ko": "중간 성장률",
+          "id": "Tingkat pertumbuhan sedang",
+          "ru": "Средняя скорость роста",
+          "tr": "Orta büyüme oranı"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과잉 급수를 피하세요"
+          "ko": "과잉 급수를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि की कीटों",
           "zh": "偶尔的害虫",
           "ja": "時折発生する害虫",
-          "ko": "가끔 나타나는 해충"
+          "ko": "가끔 나타나는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "발삼",
       "description": "임페이티엔스 발사미나는 아시아 원산의 꽃 식물입니다. 중간 정도의 빛에서 잘 자라며 정기적인 물주기가 필요합니다."
+    },
+    "id": {
+      "common_name": "balsem",
+      "description": "Impatiens balsamina merupakan tanaman berbunga asli Asia. Ini tumbuh subur di bawah sinar matahari sedang dan membutuhkan penyiraman secara teratur."
+    },
+    "ru": {
+      "common_name": "Бальзам",
+      "description": "Impatiens balsamina — цветущее растение родом из Азии. Он хорошо растет при умеренном солнечном свете и требует регулярного полива."
+    },
+    "tr": {
+      "common_name": "Balsam",
+      "description": "Impatiens balsamina, Asya'ya özgü çiçekli bir bitkidir. Orta derecede güneş ışığında gelişir ve düzenli sulama gerektirir."
     }
   },
   "sources": {

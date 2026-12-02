@@ -41,7 +41,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "日なた",
-          "ko": "강한 햇빛"
+          "ko": "강한 햇빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "उपजाऊ, जलनिकास",
           "zh": "肥沃排水好",
           "ja": "肥沃で排水良",
-          "ko": "비옥·배수 좋음"
+          "ko": "비옥·배수 좋음",
+          "id": "Media subur, drainase baik",
+          "ru": "Питательный дренированный субстрат",
+          "tr": "Besinli, iyi drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "लगातार नम",
           "zh": "保持均匀湿润",
           "ja": "常に適湿",
-          "ko": "항상 촉촉하게"
+          "ko": "항상 촉촉하게",
+          "id": "Jaga agar tetap lembab secara merata",
+          "ru": "Держите равномерно влажным",
+          "tr": "Eşit derecede nemli tutun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "ふつう",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "गरम 18–30°C",
           "zh": "温暖18–30°C",
           "ja": "18–30°Cの暖かさ",
-          "ko": "따뜻한 18–30°C"
+          "ko": "따뜻한 18–30°C",
+          "id": "18–30°C hangat",
+          "ru": "Теплый 18–30°C",
+          "tr": "Sıcak 18–30°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "मध्यम–उच्च",
           "zh": "中等到偏高",
           "ja": "普通〜やや高め",
-          "ko": "보통~약간 높음"
+          "ko": "보통~약간 높음",
+          "id": "Rata-rata hingga tinggi",
+          "ru": "От среднего до высокого",
+          "tr": "Ortalamadan yükseğe"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "तेज़, झाड़ीदार",
           "zh": "生长快、丛生",
           "ja": "生長早く茂る",
-          "ko": "빠름, 관목형"
+          "ko": "빠름, 관목형",
+          "id": "Cepat, lebat",
+          "ru": "Быстрый, пушистый",
+          "tr": "Hızlı, gür"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "ठंड/सूखापन नहीं",
           "zh": "避冷与干旱",
           "ja": "寒さと乾燥NG",
-          "ko": "추위·건조 금지"
+          "ko": "추위·건조 금지",
+          "id": "Tidak dingin, tidak kering",
+          "ru": "Ни холода, ни сухости",
+          "tr": "Soğuk yok, kuruma yok"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "माहू, सफेद मक्खी",
           "zh": "蚜虫、白粉虱、螨",
           "ja": "アブラムシ等",
-          "ko": "진딧물·가루이"
+          "ko": "진딧물·가루이",
+          "id": "Kutu daun, tungau, kutu kebul",
+          "ru": "Тля, клещи, белокрылки",
+          "tr": "Yaprak biti, akar, beyazsinek"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "고추",
       "description": "Capsicum annuum 은 식용 열매를 위해 화분에서도 재배합니다. 강한 빛과 따뜻한 온도(약 15°C 이상), 그리고 과습 없이 고르게 촉촉한 배지가 필요합니다. 생육·결실기에 비료를 주고 진딧물, 가루이, 응애 발생을 점검하세요."
+    },
+    "id": {
+      "common_name": "Tanaman lada",
+      "description": "Capsicum annuum ditanam untuk paprika yang dapat dimakan dan juga sebagai tanaman pot kompak. Berikan cahaya yang sangat terang, kehangatan di atas sekitar 15°C, dan jaga agar campuran pot tetap lembab secara merata. Beri makan selama pertumbuhan aktif dan pembuahan, dan perhatikan kutu daun, kutu kebul, atau tungau."
+    },
+    "ru": {
+      "common_name": "Перец завод",
+      "description": "Capsicum annuum выращивают для получения съедобного перца, а также как компактное горшечное растение. Обеспечьте очень яркий свет, температуру выше 15°C и поддерживайте почвенную смесь равномерно влажной. Подкармливайте во время активного роста и плодоношения, следите за появлением тли, белокрылки или клещей."
+    },
+    "tr": {
+      "common_name": "Biber bitkisi",
+      "description": "Capsicum annuum, yenilebilir biberler için ve ayrıca kompakt saksı bitkisi olarak yetiştirilir. Çok parlak ışık ve yaklaşık 15°C'nin üzerinde sıcaklık sağlayın ve saksı karışımını eşit derecede nemli tutun. Aktif büyüme ve meyve verme sırasında besleyin ve yaprak bitlerini, beyaz sinekleri veya akarları izleyin."
     }
   },
   "sources": {

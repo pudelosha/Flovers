@@ -41,7 +41,10 @@
           "hi": "मध्यम धूप",
           "zh": "中等光照",
           "ja": "中程度の日光",
-          "ko": "중간 햇빛"
+          "ko": "중간 햇빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अच्छी तरह से जल निकासी वाली मिट्टी",
           "zh": "良好排水土壤",
           "ja": "排水の良い土壌",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "कम पानी",
           "zh": "低水量",
           "ja": "少ない水やり",
-          "ko": "적은 물 주기"
+          "ko": "적은 물 주기",
+          "id": "Penyiraman rendah",
+          "ru": "Низкий полив",
+          "tr": "Düşük sulama"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "उगाना आसान",
           "zh": "容易种植",
           "ja": "育てやすい",
-          "ko": "기르기 쉬운"
+          "ko": "기르기 쉬운",
+          "id": "Mudah tumbuh",
+          "ru": "Легко выращивать",
+          "tr": "Büyümesi kolay"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "कम आर्द्रता",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमी वृद्धि",
           "zh": "生长缓慢",
           "ja": "成長が遅い",
-          "ko": "성장이 느림"
+          "ko": "성장이 느림",
+          "id": "Tumbuh lambat",
+          "ru": "Медленнорастущий",
+          "tr": "Yavaş büyüyen"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अत्यधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "अवसरवादी कीट",
           "zh": "偶尔有害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "골룸 제이드",
       "description": "Crassula ovata 'Gollum'(골룸 제이드)는 잎을/를 위해 기르는 다육식물입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 다시 물 주기 전에 흙이 충분히 마르게 하세요. 낮은 습도와 약 18-24°C의 온도를 선호합니다. 과습을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Gollum Giok",
+      "description": "Crassula ovata 'Gollum', biasa disebut Gollum Jade, adalah tanaman sukulen yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan tanah yang memiliki drainase yang baik dan biarkan campuran pot mengering dengan baik sebelum disiram kembali. Ia lebih menyukai kelembapan dan suhu rendah sekitar 18-24°C. Hindari menyiram secara berlebihan; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Толстянка «Голлум»",
+      "description": "Crassula ovata 'Gollum', обычно называемый Голлум Джейд, — это суккулент, выращиваемый из-за его листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте хорошо дренированную почву и дайте почвенной смеси хорошо высохнуть, прежде чем снова поливать. Предпочитает низкую влажность и температуру около 18-24°C. Избегайте чрезмерного полива; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Gollüm Yeşim",
+      "description": "Yaygın olarak Gollum Yeşimi olarak adlandırılan Crassula ovata 'Gollum', yaprakları için yetiştirilen etli bir bitkidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. İyi drenajlı toprak kullanın ve tekrar sulamadan önce saksı karışımının iyice kurumasını bekleyin. Düşük nemi ve 18-24°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

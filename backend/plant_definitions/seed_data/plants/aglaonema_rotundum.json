@@ -40,7 +40,10 @@
           "hi": "कम परोक्ष रोशनी",
           "zh": "低-中等散射光",
           "ja": "弱〜中の間接光",
-          "ko": "약~중 간접광"
+          "ko": "약~중 간접광",
+          "id": "Cahaya redup–sedang, tidak langsung",
+          "ru": "Слабый–средний рассеянный свет",
+          "tr": "Düşük–orta dolaylı ışık"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "अच्छी जल-निकासी",
           "zh": "疏松排水介质",
           "ja": "排水の良い用土",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media aroid gembur, drainase baik",
+          "ru": "Рыхлая дренажная смесь для ароидных",
+          "tr": "Havadar, drenajlı aroid harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "आधा सूखने पर पानी",
           "zh": "半干再浇水",
           "ja": "半分乾いてから",
-          "ko": "절반 마르면 물"
+          "ko": "절반 마르면 물",
+          "id": "Siram saat media setengah kering",
+          "ru": "Поливать при просыхании наполовину",
+          "tr": "Harç yarı kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易养护",
           "ja": "育てやすい",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Perawatan mudah",
+          "ru": "Легкий уход",
+          "tr": "Kolay bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "मध्यम नमी",
           "zh": "中等湿度",
           "ja": "中程度の湿度",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Kelembapan sedang",
+          "ru": "Умеренная влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमी, सघन वृद्धि",
           "zh": "生长缓慢紧凑",
           "ja": "ゆっくり・コンパクト",
-          "ko": "느리고 컴팩트"
+          "ko": "느리고 컴팩트",
+          "id": "Lambat, kompak",
+          "ru": "Медленный, компактный.",
+          "tr": "Yavaş, kompakt"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免浇水过多",
           "ja": "水のやりすぎ注意",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "मिलीबग, माइट्स",
           "zh": "粉蚧、螨虫",
           "ja": "カイガラムシ・ハダニ",
-          "ko": "깍지벌레, 응애"
+          "ko": "깍지벌레, 응애",
+          "id": "Kutu putih, tungau",
+          "ru": "Мучнистые червецы, клещи",
+          "tr": "Unlu bit, akar"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "아글라오네마(차이니즈 에버그린)",
       "description": "Aglaonema rotundum(아글라오네마(차이니즈 에버그린))는 잎을/를 위해 기르는 열대 천남성과 식물입니다. 낮거나 중간 정도의 간접광에 두세요. 통기성 좋은 천남성과 배합토을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 18–27°C의 온도를 선호합니다. 과습을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Pohon cemara Cina",
+      "description": "Aglaonema rotundum, biasa disebut Chinese evergreen, adalah tanaman aroid tropis yang ditanam untuk diambil dedaunannya. Tempatkan di tempat dengan cahaya tidak langsung rendah hingga sedang. Gunakan campuran pot yang memiliki drainase yang baik dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu sedang sekitar 18–27°C. Hindari menyiram secara berlebihan; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Китайское вечнозеленое растение",
+      "description": "Aglaonema rotundum, обычно называемый китайским вечнозеленым растением, представляет собой тропический ароид, выращиваемый из-за его листвы. Поместите его в слабое или среднее непрямое освещение. Используйте хорошо дренируемую почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает умеренную влажность и температуру около 18 – 27°C. Избегайте чрезмерного полива; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Çin yaprak dökmeyen",
+      "description": "Aglaonema rotundum, yaygın olarak Çin yaprak dökmeyen bitkisi olarak adlandırılır, yaprakları için yetiştirilen tropik bir aroiddir. Düşük ila orta derecede dolaylı ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında, iyi drenajlı bir saksı karışımı ve su kullanın. Orta düzeyde nemi ve 18–27°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

@@ -42,7 +42,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "हवादार, जलनिकासी",
           "zh": "疏松且排水好",
           "ja": "通気性・排水良",
-          "ko": "통기성·배수 좋게"
+          "ko": "통기성·배수 좋게",
+          "id": "Media gembur, drainase baik",
+          "ru": "Рыхлый дренированный субстрат",
+          "tr": "Havadar, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "आंशिक सूखने पर पानी",
           "zh": "半干后再浇水",
           "ja": "半分乾いたら水やり",
-          "ko": "부분 건조 후 물"
+          "ko": "부분 건조 후 물",
+          "id": "Biarkan media mengering sebagian",
+          "ru": "Поливать после частичного просыхания",
+          "tr": "Harç kısmen kuruyunca sulayın"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "养护中等",
           "ja": "手入れは普通",
-          "ko": "관리 보통"
+          "ko": "관리 보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15–25°C, न्यून 10°C",
           "zh": "15–25°C，最低10°C",
           "ja": "15–25°C、最低10°C",
-          "ko": "15–25°C, 최저 10°C"
+          "ko": "15–25°C, 최저 10°C",
+          "id": "15–25°C, min 10°C",
+          "ru": "15–25°C, мин 10°C",
+          "tr": "15–25°C, minimum 10°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम-उच्च आर्द्रता",
           "zh": "中到高湿度",
           "ja": "湿度は中〜高め",
-          "ko": "중~높은 습도"
+          "ko": "중~높은 습도",
+          "id": "Kelembapan rata-rata–tinggi",
+          "ru": "Средняя–высокая влажность",
+          "tr": "Ortalama-yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "लटकता, धीमा-मध्यम",
           "zh": "下垂生长，慢-中等",
           "ja": "垂れ性、遅〜中",
-          "ko": "늘어짐, 느림-보통"
+          "ko": "늘어짐, 느림-보통",
+          "id": "Tertinggal, lambat–sedang",
+          "ru": "Скользящая, медленная-средняя",
+          "tr": "Takip eden, yavaş-orta"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से सड़न",
           "zh": "浇水过多易腐烂",
           "ja": "過湿で腐りやすい",
-          "ko": "과습 시 부패"
+          "ko": "과습 시 부패",
+          "id": "Membusuk jika terlalu banyak air",
+          "ru": "Гниль при чрезмерном поливе",
+          "tr": "Aşırı sulanırsa çürür"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶有虫害",
           "ja": "害虫は時々",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "피시본 선인장",
       "description": "멕시코 원산의 착생 선인장으로 지그재그 형태의 늘어지는 줄기가 특징입니다. 밝은 간접광에서 키우고 배지가 부분적으로 마른 뒤 물을 줍니다. 따뜻하게 유지하고 겨울에는 물을 줄이며, 성숙한 개체는 가을에 향기로운 꽃을 피울 수 있습니다."
+    },
+    "id": {
+      "common_name": "Kaktus tulang ikan",
+      "description": "Kaktus epifit dari Meksiko dengan batang zigzag dan menjuntai. Berikan cahaya terang yang disaring dan air setelah campuran pot mengering sebagian. Jaga agar tetap hangat dan kurangi penyiraman di musim dingin; tanaman dewasa dapat menghasilkan bunga harum di musim gugur."
+    },
+    "ru": {
+      "common_name": "Кактус рыбья кость",
+      "description": "Эпифитный кактус из Мексики с зигзагообразными висячими стеблями. Дайте яркий фильтрованный свет и поливайте после того, как почвенная смесь частично высохнет. Зимой держите его в тепле и сократите полив; зрелые растения осенью могут дать ароматные цветы."
+    },
+    "tr": {
+      "common_name": "Kılçık kaktüs",
+      "description": "Meksika'dan gelen, zikzaklı, sondaki saplara sahip epifitik bir kaktüs. Saksı karışımı kısmen kuruduktan sonra parlak filtrelenmiş ışık ve su verin. Sıcak tutun ve kışın sulamayı azaltın; olgun bitkiler sonbaharda hoş kokulu çiçekler üretebilir."
     }
   },
   "sources": {

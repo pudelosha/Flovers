@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "排水良好的土壤",
           "ja": "排水の良い土壌",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "सूखा होने पर पानी दें",
           "zh": "干燥时浇水",
           "ja": "乾燥時に水やり",
-          "ko": "건조할 때 물주기"
+          "ko": "건조할 때 물주기",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等护理",
           "ja": "中程度の手入れ",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "20-30°C",
           "zh": "20-30°C",
           "ja": "20-30°C",
-          "ko": "20-30°C"
+          "ko": "20-30°C",
+          "id": "20-30°C",
+          "ru": "20-30°C",
+          "tr": "20-30°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम आर्द्रता",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "저습도"
+          "ko": "저습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा वृद्धि",
           "zh": "生长缓慢",
           "ja": "遅い成長",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Tumbuh lambat",
+          "ru": "Медленнорастущий",
+          "tr": "Yavaş büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अत्यधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि के कीट",
           "zh": "偶尔有害虫",
           "ja": "時折の害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "무스큘라 선인장",
       "description": "Rebutia muscula(무스큘라 선인장)는 조형적인 형태을/를 위해 기르는 선인장입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 다시 물 주기 전에 흙이 충분히 마르게 하세요. 낮은 습도와 약 20-30°C의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Otot Kaktus",
+      "description": "Rebutia muscula, biasa disebut Cactus Muscula, merupakan kaktus yang ditanam untuk bentuk pahatannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan tanah yang memiliki drainase yang baik dan biarkan campuran pot mengering dengan baik sebelum disiram kembali. Ia lebih menyukai kelembapan dan suhu rendah sekitar 20-30°C. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Кактус Мускула",
+      "description": "Rebutia muscula, обычно называемый Cactus Muscula, — это кактус, выращиваемый из-за его скульптурной формы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте хорошо дренированную почву и дайте почвенной смеси хорошо высохнуть, прежде чем снова поливать. Предпочитает низкую влажность и температуру около 20-30°C. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Kaktüs Muscula",
+      "description": "Genellikle Cactus Muscula olarak adlandırılan Rebutia muscula, heykelsi formu için yetiştirilen bir kaktüstür. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. İyi drenajlı toprak kullanın ve tekrar sulamadan önce saksı karışımının iyice kurumasını bekleyin. Düşük nemi ve 20-30°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

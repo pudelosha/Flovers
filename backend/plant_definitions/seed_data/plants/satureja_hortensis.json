@@ -42,7 +42,10 @@
           "hi": "पूरा सूर्य",
           "zh": "全日照",
           "ja": "完全な太陽",
-          "ko": "완전한 태양"
+          "ko": "완전한 태양",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "良好な排水",
-          "ko": "잘 배수된"
+          "ko": "잘 배수된",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "適度",
-          "ko": "적당한"
+          "ko": "적당한",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "निम्न",
           "zh": "低",
           "ja": "低",
-          "ko": "낮은"
+          "ko": "낮은",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "संक्षिप्त",
           "zh": "紧凑",
           "ja": "コンパクト",
-          "ko": "콤팩트"
+          "ko": "콤팩트",
+          "id": "Kompak",
+          "ru": "Компактный",
+          "tr": "Kompakt"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 급수를 피하십시오"
+          "ko": "과도한 급수를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवसरवादी कीट",
           "zh": "偶尔出现害虫",
           "ja": "時々発生する害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "여름 향미",
       "description": "여름 향미는 향기로운 잎을 가진 일년생 허브로, 요리에 자주 사용됩니다. 햇볕이 잘 드는 배수가 좋은 토양에서 잘 자랍니다."
+    },
+    "id": {
+      "common_name": "Gurih Musim Panas",
+      "description": "Summer Savoury adalah ramuan tahunan yang terkenal dengan daun aromatiknya, sering digunakan dalam masakan. Ia tumbuh subur di tanah yang cerah dan memiliki drainase yang baik."
+    },
+    "ru": {
+      "common_name": "Летний чабер",
+      "description": "Чабер летний — однолетнее растение, известное своими ароматными листьями, часто используемое в кулинарии. Он хорошо растет на солнечной, хорошо дренированной почве."
+    },
+    "tr": {
+      "common_name": "Yaz Aromalı",
+      "description": "Summer Savory, aromatik yapraklarıyla bilinen ve sıklıkla yemek pişirmede kullanılan yıllık bir bitkidir. Güneşli, iyi drenajlı topraklarda yetişir."
     }
   },
   "sources": {

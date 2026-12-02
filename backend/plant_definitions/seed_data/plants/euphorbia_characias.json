@@ -42,7 +42,10 @@
           "hi": "पूरा सूर्य",
           "zh": "全日照",
           "ja": "直射日光",
-          "ko": "완전한 햇볕"
+          "ko": "완전한 햇볕",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好",
           "ja": "排水性の良い",
-          "ko": "배수 좋은"
+          "ko": "배수 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "適度",
-          "ko": "적당한"
+          "ko": "적당한",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–24°C",
           "zh": "18–24°C",
           "ja": "18–24°C",
-          "ko": "18–24°C"
+          "ko": "18–24°C",
+          "id": "18–24°C",
+          "ru": "18–24°C",
+          "tr": "18–24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम",
           "zh": "低",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम वृद्धि",
           "zh": "中等生长",
           "ja": "中程度の成長",
-          "ko": "중간 성장"
+          "ko": "중간 성장",
+          "id": "Pertumbuhan sedang",
+          "ru": "Средний рост",
+          "tr": "Orta büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "水分過剰を避ける",
-          "ko": "과도한 물 주기를 피하세요"
+          "ko": "과도한 물 주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "지중해 유포르비아",
       "description": "Euphorbia characias는 독특한 가시가 있는 초록색 잎과 밝은 노란-녹색 꽃으로 알려진 지중해 식물입니다. 햇볕이 잘 들고 건조한 조건에서 잘 자랍니다."
+    },
+    "id": {
+      "common_name": "Spurge Mediterania",
+      "description": "Euphorbia characias adalah tanaman Mediterania yang terkenal dengan dedaunan hijau runcingnya yang khas dan bunganya yang berwarna kuning kehijauan. Ini tumbuh subur dalam kondisi cerah dan kering."
+    },
+    "ru": {
+      "common_name": "Средиземноморский молочай",
+      "description": "Euphorbia characias — средиземноморское растение, известное своей характерной колючей зеленой листвой и яркими желто-зелеными цветами. Он хорошо растет в солнечных и сухих условиях."
+    },
+    "tr": {
+      "common_name": "Akdeniz Sütleğen",
+      "description": "Euphorbia characias, kendine özgü dikenli yeşil yaprakları ve canlı sarı-yeşil çiçekleriyle bilinen bir Akdeniz bitkisidir. Güneşli ve kuru koşullarda gelişir."
     }
   },
   "sources": {

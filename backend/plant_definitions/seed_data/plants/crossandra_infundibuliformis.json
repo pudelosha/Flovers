@@ -41,7 +41,10 @@
           "hi": "तेज़ अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "समृद्ध, जलनिकासी",
           "zh": "肥沃且排水好",
           "ja": "肥沃で水はけ",
-          "ko": "비옥·배수 좋게"
+          "ko": "비옥·배수 좋게",
+          "id": "Media subur, drainase baik",
+          "ru": "Питательный дренированный субстрат",
+          "tr": "Besinli, iyi drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "हल्की नमी रखें",
           "zh": "保持微湿",
           "ja": "やや湿り気",
-          "ko": "약간 촉촉하게"
+          "ko": "약간 촉촉하게",
+          "id": "Jaga agar tetap sedikit lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18–27°C गर्म",
           "zh": "18–27°C 温暖",
           "ja": "18–27°C 暖かく",
-          "ko": "18–27°C 따뜻하게"
+          "ko": "18–27°C 따뜻하게",
+          "id": "18–27°C hangat",
+          "ru": "18–27°C тепло",
+          "tr": "18–27°C sıcak"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "उच्च नमी",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "सघन, पुष्पित",
           "zh": "紧凑开花型",
           "ja": "コンパクト開花",
-          "ko": "콤팩트·개화"
+          "ko": "콤팩트·개화",
+          "id": "Kompak, berbunga",
+          "ru": "Компактный, цветущий.",
+          "tr": "Kompakt, çiçekli"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "ठंडी हवा से बचें",
           "zh": "避免冷风直吹",
           "ja": "冷気と直射回避",
-          "ko": "찬바람 피하기"
+          "ko": "찬바람 피하기",
+          "id": "Hindari aliran udara dingin",
+          "ru": "Избегать холодных сквозняков",
+          "tr": "Soğuk hava akımından koruyun"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "एफिड्स, माइट्स",
           "zh": "蚜虫、螨虫",
           "ja": "アブラムシ・ダニ",
-          "ko": "진딧물·응애"
+          "ko": "진딧물·응애",
+          "id": "Kutu daun, tungau",
+          "ru": "Тля, клещи",
+          "tr": "Yaprak biti, akar"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "크로산드라",
       "description": "Crossandra infundibuliformis(크로산드라)는 잎을/를 위해 기르는 관상식물입니다. 밝은 간접광 또는 여과광에 두세요. 비옥하고 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 18–27°C warm의 온도를 선호합니다. 찬바람을 피하세요."
+    },
+    "id": {
+      "common_name": "Bunga petasan",
+      "description": "Crossandra infundibuliformis biasa disebut Bunga Petasan merupakan tanaman hias yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang banyak dan memiliki drainase yang baik serta air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 18–27°C hangat. Hindari angin dingin."
+    },
+    "ru": {
+      "common_name": "Цветок фейерверка",
+      "description": "Crossandra infundibuliformis, обычно называемый цветком фейерверка, представляет собой декоративное растение, выращиваемое из-за его листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте богатую, хорошо дренируемую почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Он предпочитает более высокую влажность и температуру около 18 – 27°C. Избегайте холодных сквозняков."
+    },
+    "tr": {
+      "common_name": "Havai fişek çiçeği",
+      "description": "Yaygın olarak Havai Fişek çiçeği olarak adlandırılan Crossandra infundibuliformis, yaprakları için yetiştirilen bir süs bitkisidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında zengin, iyi drenajlı bir saksı karışımı ve su kullanın. Daha yüksek nemi ve 18–27°C civarındaki sıcak sıcaklıkları tercih eder. Soğuk taslaklardan kaçının."
     }
   },
   "sources": {

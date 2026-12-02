@@ -41,7 +41,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "कैक्टस मिट्टी",
           "zh": "仙人掌土壤",
           "ja": "サボテン用土",
-          "ko": "선인장 토양"
+          "ko": "선인장 토양",
+          "id": "Media kaktus dan sukulen",
+          "ru": "Смесь для кактусов и суккулентов",
+          "tr": "Kaktüs ve sukulent harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "कम पानी देना",
           "zh": "低水量",
           "ja": "少量の水やり",
-          "ko": "적은 급수"
+          "ko": "적은 급수",
+          "id": "Penyiraman rendah",
+          "ru": "Низкий полив",
+          "tr": "Düşük sulama"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "गर्म",
           "zh": "温暖",
           "ja": "暖かい",
-          "ko": "따뜻한"
+          "ko": "따뜻한",
+          "id": "Hangat",
+          "ru": "Теплый",
+          "tr": "Sıcak"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "कम",
           "zh": "低",
           "ja": "低",
-          "ko": "낮은"
+          "ko": "낮은",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमी वृद्धि",
           "zh": "生长缓慢",
           "ja": "遅い成長",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過度の水やりを避けてください",
-          "ko": "과도한 급수를 피하세요"
+          "ko": "과도한 급수를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "अवसरिक कीट",
           "zh": "偶尔出现的害虫",
           "ja": "時々発生する害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "거대 두꺼비 식물",
       "description": "Stapelia gigantea(거대 두꺼비 식물)는 조형적인 형태을/를 위해 기르는 다육식물입니다. 밝은 간접광 또는 여과광에 두세요. 선인장·다육식물용 배합토을 사용하고 다시 물 주기 전에 흙이 충분히 마르게 하세요. 낮은 습도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Tanaman Katak Raksasa",
+      "description": "Stapelia gigantea, biasa disebut Tanaman Katak Raksasa, merupakan tanaman sukulen yang ditanam karena bentuk pahatannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran kaktus dan biarkan campuran pot mengering dengan baik sebelum disiram kembali. Ia lebih menyukai kelembapan rendah. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Гигантская жаба",
+      "description": "Stapelia gigantea, обычно называемый гигантской жабой, представляет собой суккулент, выращиваемый из-за его скульптурной формы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте смесь для кактусов и дайте почвенной смеси хорошо высохнуть, прежде чем снова поливать. Предпочитает низкую влажность. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Dev Kurbağa Bitkisi",
+      "description": "Yaygın olarak Dev Kurbağa Bitkisi olarak adlandırılan Stapelia gigantea, heykelsi formu nedeniyle yetiştirilen etli bir bitkidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Bir kaktüs karışımı kullanın ve tekrar sulamadan önce saksı karışımının iyice kurumasını bekleyin. Düşük nemi tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

@@ -40,7 +40,10 @@
           "hi": "तेज़ अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "कैक्टस मिक्स",
           "zh": "仙人掌土",
           "ja": "多肉・サボテン用土",
-          "ko": "다육이 배합토"
+          "ko": "다육이 배합토",
+          "id": "Media kaktus dan sukulen",
+          "ru": "Смесь для кактусов и суккулентов",
+          "tr": "Kaktüs ve sukulent harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "मिट्टी सूखने पर पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水やり",
-          "ko": "마르면 물주기"
+          "ko": "마르면 물주기",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "育てやすい",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "15–27°C",
           "zh": "15–27°C",
           "ja": "15–27°C",
-          "ko": "15–27°C"
+          "ko": "15–27°C",
+          "id": "15–27°C",
+          "ru": "15–27°C",
+          "tr": "15–27°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सामान्य घर की नमी",
           "zh": "普通室内湿度",
           "ja": "普通の室内湿度",
-          "ko": "일반 실내 습도"
+          "ko": "일반 실내 습도",
+          "id": "Rata-rata di dalam ruangan",
+          "ru": "Средний в помещении",
+          "tr": "Ortalama iç mekan"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "लटकने वाली बेल",
           "zh": "垂吊藤本",
           "ja": "つる性・垂れ下がる",
-          "ko": "덩굴성 늘어짐"
+          "ko": "덩굴성 늘어짐",
+          "id": "jejak anggur",
+          "ru": "Висячая лоза",
+          "tr": "Sondaki asma"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी से सड़न",
           "zh": "易烂根",
           "ja": "過湿で根腐れ",
-          "ko": "과습 시 뿌리썩음"
+          "ko": "과습 시 뿌리썩음",
+          "id": "Rawan membusuk",
+          "ru": "Склонен к гниению",
+          "tr": "Çürümeye eğilimli"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶发虫害",
           "ja": "害虫はまれ",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "하트잎 덩굴",
       "description": "하트 모양의 작은 잎이 달린 늘어지는 다육 덩굴식물입니다. 밝은 간접광에서 키우고 흙이 완전히 마른 뒤에만 물을 주세요. 따뜻하게 유지하고(가능하면 15°C 이상) 배수가 좋은 다육/선인장용 흙을 사용하세요."
+    },
+    "id": {
+      "common_name": "Rangkaian hati",
+      "description": "Tanaman merambat yang segar dan segar dengan daun kecil berbentuk hati. Berikan cahaya terang dan tidak langsung dan biarkan campuran pot mengering sepenuhnya sebelum disiram. Tetap hangat (idealnya di atas 15°C) dalam campuran kaktus/sukulen yang cepat kering."
+    },
+    "ru": {
+      "common_name": "Строка сердец",
+      "description": "Висячая, сочная лиана с маленькими сердцевидными листьями. Обеспечьте яркий непрямой свет и дайте почвенной смеси полностью высохнуть перед поливом. Сохраняйте тепло (в идеале выше 15°C) в быстро дренируемой смеси кактусов и суккулентов."
+    },
+    "tr": {
+      "common_name": "Kalp dizisi",
+      "description": "Küçük kalp şeklinde yaprakları olan, takip eden, etli bir asma. Parlak, dolaylı ışık sağlayın ve sulamadan önce saksı karışımının tamamen kurumasını bekleyin. Hızlı süzülen bir kaktüs/etli karışımın içinde sıcak tutun (ideal olarak 15°C'nin üzerinde)."
     }
   },
   "sources": {

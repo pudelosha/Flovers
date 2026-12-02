@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "排水が良い",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适度",
           "ja": "適度",
-          "ko": "적당히"
+          "ko": "적당히",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15-24°C",
           "zh": "15-24°C",
           "ja": "15-24°C",
-          "ko": "15-24°C"
+          "ko": "15-24°C",
+          "id": "15-24°C",
+          "ru": "15-24°C",
+          "tr": "15-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च",
           "zh": "高",
           "ja": "高",
-          "ko": "높은"
+          "ko": "높은",
+          "id": "Tinggi",
+          "ru": "Высокий",
+          "tr": "Yüksek"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा",
           "zh": "缓慢",
           "ja": "遅い",
-          "ko": "느림"
+          "ko": "느림",
+          "id": "Lambat",
+          "ru": "Медленно",
+          "tr": "Yavaş"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी न डालें",
           "zh": "避免过度浇水",
           "ja": "過剰水やり禁止",
-          "ko": "과습 금지"
+          "ko": "과습 금지",
+          "id": "Tidak ada penyiraman yang berlebihan",
+          "ru": "Нет чрезмерного полива",
+          "tr": "Aşırı sulama yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "향기 나는 목련풀",
       "description": "향기 나는 목련풀은 향기로운 원형의 잎과 작은 흰 꽃을 가진 다년생 허브입니다. 그늘진 지역의 습하고 배수가 좋은 토양에서 잘 자랍니다."
+    },
+    "id": {
+      "common_name": "Woodruff yang manis",
+      "description": "Sweet Woodruff adalah ramuan abadi dengan daun melingkar harum dan bunga putih kecil. Ia tumbuh subur di daerah yang teduh dengan tanah yang lembab dan memiliki drainase yang baik."
+    },
+    "ru": {
+      "common_name": "Сладкий Вудрафф",
+      "description": "Вудрафф сладкий – многолетнее травянистое растение с ароматными мутовчатыми листьями и маленькими белыми цветками. Он хорошо растет в затененных местах с влажной, хорошо дренированной почвой."
+    },
+    "tr": {
+      "common_name": "Tatlı Woodruff",
+      "description": "Sweet Woodruff, hoş kokulu, kıvrımlı yaprakları ve küçük beyaz çiçekleri olan çok yıllık bir bitkidir. Nemli, iyi drenajlı topraklara sahip gölgeli alanlarda gelişir."
     }
   },
   "sources": {

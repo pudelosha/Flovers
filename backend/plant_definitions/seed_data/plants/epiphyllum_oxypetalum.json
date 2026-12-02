@@ -41,7 +41,10 @@
           "hi": "तेज परोक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "हवादार, जलनिकासी",
           "zh": "疏松排水好",
           "ja": "通気・排水良好",
-          "ko": "통기·배수 좋게"
+          "ko": "통기·배수 좋게",
+          "id": "Media gembur, drainase baik",
+          "ru": "Рыхлый дренированный субстрат",
+          "tr": "Havadar, iyi drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "ऊपर सूखने दें",
           "zh": "表土微干再浇",
           "ja": "表面が乾いてから",
-          "ko": "겉흙 마르면 물"
+          "ko": "겉흙 마르면 물",
+          "id": "Biarkan permukaan agak kering",
+          "ru": "Давать верху грунта слегка подсохнуть",
+          "tr": "Harç yüzeyi hafifçe kurusun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "16–27°C (न्यून 10°C)",
           "zh": "16–27°C（最低10°C）",
           "ja": "16–27°C（最低10°C）",
-          "ko": "16–27°C(최저 10°C)"
+          "ko": "16–27°C(최저 10°C)",
+          "id": "16–27°C (min 10°C)",
+          "ru": "16–27°C (мин. 10°C)",
+          "tr": "16–27°C (min 10°C)"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "मध्यम नमी",
           "zh": "中等湿度",
           "ja": "適度な湿度",
-          "ko": "적당한 습도"
+          "ko": "적당한 습도",
+          "id": "Kelembapan sedang",
+          "ru": "Умеренная влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "तेजी से, लटकता",
           "zh": "生长快，垂吊",
           "ja": "成長早い・垂れ下がる",
-          "ko": "빠름, 늘어짐"
+          "ko": "빠름, 늘어짐",
+          "id": "Batang yang cepat dan tertinggal",
+          "ru": "Быстрые, висячие стебли",
+          "tr": "Hızlı, takip eden gövdeler"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免积水烂根",
           "ja": "過湿と直射を避ける",
-          "ko": "과습·직사광 피함"
+          "ko": "과습·직사광 피함",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "मिलीबग, स्केल",
           "zh": "粉蚧、介壳虫",
           "ja": "カイガラムシ類",
-          "ko": "깍지·깍지벌레"
+          "ko": "깍지·깍지벌레",
+          "id": "Kutu putih, kutu perisai",
+          "ru": "Мучнистые червецы, щитовки",
+          "tr": "Unlu bit, kabuklu bit"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "월하미인",
       "description": "납작한 줄기를 가진 착생 선인장으로, 밤에 큰 향기로운 흰 꽃이 핍니다. 밝은 간접광과 통기·배수가 좋은 흙을 좋아합니다. 겉흙이 약간 마르면 물을 주고 겨울에는 물주기를 줄이세요."
+    },
+    "id": {
+      "common_name": "Ratu Malam",
+      "description": "Kaktus epifit dengan batang panjang rata dan bunga besar berwarna putih harum yang terbuka pada malam hari. Berikan cahaya terang dan tidak langsung serta campuran yang lapang dan cepat kering. Siram saat permukaannya sedikit mengering, dan kurangi penyiraman di musim dingin."
+    },
+    "ru": {
+      "common_name": "Королева ночи",
+      "description": "Эпифитный кактус с длинными плоскими стеблями и крупными ароматными белыми цветками, раскрывающимися ночью. Дайте яркий, непрямой свет и воздушную, быстро дренируемую смесь. Поливайте, когда поверхность слегка подсохнет, а зимой сократите полив."
+    },
+    "tr": {
+      "common_name": "Gecenin Kraliçesi",
+      "description": "Geceleri açan, uzun, düz gövdeli ve büyük kokulu beyaz çiçekleri olan epifitik bir kaktüs. Parlak, dolaylı ışık ve havadar, hızlı akan bir karışım verin. Yüzey hafifçe kuruduğunda sulayın ve kışın sulamayı azaltın."
     }
   },
   "sources": {

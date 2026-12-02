@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "ऑर्किड मिश्रण",
           "zh": "兰花混合土",
           "ja": "オーキッドミックス",
-          "ko": "난초 혼합"
+          "ko": "난초 혼합",
+          "id": "Campuran anggrek",
+          "ru": "Орхидея микс",
+          "tr": "Orkide karışımı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी",
           "zh": "中等水分",
           "ja": "中くらいの水",
-          "ko": "중간 물"
+          "ko": "중간 물",
+          "id": "Air sedang",
+          "ru": "Средняя вода",
+          "tr": "Orta su"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15-25°C",
           "zh": "15-25°C",
           "ja": "15-25°C",
-          "ko": "15-25°C"
+          "ko": "15-25°C",
+          "id": "15-25°C",
+          "ru": "15-25°C",
+          "tr": "15-25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमी वृद्धि",
           "zh": "生长缓慢",
           "ja": "遅い成長",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Penumbuh lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 급수를 피하십시오"
+          "ko": "과도한 급수를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "포모사 플레이오네",
       "description": "Pleione formosana(포모사 플레이오네)는 잎을/를 위해 기르는 난초입니다. 밝은 간접광 또는 여과광에 두세요. 난초용 배합토을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 15-25°C의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Pleione Formosa",
+      "description": "Pleione formosana, biasa disebut Formosa Pleione, merupakan anggrek yang ditanam untuk diambil bunga atau dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran anggrek dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 15-25°C. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Формозский плейон",
+      "description": "Pleione formosana, обычно называемая Formosan Pleione, представляет собой орхидею, выращиваемую ради цветов или листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте смесь для орхидей и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает более высокую влажность и температуру около 15-25°C. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Formosan Pleion",
+      "description": "Yaygın olarak Formosan Pleione olarak adlandırılan Pleione formosana, çiçekleri veya yaprakları için yetiştirilen bir orkidedir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında orkide karışımı ve su kullanın. Daha yüksek nemi ve 15-25°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

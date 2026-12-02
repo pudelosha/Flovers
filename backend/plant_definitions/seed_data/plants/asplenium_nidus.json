@@ -41,7 +41,10 @@
           "hi": "अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "झरझरी मिट्टी",
           "zh": "疏松腐殖土",
           "ja": "通気の良い用土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media gambut berpori",
+          "ru": "Пористый торфяной субстрат",
+          "tr": "Gözenekli, torflu harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "मिट्टी नम रखें",
           "zh": "保持均匀湿润",
           "ja": "均一に湿らせる",
-          "ko": "항상 촉촉하게"
+          "ko": "항상 촉촉하게",
+          "id": "Jaga agar tetap lembab secara merata",
+          "ru": "Держите равномерно влажным",
+          "tr": "Eşit derecede nemli tutun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमी वृद्धि",
           "zh": "生长较慢",
           "ja": "生長は遅め",
-          "ko": "성장 느림"
+          "ko": "성장 느림",
+          "id": "Lambat hingga sedang",
+          "ru": "От медленного до умеренного",
+          "tr": "Yavaştan orta seviyeye"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "जलभराव न करें",
           "zh": "避免积水",
           "ja": "過湿にしない",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari genangan air",
+          "ru": "Избегайте заболачивания",
+          "tr": "Su basmasını önleyin"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "स्केल, मिलीबग",
           "zh": "介壳虫",
           "ja": "カイガラムシ",
-          "ko": "깍지벌레"
+          "ko": "깍지벌레",
+          "id": "Kutu perisai, kutu putih",
+          "ru": "Щитовки, мучнистые червецы",
+          "tr": "Kabuklu bit, unlu bit"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "새둥지고사리",
       "description": "윤기 있는 잎이 로제트 형태로 자라는 열대 고사리입니다. 밝은 간접광과 과습이 아닌 촉촉한 토양을 선호합니다. 실내에서는 습도를 높이고 건조할 때 가볍게 분무하면 도움이 됩니다."
+    },
+    "id": {
+      "common_name": "Pakis sarang burung",
+      "description": "Pakis tropis dengan daun mengkilap membentuk roset di tengah. Ia lebih menyukai cahaya terang, tidak langsung, dan substrat yang lembab (tidak basah). Kelembapan yang lebih tinggi dan kabut lembut membantu di dalam ruangan, terutama di musim kemarau."
+    },
+    "ru": {
+      "common_name": "Папоротник «Птичье гнездо»",
+      "description": "Тропический папоротник с блестящими листьями, образующими центральную розетку. Предпочитает яркий, непрямой свет и постоянно влажный (не сырой) субстрат. Повышенная влажность и мягкое запотевание помогают в помещении, особенно в засушливое время года."
+    },
+    "tr": {
+      "common_name": "Kuş yuvası eğreltiotu",
+      "description": "Merkezi bir rozet oluşturan parlak yaprakları olan tropik bir eğrelti otu. Parlak, dolaylı ışığı ve sürekli nemli (ıslak olmayan) alt tabakayı tercih eder. Daha yüksek nem ve hafif buğulanma, özellikle kuru mevsimlerde iç mekanlarda yardımcı olur."
     }
   },
   "sources": {

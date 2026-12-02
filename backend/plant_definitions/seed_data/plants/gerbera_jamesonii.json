@@ -42,7 +42,10 @@
           "hi": "उच्च रोशनी",
           "zh": "强光",
           "ja": "強い光",
-          "ko": "강한 빛"
+          "ko": "강한 빛",
+          "id": "Cahaya sangat terang",
+          "ru": "Интенсивное освещение",
+          "tr": "Yoğun ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "排水良好的土壤",
           "ja": "排水性の良い土",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी",
           "zh": "中等浇水",
           "ja": "中程度の水やり",
-          "ko": "중간 물주기"
+          "ko": "중간 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Средний полив",
+          "tr": "Orta sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等护理",
           "ja": "中程度のケア",
-          "ko": "중간 난이도 관리"
+          "ko": "중간 난이도 관리",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "中等湿度",
           "ja": "中程度の湿度",
-          "ko": "중간 습도"
+          "ko": "중간 습도",
+          "id": "Kelembaban sedang",
+          "ru": "Средняя влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम वृद्धि",
           "zh": "中等生长",
           "ja": "中程度の成長",
-          "ko": "중간 성장"
+          "ko": "중간 성장",
+          "id": "Pertumbuhan sedang",
+          "ru": "Умеренный рост",
+          "tr": "Orta büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفر पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी कभी कीट",
           "zh": "偶尔的害虫",
           "ja": "時々の害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "거베라",
       "description": "거베라 제임슨이아(Gerbera jamesonii), 아프리카 데이지로도 알려진 이 식물은 밝고 화려한 꽃을 가집니다. 강한 빛과 배수가 좋은 토양에서 잘 자라며 중간 정도의 관리가 필요합니다."
+    },
+    "id": {
+      "common_name": "Gerbera",
+      "description": "Gerbera jamesonii, juga dikenal sebagai bunga aster Afrika, adalah tanaman berbunga cerah dan berwarna-warni. Tanaman ini tumbuh subur di tanah yang terang dan memiliki drainase yang baik, sehingga membutuhkan perawatan yang moderat."
+    },
+    "ru": {
+      "common_name": "Гербера",
+      "description": "Gerbera jamesonii, также известная как африканская маргаритка, — яркое и красочное цветущее растение. Он хорошо растет при ярком освещении и хорошо дренированной почве, требуя умеренного ухода."
+    },
+    "tr": {
+      "common_name": "Gerbera",
+      "description": "Afrika papatyası olarak da bilinen Gerbera jamesonii, parlak ve renkli çiçekli bir bitkidir. Orta düzeyde bakım gerektiren, parlak ışıkta ve iyi drenajlı toprakta büyür."
     }
   },
   "sources": {

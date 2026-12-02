@@ -42,7 +42,10 @@
           "hi": "पूरा सूरज",
           "zh": "充足阳光",
           "ja": "直射日光",
-          "ko": "직사광선"
+          "ko": "직사광선",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "排水良好的土壤",
           "ja": "排水の良い土壌",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适度",
           "ja": "適度",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15–25°C",
           "zh": "15–25°C",
           "ja": "15–25°C",
-          "ko": "15–25°C"
+          "ko": "15–25°C",
+          "id": "15–25°C",
+          "ru": "15–25°C",
+          "tr": "15–25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेजी से बढ़ने वाली",
           "zh": "快速生长",
           "ja": "成長が早い",
-          "ko": "빠르게 성장"
+          "ko": "빠르게 성장",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりは避けてください",
-          "ko": "과도한 급수 피하기"
+          "ko": "과도한 급수 피하기",
+          "id": "Tidak ada penyiraman yang berlebihan",
+          "ru": "Нет чрезмерного полива",
+          "tr": "Aşırı sulama yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "블루 패션플라워",
       "description": "Passiflora caerulea, 또는 블루 패션플라워는 빠르게 자라는 덩굴 식물로, 인상적인 파란색과 흰색 꽃을 생산합니다. 직사광선과 높은 습도를 선호합니다."
+    },
+    "id": {
+      "common_name": "Bunga Gairah Biru",
+      "description": "Passiflora caerulea, juga dikenal sebagai bunga gairah biru, adalah tanaman merambat yang tumbuh cepat dan menghasilkan bunga berwarna biru dan putih yang mencolok. Ia lebih menyukai sinar matahari penuh dan kelembapan tinggi."
+    },
+    "ru": {
+      "common_name": "Голубая пассифлора",
+      "description": "Passiflora caerulea, также известный как синяя пассифлора, представляет собой быстрорастущую лиану, дающую яркие синие и белые цветы. Предпочитает полное солнце и высокую влажность."
+    },
+    "tr": {
+      "common_name": "Mavi Çarkıfelek",
+      "description": "Mavi çarkıfelek olarak da bilinen Passiflora caerulea, çarpıcı mavi ve beyaz çiçekler üreten, hızla büyüyen bir asmadır. Tam güneşi ve yüksek nemi tercih eder."
     }
   },
   "sources": {

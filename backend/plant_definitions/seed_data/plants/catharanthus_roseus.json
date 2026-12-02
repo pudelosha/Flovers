@@ -41,7 +41,10 @@
           "hi": "तेज़ धूप",
           "zh": "强光",
           "ja": "よく日の当たる",
-          "ko": "강한 햇빛"
+          "ko": "강한 햇빛",
+          "id": "Matahari cerah",
+          "ru": "Яркое солнце",
+          "tr": "Parlak güneş"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "जलनिकासी वाली",
           "zh": "排水良好",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "ऊपर सूखने दें",
           "zh": "表土干再浇",
           "ja": "表土が乾いてから",
-          "ko": "겉흙 마르면 물"
+          "ko": "겉흙 마르면 물",
+          "id": "Siram saat permukaan media kering",
+          "ru": "Поливать после подсыхания верха грунта",
+          "tr": "Harç yüzeyi kuruyunca sulayın"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "かんたん",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18–29°C",
           "zh": "18–29°C",
           "ja": "18–29°C",
-          "ko": "18–29°C"
+          "ko": "18–29°C",
+          "id": "18–29°C",
+          "ru": "18–29°C",
+          "tr": "18–29°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "सामान्य नमी",
           "zh": "一般湿度",
           "ja": "ふつうの湿度",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Kelembaban rata-rata",
+          "ru": "Средняя влажность",
+          "tr": "Ortalama nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "झाड़ीदार, खिलती",
           "zh": "丛生开花",
           "ja": "こんもり開花",
-          "ko": "덤불형 개화"
+          "ko": "덤불형 개화",
+          "id": "Kesalahan besar yang lebat",
+          "ru": "Густая шаровары",
+          "tr": "Çalı gaf"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "ज्यादा पानी नहीं",
           "zh": "忌积水",
           "ja": "過湿に注意",
-          "ko": "과습 금지"
+          "ko": "과습 금지",
+          "id": "Tidak ada tanah yang basah",
+          "ru": "Никакой сырой почвы",
+          "tr": "Islak toprak yok"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "स्पाइडर माइट्स",
           "zh": "红蜘蛛",
           "ja": "ハダニ",
-          "ko": "응애"
+          "ko": "응애",
+          "id": "Tungau laba-laba",
+          "ru": "Паутинные клещи",
+          "tr": "Örümcek akarı"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "일일초",
       "description": "Catharanthus roseus 는 따뜻한 환경과 강한 빛에서 잘 꽃피는 식물입니다. 배수가 좋은 흙에 심고 겉흙이 마르면 물을 주세요. 사람이나 반려동물이 섭취하면 유독합니다."
+    },
+    "id": {
+      "common_name": "Periwinkle Madagaskar",
+      "description": "Catharanthus roseus adalah tanaman berbunga musim hangat dengan daun mengkilap dan mekar terus menerus dalam cahaya terang. Tanam dalam campuran pot yang memiliki drainase yang baik dan sirami saat lapisan atas mengering. Ini beracun jika tertelan oleh hewan peliharaan atau manusia."
+    },
+    "ru": {
+      "common_name": "Мадагаскарский барвинок",
+      "description": "Catharanthus roseus — цветущее растение для теплого сезона с блестящими листьями и продолжительным цветением при ярком освещении. Выращивайте его в хорошо дренированной почвенной смеси и поливайте, когда высохнет верхний слой. Он токсичен при попадании в организм домашних животных или людей."
+    },
+    "tr": {
+      "common_name": "Madagaskar deniz salyangozu",
+      "description": "Catharanthus roseus, parlak yaprakları ve güçlü ışıkta sürekli çiçek açan, sıcak mevsimde çiçek açan bir bitkidir. Üst katman kuruduğunda çok iyi drenajlı bir saksı karışımı ve suyla büyütün. Evcil hayvanlar veya insanlar tarafından yutulursa zehirlidir."
     }
   },
   "sources": {

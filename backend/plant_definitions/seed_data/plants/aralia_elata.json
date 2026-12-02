@@ -42,7 +42,10 @@
           "hi": "धूप/आंशिक छाया",
           "zh": "全日照/半阴",
           "ja": "日向〜半日陰",
-          "ko": "양지/반그늘"
+          "ko": "양지/반그늘",
+          "id": "Matahari penuh hingga teduh sebagian",
+          "ru": "Солнце или полутень",
+          "tr": "Güneş veya yarı gölge"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "उपजाऊ, जलनिकासी",
           "zh": "肥沃、排水好",
           "ja": "肥沃で水はけ良い",
-          "ko": "비옥·배수 양호"
+          "ko": "비옥·배수 양호",
+          "id": "Media subur, drainase baik",
+          "ru": "Питательный дренированный субстрат",
+          "tr": "Besinli, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "ऊपर सूखे तो पानी",
           "zh": "表土干再浇",
           "ja": "表土が乾いたら",
-          "ko": "겉흙 마르면 물"
+          "ko": "겉흙 마르면 물",
+          "id": "Siram saat permukaan media kering",
+          "ru": "Поливать после подсыхания верха грунта",
+          "tr": "Harç yüzeyi kuruyunca sulayın"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "ठंड सहनशील",
           "zh": "耐寒（温带）",
           "ja": "耐寒性あり",
-          "ko": "내한성 있음"
+          "ko": "내한성 있음",
+          "id": "Kuat di suhu dingin",
+          "ru": "Холодно-умеренный выносливый",
+          "tr": "Soğuk-ılıman dayanıklı"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "सामान्य आर्द्रता",
           "zh": "普通湿度",
           "ja": "普通の湿度",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Kelembaban rata-rata",
+          "ru": "Средняя влажность",
+          "tr": "Ortalama nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज़, जड़ से फैलता",
           "zh": "生长快，易萌蘖",
           "ja": "成長早く根元から芽",
-          "ko": "생장 빠르고 맹아"
+          "ko": "생장 빠르고 맹아",
+          "id": "Semak yang cepat dan menghisap",
+          "ru": "Быстрый, присасывающийся кустарник",
+          "tr": "Hızlı, emici çalı"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी न दें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari tanah yang tergenang air",
+          "ru": "Избегайте переувлажненной почвы",
+          "tr": "Suyla tıkanmış topraktan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "एफिड, स्केल, माइट्स",
           "zh": "蚜虫、介壳虫、螨",
           "ja": "アブラムシ・カイガラムシ",
-          "ko": "진딧물·깍지벌레"
+          "ko": "진딧물·깍지벌레",
+          "id": "Kutu daun, kutu perisai, tungau",
+          "ru": "Тля, щитовки, клещи",
+          "tr": "Yaprak biti, kabuklu bit, akar"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "두릅나무",
       "description": "Aralia elata는 가시가 있는 줄기와 큰 겹잎을 가진 낙엽 관목/소교목입니다. 양지~반그늘과 배수가 좋은 비옥한 흙에서 잘 자랍니다. 화분에서는 겉흙이 마르면 물을 주고 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Pohon angelica Jepang",
+      "description": "Aralia elata merupakan tumbuhan perdu atau pohon kecil dengan batang berduri dan daun majemuk besar. Tumbuh paling baik di bawah sinar matahari penuh hingga teduh parsial di tanah subur dan memiliki drainase yang baik. Dalam wadah, sirami saat lapisan atas mengering dan hindari genangan air."
+    },
+    "ru": {
+      "common_name": "Японское дерево ангелики",
+      "description": "Aralia elata — листопадный кустарник или небольшое дерево с колючими стеблями и большими сложными листьями. Лучше всего растет на солнце или в полутени, на плодородной, хорошо дренированной почве. В емкости поливайте по мере высыхания верхнего слоя и не допускайте переувлажнения."
+    },
+    "tr": {
+      "common_name": "Japon melekotu ağacı",
+      "description": "Aralia elata, dikenli gövdeleri ve büyük bileşik yaprakları olan, yaprak döken bir çalı veya küçük ağaçtır. Verimli, iyi drenajlı topraklarda tam güneşten kısmi gölgeye kadar en iyi şekilde büyür. Bir kapta, üst katman kuruduğunda sulayın ve su basmasını önleyin."
     }
   },
   "sources": {

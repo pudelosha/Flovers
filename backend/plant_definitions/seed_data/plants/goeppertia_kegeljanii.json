@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "良好的排水土壤",
           "ja": "良好な排水土壌",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 급수"
+          "ko": "적당한 급수",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等护理",
           "ja": "中程度の世話",
-          "ko": "중간 관리"
+          "ko": "중간 관리",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "20-25°C",
           "zh": "20-25°C",
           "ja": "20-25°C",
-          "ko": "20-25°C"
+          "ko": "20-25°C",
+          "id": "20-25°C",
+          "ru": "20-25°C",
+          "tr": "20-25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम वृद्धि",
           "zh": "中等生长",
           "ja": "適度な成長",
-          "ko": "중간 성장"
+          "ko": "중간 성장",
+          "id": "Pertumbuhan sedang",
+          "ru": "Умеренный рост",
+          "tr": "Orta büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अत्यधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過度な水やりを避けてください",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "케겔 칼라데아",
       "description": "Goeppertia kegeljanii는 아름다운 관엽 식물로 중간 정도의 빛을 필요로 합니다. 적당한 습도와 물주기에서 잘 자랍니다."
+    },
+    "id": {
+      "common_name": "Calathea Kegel",
+      "description": "Goeppertia kegeljanii merupakan tanaman hias cantik dengan kebutuhan cahaya sedang. Ia tumbuh subur dalam kelembapan sedang dan kondisi penyiraman sedang."
+    },
+    "ru": {
+      "common_name": "Калатея Кегеля",
+      "description": "Goeppertia kegeljanii — красивое декоративное растение со средней потребностью в освещении. Он хорошо себя чувствует при умеренной влажности и умеренном поливе."
+    },
+    "tr": {
+      "common_name": "Kegel'in Calathea'sı",
+      "description": "Goeppertia kegeljanii orta düzeyde ışık ihtiyacı olan güzel bir süs bitkisidir. Orta nem ve ılımlı sulama koşullarında gelişir."
     }
   },
   "sources": {

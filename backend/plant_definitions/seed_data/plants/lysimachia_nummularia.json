@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간광"
+          "ko": "중간광",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "排水良好的土壤",
           "ja": "排水性の良い土",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "आसान",
           "zh": "简单",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "10-24°C",
           "zh": "10-24°C",
           "ja": "10-24°C",
-          "ko": "10-24°C"
+          "ko": "10-24°C",
+          "id": "10-24°C",
+          "ru": "10-24°C",
+          "tr": "10-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "中等湿度",
           "ja": "中程度の湿度",
-          "ko": "중간 습도"
+          "ko": "중간 습도",
+          "id": "Kelembaban sedang",
+          "ru": "Средняя влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "फैलने वाली पौध",
           "zh": "匍匐地被植物",
           "ja": "這い茎地被植物",
-          "ko": "땅 덮기 식물"
+          "ko": "땅 덮기 식물",
+          "id": "Penutup tanah yang merambat",
+          "ru": "Ползучее почвопокровное растение",
+          "tr": "Sürünen yer örtüsü"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "मौसमी कीट",
           "zh": "偶尔害虫",
           "ja": "時々の害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "리시마키아",
       "description": "Lysimachia nummularia는 낮게 자라는 땅 덮기 식물로, 일반적으로 리시마키아라고 알려져 있습니다. 배수가 좋은 토양과 적당한 물주기로 잘 자라며, 인기 있는 지면 덮개 식물입니다."
+    },
+    "id": {
+      "common_name": "Uang",
+      "description": "Lysimachia nummularia adalah tanaman tahunan yang tumbuh rendah dan merambat yang umumnya dikenal sebagai moneywort. Tanaman ini tumbuh subur di tanah yang memiliki drainase baik dan penyiraman sedang, menjadikannya tanaman penutup tanah yang populer."
+    },
+    "ru": {
+      "common_name": "денежная сучка",
+      "description": "Lysimachia nummularia — низкорослое, ползучее многолетнее растение, широко известное как денежная сучка. Он хорошо растет на хорошо дренированной почве и умеренном поливе, что делает его популярным почвопокровным растением."
+    },
+    "tr": {
+      "common_name": "Para otu",
+      "description": "Lysimachia nummularia, genellikle para otu olarak bilinen, alçakta büyüyen, sürünen çok yıllık bir bitkidir. İyi drenajlı toprakta ve ılımlı sulamada büyür, bu da onu popüler bir yer örtücü bitki yapar."
     }
   },
   "sources": {

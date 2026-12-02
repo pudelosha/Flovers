@@ -42,7 +42,10 @@
           "hi": "उज्ज्वल, अप्रत्यक्ष",
           "zh": "明亮、间接",
           "ja": "明るい、間接的",
-          "ko": "밝고 간접적인"
+          "ko": "밝고 간접적인",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "良好排水",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "適度",
-          "ko": "적당한"
+          "ko": "적당한",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Средний",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम वृद्धि",
           "zh": "中等生长",
           "ja": "中程度の成長",
-          "ko": "중간 성장"
+          "ko": "중간 성장",
+          "id": "Pertumbuhan sedang",
+          "ru": "Средний рост",
+          "tr": "Orta büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अत्यधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過度の水やりを避ける",
-          "ko": "과도한 급수를 피하십시오"
+          "ko": "과도한 급수를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶尔有害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "로열 아마릴리스",
       "description": "Hippeastrum reginae는 크고 화려한 꽃으로 알려진 꽃이 피는 식물입니다. 밝은 간접광과 적당한 물주기를 선호합니다."
+    },
+    "id": {
+      "common_name": "Amarilis Agung",
+      "description": "Hippeastrum reginae adalah tanaman berbunga yang terkenal dengan bunganya yang besar dan cerah. Ia tumbuh subur dalam cahaya terang dan tidak langsung serta penyiraman sedang."
+    },
+    "ru": {
+      "common_name": "Царственный Амариллис",
+      "description": "Hippeastrum reginae — цветущее растение, известное своими большими яркими цветами. Он хорошо себя чувствует при ярком, непрямом освещении и умеренном поливе."
+    },
+    "tr": {
+      "common_name": "Muhteşem Nergis Zambağı",
+      "description": "Hippeastrum reginae büyük, canlı çiçekleriyle bilinen çiçekli bir bitkidir. Parlak, dolaylı ışıkta ve orta derecede sulamada gelişir."
     }
   },
   "sources": {

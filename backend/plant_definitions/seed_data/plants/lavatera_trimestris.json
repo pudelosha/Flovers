@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 광선"
+          "ko": "중간 광선",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "排水良好的土壤",
           "ja": "排水の良い土壌",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "中等湿度",
           "ja": "中程度の湿度",
-          "ko": "중간 습도"
+          "ko": "중간 습도",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेजी से बढ़ता है",
           "zh": "快速生长",
           "ja": "成長が速い",
-          "ko": "빠르게 성장"
+          "ko": "빠르게 성장",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyor"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अत्यधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवसरवादी कीट",
           "zh": "偶尔出现害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "일년생 몰바",
       "description": "라바테라 트리메스트리스, 일년생 몰바로 알려져 있으며, 그 화려한 꽃 때문에 자주 재배되는 빠르게 자라는 꽃 식물입니다. 이는 적당한 햇빛과 배수가 좋은 토양에서 잘 자랍니다."
+    },
+    "id": {
+      "common_name": "Mallow Tahunan",
+      "description": "Lavatera trimestris, yang dikenal sebagai Mallow Tahunan, adalah tanaman berbunga cepat yang sering ditanam karena bunganya yang berwarna-warni. Ini tumbuh subur di bawah sinar matahari sedang dan tanah yang dikeringkan dengan baik."
+    },
+    "ru": {
+      "common_name": "Однолетняя мальва",
+      "description": "Lavatera trimestris, известная как однолетняя мальва, представляет собой быстрорастущее цветущее растение, которое часто выращивают из-за его ярких цветов. Он хорошо растет при умеренном солнечном свете и хорошо дренированной почве."
+    },
+    "tr": {
+      "common_name": "Yıllık Ebegümeci",
+      "description": "Yıllık Ebegümeci olarak bilinen Lavatera trimestris, genellikle rengarenk çiçekleriyle yetiştirilen, hızla büyüyen çiçekli bir bitkidir. Orta güneş ışığında ve iyi drenajlı toprakta yetişir."
     }
   },
   "sources": {

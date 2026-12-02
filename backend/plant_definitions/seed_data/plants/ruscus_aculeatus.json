@@ -42,7 +42,10 @@
           "hi": "कम रोशनी",
           "zh": "低光",
           "ja": "低光",
-          "ko": "저조도"
+          "ko": "저조도",
+          "id": "Cahaya redup",
+          "ru": "Слабое освещение",
+          "tr": "Az ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "排水性良好",
-          "ko": "배수 잘되는"
+          "ko": "배수 잘되는",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "10-20°C",
           "zh": "10-20°C",
           "ja": "10-20°C",
-          "ko": "10-20°C"
+          "ko": "10-20°C",
+          "id": "10-20°C",
+          "ru": "10-20°C",
+          "tr": "10-20°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "निम्न",
           "zh": "低",
           "ja": "低い",
-          "ko": "낮음"
+          "ko": "낮음",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा",
           "zh": "缓慢",
           "ja": "遅い",
-          "ko": "느림"
+          "ko": "느림",
+          "id": "Lambat",
+          "ru": "Медленно",
+          "tr": "Yavaş"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물 주기를 피하세요"
+          "ko": "과도한 물 주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔出现害虫",
           "ja": "時折の害虫",
-          "ko": "간헐적인 해충"
+          "ko": "간헐적인 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "부처의 빗자루",
       "description": "Ruscus aculeatus(부처의 빗자루)는 잎을/를 위해 기르는 관목입니다. 낮거나 중간 정도의 간접광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 낮은 습도와 약 10-20°C의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Sapu Tukang Daging",
+      "description": "Ruscus aculeatus, biasa disebut Butcher's Broom, merupakan tumbuhan semak yang ditanam karena struktur dan dedaunannya. Tempatkan di tempat dengan cahaya tidak langsung rendah hingga sedang. Gunakan campuran pot yang memiliki drainase yang baik dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu rendah sekitar 10-20°C. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Метла мясника",
+      "description": "Ruscus aculeatus, обычно называемый метлой мясника, представляет собой кустарник, выращиваемый из-за его структуры и листвы. Поместите его в слабое или среднее непрямое освещение. Используйте хорошо дренируемую почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает низкую влажность и температуру около 10-20°C. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Kasap Süpürgesi",
+      "description": "Yaygın olarak Kasap Süpürgesi olarak adlandırılan Ruscus aculeatus, yapısı ve yaprakları nedeniyle yetiştirilen bir çalıdır. Düşük ila orta derecede dolaylı ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında, iyi drenajlı bir saksı karışımı ve su kullanın. Düşük nemi ve 10-20°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中くらいの光",
-          "ko": "중간 정도의 빛"
+          "ko": "중간 정도의 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "ऐरोइड मिक्स",
           "zh": "天南星植物土壤混合物",
           "ja": "アロイド用土壌",
-          "ko": "아로이드 혼합토"
+          "ko": "아로이드 혼합토",
+          "id": "Media aroid gembur, drainase baik",
+          "ru": "Рыхлая дренажная смесь для ароидных",
+          "tr": "Havadar, drenajlı aroid harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी देना",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等难度护理",
           "ja": "中程度の世話",
-          "ko": "중간 수준의 관리"
+          "ko": "중간 수준의 관리",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-27°C",
           "zh": "18-27°C",
           "ja": "18-27°C",
-          "ko": "18-27°C"
+          "ko": "18-27°C",
+          "id": "18-27°C",
+          "ru": "18-27°C",
+          "tr": "18-27°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम वृद्धि",
           "zh": "适度生长",
           "ja": "適度な成長",
-          "ko": "적당한 성장"
+          "ko": "적당한 성장",
+          "id": "Pertumbuhan sedang",
+          "ru": "Умеренный рост",
+          "tr": "Orta büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔出现害虫",
           "ja": "時折の害虫",
-          "ko": "가끔 나타나는 해충"
+          "ko": "가끔 나타나는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "깊게 갈라진 몬스테라",
       "description": "Monstera pinnatipartita는 열대 지역에서 자생하는 아로이드 식물입니다. 특유의 깊은 갈라진 잎을 가지고 있으며, 고습도를 선호하고 중간 정도로 자랍니다."
+    },
+    "id": {
+      "common_name": "Monstera berdaun menyirip",
+      "description": "Monstera pinnatipartita merupakan tanaman aroid asli daerah tropis. Tanaman ini memiliki ciri khas daun berlobus dalam dan tumbuh sedang dengan preferensi pada kelembapan tinggi."
+    },
+    "ru": {
+      "common_name": "Монстера перистолистная",
+      "description": "Monstera pinnatipartita — ароидное растение, произрастающее в тропических регионах. Он имеет характерные глубоко лопастные листья и растет умеренно, предпочитая высокую влажность."
+    },
+    "tr": {
+      "common_name": "Pinnate yapraklı Monstera",
+      "description": "Monstera pinnatipartita tropik bölgelere özgü bir aroid bitkisidir. Kendine özgü derin loblu yapraklara sahiptir ve yüksek nem tercihiyle orta derecede büyür."
     }
   },
   "sources": {

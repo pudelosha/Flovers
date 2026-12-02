@@ -42,7 +42,10 @@
           "hi": "प्रत्यक्ष सूर्य",
           "zh": "直射阳光",
           "ja": "直射日光",
-          "ko": "직사광선"
+          "ko": "직사광선",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "排水性良好",
-          "ko": "배수 잘 되는"
+          "ko": "배수 잘 되는",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适度",
           "ja": "適度",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15-25°C",
           "zh": "15-25°C",
           "ja": "15-25°C",
-          "ko": "15-25°C"
+          "ko": "15-25°C",
+          "id": "15-25°C",
+          "ru": "15-25°C",
+          "tr": "15-25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Средний",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "संकुचित",
           "zh": "紧凑",
           "ja": "コンパクト",
-          "ko": "콤팩트"
+          "ko": "콤팩트",
+          "id": "Kompak",
+          "ru": "Компактный",
+          "tr": "Kompakt"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि-कालिक कीट",
           "zh": "偶尔害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "일반 페튜니아",
       "description": "Petunia integrifolia는 햇볕을 좋아하고 선명한 꽃을 가진 콤팩트한 식물입니다. 배수가 잘 되는 토양에서 적당한 물주기로 잘 자랍니다."
+    },
+    "id": {
+      "common_name": "Petunia Biasa",
+      "description": "Petunia integrifolia adalah tanaman kompak yang menyukai sinar matahari dengan bunga yang cerah. Ini tumbuh subur di tanah yang dikeringkan dengan baik dan penyiraman sedang."
+    },
+    "ru": {
+      "common_name": "Петуния обыкновенная",
+      "description": "Petunia integrifolia — компактное солнцелюбивое растение с яркими цветками. Хорошо растет на хорошо дренированной почве и умеренном поливе."
+    },
+    "tr": {
+      "common_name": "Ortak Petunya",
+      "description": "Petunia integrifolia, canlı çiçeklere sahip, kompakt, güneşi seven bir bitkidir. İyi drenajlı toprakta ve orta derecede sulamada gelişir."
     }
   },
   "sources": {

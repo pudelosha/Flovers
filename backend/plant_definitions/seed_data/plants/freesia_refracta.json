@@ -40,7 +40,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "日なた",
-          "ko": "양지"
+          "ko": "양지",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "अच्छी जलनिकासी",
           "zh": "排水良好",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "वृद्धि में नम",
           "zh": "生长期保持湿润",
           "ja": "生育期は湿り気",
-          "ko": "생장기 촉촉하게"
+          "ko": "생장기 촉촉하게",
+          "id": "Lembab dalam pertumbuhan",
+          "ru": "Влажный в росте",
+          "tr": "Büyümede nemli"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "ふつう",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "ठंडा 10–18°C",
           "zh": "凉爽 10–18°C",
           "ja": "涼しい 10–18°C",
-          "ko": "서늘 10–18°C"
+          "ko": "서늘 10–18°C",
+          "id": "Dingin 10–18°C",
+          "ru": "Холодный 10–18°C",
+          "tr": "Harika 10–18°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सामान्य नमी",
           "zh": "普通室内湿度",
           "ja": "普通の湿度",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Rata-rata rumah",
+          "ru": "Средний дом",
+          "tr": "Ortalama ev"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "कॉर्म, मौसमी",
           "zh": "球茎，季节性",
           "ja": "球茎・季節性",
-          "ko": "구근, 계절성"
+          "ko": "구근, 계절성",
+          "id": "Umbi batang; pertumbuhan musiman",
+          "ru": "Клубнелуковица; сезонное развитие",
+          "tr": "Kormlu; mevsimsel gelişir"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "जलभराव न करें",
           "zh": "避免积水",
           "ja": "過湿にしない",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari tanah yang basah",
+          "ru": "Избегайте сырой почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "माहू, थ्रिप्स",
           "zh": "蚜虫、蓟马",
           "ja": "アブラムシ等",
-          "ko": "진딧물, 총채"
+          "ko": "진딧물, 총채",
+          "id": "Kutu daun, trips",
+          "ru": "Тля, трипсы",
+          "tr": "Yaprak biti, trips"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "프리지아",
       "description": "Freesia refracta 는 향기로운 꽃을 피우는 구근(구경) 식물입니다. 빛이 매우 밝고 배수가 좋은 흙에서 키우며, 생장기에는 흙을 약간 촉촉하게 유지합니다. 꽃이 진 뒤 잎이 마르기 시작하면 물 주기를 줄이고 가능하면 서늘하게 관리합니다."
+    },
+    "id": {
+      "common_name": "Freesia",
+      "description": "Freesia refracta merupakan tanaman umbi wangi yang ditanam untuk diambil bunganya yang berbentuk corong. Sediakan cahaya yang sangat terang dan campuran pot yang bebas drainase, jaga agar tanah tetap lembab selama pertumbuhan aktif. Setelah berbunga, kurangi penyiraman saat dedaunan mati dan jaga agar tetap dingin jika memungkinkan."
+    },
+    "ru": {
+      "common_name": "Фрезия",
+      "description": "Freesia refracta — ароматное клубнелуковичное растение, выращиваемое из-за его воронкообразных цветков. Обеспечьте очень яркий свет и легко дренируемую почвенную смесь, сохраняя почву слегка влажной во время активного роста. После цветения сократите полив, поскольку листва отмирает, и по возможности держите прохладу."
+    },
+    "tr": {
+      "common_name": "Frezya",
+      "description": "Freesia refracta, huni şeklindeki çiçekleri için yetiştirilen hoş kokulu bir soğan bitkisidir. Aktif büyüme sırasında toprağı hafif nemli tutarak çok parlak ışık ve serbest drenajlı bir saksı karışımı sağlayın. Çiçek açtıktan sonra, yapraklar öldüğü için sulamayı azaltın ve mümkünse daha serin tutun."
     }
   },
   "sources": {

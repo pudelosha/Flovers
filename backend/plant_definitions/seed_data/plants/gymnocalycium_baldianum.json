@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好的排水",
           "ja": "排水性の良い土壌",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "सूखा होने पर पानी देना",
           "zh": "干时浇水",
           "ja": "乾いたら水をやる",
-          "ko": "마르면 물주기"
+          "ko": "마르면 물주기",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等护理",
           "ja": "中程度のケア",
-          "ko": "중간 난이도 관리"
+          "ko": "중간 난이도 관리",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम आर्द्रता",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा विकास",
           "zh": "缓慢生长",
           "ja": "遅い成長",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرाब पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Tidak ada penyiraman yang berlebihan",
+          "ru": "Нет чрезмерного полива",
+          "tr": "Aşırı sulama yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधिक कीट",
           "zh": "偶尔的害虫",
           "ja": "時折発生する害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "발디의 지므노칼리시움",
       "description": "Gymnocalycium baldianum은 성장 속도가 느리고 비독성인 선인장으로 독특한 외모로 잘 알려져 있습니다. 밝은 간접광에서 잘 자라며 배수가 좋은 토양을 선호합니다."
+    },
+    "id": {
+      "common_name": "Gimnokalisium Bald",
+      "description": "Gymnocalycium baldianum adalah kaktus tidak beracun yang tumbuh lambat dan terkenal karena penampilannya yang unik. Ia tumbuh subur dalam cahaya terang dan tidak langsung dan lebih menyukai tanah yang memiliki drainase yang baik."
+    },
+    "ru": {
+      "common_name": "Гимнокалициум Болда",
+      "description": "Gymnocalycium baldianum — медленнорастущий нетоксичный кактус, известный своим уникальным внешним видом. Он хорошо растет при ярком, непрямом освещении и предпочитает хорошо дренированную почву."
+    },
+    "tr": {
+      "common_name": "Kel'in Gymnocalycium'u",
+      "description": "Gymnocalycium baldianum, benzersiz görünümüyle bilinen, yavaş büyüyen, toksik olmayan bir kaktüstür. Parlak, dolaylı ışıkta büyür ve iyi drenajlı toprağı tercih eder."
     }
   },
   "sources": {

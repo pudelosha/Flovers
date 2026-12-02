@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간광"
+          "ko": "중간광",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी नालियों वाली मिट्टी",
           "zh": "良好的排水",
           "ja": "良好な排水",
-          "ko": "배수 잘 되는"
+          "ko": "배수 잘 되는",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी",
           "zh": "适度",
           "ja": "適度",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15-25°C",
           "zh": "15-25°C",
           "ja": "15-25°C",
-          "ko": "15-25°C"
+          "ko": "15-25°C",
+          "id": "15-25°C",
+          "ru": "15-25°C",
+          "tr": "15-25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम से मध्यम",
           "zh": "低到中等",
           "ja": "低から中",
-          "ko": "낮은에서 중간"
+          "ko": "낮은에서 중간",
+          "id": "Rendah hingga sedang",
+          "ru": "От низкого до среднего",
+          "tr": "Düşük ila orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा से मध्यम",
           "zh": "缓慢到中等",
           "ja": "遅いから中程度",
-          "ko": "느린에서 중간"
+          "ko": "느린에서 중간",
+          "id": "Lambat hingga sedang",
+          "ru": "От медленного до среднего",
+          "tr": "Yavaş ila orta"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवसरवादी कीट",
           "zh": "偶尔害虫",
           "ja": "時々の害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "일본 측백나무",
       "description": "Podocarpus macrophyllus(일본 측백나무)는 잎을/를 위해 기르는 관목입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 낮은 습도와 약 15-25°C의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Yew Jepang",
+      "description": "Podocarpus macrophyllus, biasa disebut Japanese Yew, merupakan tanaman semak yang ditanam karena struktur dan dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan tanah dan air yang dikeringkan dengan baik ketika lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan rendah hingga sedang dan suhu sekitar 15-25°C. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Японский тис",
+      "description": "Podocarpus macrophyllus, обычно называемый японским тисом, представляет собой кустарник, выращиваемый из-за его структуры и листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте хорошо дренированную почву и поливайте, когда верхний слой почвенной смеси начнет высыхать. Предпочитает низкую или среднюю влажность и температуру около 15-25°C. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Japon Porsuk Ağacı",
+      "description": "Yaygın olarak Japon Porsukağacı olarak adlandırılan Podocarpus macrophyllus, yapısı ve yaprakları nedeniyle yetiştirilen bir çalıdır. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında iyi drenajlı toprak ve su kullanın. Düşük ila orta nem ve 15-25°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

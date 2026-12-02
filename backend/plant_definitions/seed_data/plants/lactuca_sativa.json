@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 밝기"
+          "ko": "중간 밝기",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "良好な排水",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नियमित रूप से",
           "zh": "定期浇水",
           "ja": "定期的に水やり",
-          "ko": "정기적으로 물주기"
+          "ko": "정기적으로 물주기",
+          "id": "Secara teratur",
+          "ru": "Регулярно",
+          "tr": "Düzenli olarak"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "आसान",
           "zh": "简单",
           "ja": "簡単",
-          "ko": "쉬운"
+          "ko": "쉬운",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "ठंडा से मध्यम",
           "zh": "凉爽到适中",
           "ja": "涼しいから中程度",
-          "ko": "차가운 온도에서 온화한 온도"
+          "ko": "차가운 온도에서 온화한 온도",
+          "id": "Dingin hingga sedang",
+          "ru": "От прохладного до умеренного",
+          "tr": "Orta ila soğuk"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中くらい",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Sedang",
+          "ru": "Средний",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज़ बढ़ने वाला",
           "zh": "快速生长",
           "ja": "成長が早い",
-          "ko": "빠르게 자라는"
+          "ko": "빠르게 자라는",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰水やりを避ける",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "상추",
       "description": "Lactuca sativa(상추)는 화분 재배 수확을/를 위해 기르는 요리용 허브입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 중간 정도의 습도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "selada",
+      "description": "Lactuca sativa, biasa disebut Selada, adalah tanaman herba atau sayuran yang dapat dimakan yang ditanam untuk diambil daunnya yang aromatik atau dapat dimakan. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang memiliki drainase yang baik dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan sedang. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "салат",
+      "description": "Lactuca sativa, обычно называемый салатом, представляет собой съедобную траву или овощное растение, выращиваемое ради ароматных или съедобных листьев. Поместите его в яркий, непрямой или фильтрованный свет. Используйте хорошо дренируемую почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает умеренную влажность. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Marul",
+      "description": "Genellikle Marul olarak adlandırılan Lactuca sativa, aromatik veya yenilebilir yapraklar için yetiştirilen yenilebilir bir bitki veya sebze bitkisidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında, iyi drenajlı bir saksı karışımı ve su kullanın. Orta derecede nemi tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

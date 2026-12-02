@@ -41,7 +41,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "日当たり良好",
-          "ko": "직사광선"
+          "ko": "직사광선",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -82,7 +85,10 @@
           "hi": "हमेशा नम; वर्षा/RO",
           "zh": "保持湿润; 雨水/RO",
           "ja": "常に湿潤; 雨水/RO",
-          "ko": "항상 촉촉; 빗물/RO"
+          "ko": "항상 촉촉; 빗물/RO",
+          "id": "Tetap basah; air RO atau hujan",
+          "ru": "Держать мокрым; вода осмоса/дождевая",
+          "tr": "Islak tutun; ozmoz/yağmur suyu"
         }
       }
     },
@@ -101,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -120,7 +129,10 @@
           "hi": "10–27°C; ठंडा विश्राम",
           "zh": "10–27°C; 冬季休眠",
           "ja": "10–27°C; 冬は休眠",
-          "ko": "10–27°C; 겨울 휴면"
+          "ko": "10–27°C; 겨울 휴면",
+          "id": "10–27°C; istirahat yang keren",
+          "ru": "10–27°C; классный отдых",
+          "tr": "10–27°C; serin dinlenme"
         }
       }
     },
@@ -139,7 +151,10 @@
           "hi": "सामान्य ठीक",
           "zh": "普通湿度即可",
           "ja": "通常で可",
-          "ko": "보통이면 됨"
+          "ko": "보통이면 됨",
+          "id": "Kelembapan rata-rata baik-baik saja",
+          "ru": "Средняя влажность в порядке",
+          "tr": "Ortalama nem gayet iyi"
         }
       }
     },
@@ -180,7 +195,10 @@
           "hi": "धीमी, कॉम्पैक्ट",
           "zh": "生长缓慢紧凑",
           "ja": "ゆっくり小型",
-          "ko": "느림, 컴팩트"
+          "ko": "느림, 컴팩트",
+          "id": "Lambat, kompak",
+          "ru": "Медленный, компактный.",
+          "tr": "Yavaş, kompakt"
         }
       }
     },
@@ -199,7 +217,10 @@
           "hi": "नल का पानी नहीं; सूखा नहीं",
           "zh": "不用自来水;勿干",
           "ja": "水道水NG・乾燥NG",
-          "ko": "수돗물X, 건조X"
+          "ko": "수돗물X, 건조X",
+          "id": "Tidak ada air keran; tidak kering",
+          "ru": "Нет водопроводной воды; нет сухого",
+          "tr": "Musluk suyu yok; kuru yok"
         }
       }
     },
@@ -218,7 +239,10 @@
           "hi": "एफिड्स, माइट्स",
           "zh": "蚜虫, 螨",
           "ja": "アブラムシ, ダニ",
-          "ko": "진딧물, 응애"
+          "ko": "진딧물, 응애",
+          "id": "Kutu daun, tungau",
+          "ru": "Тля, клещи",
+          "tr": "Yaprak biti, akar"
         }
       }
     }
@@ -271,6 +295,18 @@
     "ko": {
       "common_name": "파리지옥",
       "description": "영양이 적은 산성 습지에 적응한 식충식물로, 덫이 닫혀 곤충을 잡습니다. 강한 빛/직사광선, 산성·저영양 배지, 그리고 빗물/증류수 같은 무기질 없는 물로 항상 촉촉하게 유지하세요. 겨울에는 더 서늘한 휴면이 도움이 되지만 완전히 마르게 두면 안 됩니다."
+    },
+    "id": {
+      "common_name": "Penangkap lalat Venus",
+      "description": "Tanaman rawa karnivora yang membentuk perangkap untuk menangkap serangga. Tanam di tempat yang sangat terang / terkena sinar matahari penuh, di media asam rendah nutrisi, dan simpan pot di dalam air bebas mineral. Ini mendapat manfaat dari periode istirahat musim dingin yang lebih sejuk sambil tetap sedikit lembab."
+    },
+    "ru": {
+      "common_name": "Венерина мухоловка",
+      "description": "Плотоядное болотное растение, образующее ловушки для ловли насекомых. Выращивайте его при очень ярком освещении/полном солнце, в кислой среде с низким содержанием питательных веществ и держите горшок в безминеральной воде. Ему выгоден более прохладный зимний период покоя, при этом он остается слегка влажным."
+    },
+    "tr": {
+      "common_name": "Venüs sinekkapanı",
+      "description": "Böcekleri yakalamak için tuzaklar oluşturan etobur bir bataklık bitkisi. Çok parlak ışıkta/tam güneşte, asidik, düşük besinli ortamlarda büyütün ve saksıyı mineralsiz suda tutun. Hafif nemli kalarak daha serin bir kış dinlenme döneminden yararlanır."
     }
   },
   "sources": {

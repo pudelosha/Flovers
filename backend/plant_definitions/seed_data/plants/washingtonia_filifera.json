@@ -42,7 +42,10 @@
           "hi": "पूरा सूरज",
           "zh": "充足阳光",
           "ja": "完全な日光",
-          "ko": "완전한 햇볕"
+          "ko": "완전한 햇볕",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "良好的排水土壤",
           "ja": "よく排水された土壌",
-          "ko": "잘 배수된 토양"
+          "ko": "잘 배수된 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नियमित जलसेचन",
           "zh": "定期浇水",
           "ja": "定期的な水やり",
-          "ko": "정기적인 물주기"
+          "ko": "정기적인 물주기",
+          "id": "Penyiraman secara teratur",
+          "ru": "Регулярный полив",
+          "tr": "Düzenli sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "गर्म (15-30°C)",
           "zh": "温暖（15-30°C）",
           "ja": "暖かい（15-30°C）",
-          "ko": "따뜻함 (15-30°C)"
+          "ko": "따뜻함 (15-30°C)",
+          "id": "Hangat (15-30°C)",
+          "ru": "Теплый (15-30°C)",
+          "tr": "Sıcak (15-30°C)"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "中程度",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज़ी से बढ़ने वाला",
           "zh": "快速生长",
           "ja": "成長が速い",
-          "ko": "빠르게 자라는"
+          "ko": "빠르게 자라는",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अत्यधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔出现害虫",
           "ja": "時々発生する害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "워싱턴 팜",
       "description": "Washingtonia filifera(워싱턴 팜)는 잎을/를 위해 기르는 야자식물입니다. 매우 밝고 약간의 직사광이 드는 곳에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 중간 정도의 습도와 약 Warm (15-30°C)의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Washington Palm",
+      "description": "Washingtonia filifera, biasa disebut Washington Palm, adalah pohon palem yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang sangat terang dengan sedikit sinar matahari langsung. Gunakan tanah dan air yang memiliki drainase baik ketika lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan sedang dan suhu sekitar Hangat (15-30°C). Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Вашингтон Палм",
+      "description": "Washingtonia filifera, обычно называемая Вашингтонской пальмой, — это пальма, выращиваемая из-за ее листвы. Поместите его на очень яркий свет, под прямые солнечные лучи. Используйте хорошо дренированную почву и поливайте, когда верхний слой почвенной смеси начнет высыхать. Предпочитает умеренную влажность и температуру около теплой (15-30°C). Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Washington Palmiyesi",
+      "description": "Yaygın olarak Washington Palmiyesi olarak adlandırılan Washingtonia filifera, yaprakları için yetiştirilen bir palmiyedir. Doğrudan güneş ışığı alan, çok parlak bir ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında iyi drenajlı toprak ve su kullanın. Orta derecede nemi ve Sıcak (15-30°C) civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

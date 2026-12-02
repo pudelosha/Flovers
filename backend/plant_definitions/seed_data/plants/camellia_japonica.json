@@ -41,7 +41,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अम्लीय, जलनिकासी",
           "zh": "酸性且排水好",
           "ja": "酸性で水はけ",
-          "ko": "산성, 배수 좋게"
+          "ko": "산성, 배수 좋게",
+          "id": "Media asam, drainase baik",
+          "ru": "Кислый дренированный субстрат",
+          "tr": "Asidik, iyi drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "समान नमी रखें",
           "zh": "保持均匀湿润",
           "ja": "均一に湿らせる",
-          "ko": "고르게 촉촉"
+          "ko": "고르게 촉촉",
+          "id": "Jaga agar tetap lembab secara merata",
+          "ru": "Держите равномерно влажным",
+          "tr": "Eşit derecede nemli tutun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "कठिन",
           "zh": "较难",
           "ja": "難しい",
-          "ko": "어려움"
+          "ko": "어려움",
+          "id": "Sulit dirawat",
+          "ru": "Сложный уход",
+          "tr": "Bakımı zor"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "ठंडा 10–21°C",
           "zh": "凉爽 10–21°C",
           "ja": "涼しい10–21°C",
-          "ko": "서늘함 10–21°C"
+          "ko": "서늘함 10–21°C",
+          "id": "Dingin 10–21°C",
+          "ru": "Холодный 10–21°C",
+          "tr": "Harika 10–21°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "अधिक आर्द्रता",
           "zh": "较高湿度",
           "ja": "高めの湿度",
-          "ko": "습도 높게"
+          "ko": "습도 높게",
+          "id": "Kelembapan lebih tinggi",
+          "ru": "Повышенная влажность",
+          "tr": "Daha yüksek nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमी झाड़ी",
           "zh": "缓慢生长灌木",
           "ja": "成長が遅い低木",
-          "ko": "느리게 크는 관목"
+          "ko": "느리게 크는 관목",
+          "id": "Semak yang tumbuh lambat",
+          "ru": "Медленнорастущий кустарник",
+          "tr": "Yavaş büyüyen çalı"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "गर्मी/जमाव से बचें",
           "zh": "避高温与积水",
           "ja": "高温と過湿NG",
-          "ko": "고온·과습 피함"
+          "ko": "고온·과습 피함",
+          "id": "Hindari panas dan media tergenang",
+          "ru": "Избегать жары и переувлажнения",
+          "tr": "Sıcak ve aşırı ıslaklıktan koruyun"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "स्केल, एफिड्स",
           "zh": "介壳虫、蚜虫",
           "ja": "カイガラムシ・アブラムシ",
-          "ko": "깍지벌레, 진딧물"
+          "ko": "깍지벌레, 진딧물",
+          "id": "Kutu perisai, kutu daun",
+          "ru": "Щитовки, тля",
+          "tr": "Kabuklu bit, yaprak biti"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "동백나무",
       "description": "Camellia japonica(동백나무)는 잎을/를 위해 기르는 관목입니다. 밝은 간접광 또는 여과광에 두세요. 약산성이고 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 Cool 10–21°C의 온도를 선호합니다. 젖어 있는 무거운 흙을 피하세요."
+    },
+    "id": {
+      "common_name": "bunga kamelia Jepang",
+      "description": "Camellia japonica, biasa disebut kamelia Jepang, merupakan tanaman semak yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang bersifat asam dan dikeringkan serta air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 10–21°C Dingin. Hindari panas, basah."
+    },
+    "ru": {
+      "common_name": "Японская камелия",
+      "description": "Camellia japonica, обычно называемый камелией японской, представляет собой кустарник, выращиваемый ради листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте кислую, дренированную почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает более высокую влажность и температуру около Cool 10 – 21°C. Избегайте жары, сырости."
+    },
+    "tr": {
+      "common_name": "Japon kamelyası",
+      "description": "Genellikle Japon kamelyası olarak adlandırılan Camellia japonica, yaprakları için yetiştirilen bir çalıdır. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında asidik, süzülmüş bir saksı karışımı ve su kullanın. Daha yüksek nemi ve Soğuk 10–21°C civarındaki sıcaklıkları tercih eder. Isıdan kaçının, ıslak."
     }
   },
   "sources": {

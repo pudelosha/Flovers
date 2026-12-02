@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好的排水",
           "ja": "良好な排水",
-          "ko": "잘 배수됨"
+          "ko": "잘 배수됨",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "कम",
           "zh": "少量",
           "ja": "少ない",
-          "ko": "낮은"
+          "ko": "낮은",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "आसान",
           "zh": "简单",
           "ja": "簡単",
-          "ko": "쉬운"
+          "ko": "쉬운",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम",
           "zh": "低",
           "ja": "低",
-          "ko": "낮은"
+          "ko": "낮은",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमी वृद्धि",
           "zh": "生长缓慢",
           "ja": "遅い成長",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Tumbuh lambat",
+          "ru": "Медленнорастущий",
+          "tr": "Yavaş büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी नहीं दें",
           "zh": "不要过度浇水",
           "ja": "過剰な水やりは避ける",
-          "ko": "과도한 물 주지 않기"
+          "ko": "과도한 물 주지 않기",
+          "id": "Tidak ada penyiraman yang berlebihan",
+          "ru": "Нет чрезмерного полива",
+          "tr": "Aşırı sulama yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "젤리빈 식물",
       "description": "Sedum rubrotinctum, 흔히 젤리빈 식물로 알려진 이 식물은 빨간색 끝이 있는 작은 다육 식물입니다. 배수가 좋은 토양에서 잘 자라며 물을 적게 필요로 합니다."
+    },
+    "id": {
+      "common_name": "Tanaman Jelly Bean",
+      "description": "Sedum rubrotinctum, biasa dikenal dengan Tanaman Jelly Bean, merupakan tanaman sukulen berukuran kecil dengan daun berujung merah. Tanaman ini tumbuh subur di tanah yang memiliki drainase baik dan hanya membutuhkan sedikit penyiraman."
+    },
+    "ru": {
+      "common_name": "Завод по производству желейных бобов",
+      "description": "Sedum rubrotinctum, широко известный как мармелад, представляет собой небольшой суккулент с листьями с красными кончиками. Он растет на хорошо дренированной почве и требует минимального полива."
+    },
+    "tr": {
+      "common_name": "Jöle Fasulye Fabrikası",
+      "description": "Yaygın olarak Jelly Bean Plant olarak bilinen Sedum rubrotinctum, kırmızı uçlu yaprakları olan küçük, etlidir. İyi drenajlı topraklarda yetişir ve minimum sulama gerektirir."
     }
   },
   "sources": {

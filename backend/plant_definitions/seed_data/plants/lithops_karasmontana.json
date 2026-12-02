@@ -42,7 +42,10 @@
           "hi": "उच्च प्रकाश",
           "zh": "高光照",
           "ja": "強い光",
-          "ko": "강한 빛"
+          "ko": "강한 빛",
+          "id": "Cahaya sangat terang",
+          "ru": "Интенсивное освещение",
+          "tr": "Yoğun ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "排水良好",
-          "ko": "배수 좋은"
+          "ko": "배수 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "कभी-कभी",
           "zh": "不频繁",
           "ja": "あまり頻繁ではない",
-          "ko": "드물게"
+          "ko": "드물게",
+          "id": "Jarang",
+          "ru": "Нечасто",
+          "tr": "seyrek"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "गर्म",
           "zh": "温暖",
           "ja": "暖かい",
-          "ko": "따뜻한"
+          "ko": "따뜻한",
+          "id": "Hangat",
+          "ru": "Теплый",
+          "tr": "Sıcak"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम",
           "zh": "低",
           "ja": "低い",
-          "ko": "낮은"
+          "ko": "낮은",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा",
           "zh": "缓慢",
           "ja": "遅い",
-          "ko": "느림"
+          "ko": "느림",
+          "id": "Lambat",
+          "ru": "Медленно",
+          "tr": "Yavaş"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرो पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "水を与えすぎないで",
-          "ko": "과도한 물 주기 금지"
+          "ko": "과도한 물 주기 금지",
+          "id": "Tidak ada penyiraman yang berlebihan",
+          "ru": "Нет чрезмерного полива",
+          "tr": "Aşırı sulama yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔的害虫",
           "ja": "たまに害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "리톱스 카라스몬타나",
       "description": "리톱스 카라스몬타나는 남아프리카 원산지의 느리게 자라는 다육 식물입니다. 강한 햇빛을 좋아하고 물은 적게 필요합니다."
+    },
+    "id": {
+      "common_name": "Lithops Karasmontana",
+      "description": "Lithops karasmontana adalah tanaman sukulen yang tumbuh lambat dan berasal dari Afrika bagian selatan. Ini tumbuh subur di bawah sinar matahari cerah dan membutuhkan sedikit penyiraman."
+    },
+    "ru": {
+      "common_name": "Карасмонтана Литопсы",
+      "description": "Lithops karasmontana — медленнорастущее суккулентное растение, произрастающее в южной Африке. Он хорошо растет при ярком солнечном свете и требует минимального полива."
+    },
+    "tr": {
+      "common_name": "Karasmontana Lithopları",
+      "description": "Lithops karasmontana, Güney Afrika'ya özgü, yavaş büyüyen, etli bir bitkidir. Parlak güneş ışığında gelişir ve minimum sulama gerektirir."
     }
   },
   "sources": {

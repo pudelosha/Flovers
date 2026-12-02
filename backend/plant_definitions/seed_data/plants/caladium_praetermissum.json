@@ -40,7 +40,10 @@
           "hi": "तेज़ अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "समृद्ध, जल-निकासी",
           "zh": "肥沃且排水好",
           "ja": "肥沃で水はけ良い",
-          "ko": "비옥하고 배수 좋게"
+          "ko": "비옥하고 배수 좋게",
+          "id": "Media subur, drainase baik",
+          "ru": "Питательный дренированный субстрат",
+          "tr": "Besinli, iyi drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "मिट्टी हल्की नम रखें",
           "zh": "保持微湿",
           "ja": "やや湿り気を保つ",
-          "ko": "흙을 약간 촉촉히"
+          "ko": "흙을 약간 촉촉히",
+          "id": "Jaga agar tetap sedikit lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等难度",
           "ja": "普通",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "उच्च आर्द्रता पसंद",
           "zh": "喜高湿度",
           "ja": "高湿度を好む",
-          "ko": "높은 습도 선호"
+          "ko": "높은 습도 선호",
+          "id": "Menyukai kelembapan tinggi",
+          "ru": "Предпочитает повышенную влажность",
+          "tr": "Daha yüksek nemi tercih eder"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "कंदीय; सुप्त हो सकता",
           "zh": "块茎；可休眠",
           "ja": "球根性・休眠あり",
-          "ko": "구근성; 휴면 가능"
+          "ko": "구근성; 휴면 가능",
+          "id": "Berbonggol; mungkin asrama",
+          "ru": "Клубневый; может общежитие",
+          "tr": "Yumrulu; yurtta kalabilir"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "ज्यादा पानी न दें",
           "zh": "避免积水",
           "ja": "過湿にしない",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari tanah yang basah",
+          "ru": "Избегайте сырой почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "माइट्स, मिलीबग",
           "zh": "红蜘蛛、粉蚧",
           "ja": "ハダニ、カイガラムシ",
-          "ko": "응애, 깍지벌레"
+          "ko": "응애, 깍지벌레",
+          "id": "Tungau, kutu putih",
+          "ru": "Клещи, мучнистые червецы",
+          "tr": "Akar, unlu bit"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "힐로 뷰티 칼라디움",
       "description": "Caladium praetermissum 은 무늬 잎을 감상하는 구근성 천남성과 식물입니다. 밝은 간접광에서 키우고 배수가 잘되게 하며 흙은 약간 촉촉하게 유지하세요. 섭취 시 독성이 있고 서늘하거나 건조하면 휴면할 수 있습니다."
+    },
+    "id": {
+      "common_name": "Hilo Kecantikan keladi",
+      "description": "Caladium praetermissum adalah aroid tuberous yang ditanam untuk daun bermotif. Berikan cahaya terang dan tidak langsung dan jaga agar campuran tetap lembab dengan drainase yang baik. Ini beracun jika tertelan dan mungkin tidak aktif jika disimpan di tempat dingin atau terlalu kering."
+    },
+    "ru": {
+      "common_name": "Каладиум Хило Бьюти",
+      "description": "Caladium praetermissum — клубневидный ароид, выращиваемый ради узорчатых листьев. Обеспечьте яркий непрямой свет и держите смесь слегка влажной, обеспечивая хороший дренаж. It is toxic if ingested and may go dormant if kept cool or too dry."
+    },
+    "tr": {
+      "common_name": "Hilo Güzellik caladium",
+      "description": "Caladium praetermissum, desenli yapraklar için yetiştirilen yumrulu bir aroiddir. Parlak, dolaylı ışık sağlayın ve karışımı iyi drenajla hafif nemli tutun. Yutulması halinde zehirlidir ve serin ya da çok kuru tutulursa hareketsiz kalabilir."
     }
   },
   "sources": {

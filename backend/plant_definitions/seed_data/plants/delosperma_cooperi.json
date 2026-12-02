@@ -40,7 +40,10 @@
           "hi": "पूरा सूरज",
           "zh": "全日照",
           "ja": "日向",
-          "ko": "직사광"
+          "ko": "직사광",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "तेजी से निकासी",
           "zh": "排水良好",
           "ja": "水はけ良い",
-          "ko": "배수 잘됨"
+          "ko": "배수 잘됨",
+          "id": "Media berbutir, drainase baik",
+          "ru": "Крупнозернистый дренированный грунт",
+          "tr": "İri taneli, iyi drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "भिगोएँ, फिर सुखाएँ",
           "zh": "浇透后干透",
           "ja": "乾いてから水やり",
-          "ko": "흠뻑 후 건조"
+          "ko": "흠뻑 후 건조",
+          "id": "Rendam, lalu biarkan media kering",
+          "ru": "Замачивать, затем давать просохнуть",
+          "tr": "Suya daldırıp kurumaya bırakın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "ठंडा से गर्म",
           "zh": "凉爽到温暖",
           "ja": "涼しい〜暖かい",
-          "ko": "서늘~따뜻"
+          "ko": "서늘~따뜻",
+          "id": "Dinginkan hingga hangat",
+          "ru": "От прохладного до теплого",
+          "tr": "Isınmak için serin"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "कम नमी ठीक",
           "zh": "低湿度也行",
           "ja": "低湿度で可",
-          "ko": "낮은 습도를 견딥니다"
+          "ko": "낮은 습도를 견딥니다",
+          "id": "Menoleransi kelembaban rendah",
+          "ru": "Переносит низкую влажность",
+          "tr": "Düşük nemi tolere eder"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "चटाई जैसी फैलती",
           "zh": "匍匐成毯",
           "ja": "マット状に広がる",
-          "ko": "매트형 확산"
+          "ko": "매트형 확산",
+          "id": "Penutup tanah pembentuk tikar",
+          "ru": "Почвопокровное, образует ковёр",
+          "tr": "Mat oluşturan yer örtüsü"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "गीली मिट्टी से बचें",
           "zh": "忌积水烂根",
           "ja": "過湿は避ける",
-          "ko": "과습 주의"
+          "ko": "과습 주의",
+          "id": "Hindari tanah basah",
+          "ru": "Избегайте влажной почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "एफिड, मिलीबग",
           "zh": "蚜虫、粉蚧",
           "ja": "アブラムシ、カイガラムシ",
-          "ko": "진딧물, 깍지벌레"
+          "ko": "진딧물, 깍지벌레",
+          "id": "Kutu daun, kutu putih",
+          "ru": "Тля, мучнистые червецы",
+          "tr": "Yaprak biti, unlu bit"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "델로스페르마 쿠페리",
       "description": "상록의 매트형 다육식물로 데이지 같은 꽃이 핍니다. 강한 햇빛과 배수가 좋은 흙이 필요하며, 흙이 완전히 마른 뒤에 물을 주세요. 화분에서는 과습과 차갑고 습한 환경을 오래 유지하지 마세요."
+    },
+    "id": {
+      "common_name": "Pabrik es Cooper",
+      "description": "Sukulen hijau sepanjang tahun yang membentuk tikar dengan bunga cerah seperti bunga aster. Berikan cahaya yang sangat terang dan tanah yang cepat kering, dan sirami hanya setelah campuran mengering. Di dalam pot, simpan di tempat yang kering dan lindungi dari dingin dan basah yang berkepanjangan."
+    },
+    "ru": {
+      "common_name": "Ледяной завод Купера",
+      "description": "Вечнозеленый суккулент, образующий коврик, с яркими цветками, похожими на ромашки. Дайте очень яркий свет и быстро дренируемую почву, а поливайте только после высыхания смеси. В горшках храните его в сухом месте и защищайте от длительного холода и сырости."
+    },
+    "tr": {
+      "common_name": "Cooper'ın buz fabrikası",
+      "description": "Parlak papatya benzeri çiçeklere sahip, keçe oluşturan, yaprak dökmeyen, etli bir bitki. Çok parlak ışık ve hızlı drenajlı toprak verin ve ancak karışım kuruduktan sonra su verin. Saksılarda kuru tarafta saklayın ve uzun süreli soğuk ve ıslaklıktan koruyun."
     }
   },
   "sources": {

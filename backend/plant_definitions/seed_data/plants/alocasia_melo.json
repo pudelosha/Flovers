@@ -40,7 +40,10 @@
           "hi": "तेज़ परोक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "हवादार एरॉइड मिक्स",
           "zh": "疏松天南星土",
           "ja": "通気性の良い土",
-          "ko": "통기성 아로이드토"
+          "ko": "통기성 아로이드토",
+          "id": "Media aroid gembur, drainase baik",
+          "ru": "Рыхлая дренажная смесь для ароидных",
+          "tr": "Havadar, drenajlı aroid harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "नम, पर दलदली नहीं",
           "zh": "保持微湿不积水",
           "ja": "湿り気、過湿NG",
-          "ko": "촉촉, 과습 금지"
+          "ko": "촉촉, 과습 금지",
+          "id": "Lembab, tidak basah",
+          "ru": "Влажный, не сырой",
+          "tr": "Nemli, ıslak değil"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "संवेदनशील",
           "zh": "较难养护",
           "ja": "やや難しい",
-          "ko": "까다로움"
+          "ko": "까다로움",
+          "id": "Perlu perhatian khusus",
+          "ru": "Требовательный уход",
+          "tr": "Özenli bakım gerekir"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमी, सघन",
           "zh": "生长慢且紧凑",
           "ja": "ゆっくり小型",
-          "ko": "느림, 콤팩트"
+          "ko": "느림, 콤팩트",
+          "id": "Lambat, kompak",
+          "ru": "Медленный, компактный.",
+          "tr": "Yavaş, kompakt"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "सड़न का जोखिम",
           "zh": "易根腐",
           "ja": "根腐れ注意",
-          "ko": "뿌리썩음 주의"
+          "ko": "뿌리썩음 주의",
+          "id": "Rawan membusuk",
+          "ru": "Склонен к гниению",
+          "tr": "Çürümeye eğilimli"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "स्पाइडर माइट्स",
           "zh": "红蜘蛛",
           "ja": "ハダニ",
-          "ko": "응애"
+          "ko": "응애",
+          "id": "Tungau laba-laba",
+          "ru": "Паутинные клещи",
+          "tr": "Örümcek akarı"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "알로카시아 멜로",
       "description": "Alocasia melo는 두껍고 질감이 뚜렷한 잎이 특징인 소형 아로이드입니다. 밝은 간접광과 통기성 좋은 아로이드 배합토에서 키우고, 흙은 촉촉하되 과습은 피하세요. 따뜻함과 높은 습도를 선호하며 섭취 시 유독합니다."
+    },
+    "id": {
+      "common_name": "Melo alokasia",
+      "description": "Alocasia melo adalah aroid kompak yang dihargai karena daunnya yang tebal dan bertekstur. Tumbuhkan dalam cahaya terang dan tidak langsung dan campuran aroid yang lapang tetap lembab. Jaga agar tetap hangat dengan kelembapan yang lebih tinggi, dan perhatikan bahwa itu beracun jika tertelan."
+    },
+    "ru": {
+      "common_name": "Мело алоказия",
+      "description": "Alocasia melo — компактный ароид, ценимый за толстые текстурированные листья. Выращивайте его при ярком, непрямом свете и воздушной ароидной смеси, слегка влажной. Держите его в тепле и при более высокой влажности и помните, что при проглатывании он токсичен."
+    },
+    "tr": {
+      "common_name": "Melo alocasia",
+      "description": "Alocasia melo, kalın, dokulu yapraklar için değerli olan kompakt bir aroiddir. Parlak, dolaylı ışıkta ve hafif nemli tutulan havadar bir aroid karışımında büyütün. Daha yüksek nem oranıyla sıcak tutun ve yutulması halinde zehirli olduğunu unutmayın."
     }
   },
   "sources": {

@@ -40,7 +40,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "日なた",
-          "ko": "양지"
+          "ko": "양지",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "अच्छी जलनिकासी",
           "zh": "排水良好",
           "ja": "水はけ良い",
-          "ko": "배수 좋음"
+          "ko": "배수 좋음",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "मध्यम सिंचाई",
           "zh": "适度浇水",
           "ja": "適度に水やり",
-          "ko": "적당히 물주기"
+          "ko": "적당히 물주기",
+          "id": "Siram secukupnya",
+          "ru": "Поливайте умеренно",
+          "tr": "Orta derecede su"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "ठंड सहनशील",
           "zh": "耐寒",
           "ja": "耐寒性あり",
-          "ko": "내한성"
+          "ko": "내한성",
+          "id": "Tahan dingin",
+          "ru": "Хладнокровный",
+          "tr": "Soğukkanlı"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सामान्य",
           "zh": "一般",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Rata-rata",
+          "ru": "Средний",
+          "tr": "Ortalama"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "कम ग्राउंडकवर",
           "zh": "低矮地被",
           "ja": "低いグランドカバー",
-          "ko": "낮은 지피식물"
+          "ko": "낮은 지피식물",
+          "id": "Tutupan tanah rendah",
+          "ru": "Низкий почвопокровный",
+          "tr": "Düşük yer kaplaması"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "जलभराव न हो",
           "zh": "避免积水",
           "ja": "過湿は避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari tanah yang basah",
+          "ru": "Избегайте сырой почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "एफिड्स, पिस्सू भृंग",
           "zh": "蚜虫、跳甲",
           "ja": "アブラムシ等",
-          "ko": "진딧물, 벼룩벌레"
+          "ko": "진딧물, 벼룩벌레",
+          "id": "Kutu daun, kumbang kutu",
+          "ru": "Тля, блошки",
+          "tr": "Yaprak biti, pire böceği"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "오브리에타",
       "description": "Aubrieta deltoidea는 낮게 퍼지는 다년생 지피식물로 바위정원과 화분 재배에 쓰입니다. 양지와 배수가 좋은 흙을 좋아하며, 물은 적당히 주되 과습과 물고임은 피하세요."
+    },
+    "id": {
+      "common_name": "Selada batu ungu",
+      "description": "Aubrieta deltoidea adalah tanaman tahunan berbentuk tikar rendah yang sering ditanam di taman batu dan wadah. Ia lebih menyukai sinar matahari penuh dan tanah yang dikeringkan dengan tajam, dan paling baik dilakukan dengan penyiraman sedang sambil menghindari akar yang tergenang air."
+    },
+    "ru": {
+      "common_name": "Фиолетовый кресс-салат",
+      "description": "Aubrieta deltoidea — невысокое многолетнее растение, образующее коврик, часто выращиваемое в альпинариях и контейнерах. Он предпочитает полное солнце и резко дренированную почву, лучше всего справляется с умеренным поливом, избегая при этом переувлажнения корней."
+    },
+    "tr": {
+      "common_name": "Mor kaya teresi",
+      "description": "Aubrieta deltoidea, genellikle kaya bahçelerinde ve kaplarda yetişen alçak, mat oluşturan çok yıllık bir bitkidir. Tam güneşi ve keskin bir şekilde drenajlı toprağı tercih eder ve su ile tıkanmış köklerden kaçınırken orta derecede sulama ile en iyisini yapar."
     }
   },
   "sources": {

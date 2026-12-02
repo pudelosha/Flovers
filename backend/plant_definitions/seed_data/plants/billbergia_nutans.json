@@ -41,7 +41,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "ऑर्किड मिश्रण",
           "zh": "兰花基质",
           "ja": "オーキッド用土",
-          "ko": "난용 배양토"
+          "ko": "난용 배양토",
+          "id": "Campuran anggrek/bromeliad",
+          "ru": "Смесь орхидей и бромелий",
+          "tr": "Orkide/bromeliad karışımı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "कप में पानी रखें",
           "zh": "杯心留清水",
           "ja": "筒に新しい水",
-          "ko": "중심컵 물 유지"
+          "ko": "중심컵 물 유지",
+          "id": "Jaga air dalam roset tetap bersih",
+          "ru": "Поддерживать чистоту воды в розетке",
+          "tr": "Rozetteki suyu temiz tutun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "かんたん",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "15-27°C",
           "zh": "15-27°C",
           "ja": "15-27°C",
-          "ko": "15-27°C"
+          "ko": "15-27°C",
+          "id": "15-27°C",
+          "ru": "15-27°C",
+          "tr": "15-27°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "मध्यम नमी",
           "zh": "中等湿度",
           "ja": "ふつうの湿度",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Kelembaban rata-rata",
+          "ru": "Средняя влажность",
+          "tr": "Ortalama nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "गुच्छेदार रोसेट",
           "zh": "丛生莲座",
           "ja": "株立ちロゼット",
-          "ko": "군생 로제트"
+          "ko": "군생 로제트",
+          "id": "Mawar yang menggumpal",
+          "ru": "Комкующиеся розетки",
+          "tr": "Topaklanan rozetler"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "ज्यादा पानी न दें",
           "zh": "避免积水",
           "ja": "過湿にしない",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari tanah yang basah",
+          "ru": "Избегайте сырой почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "स्केल, मिलीबग",
           "zh": "介壳虫",
           "ja": "カイガラムシ",
-          "ko": "깍지벌레"
+          "ko": "깍지벌레",
+          "id": "Kutu perisai, kutu putih",
+          "ru": "Щитовки, мучнистые червецы",
+          "tr": "Kabuklu bit, unlu bit"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "퀸스 티어",
       "description": "잎이 휘어지고 분홍 포가 달린 꽃대가 늘어지는 착생 브로멜리아입니다. 밝은 간접광에서 키우고 중심 컵에는 신선한 물을 유지하세요. 배수가 잘되게 화분흙은 가볍게만 물주고, 추운 시기에는 물을 줄입니다."
+    },
+    "id": {
+      "common_name": "air mata Ratu",
+      "description": "Bromeliad epifit dengan daun melengkung dan bunga bertangkai merah muda terkulai. Tumbuhkan dalam cahaya terang dan tidak langsung dan sediakan cangkir tengah dengan air segar. Siram sedikit campuran pot dan biarkan mengalir dengan baik, terutama di bulan-bulan dingin."
+    },
+    "ru": {
+      "common_name": "слезы королевы",
+      "description": "Эпифитная бромелия с изогнутыми листьями и поникающими розовыми прицветниками цветками. Выращивайте при ярком, непрямом свете и держите центральную чашку с пресной водой. Слегка полейте почвенную смесь и дайте ей хорошо стечь, особенно в прохладные месяцы."
+    },
+    "tr": {
+      "common_name": "Kraliçe'nin gözyaşları",
+      "description": "Kavisli yaprakları ve sarkık pembe-bracked çiçekleri olan epifitik bir bromeliad. Parlak, dolaylı ışıkta büyütün ve ortadaki bardağa temiz su sağlayın. Saksı karışımını hafifçe sulayın ve özellikle soğuk aylarda iyice süzülmesini sağlayın."
     }
   },
   "sources": {

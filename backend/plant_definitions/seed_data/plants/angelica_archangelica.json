@@ -42,7 +42,10 @@
           "hi": "धूप/आंशिक छाया",
           "zh": "全日照/半阴",
           "ja": "日向〜半日陰",
-          "ko": "양지/반그늘"
+          "ko": "양지/반그늘",
+          "id": "Matahari penuh hingga teduh sebagian",
+          "ru": "Солнце или полутень",
+          "tr": "Güneş veya yarı gölge"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "उपजाऊ, नम, निकासी",
           "zh": "肥沃湿润, 排水好",
           "ja": "肥沃で湿り, 排水良",
-          "ko": "비옥·습윤·배수"
+          "ko": "비옥·습윤·배수",
+          "id": "Media subur, lembap, drainase baik",
+          "ru": "Питательная влажная дренажная смесь",
+          "tr": "Besinli, nemli, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मिट्टी नम रखें",
           "zh": "保持均匀湿润",
           "ja": "土を均一に湿らす",
-          "ko": "흙을 고르게 촉촉"
+          "ko": "흙을 고르게 촉촉",
+          "id": "Jaga agar tetap lembab secara merata",
+          "ru": "Держите равномерно влажным",
+          "tr": "Eşit derecede nemli tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等养护",
           "ja": "手入れは中程度",
-          "ko": "관리 보통"
+          "ko": "관리 보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "ठंडा: 5–20°C",
           "zh": "凉爽：5–20°C",
           "ja": "涼しい: 5–20°C",
-          "ko": "서늘함: 5–20°C"
+          "ko": "서늘함: 5–20°C",
+          "id": "Dingin: 5–20°C",
+          "ru": "Круто: 5–20°C",
+          "tr": "Harika: 5–20°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "सामान्य नमी ठीक",
           "zh": "正常湿度即可",
           "ja": "普通の湿度で可",
-          "ko": "보통 습도면 충분합니다"
+          "ko": "보통 습도면 충분합니다",
+          "id": "Kelembapan rata-rata baik-baik saja",
+          "ru": "Средняя влажность в порядке",
+          "tr": "Ortalama nem gayet iyi"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "ऊँचा द्विवर्षीय पौधा",
           "zh": "高大二年生草本",
           "ja": "背の高い二年草",
-          "ko": "키 큰 2년생 초본"
+          "ko": "키 큰 2년생 초본",
+          "id": "Ramuan dua tahunan yang tinggi",
+          "ru": "Высокое двулетнее травянистое растение.",
+          "tr": "Uzun iki yılda bir bitki"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "सूखापन/गर्मी से बचें",
           "zh": "避免干旱与高温",
           "ja": "乾燥と暑さを避ける",
-          "ko": "건조·고온 피하기"
+          "ko": "건조·고온 피하기",
+          "id": "Hindari kekeringan & panas",
+          "ru": "Избегайте засухи и жары",
+          "tr": "Kuraklık ve sıcaktan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶发虫害",
           "ja": "害虫は時々",
-          "ko": "해충 가끔"
+          "ko": "해충 가끔",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "안젤리카",
       "description": "Angelica archangelica 는 향이 있는 키 큰 2년생 허브입니다. 비옥한 흙을 고르게 촉촉하게 유지하고, 양지부터 반그늘에서 잘 자랍니다. 흙이 마르지 않게 관리하며, 수액은 햇빛에서 피부 자극을 줄 수 있습니다."
+    },
+    "id": {
+      "common_name": "Taman Angelica",
+      "description": "Angelica archangelica adalah ramuan dua tahunan yang tinggi dan aromatik. Tumbuh paling baik di tanah subur yang selalu lembab, di bawah sinar matahari penuh hingga teduh parsial. Jaga agar campuran pot tidak mengering, dan tangani getahnya dengan hati-hati karena dapat mengiritasi kulit jika terkena sinar matahari."
+    },
+    "ru": {
+      "common_name": "Анжелика садовая",
+      "description": "Angelica archangelica — высокая ароматная двулетняя трава. Лучше всего он растет на богатой, постоянно влажной почве, на солнце или в полутени. Следите за тем, чтобы почвенная смесь не высыхала, и обращайтесь с соком осторожно, так как он может вызвать раздражение кожи на солнце."
+    },
+    "tr": {
+      "common_name": "Bahçe meleği",
+      "description": "Angelica archangelica uzun, aromatik iki yıllık bir bitkidir. Tam güneşten kısmi gölgeye kadar sürekli nemli tutulan zengin toprakta en iyi şekilde büyür. Saksı karışımının kurumasını önleyin ve güneş ışığında cildi tahriş edebileceğinden özsuyu dikkatli bir şekilde tutun."
     }
   },
   "sources": {

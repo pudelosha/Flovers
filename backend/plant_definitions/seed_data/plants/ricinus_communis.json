@@ -42,7 +42,10 @@
           "hi": "पूर्ण सूर्य",
           "zh": "全日照",
           "ja": "日光",
-          "ko": "완전한 햇빛"
+          "ko": "완전한 햇빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好",
           "ja": "排水良好",
-          "ko": "배수가 잘 되는"
+          "ko": "배수가 잘 되는",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नियमित रूप से",
           "zh": "定期",
           "ja": "定期的に",
-          "ko": "정기적으로"
+          "ko": "정기적으로",
+          "id": "Secara teratur",
+          "ru": "Регулярно",
+          "tr": "Düzenli olarak"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "गर्म",
           "zh": "温暖",
           "ja": "暖かい",
-          "ko": "따뜻한"
+          "ko": "따뜻한",
+          "id": "Hangat",
+          "ru": "Теплый",
+          "tr": "Sıcak"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम",
           "zh": "低",
           "ja": "低い",
-          "ko": "낮은"
+          "ko": "낮은",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेजी से बढ़ने वाला",
           "zh": "快速生长",
           "ja": "成長が早い",
-          "ko": "빠르게 성장하는"
+          "ko": "빠르게 성장하는",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶尔害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "피마자",
       "description": "Ricinus communis, 또한 피마자로 알려진 이 식물은 빠르게 성장합니다. 완전한 햇빛, 규칙적인 물주기 및 잘 배수되는 토양이 필요합니다."
+    },
+    "id": {
+      "common_name": "Kacang Jarak",
+      "description": "Ricinus communis, juga dikenal sebagai Castor Bean, adalah tanaman yang tumbuh cepat. Tanaman ini membutuhkan sinar matahari penuh, penyiraman secara teratur, dan tanah yang memiliki drainase yang baik."
+    },
+    "ru": {
+      "common_name": "Касторовые бобы",
+      "description": "Ricinus communis, также известный как клещевина, представляет собой быстрорастущее растение. Ему требуется солнечный свет, регулярный полив и хорошо дренированная почва."
+    },
+    "tr": {
+      "common_name": "Hint Fasulyesi",
+      "description": "Hint Fasulyesi olarak da bilinen Ricinus communis hızlı büyüyen bir bitkidir. Tam güneş ışığı, düzenli sulama ve iyi drenajlı toprak gerektirir."
     }
   },
   "sources": {

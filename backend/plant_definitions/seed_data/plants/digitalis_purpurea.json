@@ -40,7 +40,10 @@
           "hi": "आंशिक धूप",
           "zh": "半阴到日照",
           "ja": "半日陰〜日向",
-          "ko": "반그늘~햇빛"
+          "ko": "반그늘~햇빛",
+          "id": "Matahari penuh hingga teduh sebagian",
+          "ru": "Солнце или полутень",
+          "tr": "Güneş veya yarı gölge"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "नम, जल-निकासी",
           "zh": "湿润且排水好",
           "ja": "湿り気+水はけ",
-          "ko": "촉촉+배수 좋게"
+          "ko": "촉촉+배수 좋게",
+          "id": "Media lembap, drainase baik",
+          "ru": "Влажный дренированный субстрат",
+          "tr": "Nemli, iyi drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "मिट्टी नम रखें",
           "zh": "保持均匀湿润",
           "ja": "乾かし過ぎない",
-          "ko": "과건조 피하기"
+          "ko": "과건조 피하기",
+          "id": "Jaga agar tetap lembab secara merata",
+          "ru": "Держите равномерно влажным",
+          "tr": "Eşit derecede nemli tutun"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等难度",
           "ja": "管理は普通",
-          "ko": "관리 보통"
+          "ko": "관리 보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "ठंडा 5–20°C",
           "zh": "偏凉 5–20°C",
           "ja": "涼しい 5–20°C",
-          "ko": "서늘 5–20°C"
+          "ko": "서늘 5–20°C",
+          "id": "Dingin 5–20°C",
+          "ru": "Круто 5–20°C",
+          "tr": "Harika 5–20°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सामान्य नमी",
           "zh": "一般湿度",
           "ja": "普通の湿度",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Kelembaban rata-rata",
+          "ru": "Средняя влажность",
+          "tr": "Ortalama nem"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "द्विवर्षीय, लंबा",
           "zh": "二年生高花序",
           "ja": "2年草・高花穂",
-          "ko": "2년생, 키 큼"
+          "ko": "2년생, 키 큼",
+          "id": "Dua tahunan, lonjakan tinggi",
+          "ru": "Двулетник, высокий колос",
+          "tr": "Bienal, uzun sivri uç"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "सूखा/जलभराव न",
           "zh": "避干旱与积水",
           "ja": "乾燥と過湿NG",
-          "ko": "건조·과습 피함"
+          "ko": "건조·과습 피함",
+          "id": "Hindari kekeringan/basah",
+          "ru": "Избегайте засухи/сырости",
+          "tr": "Kuraklıktan/ıslaklıktan kaçının"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "कभी-कभी एफिड",
           "zh": "偶有蚜虫",
           "ja": "時々アブラムシ",
-          "ko": "가끔 진딧물"
+          "ko": "가끔 진딧물",
+          "id": "Kadang: kutu daun",
+          "ru": "Иногда: тля",
+          "tr": "Bazen: yaprak biti"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "디기탈리스",
       "description": "Digitalis purpurea(디기탈리스)는 관상 가치을/를 위해 기르는 관상식물입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 Cool 5–20°C의 온도를 선호합니다. 젖어 있는 무거운 흙을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요. 모든 부위에 독성이 있으므로 어린이와 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Sarung tangan rubah biasa",
+      "description": "Digitalis purpurea, biasa disebut Foxglove, adalah tanaman tahunan dua tahunan atau berumur pendek yang ditanam untuk bunga berbentuk tabung yang tinggi. Tempatkan di tempat yang terang benderang atau terkena sinar matahari sebagian. Gunakan tanah dan air yang lembab dan memiliki drainase yang baik ketika lapisan atas mulai mengering. Semua bagiannya beracun, jadi jauhkan dari jangkauan hewan peliharaan dan anak-anak."
+    },
+    "ru": {
+      "common_name": "Наперстянка обыкновенная",
+      "description": "Digitalis purpurea, обычно называемый наперстянкой, представляет собой двулетнее или недолговечное многолетнее растение, выращиваемое из-за высоких колосьев трубчатых цветов. Поместите его на яркий уличный свет или на частичное солнце. Используйте влажную, хорошо дренированную почву и поливайте, когда верхний слой начнет высыхать. Все части ядовиты, поэтому держите его подальше от домашних животных и детей."
+    },
+    "tr": {
+      "common_name": "Ortak yüksük otu",
+      "description": "Yaygın olarak Yüksükotu olarak adlandırılan Digitalis purpurea, boru şeklindeki çiçeklerin uzun sivri uçları için yetiştirilen iki yılda bir veya kısa ömürlü çok yıllık bir bitkidir. Parlak dış mekan ışığına veya kısmi güneş ışığına yerleştirin. Üst katman kurumaya başladığında nemli, iyi drenajlı toprak ve su kullanın. Tüm parçaları zehirlidir, bu nedenle evcil hayvanlardan ve çocuklardan uzak tutun."
     }
   },
   "sources": {

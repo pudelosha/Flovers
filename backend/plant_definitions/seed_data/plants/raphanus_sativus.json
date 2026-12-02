@@ -42,7 +42,10 @@
           "hi": "पूरा सूरज",
           "zh": "全日照",
           "ja": "直射日光",
-          "ko": "직사광선"
+          "ko": "직사광선",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "良好排水",
-          "ko": "잘 배수됨"
+          "ko": "잘 배수됨",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नियमित पानी देना",
           "zh": "定期浇水",
           "ja": "定期的に水やり",
-          "ko": "정기적인 물주기"
+          "ko": "정기적인 물주기",
+          "id": "Penyiraman secara teratur",
+          "ru": "Регулярный полив",
+          "tr": "Düzenli sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "उगाने में आसान",
           "zh": "容易种植",
           "ja": "育てやすい",
-          "ko": "키우기 쉬움"
+          "ko": "키우기 쉬움",
+          "id": "Mudah tumbuh",
+          "ru": "Легко выращивать",
+          "tr": "Büyümesi kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "ठंडा से मध्यम",
           "zh": "寒冷到适中",
           "ja": "涼しいから適度",
-          "ko": "서늘한 기온에서 적당함"
+          "ko": "서늘한 기온에서 적당함",
+          "id": "Dingin hingga sedang",
+          "ru": "От прохладного до умеренного",
+          "tr": "Orta ila soğuk"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम से मध्यम",
           "zh": "低到中等",
           "ja": "低から中程度",
-          "ko": "낮음에서 중간"
+          "ko": "낮음에서 중간",
+          "id": "Rendah hingga sedang",
+          "ru": "От низкого до среднего",
+          "tr": "Düşük ila orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज़ी से बढ़ता है",
           "zh": "快速生长",
           "ja": "成長が速い",
-          "ko": "빠르게 성장"
+          "ko": "빠르게 성장",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "水やり過ぎに注意",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "무",
       "description": "Raphanus sativus는 빠르게 자라는 식용 식물로, 주로 그 뿌리를 재배하여 샐러드나 간식으로 생으로 먹습니다."
+    },
+    "id": {
+      "common_name": "Lobak",
+      "description": "Raphanus sativus merupakan tanaman pangan yang tumbuh cepat, umumnya ditanam untuk diambil akarnya yang sering dikonsumsi mentah dalam salad atau sebagai camilan."
+    },
+    "ru": {
+      "common_name": "Редис",
+      "description": "Raphanus sativus — быстрорастущее съедобное растение, которое обычно выращивают ради корня, который часто употребляют в сыром виде в салатах или в качестве закуски."
+    },
+    "tr": {
+      "common_name": "turp",
+      "description": "Raphanus sativus, genellikle salatalarda veya atıştırmalık olarak çiğ olarak tüketilen kökü için yetiştirilen, hızlı büyüyen yenilebilir bir bitkidir."
     }
   },
   "sources": {

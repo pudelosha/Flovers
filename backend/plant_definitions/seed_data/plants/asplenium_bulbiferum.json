@@ -42,7 +42,10 @@
           "hi": "अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "उपजाऊ, जलनिकास",
           "zh": "肥沃排水好",
           "ja": "肥沃で排水性",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media subur, drainase baik",
+          "ru": "Питательный дренированный субстрат",
+          "tr": "Besinli, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "सदैव नम",
           "zh": "保持湿润",
           "ja": "常に湿り気",
-          "ko": "항상 촉촉"
+          "ko": "항상 촉촉",
+          "id": "Jaga agar tetap lembab secara merata",
+          "ru": "Держите равномерно влажным",
+          "tr": "Eşit derecede nemli tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "16–24°C",
           "zh": "16–24°C",
           "ja": "16–24℃",
-          "ko": "16–24°C"
+          "ko": "16–24°C",
+          "id": "16–24°C",
+          "ru": "16–24°C",
+          "tr": "16–24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "नमी पसंद",
           "zh": "喜高湿度",
           "ja": "高湿度を好む",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Menyukai kelembapan tinggi",
+          "ru": "Любит повышенную влажность",
+          "tr": "Yüksek nemi sever"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "झुकी पत्तियाँ",
           "zh": "拱形叶",
           "ja": "弓なり葉",
-          "ko": "아치형 잎"
+          "ko": "아치형 잎",
+          "id": "Daun melengkung",
+          "ru": "Изгибающиеся листья",
+          "tr": "Kemerli yapraklar"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "सूखने न दें",
           "zh": "避免干燥",
           "ja": "乾燥注意",
-          "ko": "건조 주의"
+          "ko": "건조 주의",
+          "id": "Hindari kekeringan",
+          "ru": "Избегайте пересыхания",
+          "tr": "Kurumaktan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶有害虫",
           "ja": "まれに害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "마더 고사리",
       "description": "Asplenium bulbiferum는 잎에서 새 개체가 자라는 고사리입니다. 밝은 간접광과 촉촉한 토양을 선호합니다."
+    },
+    "id": {
+      "common_name": "Ibu pakis",
+      "description": "Asplenium bulbiferum adalah pakis subur yang dikenal menghasilkan planlet kecil di daunnya. Ia lebih menyukai cahaya terang tidak langsung dan tanah di dalam ruangan yang selalu lembab."
+    },
+    "ru": {
+      "common_name": "Мать папоротник",
+      "description": "Asplenium bulbiferum — пышный папоротник, известный тем, что на его листьях образуются небольшие ростки. Предпочитает яркий непрямой свет и постоянно влажную почву в помещении."
+    },
+    "tr": {
+      "common_name": "Anne eğreltiotu",
+      "description": "Asplenium bulbiferum, yapraklarında küçük bitkicikler üretmesiyle bilinen yemyeşil bir eğreltiotudur. İç mekanlarda parlak dolaylı ışığı ve sürekli nemli toprağı tercih eder."
     }
   },
   "sources": {

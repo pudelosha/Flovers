@@ -40,7 +40,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "日当たり良好",
-          "ko": "강한 햇빛"
+          "ko": "강한 햇빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "तेजी से जल निकासी",
           "zh": "排水良好颗粒土",
           "ja": "水はけの良い土",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media berbutir, drainase baik",
+          "ru": "Крупнозернистый дренированный грунт",
+          "tr": "İri taneli, iyi drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水やり",
-          "ko": "완전 건조 후 물"
+          "ko": "완전 건조 후 물",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "10-35°C",
           "zh": "10-35°C",
           "ja": "10-35°C",
-          "ko": "10-35°C"
+          "ko": "10-35°C",
+          "id": "10-35°C",
+          "ru": "10-35°C",
+          "tr": "10-35°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "कम नमी ठीक",
           "zh": "低湿度也可",
           "ja": "低湿度に耐えます",
-          "ko": "낮은 습도를 견딥니다"
+          "ko": "낮은 습도를 견딥니다",
+          "id": "Menoleransi kelembaban rendah",
+          "ru": "Переносит низкую влажность",
+          "tr": "Düşük nemi tolere eder"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमी वृद्धि",
           "zh": "生长缓慢",
           "ja": "成長はゆっくり",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Kaktus bulat, tumbuh lambat",
+          "ru": "Медленнорастущий шаровидный кактус",
+          "tr": "Yavaş büyüyen küresel kaktüs"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी से सड़न",
           "zh": "积水易腐烂",
           "ja": "過湿で腐りやすい",
-          "ko": "과습 시 부패"
+          "ko": "과습 시 부패",
+          "id": "Rawan membusuk jika basah",
+          "ru": "Склонен к гниению при намокании",
+          "tr": "Islaksa çürümeye eğilimli"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "कभी-कभी मिलीबग",
           "zh": "偶有粉蚧",
           "ja": "まれにカイガラムシ",
-          "ko": "가끔 깍지벌레"
+          "ko": "가끔 깍지벌레",
+          "id": "Kadang: kutu putih",
+          "ru": "Иногда: мучнистые червецы",
+          "tr": "Bazen: unlu bit"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "데빌스 텅 배럴 선인장",
       "description": "멕시코 원산의 느리게 자라는 배럴형 선인장으로, 넓고 납작한 가시와 보라~자주색 꽃이 특징입니다. 강한 빛과 배수가 매우 좋은 흙이 필요합니다. 흙이 완전히 마른 뒤에만 물 주고 겨울에는 더 건조하게 관리하세요."
+    },
+    "id": {
+      "common_name": "Kaktus Tong Lidah Setan",
+      "description": "Kaktus tong Meksiko yang tumbuh lambat dengan duri lebar dan rata serta bunga berwarna ungu hingga magenta yang mencolok. Berikan cahaya yang sangat terang dan campuran yang berpasir dan cepat kering. Siram hanya setelah tanah benar-benar kering dan jaga agar tetap kering di musim dingin."
+    },
+    "ru": {
+      "common_name": "Кактус «бочонок языка дьявола»",
+      "description": "Медленнорастущий мексиканский бочкообразный кактус с широкими уплощенными колючками и эффектными цветками от пурпурного до пурпурного цвета. Дайте очень яркий свет и песчанистую, быстро высыхающую смесь. Поливайте только после полного высыхания почвы и поддерживайте ее в сухом состоянии зимой."
+    },
+    "tr": {
+      "common_name": "Şeytanın dil fıçısı kaktüsü",
+      "description": "Geniş, düzleştirilmiş dikenleri ve gösterişli mor ila macenta çiçekleri olan, yavaş büyüyen bir Meksika fıçı kaktüsü. Çok parlak ışık ve kumlu, hızlı akan bir karışım verin. Toprak tamamen kuruduktan sonra sulayın ve kışın daha kuru kalmasını sağlayın."
     }
   },
   "sources": {

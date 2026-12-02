@@ -42,7 +42,10 @@
           "hi": "पूरा सूरज",
           "zh": "充足阳光",
           "ja": "直射日光",
-          "ko": "강한 햇빛"
+          "ko": "강한 햇빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "水はけが良い",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适量",
           "ja": "適度",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "10–20°C",
           "zh": "10–20°C",
           "ja": "10–20°C",
-          "ko": "10–20°C"
+          "ko": "10–20°C",
+          "id": "10–20°C",
+          "ru": "10–20°C",
+          "tr": "10–20°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम से मध्यम",
           "zh": "低至中等",
           "ja": "低から中",
-          "ko": "낮음에서 중간"
+          "ko": "낮음에서 중간",
+          "id": "Rendah hingga sedang",
+          "ru": "От низкого до среднего",
+          "tr": "Düşük ila orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "5 मीटर तक",
           "zh": "最高5米",
           "ja": "最大5メートル",
-          "ko": "최대 5m"
+          "ko": "최대 5m",
+          "id": "Hingga 5 m",
+          "ru": "До 5 м",
+          "tr": "5 m'ye kadar"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 급수를 피하세요"
+          "ko": "과도한 급수를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "일반 라일락",
       "description": "Syringa vulgaris(일반 라일락)는 향기 나는 잎이나 씨앗을/를 위해 기르는 관목입니다. 매우 밝고 약간의 직사광이 드는 곳에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 낮은 습도와 약 10–20°C의 온도를 선호합니다. 과습을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Lilac biasa",
+      "description": "Syringa vulgaris, biasa disebut Common Lilac, merupakan tanaman semak yang ditanam untuk diambil daun atau bijinya yang aromatik. Tempatkan di tempat yang sangat terang dengan sedikit sinar matahari langsung. Gunakan tanah dan air yang dikeringkan dengan baik ketika lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan rendah hingga sedang dan suhu sekitar 10–20°C. Hindari menyiram secara berlebihan; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Обыкновенная сирень",
+      "description": "Syringa vulgaris, обычно называемый сиренью обыкновенной, представляет собой кустарник, выращиваемый ради ароматных листьев или семян. Поместите его на очень яркий свет, под прямые солнечные лучи. Используйте хорошо дренированную почву и поливайте, когда верхний слой почвенной смеси начнет высыхать. Предпочитает влажность от низкой до средней и температуру около 10 – 20°C. Избегайте чрезмерного полива; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Ortak Leylak",
+      "description": "Yaygın olarak Ortak Leylak olarak adlandırılan Syringa vulgaris, aromatik yapraklar veya tohumlar için yetiştirilen bir çalıdır. Doğrudan güneş ışığı alan, çok parlak bir ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında iyi drenajlı toprak ve su kullanın. Düşük ila orta nem ve 10–20°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

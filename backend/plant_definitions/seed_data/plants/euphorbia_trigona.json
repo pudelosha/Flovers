@@ -41,7 +41,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अच्छी जलनिकासी मिट्टी",
           "zh": "排水良好仙人掌土",
           "ja": "水はけの良い多肉土",
-          "ko": "배수 좋은 다육토"
+          "ko": "배수 좋은 다육토",
+          "id": "Media kaktus berbutir",
+          "ru": "Крупнозернистая смесь для кактусов",
+          "tr": "İri taneli kaktüs harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "सूखने पर ही पानी दें",
           "zh": "干透再浇",
           "ja": "乾いてから控えめに",
-          "ko": "말린 뒤 소량 관수"
+          "ko": "말린 뒤 소량 관수",
+          "id": "Biarkan media kering; siram sedikit",
+          "ru": "Давать просохнуть; скудный полив",
+          "tr": "Harç kurusun; az sulayın"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "15-27°C; ठंड से बचाएं",
           "zh": "15-27°C，怕冷",
           "ja": "15-27℃、寒さ注意",
-          "ko": "15-27°C, 냉해 주의"
+          "ko": "15-27°C, 냉해 주의",
+          "id": "15-27°C; hindari dingin",
+          "ru": "15-27°C; избегать холода",
+          "tr": "15-27°C; soğuktan kaçının"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "कम से सामान्य नमी",
           "zh": "干燥到普通湿度",
           "ja": "乾燥〜普通",
-          "ko": "건조~보통"
+          "ko": "건조~보통",
+          "id": "Udara kering hingga rata-rata",
+          "ru": "Сухой или средний воздух",
+          "tr": "Ortalama havaya kadar kuru"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "सीधा, धीमी वृद्धि",
           "zh": "直立，生长较慢",
           "ja": "直立でゆっくり成長",
-          "ko": "직립, 느린 생장"
+          "ko": "직립, 느린 생장",
+          "id": "Tegak, tumbuh lambat",
+          "ru": "Прямостоячий, медленнорастущий",
+          "tr": "Dik, yavaş büyüyen"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अधिक पानी से सड़न",
           "zh": "浇水过多易烂根",
           "ja": "水やり過多で腐る",
-          "ko": "과습 시 부패"
+          "ko": "과습 시 부패",
+          "id": "Membusuk karena terlalu banyak air",
+          "ru": "Гниль от чрезмерного полива",
+          "tr": "Aşırı sulamadan dolayı çürüme"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "मिलीबग; स्पाइडर माइट",
           "zh": "粉蚧；红蜘蛛",
           "ja": "カイガラムシ類、ハダニ",
-          "ko": "깍지벌레, 응애"
+          "ko": "깍지벌레, 응애",
+          "id": "Kutu putih, tungau laba-laba",
+          "ru": "Мучнистые червецы, паутинные клещи",
+          "tr": "Unlu bit, örümcek akarı"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "아프리칸 밀크 트리",
       "description": "선인장처럼 보이는 대극속 다육식물로, 능선이 있는 줄기가 곧게 자랍니다. 밝은 간접광에서 키우고 흙이 마른 뒤에만 물을 주세요. 흰 수액은 독성이 있으며 피부와 눈을 자극할 수 있습니다."
+    },
+    "id": {
+      "common_name": "Pohon susu Afrika",
+      "description": "Euphorbia sukulen mirip kaktus dengan batang tegak bergerigi dan daun berumur pendek. Simpan di tempat yang terkena cahaya terang tidak langsung dan siram hanya setelah campuran mengering. Getah susunya beracun dan dapat mengiritasi kulit dan mata."
+    },
+    "ru": {
+      "common_name": "Африканское молочное дерево",
+      "description": "Сочный молочай, похожий на кактус, с прямостоячими ребристыми стеблями и недолговечными листьями. Храните при ярком непрямом свете и поливайте только после высыхания смеси. Млечный сок токсичен и может раздражать кожу и глаза."
+    },
+    "tr": {
+      "common_name": "Afrika süt ağacı",
+      "description": "Dik, çıkıntılı gövdelere ve kısa ömürlü yapraklara sahip, kaktüs benzeri etli bir Euphorbia. Karışım kuruduktan sonra parlak dolaylı ışık ve su altında tutun. Sütlü özsu zehirlidir ve cildi ve gözleri tahriş edebilir."
     }
   },
   "sources": {

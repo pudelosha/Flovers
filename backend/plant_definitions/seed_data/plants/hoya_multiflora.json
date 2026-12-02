@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "排水良好的土壤",
           "ja": "排水の良い土",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी देना",
           "zh": "适量浇水",
           "ja": "適度に水やり",
-          "ko": "적당히 물 주기"
+          "ko": "적당히 물 주기",
+          "id": "Siram secukupnya",
+          "ru": "Поливайте умеренно",
+          "tr": "Orta derecede su"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम कठिनाई",
           "zh": "中等难度",
           "ja": "中程度の難易度",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "22–28°C",
           "zh": "22–28°C",
           "ja": "22–28°C",
-          "ko": "22–28°C"
+          "ko": "22–28°C",
+          "id": "22–28°C",
+          "ru": "22–28°C",
+          "tr": "22–28°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "适度湿度",
           "ja": "適度な湿度",
-          "ko": "중간 습도"
+          "ko": "중간 습도",
+          "id": "Kelembapan sedang",
+          "ru": "Умеренная влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा से मध्यम वृद्धि",
           "zh": "生长缓慢到中等",
           "ja": "成長は遅いから中程度",
-          "ko": "느리게 또는 중간 성장"
+          "ko": "느리게 또는 중간 성장",
+          "id": "Lambat hingga sedang",
+          "ru": "От медленного до умеренного",
+          "tr": "Yavaştan orta seviyeye"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避けてください",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "다꽃 호야",
       "description": "Hoya multiflora는 작은 별 모양의 꽃들이 모여 있는 향기로운 꽃송이로 유명한 열대성 덩굴 식물입니다. 중간 빛에서 잘 자라며 배수가 좋은 토양을 선호합니다."
+    },
+    "id": {
+      "common_name": "Pabrik Lilin Multifloral",
+      "description": "Hoya multiflora adalah tanaman merambat tropis yang terkenal dengan kumpulan bunga kecil berbentuk bintang yang harum. Ia tumbuh subur dalam cahaya sedang dan lebih menyukai tanah yang dikeringkan dengan baik."
+    },
+    "ru": {
+      "common_name": "Мультифлоральный восковой завод",
+      "description": "Hoya multiflora — тропическое вьющееся растение, известное своими ароматными гроздьями маленьких звездообразных цветов. Он хорошо растет при умеренном освещении и предпочитает хорошо дренированную почву."
+    },
+    "tr": {
+      "common_name": "Multifloral Balmumu Bitkisi",
+      "description": "Hoya multiflora, küçük yıldız şeklindeki çiçeklerden oluşan hoş kokulu kümeleriyle bilinen tropik bir tırmanma bitkisidir. Orta ışıkta gelişir ve iyi drenajlı toprakları tercih eder."
     }
   },
   "sources": {

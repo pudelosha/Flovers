@@ -42,7 +42,10 @@
           "hi": "तेज रोशनी",
           "zh": "全日照/强光",
           "ja": "日当たり良好",
-          "ko": "강한 빛/직사광"
+          "ko": "강한 빛/직사광",
+          "id": "Sinar matahari penuh/cerah",
+          "ru": "Полное солнце / яркий",
+          "tr": "Tam güneş / parlak"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "उपजाऊ, जलनिकासी",
           "zh": "肥沃、排水好",
           "ja": "肥沃で水はけ",
-          "ko": "비옥, 배수 좋게"
+          "ko": "비옥, 배수 좋게",
+          "id": "Media subur, drainase baik",
+          "ru": "Питательный дренированный субстрат",
+          "tr": "Besinli, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मिट्टी नम रखें",
           "zh": "保持均匀湿润",
           "ja": "均一に湿らせる",
-          "ko": "고르게 촉촉하게"
+          "ko": "고르게 촉촉하게",
+          "id": "Jaga agar tetap lembab secara merata",
+          "ru": "Держите равномерно влажным",
+          "tr": "Eşit derecede nemli tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "养护中等",
           "ja": "手入れ中程度",
-          "ko": "관리 보통"
+          "ko": "관리 보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "न्यूनतम 7–10°C",
           "zh": "最低7–10°C",
           "ja": "最低7–10°C",
-          "ko": "최저 7–10°C"
+          "ko": "최저 7–10°C",
+          "id": "Min 7–10°C",
+          "ru": "Мин. 7–10°C",
+          "tr": "Min 7–10°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम से अधिक",
           "zh": "中等到较高",
           "ja": "普通〜やや高め",
-          "ko": "보통~높음"
+          "ko": "보통~높음",
+          "id": "Rata-rata hingga tinggi",
+          "ru": "От среднего до высокого",
+          "tr": "Ortalamadan yükseğe"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेजी से बढ़ता",
           "zh": "生长快，灌木",
           "ja": "生長早い低木",
-          "ko": "빠름, 관목/소교목"
+          "ko": "빠름, 관목/소교목",
+          "id": "Cepat, semak/pohon",
+          "ru": "Быстрый, кустарник/дерево",
+          "tr": "Hızlı, çalı/ağaç"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "पाला व जलभराव नहीं",
           "zh": "怕霜冻，忌积水",
           "ja": "霜と過湿を避ける",
-          "ko": "서리·과습 피하기"
+          "ko": "서리·과습 피하기",
+          "id": "Tidak beku, tidak basah",
+          "ru": "Ни мороза, ни сырости",
+          "tr": "Don yok, ıslaklık yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "एफिड, माइट, व्हाइटफ्लाई",
           "zh": "蚜虫、螨、粉虱",
           "ja": "アブラムシ・ハダニ",
-          "ko": "진딧물·응애·가루이"
+          "ko": "진딧물·응애·가루이",
+          "id": "Kutu daun, tungau, kutu kebul",
+          "ru": "Тля, клещи, белокрылки",
+          "tr": "Yaprak biti, akar, beyazsinek"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "엔젤 트럼펫",
       "description": "큰 나팔 모양의 향기로운 꽃이 피는 내한성 약한 관목/소교목입니다. 매우 밝은 빛을 주고 생장기에는 흙을 고르게 촉촉하게 유지하세요. 겨울에는 약 7–10°C 이상으로 보온하며, 전 부위가 강한 독성을 가집니다."
+    },
+    "id": {
+      "common_name": "terompet malaikat",
+      "description": "Semak lembut atau pohon kecil dengan bunga besar, harum, berbentuk terompet. Berikan cahaya yang sangat terang dan jaga agar campuran pot tetap lembab selama pertumbuhan aktif. Lindungi dari suhu dingin dan simpan di atas sekitar 7–10°C; semua bagian sangat beracun."
+    },
+    "ru": {
+      "common_name": "Ангельская труба",
+      "description": "Нежный кустарник или небольшое деревце с крупными ароматными цветками трубчатой формы. Дайте очень яркий свет и поддерживайте почвенную смесь равномерно влажной во время активного роста. Защищать от холода и хранить при температуре выше 7–10°C; все части очень ядовиты."
+    },
+    "tr": {
+      "common_name": "Meleğin trompeti",
+      "description": "Büyük, hoş kokulu, trompet şeklinde çiçekleri olan narin bir çalı veya küçük bir ağaç. Çok parlak ışık verin ve aktif büyüme sırasında saksı karışımını eşit derecede nemli tutun. Soğuktan koruyun ve 7–10°C civarında tutun; tüm parçalar oldukça zehirlidir."
     }
   },
   "sources": {

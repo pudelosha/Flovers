@@ -41,7 +41,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "日なた",
-          "ko": "햇빛 많음"
+          "ko": "햇빛 많음",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "जलनिकासी, अम्लीय",
           "zh": "排水好，微酸",
           "ja": "水はけ良い酸性",
-          "ko": "배수 좋고 산성"
+          "ko": "배수 좋고 산성",
+          "id": "Media asam, drainase baik",
+          "ru": "Кислый дренированный субстрат",
+          "tr": "Asidik, iyi drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "ऊपर सूखे तो पानी",
           "zh": "表土干再浇",
           "ja": "表土が乾いたら",
-          "ko": "겉흙 마르면 물"
+          "ko": "겉흙 마르면 물",
+          "id": "Siram saat permukaan media kering",
+          "ru": "Поливать после подсыхания верха грунта",
+          "tr": "Harç yüzeyi kuruyunca sulayın"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "10°C से ऊपर",
           "zh": "保持>10°C",
           "ja": "10°C以上",
-          "ko": "10°C 이상"
+          "ko": "10°C 이상",
+          "id": "Jaga >10°C",
+          "ru": "Сохранить >10°C",
+          "tr": ">10°C'yi koruyun"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "सामान्य नमी",
           "zh": "室内正常湿度",
           "ja": "普通の湿度",
-          "ko": "일반 실내 습도"
+          "ko": "일반 실내 습도",
+          "id": "Biasa di dalam ruangan",
+          "ru": "Нормальный закрытый",
+          "tr": "Normal iç mekan"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "झाड़ी, मध्यम वृद्धि",
           "zh": "灌木，中等生长",
           "ja": "低木・中程度",
-          "ko": "관목, 중간 성장"
+          "ko": "관목, 중간 성장",
+          "id": "Semak, pertumbuhan sedang",
+          "ru": "Кустарник, среднего роста",
+          "tr": "Çalı, orta büyüme"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "जलभराव न करें",
           "zh": "避免积水",
           "ja": "過湿は避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari tanah yang basah",
+          "ru": "Избегайте сырой почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "स्केल, स्पाइडर माइट",
           "zh": "介壳虫、红蜘蛛",
           "ja": "カイガラムシ等",
-          "ko": "깍지벌레, 응애"
+          "ko": "깍지벌레, 응애",
+          "id": "Kutu perisai, tungau laba-laba",
+          "ru": "Щитовки, паутинные клещи",
+          "tr": "Kabuklu bit, örümcek akarı"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "병솔나무",
       "description": "호주 원산의 상록 관목으로 붉은 병솔 모양의 꽃과 레몬 향 나는 잎이 특징입니다. 강한 햇빛과 배수 좋은 약산성 배합토에서 잘 자랍니다. 겉흙이 마르면 물을 주고 추위를 피하며, 화분은 약 10°C에 실내로 옮기세요."
+    },
+    "id": {
+      "common_name": "Sikat botol berwarna merah tua",
+      "description": "Semak cemara dari Australia dengan paku bunga merah seperti semak botol dan daun beraroma lemon. Tumbuh di bawah sinar matahari penuh dalam campuran yang memiliki drainase baik dan sedikit asam. Siram saat lapisan atas mengering dan lindungi dari dingin; bawa kontainer dengan suhu sekitar 10°C."
+    },
+    "ru": {
+      "common_name": "Малиновая щетка для бутылок",
+      "description": "Вечнозеленый кустарник из Австралии с красными цветочными колосьями, похожими на бутылочную щетку, и листьями с ароматом лимона. Выращивайте на открытом солнце в хорошо дренируемой, слегка кислой смеси. Поливать по мере высыхания верхнего слоя и защищать от холода; принесите контейнеры примерно на 10°C."
+    },
+    "tr": {
+      "common_name": "Kızıl şişe fırçası",
+      "description": "Kırmızı şişe fırçasına benzeyen çiçek sivri uçları ve limon kokulu yaprakları olan Avustralya'dan yaprak dökmeyen çalı. İyi drenajlı, hafif asidik bir karışımda tam güneşte büyütün. Üst katman kuruyunca sulayın ve soğuktan koruyun; kapları 10°C civarına getirin."
     }
   },
   "sources": {

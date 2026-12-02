@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中くらいの光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी तरह से जल निकासी वाली मिट्टी",
           "zh": "良好排水的土壤",
           "ja": "水はけの良い土",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नियमित पानी देना",
           "zh": "定期浇水",
           "ja": "定期的な水やり",
-          "ko": "정기적인 물주기"
+          "ko": "정기적인 물주기",
+          "id": "Penyiraman secara teratur",
+          "ru": "Регулярный полив",
+          "tr": "Düzenli sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम कठिनाई",
           "zh": "中等难度",
           "ja": "中程度の難しさ",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "20–25°C",
           "zh": "20–25°C",
           "ja": "20–25°C",
-          "ko": "20–25°C"
+          "ko": "20–25°C",
+          "id": "20–25°C",
+          "ru": "20–25°C",
+          "tr": "20–25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "中等湿度",
           "ja": "中程度の湿度",
-          "ko": "중간 습도"
+          "ko": "중간 습도",
+          "id": "Kelembaban sedang",
+          "ru": "Средняя влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमी से मध्यम वृद्धि",
           "zh": "生长缓慢到中等",
           "ja": "遅いから中くらいの成長",
-          "ko": "느리거나 중간 성장"
+          "ko": "느리거나 중간 성장",
+          "id": "Pertumbuhan lambat hingga sedang",
+          "ru": "Медленный или умеренный рост",
+          "tr": "Yavaş ve orta düzeyde büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि के कीट",
           "zh": "偶尔出现的害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "붉은 잎",
       "description": "Iresine herbstii(붉은 잎)는 잎을/를 위해 기르는 요리용 허브입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 20–25°C의 온도를 선호합니다. 과습을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요. 순지르기를 하면 조밀한 형태를 유지하기 쉽습니다."
+    },
+    "id": {
+      "common_name": "daun darah",
+      "description": "Iresine herbstii, biasa disebut Bloodleaf, merupakan tanaman dedaunan berwarna-warni yang ditanam untuk menghasilkan daun berwarna merah hingga ungu. Tempatkan di tempat yang terang dan tersaring dengan cahaya hangat. Gunakan tanah dan air yang dikeringkan dengan baik saat lapisan atas mulai mengering. Menjepit batang membantu menjaga tanaman tetap kompak."
+    },
+    "ru": {
+      "common_name": "Кровавый Лист",
+      "description": "Iresine herbstii, обычно называемый Bloodleaf, представляет собой растение с яркой листвой, выращиваемое из-за листьев от красного до фиолетового цвета. Поместите его в яркий, фильтрованный свет и тепло. Используйте хорошо дренированную почву и поливайте, когда верхний слой начнет высыхать. Прищипывание стеблей помогает сохранить компактность растения."
+    },
+    "tr": {
+      "common_name": "Kanyaprağı",
+      "description": "Yaygın olarak Bloodleaf olarak adlandırılan Iresine herbstii, kırmızı ila mor yapraklar için yetiştirilen renkli bir bitkidir. Sıcak, parlak, filtrelenmiş ışığa yerleştirin. Üst katman kurumaya başladığında iyi drenajlı toprak ve su kullanın. Sapları sıkıştırmak bitkinin kompakt kalmasına yardımcı olur."
     }
   },
   "sources": {

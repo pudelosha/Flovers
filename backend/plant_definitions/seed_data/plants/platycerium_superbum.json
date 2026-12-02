@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 정도의 빛"
+          "ko": "중간 정도의 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好的排水性",
           "ja": "良好な排水性",
-          "ko": "잘 배수됨"
+          "ko": "잘 배수됨",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी",
           "zh": "适量浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा विकास",
           "zh": "生长缓慢",
           "ja": "成長遅い",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "कोई प्रत्यक्ष सूर्य नहीं",
           "zh": "避免直射阳光",
           "ja": "直射日光を避ける",
-          "ko": "직사광선 피하기"
+          "ko": "직사광선 피하기",
+          "id": "Tidak ada sinar matahari langsung",
+          "ru": "Нет прямого солнца",
+          "tr": "Doğrudan güneş yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "사슴뿔고사리",
       "description": "Platycerium superbum은 독특한 사슴뿔 모양의 잎으로 알려진 고사리입니다. 습하고 어두운 환경에서 잘 자라며, 실내 공간에서 인기 있는 선택입니다."
+    },
+    "id": {
+      "common_name": "Pakis Staghorn",
+      "description": "Platycerium superbum merupakan tumbuhan pakis yang terkenal dengan daunnya yang unik seperti tanduk. Tanaman ini tumbuh subur di lingkungan lembab dan minim cahaya, menjadikannya pilihan populer untuk ruangan dalam ruangan."
+    },
+    "ru": {
+      "common_name": "Олений папоротник",
+      "description": "Platycerium superbum — папоротник, известный своими уникальными листьями, похожими на рога. Он хорошо растет во влажной среде с низкой освещенностью, что делает его популярным выбором для внутренних помещений."
+    },
+    "tr": {
+      "common_name": "Geyik boynuzu eğreltiotu",
+      "description": "Platycerium superbum, boynuz benzeri benzersiz yapraklarıyla bilinen bir eğreltiotudur. Nemli, az ışıklı ortamlarda gelişir, bu da onu iç mekanlar için popüler bir seçim haline getirir."
     }
   },
   "sources": {

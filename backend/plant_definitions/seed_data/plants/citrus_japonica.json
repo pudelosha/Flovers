@@ -42,7 +42,10 @@
           "hi": "पूरा सूरज",
           "zh": "全日照",
           "ja": "日なた",
-          "ko": "직사광"
+          "ko": "직사광",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल-निकासी मिट्टी",
           "zh": "排水良好基质",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media jeruk berdrainase baik",
+          "ru": "Дренированная смесь для цитрусовых",
+          "tr": "Drenajlı narenciye harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नम, पर जलभराव नहीं",
           "zh": "保持微湿不积水",
           "ja": "適湿、過湿NG",
-          "ko": "적당히 촉촉하게"
+          "ko": "적당히 촉촉하게",
+          "id": "Bahkan lembab, tidak basah",
+          "ru": "Равномерная влажность, не сырость",
+          "tr": "Eşit nem, ıslak değil"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–24°C बेहतर",
           "zh": "18–24°C最佳",
           "ja": "18–24°C目安",
-          "ko": "18–24°C 적합"
+          "ko": "18–24°C 적합",
+          "id": "18–24°C terbaik",
+          "ru": "Лучший 18–24°C",
+          "tr": "En iyi 18–24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम से अधिक",
           "zh": "中等到偏高",
           "ja": "普通〜高め",
-          "ko": "보통~높음"
+          "ko": "보통~높음",
+          "id": "Rata-rata hingga lebih tinggi",
+          "ru": "От среднего до выше",
+          "tr": "Ortalamadan yükseğe"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा, लकड़ीदार",
           "zh": "生长慢，木本",
           "ja": "生長遅めの木本",
-          "ko": "느리게 자라는 목본"
+          "ko": "느리게 자라는 목본",
+          "id": "Semak yang lambat dan berkayu",
+          "ru": "Медленный, древесный кустарник",
+          "tr": "Yavaş, odunsu çalı"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "जलभराव से बचें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari genangan air",
+          "ru": "Избегайте заболачивания",
+          "tr": "Su basmasını önleyin"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "स्केल, मिलीबग, माइट",
           "zh": "介壳虫、粉蚧、螨",
           "ja": "カイガラムシ等",
-          "ko": "깍지벌레·응애"
+          "ko": "깍지벌레·응애",
+          "id": "Kutu perisai, kutu putih, tungau",
+          "ru": "Щитовки, мучнистые червецы, клещи",
+          "tr": "Kabuklu bit, unlu bit, akar"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "금귤",
       "description": "Citrus japonica(금귤)는 관상 가치을/를 위해 기르는 관상식물입니다. 매우 밝고 약간의 직사광이 드는 곳에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 Best 18–24°C의 온도를 선호합니다. 젖어 있는 무거운 흙을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Kumquat",
+      "description": "Citrus japonica biasa disebut Kumquat merupakan tanaman hias yang ditanam untuk wadah panen. Tempatkan di tempat yang sangat terang dengan sedikit sinar matahari langsung. Gunakan campuran jeruk yang dikeringkan dengan baik dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu ruangan rata-rata sekitar 18–24°C Terbaik. Hindari genangan air; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Кумкват",
+      "description": "Citrus japonica, обычно называемый кумкват, представляет собой декоративное растение, выращиваемое для сбора урожая в контейнерах. Поместите его на очень яркий свет, под прямые солнечные лучи. Используйте хорошо дренированную смесь для цитрусовых и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает среднюю влажность в помещении и температуру около Best 18 – 24°C. Избегайте заболачивания; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Kamkat",
+      "description": "Yaygın olarak Kumquat olarak adlandırılan Citrus japonica, konteyner hasadı için yetiştirilen bir süs bitkisidir. Doğrudan güneş ışığı alan, çok parlak bir ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında iyi drenajlı narenciye karışımı ve su kullanın. Ortalama oda nemini ve En İyi 18–24°C civarındaki sıcaklıkları tercih eder. Su basmasını önleyin; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

@@ -40,7 +40,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "日当たり良好",
-          "ko": "강한 햇빛"
+          "ko": "강한 햇빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "जल-निकासी वाली",
           "zh": "疏松排水好",
           "ja": "水はけ良い",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berbutir, drainase baik",
+          "ru": "Крупнозернистый дренированный грунт",
+          "tr": "İri taneli, iyi drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "सूखने पर ही पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水やり",
-          "ko": "마른 뒤 물주기"
+          "ko": "마른 뒤 물주기",
+          "id": "Biarkan media kering antarpenyiraman",
+          "ru": "Давать грунту просохнуть между поливами",
+          "tr": "Sulamalar arasında harç kurusun"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "10–30°C",
           "zh": "10–30°C",
           "ja": "10–30°C",
-          "ko": "10–30°C"
+          "ko": "10–30°C",
+          "id": "10–30°C",
+          "ru": "10–30°C",
+          "tr": "10–30°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "कम नमी",
           "zh": "低湿度",
           "ja": "乾燥に強い",
-          "ko": "건조 선호"
+          "ko": "건조 선호",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमी बढ़त",
           "zh": "生长缓慢",
           "ja": "生長は遅い",
-          "ko": "성장 느림"
+          "ko": "성장 느림",
+          "id": "Lambat hingga sedang",
+          "ru": "От медленного до умеренного",
+          "tr": "Yavaştan orta seviyeye"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "ज्यादा पानी नहीं",
           "zh": "忌积水",
           "ja": "水のやり過ぎ注意",
-          "ko": "과습 금지"
+          "ko": "과습 금지",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "मिलीबग/स्केल",
           "zh": "粉蚧、介壳虫",
           "ja": "カイガラムシ",
-          "ko": "깍지벌레"
+          "ko": "깍지벌레",
+          "id": "Kutu putih, kutu perisai",
+          "ru": "Мучнистые червецы, щитовки",
+          "tr": "Unlu bit, kabuklu bit"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "아가베 아메리카나",
       "description": "Agave americana는 큰 로제트형 다육식물로 단단하고 가시가 있는 잎이 특징입니다. 실내에서는 강한 빛과 배수가 좋은 선인장/다육용 흙이 필요합니다. 흙이 완전히 마른 뒤에 물을 주고, 겨울에는 물주기를 크게 줄이세요."
+    },
+    "id": {
+      "common_name": "Tanaman abad",
+      "description": "Agave americana adalah sukulen besar berbentuk roset yang ditanam karena daunnya yang kaku dan berduri. Di dalam ruangan dibutuhkan cahaya yang sangat terang dan campuran yang berpasir dan cepat kering. Siram hanya setelah campuran pot mengering, dan jaga agar tetap kering di musim dingin."
+    },
+    "ru": {
+      "common_name": "Вековой завод",
+      "description": "Agave americana — крупный суккулент, образующий розетку, выращиваемый из-за его жестких колючих листьев. В помещении ему нужен очень яркий свет и песчаная, быстро дренируемая смесь. Поливайте только после того, как почвенная смесь высохнет, и зимой держите ее намного суше."
+    },
+    "tr": {
+      "common_name": "Yüzyıl bitkisi",
+      "description": "Agave americana sert, dikenli yaprakları için yetiştirilen büyük, rozet şeklinde bir sukulenttir. İç mekanda çok parlak ışığa ve kumlu, hızlı akan bir karışıma ihtiyaç duyar. Sadece saksı karışımı kuruduktan sonra sulayın ve kışın daha kuru kalmasını sağlayın."
     }
   },
   "sources": {

@@ -41,7 +41,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 광선"
+          "ko": "중간 광선",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -82,7 +85,10 @@
           "hi": "मध्यम, अधिक पानी से बचें",
           "zh": "适量，避免过度浇水",
           "ja": "適度、過剰水やりを避ける",
-          "ko": "적당히, 과도한 물주기를 피하십시오"
+          "ko": "적당히, 과도한 물주기를 피하십시오",
+          "id": "Sedang, hindari penyiraman berlebihan",
+          "ru": "Умеренный, избегайте чрезмерного полива",
+          "tr": "Orta, aşırı sulamadan kaçının"
         }
       }
     },
@@ -101,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -120,7 +129,10 @@
           "hi": "10-20°C",
           "zh": "10-20°C",
           "ja": "10-20°C",
-          "ko": "10-20°C"
+          "ko": "10-20°C",
+          "id": "10-20°C",
+          "ru": "10-20°C",
+          "tr": "10-20°C"
         }
       }
     },
@@ -139,7 +151,10 @@
           "hi": "उच्च",
           "zh": "高",
           "ja": "高湿",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Tinggi",
+          "ru": "Высокий",
+          "tr": "Yüksek"
         }
       }
     },
@@ -180,7 +195,10 @@
           "hi": "मध्यम वृद्धि",
           "zh": "中等生长",
           "ja": "中程度の成長",
-          "ko": "보통 성장"
+          "ko": "보통 성장",
+          "id": "Pertumbuhan sedang",
+          "ru": "Умеренный рост",
+          "tr": "Orta büyüme"
         }
       }
     },
@@ -199,7 +217,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰水やりを避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -218,7 +239,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔出现的害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -271,6 +295,18 @@
     "ko": {
       "common_name": "일반 진달래",
       "description": "Rhododendron ponticum(일반 진달래)는 잎을/를 위해 기르는 관목입니다. 밝은 간접광 또는 여과광에 두세요. 약산성이고 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 10-20°C의 온도를 선호합니다. 과습을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Rhododendron Biasa",
+      "description": "Rhododendron ponticum, biasa disebut Common Rhododendron, merupakan tumbuhan perdu yang ditanam karena struktur dan dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang bersifat asam dan memiliki drainase yang baik serta air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 10-20°C. Hindari menyiram secara berlebihan; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Рододендрон обыкновенный",
+      "description": "Rhododendron ponticum, обычно называемый рододендроном обыкновенным, представляет собой кустарник, выращиваемый из-за его структуры и листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте кислую, хорошо дренированную почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает более высокую влажность и температуру около 10-20°C. Избегайте чрезмерного полива; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Ortak Ormangülü",
+      "description": "Yaygın olarak Ormangülü olarak adlandırılan Rhododendron ponticum, yapısı ve yaprakları nedeniyle yetiştirilen bir çalıdır. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında asidik, iyi drenajlı bir saksı karışımı ve su kullanın. Daha yüksek nemi ve 10-20°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

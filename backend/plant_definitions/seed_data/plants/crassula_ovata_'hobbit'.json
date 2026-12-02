@@ -40,7 +40,10 @@
           "hi": "तेज रोशनी / धूप",
           "zh": "强光/日照",
           "ja": "明るい光/日光",
-          "ko": "강한 빛/햇빛"
+          "ko": "강한 빛/햇빛",
+          "id": "Cahaya terang/matahari",
+          "ru": "Яркий свет/солнце",
+          "tr": "Parlak ışık / güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "जल-निकासी मिट्टी",
           "zh": "排水良好土",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media yang cepat mengalirkan air",
+          "ru": "Быстро просыхающий субстрат",
+          "tr": "Hızlı drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水やり",
-          "ko": "마른 후 물주기"
+          "ko": "마른 후 물주기",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "गर्म; पाला नहीं",
           "zh": "温暖，避霜冻",
           "ja": "暖かく霜は避ける",
-          "ko": "따뜻하게, 서리 금지"
+          "ko": "따뜻하게, 서리 금지",
+          "id": "Hangat; menghindari embun beku",
+          "ru": "Теплый; избегать мороза",
+          "tr": "Sıcak; dondan kaçınmak"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सामान्य नमी",
           "zh": "普通室内湿度",
           "ja": "一般的な室内湿度",
-          "ko": "보통 실내 습도"
+          "ko": "보통 실내 습도",
+          "id": "Rata-rata di dalam ruangan",
+          "ru": "Средний в помещении",
+          "tr": "Ortalama iç mekan"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमी, सघन वृद्धि",
           "zh": "生长慢，紧凑",
           "ja": "成長遅めでコンパクト",
-          "ko": "느리게, 콤팩트"
+          "ko": "느리게, 콤팩트",
+          "id": "Semak yang lambat dan padat",
+          "ru": "Медленный, компактный кустарник.",
+          "tr": "Yavaş, kompakt çalı"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी से सड़न",
           "zh": "易烂根",
           "ja": "根腐れに注意",
-          "ko": "과습 시 뿌리썩음"
+          "ko": "과습 시 뿌리썩음",
+          "id": "Rawan busuk akar",
+          "ru": "Склонен к корневой гнили",
+          "tr": "Kök çürümesine eğilimli"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "मिलीबग, माइट्स",
           "zh": "粉蚧、红蜘蛛",
           "ja": "コナカイガラムシ等",
-          "ko": "깍지벌레, 응애"
+          "ko": "깍지벌레, 응애",
+          "id": "Kutu putih, tungau",
+          "ru": "Мучнистые червецы, клещи",
+          "tr": "Unlu bit, akar"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "호빗 비취나무",
       "description": "관상용 비취나무의 컴팩트한 품종으로, 관 모양 잎과 목질화된 줄기가 특징입니다. 매우 밝은 빛과 배수가 좋은 다육이용 흙이 필요합니다. 흙이 충분히 마른 뒤 물을 주고 겨울에는 더 줄이세요."
+    },
+    "id": {
+      "common_name": "Giok hobbit",
+      "description": "Kultivar tanaman giok yang kompak dengan daun berbentuk tabung dan berbentuk sendok serta kebiasaan berkayu seperti pohon. Berikan cahaya yang sangat terang dan campuran sukulen yang cepat kering. Siram hanya setelah campuran pot mengering dengan baik, dan jaga agar tetap kering di musim dingin."
+    },
+    "ru": {
+      "common_name": "Хоббитский нефрит",
+      "description": "Компактный сорт нефритового растения с трубчатыми, ложковидными листьями и древесной древовидной формой кроны. Обеспечьте очень яркий свет и быстро истощающуюся сочную смесь. Поливайте только после того, как почвенная смесь хорошо высохнет, зимой держите ее в сухости."
+    },
+    "tr": {
+      "common_name": "Hobbit yeşim",
+      "description": "Boru şeklinde, kaşık şeklinde yaprakları ve odunsu, ağaca benzer bir alışkanlığı olan kompakt bir yeşim bitkisi çeşidi. Çok parlak ışık ve hızlı süzülen sulu bir karışım sağlayın. Sadece saksı karışımı iyice kuruduktan sonra sulayın ve kışın daha kuru tutun."
     }
   },
   "sources": {

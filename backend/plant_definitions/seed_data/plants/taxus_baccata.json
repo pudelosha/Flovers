@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 조명"
+          "ko": "중간 조명",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "良好な排水",
-          "ko": "잘 배수된"
+          "ko": "잘 배수된",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी",
           "zh": "中等浇水",
           "ja": "中程度の水やり",
-          "ko": "중간 물주기"
+          "ko": "중간 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Средний полив",
+          "tr": "Orta sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "ठंडा से मध्यम",
           "zh": "凉爽至适中",
           "ja": "涼しいから中程度",
-          "ko": "차가운에서 적당한"
+          "ko": "차가운에서 적당한",
+          "id": "Dingin hingga sedang",
+          "ru": "От прохладного до умеренного",
+          "tr": "Orta ila soğuk"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "中等湿度",
           "ja": "中程度の湿度",
-          "ko": "중간 습도"
+          "ko": "중간 습도",
+          "id": "Kelembaban sedang",
+          "ru": "Средняя влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा विकास",
           "zh": "缓慢生长",
           "ja": "遅い成長",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अत्यधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過度の水やりを避けてください",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "영국주목",
       "description": "Taxus baccata는 느리게 자라는 상록수입니다. 섭취하면 독성이 있으며, 중간 정도의 빛과 잘 배수되는 토양을 선호합니다."
+    },
+    "id": {
+      "common_name": "Bahasa Inggris Ya",
+      "description": "Taxus baccata adalah pohon yang tumbuh lambat dan selalu hijau. Ini beracun jika tertelan dan lebih menyukai tanah yang ringan dan memiliki drainase yang baik."
+    },
+    "ru": {
+      "common_name": "Английский тис",
+      "description": "Taxus baccata — медленнорастущее вечнозеленое дерево. Он токсичен при попадании в организм и предпочитает среднелегкие и хорошо дренированные почвы."
+    },
+    "tr": {
+      "common_name": "İngilizce Porsuk Ağacı",
+      "description": "Taxus baccata yavaş büyüyen, yaprak dökmeyen bir ağaçtır. Yutulması halinde zehirlidir ve orta derecede hafif ve iyi drenajlı toprağı tercih eder."
     }
   },
   "sources": {
