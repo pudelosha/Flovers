@@ -88,3 +88,14 @@ it('opens device pairing without rendering or navigating with the PoP', () => {
   expect(JSON.stringify(view.toJSON())).not.toContain(qr.pop);
   expect(mockNavigation.navigate).not.toHaveBeenCalled();
 });
+
+it('fills taller viewports while reserving the bottom navigation and chart-style gap', () => {
+  const view = render(<ScannerScreen />);
+  fireEvent(view.getByTestId('scanner-instructions-card'), 'layout', { nativeEvent: { layout: { height: 300 } } });
+  fireEvent(view.getByTestId('scanner-layout'), 'layout', { nativeEvent: { layout: { height: 800 } } });
+  const first = StyleSheet.flatten(view.getByTestId('scanner-camera-frame').props.style).height;
+  expect(first - SCANNER_CAMERA_OVERLAP).toBeGreaterThan(320);
+  fireEvent(view.getByTestId('scanner-layout'), 'layout', { nativeEvent: { layout: { height: 900 } } });
+  const second = StyleSheet.flatten(view.getByTestId('scanner-camera-frame').props.style).height;
+  expect(second - first).toBe(100);
+});
