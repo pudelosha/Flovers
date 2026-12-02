@@ -21,7 +21,8 @@
         "heading": "Measurement types",
         "body": [
           "Charts are available for the following parameters: air temperature, air humidity, light level, and soil moisture (depending on what the device provides).",
-          "You select the parameter using the buttons under the chart (Temp, Hum, Light, Moist)."
+          "You select the parameter using the buttons under the chart (Temp, Hum, Light, Moist).",
+          "Choose average, minimum or maximum in the chart menu. The small unit label includes the selected aggregation, for example avg %, min °C or max lx, translated into your language. Changing the period or aggregation refreshes the chart data without replacing the whole tile."
         ]
       },
       {

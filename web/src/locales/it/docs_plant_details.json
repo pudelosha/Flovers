@@ -54,10 +54,9 @@
       {
         "heading": "Ultime misurazioni",
         "body": [
-          "Se la pianta è collegata a un dispositivo di misurazione, qui trovi gli ultimi dati dei sensori.",
-          "Sono supportate le misurazioni di temperatura dell'aria, umidità dell'aria, intensità della luce e umidità del terreno.",
-          "Accanto agli ultimi valori vedi la data e l'ora dell'ultima misurazione ricevuta.",
-          "Tocca il valore o l’icona di una singola misurazione per aprirne lo storico. Il titolo e lo sfondo del riquadro non aprono i grafici."
+          "Quando un dispositivo è collegato, Letture mostra gli ultimi risultati, l'ora dell'ultima lettura e una tabella dei valori medi, minimi e massimi per le ultime 24 ore.",
+          "Tocca un'icona o un valore di lettura per aprire la cronologia delle letture per quella metrica. Quando è abilitata una pompa, Irrigazione mostra i controlli di programmazione e l'ultimo funzionamento della pompa.",
+          "Quando nessun dispositivo è collegato, il pannello spiega come aggiungere un dispositivo in Letture, richiedere il codice campione legacy, aprire grafici e utilizzare le funzionalità opzionali della pompa. Questa spiegazione non viene mostrata per un dispositivo collegato."
         ]
       },
       {

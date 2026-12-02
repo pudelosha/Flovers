@@ -13,10 +13,9 @@
       {
         "heading": "Adım 01 – Bir ev bitkisi tanımı seçin (isteğe bağlı)",
         "body": [
-          "Arama alanını kullanarak ev bitkisi Tanımlarını (yerleşik tür profilleri) arayabilirsiniz.",
-          "Arama girişinin altında hızlı bir kısayol olarak popüler iç mekan bitkilerinin bir listesini bulacaksınız.",
-          "İsteğe bağlı olarak ev bitkisi Tanıma'yı kullanabilirsiniz: tarama düğmesine dokunun, bir fotoğraf çekin veya seçin; sistem en iyi 3 eşleşmeyi döndürecektir.",
-          "Bir tanıma önerisini kabul ederseniz seçilen ev bitkisi Tanımı, yeni ev bitkisi örneğine uygulanır."
+          "İlk döşemede tam genişlikte Tesisi tara düğmesi ve tam genişlikte arama alanı bulunur. Tanıma, bir fotoğraftan en fazla üç aday tanımı sunar.",
+          "Popüler bitkiler aşağıda iki sütunlu bir resim tablosunda görünür. Popüler bir tesise dokunduğunuzda onu seçer ve 2 adımındaki tanım ayrıntılarını açar.",
+          "Bir arama sonucu seçildiğinde tanım seçilir ancak 1 adımında kalır; devam etmek için İleri'ye basın. Bir tanımın bağlanması isteğe bağlıdır."
         ]
       },
       {
@@ -29,19 +28,21 @@
       {
         "heading": "Adım 03 — Bir konum seçin (gerekli)",
         "body": [
-          "Ev bitkisinin tutulduğu Konumu seçin (örn. Mutfak, Oturma odası, Balkon).",
+          "Bitkinin tutulduğu Konumu seçin (örn. Mutfak, Oturma odası, Balkon).",
           "Ayrıca bu adımdan doğrudan yeni bir Konum da ekleyebilirsiniz.",
-          "Şu anda devam etmek için bir Konum seçmek zorunludur."
+          "Şu anda devam etmek için bir Konum seçmek zorunludur.",
+          "Konum formu, Konumlar ekranıyla aynı İç Mekan, Dış Mekan ve Diğer seçiciyi kullanır. Sihirbazdan çıkmadan burada bir konum oluşturabilirsiniz."
         ]
       },
       {
         "heading": "Adım 04 — Maruz kalma (isteğe bağlı ölçümler)",
         "body": [
-          "Bu adım, ev bitkisinin maruz kalma bağlamını yakalamanıza yardımcı olur: yön, ışık seviyesi ve pencereye olan mesafe.",
+          "Bu adım, bitkinin maruz kalma bağlamını yakalamanıza yardımcı olur: yön, ışık seviyesi ve pencereye olan mesafe.",
           "Pusula izinleri verilirse yön telefon pusulası kullanılarak ölçülebilir.",
-          "Otomatik ışık ölçümü yalnızca desteklenen Android cihazlarda çalışır. iOS’ta ışık düzeyini elle seçin. Yön ölçümü de uyumlu sensör gerektirir.",
-          "Bu adımı atlamak parlak dolaylı ışık, doğu ve 20 cm varsayılanlarını korur. Bu değerleri değiştirmemek tek başına bakım aralıklarını yeniden ayarlamaz.",
-          "Oluşturma sihirbazı ve Bitkiyi düzenle, düğme yazılarının tek satıra sığması için kısa yerel yön adlarını kullanır. Bitki ayrıntılarında tam yön adları korunur."
+          "Otomatik ışık ölçümü yalnızca desteklenen Android cihazlarda kullanılabilir. iOS'ta ışık düzeyini manuel olarak seçin. Pusula okumaları aynı zamanda uyumlu donanıma da bağlıdır.",
+          "Bu adımın atlanması varsayılan ayarları korur: parlak dolaylı ışık, Doğu ve 20 cm. Bu varsayılan ayarlara dokunulmadan bırakılması, tek başına bakım aralıklarının yeniden ayarlanması anlamına gelmez.",
+          "Sihirbaz ve Düzenleme tesisi, yön düğmelerinin tek bir satıra sığması için kısa, yerelleştirilmiş pusula etiketleri kullanır. Tam yön adları Tesis ayrıntılarında mevcuttur.",
+          "Yön, yerelleştirilmiş bölümlenmiş bir seçici kullanır. Işığı ve yönü ölç, geri sayım ve ilerleme çubuğuyla birlikte beş saniyelik bir ölçümü açar. Telefonu düz tutun, üst kenarını pencereye doğru tutun, Ölç'e ve ardından Sonucu Uygula'ya basın; manuel seçimler kullanılabilir durumda kalır."
         ]
       },
       {
@@ -55,7 +56,7 @@
         "heading": "Adım 06 — Otomatik görevler (ev bitkisi Tanımı kullanıldığında isteğe bağlı)",
         "body": [
           "Ev bitkiniz bir ev bitkisi Tanımına bağlıysa Flovers, tanımın bakım tercihlerine göre otomatik olarak hatırlatıcılar/görevler oluşturabilir.",
-          "Otomatik görev oluşturmaya izin vermek için ana onay kutusunu etkinleştirin, ardından hangi görev türlerinin oluşturulması gerektiğini seçin (örn. sulama, buğulama, gübreleme, saksı değişimi, bakım).",
+          "Otomatik görev oluşturmayı etkinleştirin, ardından desteklenen önerilen görev türlerini seçin: sulama, sisleme, gübreleme, budama, bakım ve saksı değiştirme. Önerilen türler ve aralıklar seçilen tanımdan gelir; her bitkinin her türe ihtiyacı yoktur.",
           "Önerilen aralıklar seçilen ev bitkisi Tanımına dayalıdır ve mevcut olduğunda Maruziyet ve Kap/Toprak değerleri kullanılarak ayarlanabilir.",
           "Daha sonra manuel olarak hatırlatıcı oluşturmayı tercih ederseniz bu adımı tamamen atlayabilirsiniz."
         ]

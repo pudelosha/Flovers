@@ -5,9 +5,9 @@
       {
         "heading": "A cosa serve lo Scanner QR",
         "body": [
-          "Lo scanner legge i codici QR che hai generato in Flovers per le tue piante.",
-          "Puoi stampare un codice e attaccarlo al vaso. In seguito ti basterà scansionarlo per aprire la pianta giusta nell’app.",
-          "Così trovi rapidamente la tua pianta senza cercarla nell’elenco."
+          "Lo scanner riconosce sia i codici QR dell'impianto che i codici QR dei dispositivi di fabbrica. Codici impianto aperti Dettagli impianto; i codici dispositivo avviano l'associazione del dispositivo solo per il proprietario.",
+          "Stampa un codice pianta e attaccalo al vaso per un accesso rapido. Un codice QR non garantisce l'accesso all'impianto né sostituisce le autorizzazioni dell'account.",
+          "Lo stesso scanner e le stesse istruzioni vengono utilizzati quando si sceglie Associa dispositivo in Configurazione dispositivo."
         ]
       },
       {
@@ -21,25 +21,25 @@
       {
         "heading": "Cosa contiene il codice QR",
         "body": [
-          "Un codice QR di Flovers contiene un riferimento univoco alla pianta, non il suo identificativo numerico nel database.",
-          "Quando riconosce il codice, l’app apre la pianta corrispondente.",
-          "Un codice QR non garantisce l'accesso da solo. Devi aver effettuato l'accesso come proprietario o avere un accesso di condivisione attivo alla pianta d'appartamento. I proprietari generano ed esportano il codice; i destinatari possono scansionare lo stesso codice per aprire la pianta d'appartamento."
+          "Un QR pianta contiene un riferimento opaco alla pianta, non il suo ID numerico del database. È necessario possedere l'impianto o avere accesso di condivisione attivo per aprirlo.",
+          "Un QR del dispositivo di fabbrica contiene l'identità dell'hardware e le informazioni sulla prova di possesso utilizzate per il provisioning Bluetooth sicuro. Mantieni l'etichetta privata; non è un codice impianto.",
+          "Solo il proprietario può accoppiare una tavola. La scansione del codice di un dispositivo non abilita di per sé l'irrigazione né conferma una connessione riuscita."
         ]
       },
       {
         "heading": "Cosa trovi dopo la scansione",
         "body": [
-          "Dopo una scansione riuscita, l’app apre automaticamente i Dettagli della pianta.",
-          "Qui trovi le informazioni sulla pianta, le sue attività e le ultime misurazioni, se è collegata a un dispositivo.",
-          "Puoi così accedere rapidamente a tutto ciò che riguarda quella pianta."
+          "Un codice impianto riconosciuto apre i dettagli dell'impianto se il tuo account ha accesso.",
+          "Un codice dispositivo riconosciuto apre l'accoppiamento per un dispositivo logico posseduto. Accendi la scheda, concedi i permessi Bluetooth richiesti e fornisci i dettagli della rete Wi-Fi 2.4 GHz.",
+          "L'accoppiamento viene confermato solo dopo che il backend verifica l'identità della scheda, il recente contatto autenticato e la configurazione applicata. Una sola connessione Bluetooth o Wi-Fi non è una conferma."
         ]
       },
       {
         "heading": "Dove trovare il codice QR della pianta",
         "body": [
-          "Nell’elenco Piante apri il menu della pianta che ti interessa e scegli l’opzione del codice QR.",
-          "Dettagli della pianta → ⋯ → Codice QR.",
-          "In entrambi i casi trovi lo stesso codice associato a quella pianta."
+          "Piante → menu della pianta → Mostra codice QR.",
+          "Dettagli della pianta → ⋯ → QR Code.",
+          "Queste azioni mostrano lo stesso codice impianto. Le etichette dei dispositivi di fabbrica sono separate e non vengono generate dalla finestra di dialogo QR dell'impianto."
         ]
       },
       {

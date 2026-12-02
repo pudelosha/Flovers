@@ -29,15 +29,16 @@
       {
         "heading": "Fotoğraf kartları ve düzenleme",
         "body": [
-          "Fotoğraflar da önizleme olmadan aynı kompakt gradyan kartı kullanır. Soldaki yuvarlak simge tam fotoğrafı açar. Kart bitkiyi, konumu, yükleme tarihini, fotoğrafı ekleyen sahibi ve notu gösterir. Menüde fotoğrafı görüntüleme, düzenleme, silme ve bitki ayrıntıları bulunur. Yalnızca sahip fotoğrafı, isteğe bağlı çekim tarihini ve notları değiştirebilir; paylaşım erişimi olanlar fotoğrafı ve ayrıntıları görebilir.",
-          "Fotoğraf önizlemesinde Önceki aynı bitkinin daha eski, Sonraki ise daha yeni fotoğrafını açar. Günlük listesine henüz yüklenmemiş fotoğraflar da gösterilebilir. Görselin altında yükleme tarihi ve saati yer alır. Yalnızca bir fotoğraf varsa düğmeler gizlenir; fotoğraf bulunmayan yöndeki düğme devre dışı kalır."
+          "Fotoğraf girişleri, görüntü önizlemesi olmayan kompakt degrade döşemeler kullanır. Resim simgesi fotoğrafın tamamını açar. Kutucuk, tesisi, konumu, yükleme tarihini, onu ekleyen kişiyi ve herhangi bir notu gösterir. Sahipler fotoğraflarını düzenleyebilir veya silebilir; paylaşılan görüntüleyenler bunları yalnızca görüntüleyebilir.",
+          "+ menüsündeki Galeri, erişilebilir tüm günlük fotoğraflarını, en yenisi ilk önce olmak üzere açar. Bitki açılır menüsü, galeriyi tek bir bitkiyle sınırlar veya hiçbir bitki seçilmediğinde tüm bitkileri gösterir.",
+          "Bir fotoğrafın kutucuğundan açılması, açılır menüden o bitkiyi seçer ve seçilen fotoğrafı açar. Daha eski bir fotoğraf için kaydırın veya Önceki'ni, daha yeni bir fotoğraf için Sonraki'yi kullanın. Yalnızca fotoğraf değişir; diyalog açık kalır. Tam görüntüyü gösterecek şekilde kaydırır ve yükleme tarihini ve saatini görüntüler."
         ]
       },
       {
         "heading": "Sıralama ve filtreler",
         "body": [
-          "Kayıt tarihi, bitki adı veya konuma göre sıralayın. Bitki, konum, tür veya tarih aralığına göre filtreleyin; yalnızca fotoğrafları görmek için Fotoğrafı seçin. Fotoğrafın kayıt tarihi eklenme zamanıdır; isteğe bağlı fotoğraf tarihi ayrıca gösterilir.",
-          "Aşağı kaydırdıkça eski kayıtlar otomatik olarak yüklenir. Sıralama ve filtreler, henüz ekranda görünmeyen kayıtlar da dahil olmak üzere günlüğün tamamına uygulanır."
+          "Giriş tarihine, tesis adına veya konuma göre sıralayın. Görev türü filtresi, Fotoğraf'ı değil, normal bakım görevi türlerini içerir. Fotoğraflara göz atmak ve bitki seçici için Galeri'yi kullanın.",
+          "Dergiye tesis, konum ve tarih filtreleri ve sunucu tarafı sayfalandırma uygulanır. Siz kaydırdıkça eski girişler yüklenir; bir fotoğrafın yükleme tarihi, isteğe bağlı fotoğraf tarihinden farklıdır."
         ]
       },
       {

@@ -51,7 +51,7 @@
     },
     {
       "q": "Le foto caricate per il riconoscimento delle piante vengono salvate?",
-      "a": "No. Le foto vengono elaborate sul server solo per riconoscere la pianta e non vengono conservate in modo permanente. Quando salvi, la foto viene ridimensionata e caricata in uno spazio privato sul server. Puoi vederla solo tu e le persone con cui la pianta è attualmente condivisa."
+      "a": "Le foto inviate solo per il riconoscimento delle piante non vengono salvate come foto della tua pianta o del tuo diario. Se salvi separatamente una foto di una pianta o aggiungi una foto di diario, questa verrà ridimensionata e archiviata privatamente sul server. Solo tu e gli utenti con accesso di condivisione attivo a quell'impianto potete visualizzarlo. I file sostituiti ed eliminati vengono ripuliti; l'eliminazione della pianta o dell'account rimuove anche le foto associate attraverso il processo di pulizia."
     },
     {
       "q": "Posso monitorare più piante contemporaneamente?",
@@ -87,11 +87,11 @@
     },
     {
       "q": "Con quale frequenza vengono aggiornati i dati dei sensori?",
-      "a": "Il firmware generato usa l’intervallo del dispositivo, di norma 60 minuti; il modulo accetta da 1 a 1440 minuti interi. Dopo una modifica va caricato il nuovo codice. Un firmware personalizzato può inviare dati più spesso, ma l’archiviazione rimane su base oraria."
+      "a": "L'intervallo di lettura predefinito è 60 minuti. Gli schizzi legacy compilano questo intervallo nel codice; le schede universali compatibili lo ricevono tramite la sincronizzazione della configurazione. Per impostazione predefinita, l'irrigazione manuale viene interrogata separatamente, una volta al minuto. Flovers salva le misurazioni in intervalli di un’ora. Se il dispositivo invia altri valori nella stessa ora, aggiorna la registrazione esistente senza crearne un’altra. Le misurazioni omesse dal nuovo invio restano conservate."
     },
     {
       "q": "Cosa succede se il dispositivo di misurazione non è più connesso?",
-      "a": "Il riquadro di un dispositivo attivo pulsa in rosso quando dall’ultima lettura è trascorso l’intervallo impostato. Se non è mai arrivata una lettura, il tempo parte dalla creazione del dispositivo. I dispositivi disattivati non generano questo avviso. In Aggiungi/Modifica dispositivo → Notifiche, il proprietario può attivare separatamente email e push per le letture mancanti. Entrambe le opzioni sono inizialmente disattivate e indipendenti dai riepiloghi giornalieri e dagli avvisi di umidità o irrigazione. Il server controlla ogni minuto e invia un avviso per canale per ogni interruzione. Dopo una nuova lettura, un’ulteriore interruzione può generare un altro avviso. Gli avvisi email e push per letture mancanti vengono inviati solo dopo due intervalli configurati senza letture (ad esempio, dopo 120 minuti con un intervallo di 60 minuti)."
+      "a": "L'intervallo di lettura è 1–1440 minuti, predefinito 60. Un avviso di lettura mancante inizia dopo il doppio dell'intervallo senza una nuova lettura; il riquadro lampeggia in rosso e gli avvisi tramite e-mail o push vengono inviati solo quando abilitati. In Aggiungi/Modifica dispositivo → Notifiche, il proprietario può attivare separatamente email e push per le letture mancanti. Entrambe le opzioni sono inizialmente disattivate e indipendenti dai riepiloghi giornalieri e dagli avvisi di umidità o irrigazione. Il server controlla ogni minuto e invia un avviso per canale per ogni interruzione. Dopo una nuova lettura, un’ulteriore interruzione può generare un altro avviso. Gli avvisi email e push per letture mancanti vengono inviati solo dopo due intervalli configurati senza letture (ad esempio, dopo 120 minuti con un intervallo di 60 minuti)."
     },
     {
       "q": "I dati dei sensori sono archiviati nel cloud?",

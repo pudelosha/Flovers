@@ -6,9 +6,12 @@
   },
   "title": "Capteurs, arrosage et API",
   "lead": [
-    "Cette page explique comment connecter tes capteurs et ta pompe à Flovers et utiliser l’API.",
-    "Ton appareil peut envoyer ses relevés, récupérer les demandes d’arrosage faites dans l’application et signaler la fin d’un arrosage.",
-    "Le programme Arduino ou ESP généré correspond aux réglages de ton appareil. Avec une pompe, il gère aussi l’arrosage. Sans pompe, il peut se limiter à l’envoi des mesures."
+    "Cette page documente comment les appareils IoT s'intègrent à Flovers.",
+    "Les appareils peuvent envoyer des relevés environnementaux au backend, vérifier si une tâche d'arrosage manuel a été programmée à partir de l'application mobile et signaler les fonctionnements de pompe terminés à Flovers.",
+    "Deux chemins sont pris en charge : les croquis Arduino générés par les anciens et le micrologiciel ESP32 universel compatible avec l'approvisionnement BLE.",
+    "Le couplage universel utilise des sessions de couplage authentifiées par le propriétaire et une identité matérielle d'usine. La configuration a des versions souhaitées et appliquées, reconnues par le conseil d'administration. Il n'y a pas de provisionnement SoftAP, de mise à jour OTA ou de fonctionnalité d'arrosage hors ligne dans cette implémentation.",
+    "Les paramètres d'exécution incluent l'intervalle de lecture, la durée de la pompe, l'état d'arrosage automatique, le seuil et le temps de refroidissement. Un tableau hors ligne peut laisser une mise à jour en attente. L’appairage et le remplacement n’activent pas automatiquement une pompe.",
+    "La construction d'un appareil nécessite de vérifier la tension, le câblage, l'étalonnage, le comportement des relais et la protection contre l'eau. Ne comptez pas sur un appareil non testé pour un arrosage sans surveillance."
   ],
   "firmwareIntro": {
     "title": "Ce que fait le programme sur ta carte",
@@ -25,7 +28,7 @@
       "signale la fin de l’arrosage"
     ],
     "defaultTiming": "Par défaut, le programme envoie les relevés une fois par heure et recherche les demandes manuelles une fois par minute. Une demande faite dans l’application peut ainsi être exécutée sans attendre le prochain relevé.",
-    "adjustmentNote": "Avant d’installer le programme, renseigne ton Wi-Fi et vérifie les broches, l’étalonnage du capteur de sol et la durée de fonctionnement de la pompe. Tu peux aussi régler les intervalles de mesure, de recherche des demandes et la pause entre les arrosages automatiques."
+    "adjustmentNote": "Pour les anciens croquis de bricolage, vérifiez le Wi-Fi, les broches, l'étalonnage des capteurs et le timing compilé avant de les télécharger. Le micrologiciel universel est fourni via BLE avec la sécurité 1 et une preuve de possession ; les paramètres d'exécution pris en charge se synchronisent à partir de la configuration du périphérique. Aucune des deux voies n’élimine la nécessité de tester le matériel et la sécurité de l’eau."
   },
   "endpoints": {
     "title": "Adresses de l’API",
@@ -34,7 +37,7 @@
       "direction": "Appareil → serveur",
       "desc": [
         "Ton appareil envoie les mesures de ses capteurs à cette adresse.",
-        "Le serveur vérifie les identifiants suivants :",
+        "Les anciens appareils s'authentifient avec le secret du compte et la clé de l'appareil. Les appareils universels couplés utilisent des informations d’identification limitées à l’appareil. Ne mettez jamais de compte ou d’identifiants de connexion dans une étiquette QR d’usine.",
         "Les données sont rattachées au bon appareil. Tu peux envoyer la température, l’humidité de l’air, la lumière et l’humidité du sol, ou seulement une partie de ces mesures."
       ],
       "authItems": [

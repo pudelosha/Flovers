@@ -51,7 +51,7 @@
     },
     {
       "q": "Apakah foto yang saya unggah untuk pengenalan tanaman hias disimpan?",
-      "a": "Tidak. Foto diproses oleh backend semata-mata untuk tujuan pengenalan dan tidak disimpan secara permanen. Saat disimpan, foto diperkecil dan diunggah ke penyimpanan pribadi di server. Hanya kamu dan orang yang masih memiliki akses berbagi ke tanaman ini yang dapat melihatnya."
+      "a": "Foto yang dikirimkan hanya untuk pengenalan tanaman tidak disimpan sebagai foto tanaman atau jurnal Anda. Jika Anda menyimpan foto tanaman secara terpisah atau menambahkan foto jurnal, ukurannya akan diubah dan disimpan secara pribadi di server. Hanya Anda dan pengguna dengan akses berbagi aktif ke pabrik tersebut yang dapat melihatnya. File yang diganti dan dihapus dibersihkan; menghapus tanaman atau akun juga menghapus foto terkait melalui proses pembersihan tersebut."
     },
     {
       "q": "Bisakah saya melacak beberapa tanaman hias secara bersamaan?",
@@ -87,11 +87,11 @@
     },
     {
       "q": "Seberapa sering data sensor diperbarui?",
-      "a": "Kode yang dibuat memakai interval perangkat, dengan bawaan 60 menit; formulir menerima 1–1440 menit penuh. Unggah kode baru setelah mengubahnya. Kode khusus dapat mengirim lebih sering, tetapi data tetap disimpan dalam kelompok per jam."
+      "a": "Interval pembacaan default adalah 60 menit. Sketsa lama mengkompilasi interval ini ke dalam kode; papan universal yang kompatibel menerimanya melalui sinkronisasi konfigurasi. Penyiraman manual dilakukan secara terpisah, secara default satu kali per menit. Backend menyimpan pembacaan sensor dalam keranjang per jam. Jika perangkat mengirimkan beberapa pembacaan sensor untuk jam yang sama, catatan per jam yang ada akan diperbarui, bukan diduplikasi."
     },
     {
       "q": "Apa yang terjadi jika perangkat sensor saya offline?",
-      "a": "Kartu perangkat aktif berdenyut merah setelah satu interval terlewati sejak pembacaan terakhir. Jika perangkat belum pernah mengirim pembacaan, waktunya dihitung sejak perangkat dibuat. Perangkat yang dinonaktifkan tidak memicu peringatan ini. Di Tambah/Edit perangkat → Notifikasi, pemilik dapat mengaktifkan email dan push untuk pembacaan yang tidak masuk secara terpisah. Keduanya nonaktif secara bawaan dan terpisah dari ringkasan harian serta peringatan kelembapan atau penyiraman. Server memeriksa setiap menit dan mengirim satu peringatan per saluran untuk setiap gangguan. Setelah pembacaan baru masuk, gangguan berikutnya dapat memicu peringatan lagi. Peringatan email dan push untuk pembacaan yang tidak diterima dikirim setelah dua kali interval pembacaan yang ditetapkan (misalnya, setelah 120 menit jika intervalnya 60 menit)."
+      "a": "Interval pembacaan adalah 1–1440 menit, default 60. Peringatan pembacaan yang hilang dimulai setelah dua kali interval tersebut tanpa pembacaan baru; ubin berkedip merah, dan email atau peringatan push dikirim hanya jika diaktifkan. Di Tambah/Edit perangkat → Notifikasi, pemilik dapat mengaktifkan email dan push untuk pembacaan yang tidak masuk secara terpisah. Keduanya nonaktif secara bawaan dan terpisah dari ringkasan harian serta peringatan kelembapan atau penyiraman. Server memeriksa setiap menit dan mengirim satu peringatan per saluran untuk setiap gangguan. Setelah pembacaan baru masuk, gangguan berikutnya dapat memicu peringatan lagi. Peringatan email dan push untuk pembacaan yang tidak diterima dikirim setelah dua kali interval pembacaan yang ditetapkan (misalnya, setelah 120 menit jika intervalnya 60 menit)."
     },
     {
       "q": "Apakah data sensor disimpan di cloud?",

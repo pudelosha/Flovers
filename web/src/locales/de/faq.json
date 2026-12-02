@@ -51,7 +51,7 @@
     },
     {
       "q": "Werden Fotos für die Pflanzenbestimmung gespeichert?",
-      "a": "Nein. Die Fotos werden auf dem Server ausschließlich zur Bestimmung verarbeitet und nicht dauerhaft gespeichert. Beim Speichern wird dein Foto verkleinert und im privaten Serverspeicher abgelegt. Nur du und Personen mit einer aktiven Freigabe für diese Pflanze können es sehen."
+      "a": "Fotos, die nur zur Pflanzenerkennung eingereicht werden, werden nicht als Ihre Pflanzen- oder Tagebuchfotos gespeichert. Wenn Sie ein Pflanzenfoto separat speichern oder ein Tagebuchfoto hinzufügen, wird dessen Größe geändert und privat auf dem Server gespeichert. Nur Sie und Benutzer mit aktivem Freigabezugriff auf diese Anlage können sie anzeigen. Ersetzte und gelöschte Dateien werden bereinigt; Durch das Löschen der Anlage oder des Kontos werden durch diesen Bereinigungsprozess auch die zugehörigen Fotos entfernt."
     },
     {
       "q": "Kann ich mehrere Pflanzen verwalten?",
@@ -87,11 +87,11 @@
     },
     {
       "q": "Wie oft werden Sensordaten aktualisiert?",
-      "a": "Die erzeugte Firmware nutzt das Geräteintervall, standardmäßig 60 Minuten. Das Formular erlaubt 1–1440 ganze Minuten. Änderungen erfordern das Hochladen neu erzeugten Codes. Eigene Firmware kann häufiger senden; gespeichert wird weiterhin in Stundenintervallen."
+      "a": "Das Standardleseintervall beträgt 60 Minuten. Ältere Skizzen kompilieren dieses Intervall in den Code; Kompatible Universalplatinen erhalten es durch Konfigurationssynchronisation. Die manuelle Bewässerung wird standardmäßig einmal pro Minute separat abgefragt. Flovers speichert Messwerte in Stundenabschnitten. Sendet das Gerät innerhalb derselben Stunde weitere Werte, wird der Eintrag dieser Stunde aktualisiert. Messgrößen, die in der neuen Sendung fehlen, bleiben dabei erhalten."
     },
     {
       "q": "Was passiert, wenn mein Sensorgerät ausfällt?",
-      "a": "Die Kachel eines aktiven Geräts pulsiert rot, sobald seit der letzten Messung ein eingestelltes Intervall vergangen ist. Hat das Gerät noch nie gesendet, zählt die Zeit ab dem Anlegen. Deaktivierte Geräte lösen diese Warnung nicht aus. Unter Gerät hinzufügen/bearbeiten → Mitteilungen kann der Eigentümer E-Mail und Push bei ausbleibenden Messwerten getrennt aktivieren. Beide Optionen sind anfangs aus und unabhängig von Tagesübersichten, Bodenfeuchte- und Bewässerungswarnungen. Der Server prüft jede Minute und sendet pro Ausfall eine Warnung je Kanal. Nach einem neuen Messwert kann ein weiterer Ausfall erneut eine Warnung auslösen. E-Mail- und Push-Warnungen bei fehlenden Messwerten werden erst nach zwei eingestellten Messintervallen ohne Messwert gesendet (z. B. nach 120 Minuten bei einem Intervall von 60 Minuten)."
+      "a": "Das Leseintervall beträgt 1–1440 Minuten, der Standardwert ist 60. Eine Warnung wegen fehlender Messwerte beginnt nach dem Doppelten dieser Zeitspanne, ohne dass ein neuer Messwert vorliegt. Die Kachel blinkt rot und E-Mail- oder Push-Benachrichtigungen werden nur gesendet, wenn sie aktiviert sind. Unter Gerät hinzufügen/bearbeiten → Mitteilungen kann der Eigentümer E-Mail und Push bei ausbleibenden Messwerten getrennt aktivieren. Beide Optionen sind anfangs aus und unabhängig von Tagesübersichten, Bodenfeuchte- und Bewässerungswarnungen. Der Server prüft jede Minute und sendet pro Ausfall eine Warnung je Kanal. Nach einem neuen Messwert kann ein weiterer Ausfall erneut eine Warnung auslösen. E-Mail- und Push-Warnungen bei fehlenden Messwerten werden erst nach zwei eingestellten Messintervallen ohne Messwert gesendet (z. B. nach 120 Minuten bei einem Intervall von 60 Minuten)."
     },
     {
       "q": "Werden Sensordaten in der Cloud gespeichert?",

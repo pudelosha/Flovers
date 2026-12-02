@@ -51,7 +51,7 @@
     },
     {
       "q": "Czy zdjęcia przesyłane do rozpoznawania roślin są zapisywane?",
-      "a": "Nie. Serwer przetwarza zdjęcia tylko po to, by rozpoznać roślinę. Nie zapisuje ich na stałe. Po zapisaniu zdjęcie zostanie pomniejszone i przesłane do prywatnego miejsca na serwerze. Zobaczysz je Ty oraz osoby, którym aktualnie udostępniasz tę roślinę."
+      "a": "Zdjęcia przesłane wyłącznie w celu rozpoznania roślin nie są zapisywane jako zdjęcia roślin ani zdjęcia do dziennika. Jeśli osobno zapiszesz zdjęcie rośliny lub dodasz zdjęcie w dzienniku, jego rozmiar zostanie zmieniony i będzie przechowywany prywatnie na serwerze. Tylko Ty i użytkownicy z aktywnym dostępem do tej rośliny możecie ją przeglądać. Zastąpione i usunięte pliki są czyszczone; usunięcie zakładu lub konta powoduje również usunięcie powiązanych z nim zdjęć w ramach procesu czyszczenia."
     },
     {
       "q": "Czy mogę dodać więcej niż jedną roślinę?",
@@ -87,11 +87,11 @@
     },
     {
       "q": "Jak często odświeżają się odczyty z czujników?",
-      "a": "Wygenerowany program korzysta z odstępu ustawionego dla urządzenia, domyślnie 60 minut. Formularz przyjmuje od 1 do 1440 pełnych minut. Po zmianie trzeba wgrać nowy kod. Własny program może przesyłać odczyty częściej, ale dane nadal są zapisywane w przedziałach godzinnych."
+      "a": "Domyślny interwał odczytu to 60 minut. Starsze szkice kompilują ten przedział do kodu; kompatybilne płyty uniwersalne odbierają je poprzez synchronizację konfiguracji. Nawadnianie ręczne jest odpytywane oddzielnie, domyślnie raz na minutę. Flovers zapisuje odczyty w przedziałach godzinowych. Jeśli urządzenie wyśle kilka odczytów w tej samej godzinie, zaktualizują one zapis dla tej godziny, zamiast tworzyć kolejne wpisy."
     },
     {
       "q": "Czy dowiem się, że urządzenie przestało wysyłać odczyty?",
-      "a": "Kafelek aktywnego urządzenia pulsuje na czerwono, gdy od ostatniego odczytu minie ustawiony odstęp. Jeśli urządzenie nie przesłało jeszcze żadnego odczytu, czas liczymy od jego dodania. Wyłączone urządzenia nie wywołują tego ostrzeżenia. W formularzu dodawania lub edycji urządzenia, w sekcji Powiadomienia, właściciel może osobno włączyć e-mail i push o braku odczytów. Obie opcje są domyślnie wyłączone i niezależne od podsumowań dnia oraz alertów wilgotności i podlewania. Serwer sprawdza urządzenia co minutę i wysyła po jednym alercie na kanał podczas danej przerwy. Po otrzymaniu nowego odczytu kolejna przerwa może wywołać nowy alert. Alerty e-mail i push o braku odczytów są wysyłane dopiero po upływie dwóch ustawionych interwałów bez odczytu (np. po 120 minutach przy interwale 60 minut)."
+      "a": "Odstęp między odczytami wynosi od 1 do 1440 minut, domyślnie 60. Ostrzeżenie pojawia się po upływie dwukrotności tego czasu od ostatniego odczytu. Kafelek pulsuje wtedy na czerwono. E-mail lub powiadomienie push otrzymasz tylko wtedy, gdy włączysz odpowiednią opcję. W formularzu dodawania lub edycji urządzenia, w sekcji Powiadomienia, właściciel może osobno włączyć e-mail i push o braku odczytów. Obie opcje są domyślnie wyłączone i niezależne od podsumowań dnia oraz alertów wilgotności i podlewania. Serwer sprawdza urządzenia co minutę i wysyła po jednym alercie na kanał podczas danej przerwy. Po otrzymaniu nowego odczytu kolejna przerwa może wywołać nowy alert. Alerty e-mail i push o braku odczytów są wysyłane dopiero po upływie dwóch ustawionych interwałów bez odczytu (np. po 120 minutach przy interwale 60 minut)."
     },
     {
       "q": "Czy dane z czujników są przechowywane w chmurze?",

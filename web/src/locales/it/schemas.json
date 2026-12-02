@@ -6,9 +6,12 @@
   },
   "title": "Sensori, annaffiatura e API",
   "lead": [
-    "Qui trovi le istruzioni per collegare sensori e pompa a Flovers e usare le API.",
-    "Il dispositivo può inviare misurazioni, ricevere i comandi di annaffiatura dall'app e comunicare quando la pompa ha finito.",
-    "Il codice generato nell'app tiene conto delle impostazioni del dispositivo scelto. Se usi una pompa, gestisce anche l'annaffiatura; altrimenti invia soltanto le misurazioni."
+    "Questa pagina documenta come i dispositivi IoT si integrano con Flovers.",
+    "I dispositivi possono inviare letture ambientali al backend, verificare se è stato programmato un lavoro di irrigazione manuale dall'app mobile e segnalare a Flovers i funzionamenti completati della pompa.",
+    "Sono supportati due percorsi: schizzi Arduino generati legacy e firmware ESP32 universale compatibile con provisioning BLE.",
+    "L'abbinamento universale utilizza sessioni di abbinamento autenticate dal proprietario e un'identità hardware di fabbrica. La configurazione ha versioni desiderate e applicate, riconosciute dal consiglio. In questa implementazione non sono presenti provisioning SoftAP, aggiornamento OTA o funzionalità di irrigazione offline.",
+    "Le impostazioni del tempo di esecuzione includono l'intervallo di lettura, la durata della pompa, lo stato di irrigazione automatica, la soglia e il raffreddamento. Una bacheca offline può lasciare un aggiornamento in sospeso. L'associazione e la sostituzione non abilitano automaticamente una pompa.",
+    "Costruire un dispositivo richiede il controllo della tensione, del cablaggio, della calibrazione, del comportamento dei relè e della protezione dall'acqua. Non fare affidamento su un dispositivo non testato per l'irrigazione non presidiata."
   ],
   "firmwareIntro": {
     "title": "Cosa fa il programma sulla scheda",
@@ -25,7 +28,7 @@
       "comunica il completamento dell'annaffiatura"
     ],
     "defaultTiming": "Per impostazione predefinita, il programma invia le misurazioni una volta all'ora. Controlla i comandi di annaffiatura manuale separatamente, di norma ogni minuto. Così la pompa può rispondere a una richiesta dall'app senza aspettare la misurazione successiva.",
-    "adjustmentNote": "Prima di caricare il codice, inserisci i dati del Wi-Fi e controlla le impostazioni dell'hardware: pin, calibrazione del sensore del terreno e durata di funzionamento della pompa. Puoi anche modificare gli intervalli tra le misurazioni, i controlli dei comandi e le annaffiature automatiche."
+    "adjustmentNote": "Per gli schizzi fai-da-te legacy, controlla Wi-Fi, pin, calibrazione del sensore e tempi compilati prima del caricamento. Il firmware universale viene fornito tramite BLE con sicurezza 1 e prova di possesso; le impostazioni di runtime supportate vengono sincronizzate da Configurazione dispositivo. Nessuno dei due percorsi elimina la necessità di testare l'hardware e la sicurezza dell'acqua."
   },
   "endpoints": {
     "title": "Indirizzi delle API",
@@ -34,7 +37,7 @@
       "direction": "Dispositivo → server",
       "desc": [
         "Il dispositivo invia a questo indirizzo le misurazioni dei sensori.",
-        "Il server controlla i campi secret e device_key. Puoi indicare anche device_id.",
+        "I dispositivi legacy si autenticano con il segreto dell'account e la chiave del dispositivo. I dispositivi universali associati utilizzano credenziali con ambito dispositivo. Non inserire mai le credenziali dell'account o di accesso in un'etichetta QR di fabbrica.",
         "Le misurazioni vengono associate al dispositivo corrispondente. Puoi inviare temperatura, umidità dell'aria, luminosità e umidità del terreno, oppure solo alcuni di questi valori."
       ],
       "authItems": [

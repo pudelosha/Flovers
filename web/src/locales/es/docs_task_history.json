@@ -29,15 +29,16 @@
       {
         "heading": "Tarjetas de fotos y edición",
         "body": [
-          "Las fotos usan el mismo formato compacto con fondo degradado y sin vista previa. El icono circular izquierdo abre la foto completa. La tarjeta muestra planta, ubicación, fecha de subida, propietario que la añadió y notas. El menú permite ver, editar o borrar la foto y abrir los detalles de la planta. Solo el propietario puede cambiar foto, fecha opcional y notas; las personas con acceso pueden ver la foto y los detalles.",
-          "En la vista previa, Anterior abre una foto más antigua de la misma planta y Siguiente una más reciente, aunque aún no se haya cargado en la lista del diario. Debajo de la imagen se muestran la fecha y la hora de subida. Los botones se ocultan si solo hay una foto y las direcciones no disponibles se desactivan."
+          "Las entradas de fotografías utilizan mosaicos degradados compactos sin vista previa de la imagen. El icono de imagen abre la foto completa. El mosaico muestra la planta, la ubicación, la fecha de carga, la persona que la agregó y cualquier nota. Los propietarios pueden editar o eliminar sus fotos; los espectadores compartidos solo pueden verlos.",
+          "La galería en el menú + abre todas las fotos accesibles del diario, las más nuevas primero. El menú desplegable de plantas limita la galería a una planta o muestra todas las plantas cuando no se selecciona ninguna.",
+          "Al abrir una foto desde su mosaico, se selecciona esa planta en el menú desplegable y se abre la foto seleccionada. Desliza o usa Anterior para ver una foto más antigua y Siguiente para ver una más nueva. Sólo cambia la foto; el diálogo permanece abierto. Se desplaza para mostrar la imagen completa y muestra la fecha y hora de carga."
         ]
       },
       {
         "heading": "Ordenar y filtrar",
         "body": [
-          "Ordena por fecha de entrada, nombre de planta o ubicación. Filtra por planta, ubicación, tipo o intervalo de fechas; elige Foto para ver solo fotos. La fecha de entrada corresponde al momento de añadir la foto; la fecha opcional de la foto se indica aparte.",
-          "Las entradas anteriores se cargan automáticamente al desplazarte. El orden y los filtros se aplican a todo el diario, incluidas las entradas que aún no aparecen en pantalla."
+          "Ordene por fecha de entrada, nombre de planta o ubicación. El filtro de tipo de tarea contiene tipos de tareas de cuidado habituales, no fotografías. Utilice la Galería para explorar fotografías y su selector de plantas.",
+          "Se aplican filtros de planta, ubicación y fecha y paginación del lado del servidor a la revista. Las entradas más antiguas se cargan a medida que se desplaza; La fecha de carga de una foto es distinta de la fecha de la foto opcional."
         ]
       },
       {

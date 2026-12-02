@@ -29,15 +29,16 @@
       {
         "heading": "Kafelki zdjęć i edycja",
         "body": [
-          "Wpisy ze zdjęciem mają taki sam kompaktowy układ z gradientem, bez podglądu zdjęcia w tle. Ikona w kółku po lewej otwiera pełne zdjęcie. Kafelek pokazuje roślinę, lokalizację, datę dodania, właściciela, który dodał zdjęcie, i ewentualną notatkę. Dotknij kafelka, aby wyświetlić, edytować lub usunąć zdjęcie albo przejść do szczegółów rośliny. Właściciel może zmienić zdjęcie, jego opcjonalną datę i notatkę. Osoby z dostępem mogą oglądać zdjęcie i szczegóły rośliny.",
-          "W podglądzie zdjęcia przycisk Poprzednie otwiera starsze zdjęcie tej samej rośliny, a Następne — nowsze. Możesz też przeglądać zdjęcia, które nie zostały jeszcze wczytane na liście dziennika. Pod zdjęciem widać datę i godzinę dodania. Przy jednym zdjęciu przyciski nie są wyświetlane, a na początku i końcu dostępny jest tylko właściwy kierunek."
+          "We wpisach ze zdjęciami zastosowano kompaktowe kafelki gradientu bez podglądu obrazu. Ikona obrazu otwiera pełne zdjęcie. Kafelek pokazuje zakład, lokalizację, datę przesłania, osobę, która go dodała i wszelkie uwagi. Właściciele mogą edytować lub usuwać swoje zdjęcia; udostępnieni przeglądający mogą je tylko przeglądać.",
+          "Galeria w menu + otwiera wszystkie dostępne zdjęcia dziennika, najpierw najnowsze. Lista rozwijana roślin ogranicza galerię do jednej rośliny lub wyświetla wszystkie rośliny, jeśli żadna roślina nie jest wybrana.",
+          "Otwarcie zdjęcia z jego kafelka powoduje wybranie tej rośliny z listy rozwijanej i otwarcie wybranego zdjęcia. Przesuń lub użyj opcji Poprzedni, aby zobaczyć starsze zdjęcie, lub Dalej, aby wyświetlić nowsze. Zmienia się tylko zdjęcie; okno dialogowe pozostaje otwarte. Przewija się, aby wyświetlić pełny obraz oraz datę i godzinę przesłania."
         ]
       },
       {
         "heading": "Sortowanie i filtrowanie",
         "body": [
-          "Sortuj według daty wpisu, nazwy rośliny lub lokalizacji. Filtry obejmują roślinę, lokalizację, rodzaj wpisu i zakres dat. Rodzaj Zdjęcie pokazuje tylko zdjęcia. Data wpisu oznacza moment dodania zdjęcia; opcjonalna data jego wykonania jest wyświetlana osobno.",
-          "Starsze wpisy wczytują się automatycznie podczas przewijania. Sortowanie i filtry obejmują cały dziennik, także wpisy, których jeszcze nie widać na ekranie."
+          "Sortuj według daty wpisu, nazwy zakładu lub lokalizacji. Filtr typu zadania zawiera zwykłe typy zadań związanych z opieką, a nie Zdjęcia. Użyj Galerii do przeglądania zdjęć i wyboru roślin.",
+          "W czasopiśmie obowiązują filtry roślin, lokalizacji i dat oraz paginacja po stronie serwera. Starsze wpisy ładują się podczas przewijania; data przesłania zdjęcia różni się od opcjonalnej daty zdjęcia."
         ]
       },
       {

@@ -5,9 +5,9 @@
       {
         "heading": "What the Scanner is for",
         "body": [
-          "The Scanner screen lets you scan Flovers QR codes that were generated earlier for your plants.",
-          "A typical workflow is to print the QR code and attach it to the plant pot, so you can quickly open the correct plant in the app later.",
-          "QR scanning is designed for convenience and fast navigation—no manual searching is needed."
+          "The Scanner recognizes both plant QR codes and factory device QR codes. Plant codes open Plant details; device codes begin owner-only device pairing.",
+          "Print a plant code and attach it to the pot for quick access. A QR code does not grant plant access or replace account permissions.",
+          "The same scanner and instructions are used when you choose Pair device in Device Setup."
         ]
       },
       {
@@ -21,25 +21,25 @@
       {
         "heading": "What a Flovers QR code contains",
         "body": [
-          "A Flovers QR code contains a unique, opaque reference to a plant, rather than its numeric database ID.",
-          "After the code is scanned and recognized correctly, the app performs a redirect to the corresponding plant.",
-          "A QR code does not grant access by itself. You must be logged in as the owner or have active sharing access to the plant. Owners generate and export the code; recipients can scan the same code to open the plant."
+          "A plant QR contains an opaque plant reference, not its numeric database ID. You must own the plant or have active sharing access to open it.",
+          "A factory device QR contains the hardware identity and proof-of-possession information used for secure Bluetooth provisioning. Keep the label private; it is not a plant code.",
+          "Only the owner can pair a board. Scanning a device code does not itself enable watering or confirm a successful connection."
         ]
       },
       {
         "heading": "What happens after a successful scan",
         "body": [
-          "After a successful scan in the Scanner screen, the app redirects you to Plant Details.",
-          "In Plant Details you can view the plant’s information, assigned tasks, and the latest sensor readings (if a device is linked).",
-          "This makes the Scanner a quick entry point to everything related to a specific plant."
+          "A recognized plant code opens Plant details if your account has access.",
+          "A recognized device code opens pairing for an owned logical device. Turn on the board, grant the requested Bluetooth permissions and provide the 2.4 GHz Wi-Fi network details.",
+          "Pairing is confirmed only after the backend verifies the board identity, recent authenticated contact and the applied configuration. A Bluetooth or Wi-Fi connection alone is not confirmation."
         ]
       },
       {
         "heading": "Where to preview the QR code for a plant",
         "body": [
-          "You can preview a plant’s QR code from the Plants list by opening the plant’s context menu (dropdown) and selecting the QR code option.",
+          "Plants → plant tile menu → Show QR code.",
           "Plant details → ⋯ → QR Code.",
-          "Both views provide quick access to the same QR code for the selected plant."
+          "These actions show the same plant code. Factory device labels are separate and are not generated from the plant QR dialog."
         ]
       },
       {

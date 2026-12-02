@@ -5,9 +5,9 @@
       {
         "heading": "Untuk apa Pemindai itu",
         "body": [
-          "Layar Pemindai memungkinkan Anda memindai kode Flovers QR yang dibuat sebelumnya untuk tanaman hias Anda.",
-          "Alur kerja yang umum adalah mencetak kode QR dan melampirkannya ke pot bunga tanaman hias, sehingga Anda dapat dengan cepat membuka tanaman hias yang benar di aplikasi nanti.",
-          "Pemindaian QR dirancang untuk kenyamanan dan navigasi cepat—tidak diperlukan pencarian manual."
+          "Pemindai mengenali kode QR pabrik dan kode QR perangkat pabrik. Kode tanaman terbuka Detail tanaman; kode perangkat memulai pemasangan perangkat khusus pemilik.",
+          "Cetak kode tanaman dan tempelkan ke pot untuk akses cepat. Kode QR tidak memberikan akses pabrik atau mengganti izin akun.",
+          "Pemindai dan instruksi yang sama digunakan saat Anda memilih Pasangkan perangkat di Pengaturan Perangkat."
         ]
       },
       {
@@ -21,25 +21,25 @@
       {
         "heading": "Apa isi kode Flovers QR",
         "body": [
-          "QR Flovers berisi referensi unik dan tidak transparan ke tanaman, bukan ID angka dalam database.",
-          "Setelah kode dipindai dan dikenali dengan benar, aplikasi melakukan pengalihan ke tanaman hias yang sesuai.",
-          "Kode QR tidak memberikan akses dengan sendirinya. Anda harus masuk sebagai pemilik atau memiliki akses aktif berbagi ke tanaman. Pemilik membuat dan mengekspor kode; penerima dapat memindai kode yang sama untuk membuka tanaman."
+          "QR tanaman berisi referensi tanaman buram, bukan ID basis data numeriknya. Anda harus memiliki pabrik atau memiliki akses berbagi aktif untuk membukanya.",
+          "QR perangkat pabrik berisi identitas perangkat keras dan informasi bukti kepemilikan yang digunakan untuk penyediaan Bluetooth yang aman. Jaga kerahasiaan label; ini bukan kode tumbuhan.",
+          "Hanya pemiliknya yang dapat memasangkan papan. Memindai kode perangkat tidak dengan sendirinya mengaktifkan penyiraman atau mengonfirmasi koneksi yang berhasil."
         ]
       },
       {
         "heading": "Apa yang terjadi setelah pemindaian berhasil",
         "body": [
-          "Setelah pemindaian berhasil di layar Pemindai, aplikasi mengarahkan Anda ke Detail tanaman hias.",
-          "Di Detail tanaman hias, Anda dapat melihat informasi tanaman hias, tugas yang diberikan, dan pembacaan sensor terbaru (jika perangkat terhubung).",
-          "Hal ini menjadikan Pemindai sebagai titik masuk cepat ke segala sesuatu yang berkaitan dengan tanaman hias tertentu."
+          "Kode pabrik yang dikenali akan membuka detail Pabrik jika akun Anda memiliki akses.",
+          "Kode perangkat yang dikenali membuka pemasangan untuk perangkat logis yang dimiliki. Nyalakan papan, berikan izin Bluetooth yang diminta dan berikan detail jaringan Wi-Fi 2.4 GHz.",
+          "Pemasangan dikonfirmasi hanya setelah backend memverifikasi identitas papan, kontak terbaru yang diautentikasi, dan konfigurasi yang diterapkan. Koneksi Bluetooth atau Wi-Fi saja bukanlah konfirmasi."
         ]
       },
       {
         "heading": "Tempat melihat pratinjau kode QR untuk tanaman hias",
         "body": [
-          "Anda dapat melihat pratinjau kode QR tanaman hias dari daftar tanaman hias dengan membuka menu konteks tanaman hias (tarik-turun) dan memilih opsi kode QR.",
-          "Detail tanaman → ⋯ → Kode QR.",
-          "Kedua tampilan menyediakan akses cepat ke kode QR yang sama untuk tanaman hias yang dipilih."
+          "Tanaman → menu kartu tanaman → Tampilkan kode QR.",
+          "Detail tanaman → ⋯ → QR Code.",
+          "Tindakan ini menunjukkan kode pabrik yang sama. Label perangkat pabrik terpisah dan tidak dihasilkan dari dialog QR pabrik."
         ]
       },
       {

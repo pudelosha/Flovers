@@ -5,9 +5,9 @@
       {
         "heading": "Wofür der QR-Scanner da ist",
         "body": [
-          "Mit dem Scanner liest du QR-Codes ein, die du in Flovers für deine Pflanzen erstellt hast.",
-          "Du kannst einen Code ausdrucken und am Topf anbringen. Später scannst du ihn, um die passende Pflanze in der App zu öffnen.",
-          "So findest du deine Pflanze schnell, ohne die Liste zu durchsuchen."
+          "Der Scanner erkennt sowohl Werks-QR-Codes als auch Werksgeräte-QR-Codes. Anlagencodes öffnen Anlagendetails; Gerätecodes beginnen mit der Gerätekopplung nur für den Eigentümer.",
+          "Drucken Sie einen Pflanzencode aus und befestigen Sie ihn für einen schnellen Zugriff am Topf. Ein QR-Code gewährt keinen Anlagenzugang und ersetzt auch keine Kontoberechtigungen.",
+          "Der gleiche Scanner und die gleichen Anweisungen werden verwendet, wenn Sie im Geräte-Setup die Option „Gerät koppeln“ wählen."
         ]
       },
       {
@@ -21,25 +21,25 @@
       {
         "heading": "Was im QR-Code gespeichert ist",
         "body": [
-          "Ein Flovers-QR-Code enthält einen eindeutigen, nicht lesbaren Pflanzenverweis statt der numerischen Datenbank-ID.",
-          "Sobald die App den Code erkannt hat, öffnet sie die zugehörige Pflanze.",
-          "Ein QR-Code allein gewährt keinen Zugriff. Sie müssen als Eigentümer angemeldet sein oder über einen aktiven Freigabezugriff auf die Pflanze verfügen. Eigentümer generieren und exportieren den Code; Empfänger können denselben Code scannen, um die Pflanze zu öffnen."
+          "Ein Pflanzen-QR enthält eine undurchsichtige Pflanzenreferenz, nicht seine numerische Datenbank-ID. Sie müssen Eigentümer der Anlage sein oder über aktiven Freigabezugriff verfügen, um sie öffnen zu können.",
+          "Ein werkseitiger Geräte-QR enthält die Hardware-Identität und Informationen zum Besitznachweis, die für die sichere Bluetooth-Bereitstellung verwendet werden. Behalten Sie die Kennzeichnung privat; Es handelt sich nicht um einen Pflanzencode.",
+          "Nur der Besitzer kann ein Board koppeln. Durch das Scannen eines Gerätecodes wird weder die Bewässerung aktiviert noch eine erfolgreiche Verbindung bestätigt."
         ]
       },
       {
         "heading": "Was nach dem Scannen passiert",
         "body": [
-          "Nach einem erfolgreichen Scan öffnet die App die Pflanzendetails.",
-          "Dort findest du Informationen zur Pflanze, ihre Aufgaben und die neuesten Messwerte, sofern ein Gerät mit ihr verbunden ist.",
-          "So erreichst du schnell alles, was zu dieser Pflanze gehört."
+          "Ein erkannter Pflanzencode öffnet die Pflanzendetails, wenn Ihr Konto Zugriff hat.",
+          "Ein erkannter Gerätecode öffnet die Kopplung für ein eigenes logisches Gerät. Schalten Sie das Board ein, erteilen Sie die angeforderten Bluetooth-Berechtigungen und geben Sie die 2.4 GHz-WLAN-Netzwerkdetails ein.",
+          "Die Kopplung wird erst bestätigt, nachdem das Backend die Board-Identität, den letzten authentifizierten Kontakt und die angewendete Konfiguration überprüft hat. Eine Bluetooth- oder WLAN-Verbindung allein ist keine Bestätigung."
         ]
       },
       {
         "heading": "Wo du den QR-Code einer Pflanze findest",
         "body": [
-          "Öffne unter Pflanzen das Menü der gewünschten Pflanze und wähle die Option für den QR-Code.",
-          "Pflanzendetails → ⋯ → QR-Code.",
-          "An beiden Stellen findest du denselben Code für die ausgewählte Pflanze."
+          "Pflanzen → Menü der Pflanzenkachel → QR-Code anzeigen.",
+          "Pflanzendetails → ⋯ → QR Code.",
+          "Diese Aktionen zeigen den gleichen Anlagencode. Werksgerätebezeichnungen sind separat und werden nicht aus dem Anlagen-QR-Dialog generiert."
         ]
       },
       {

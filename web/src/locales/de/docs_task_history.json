@@ -29,15 +29,16 @@
       {
         "heading": "Fotokacheln und Bearbeitung",
         "body": [
-          "Fotoeinträge verwenden dasselbe kompakte Farbverlaufsdesign ohne Bildvorschau. Das Symbol links öffnet das vollständige Foto. Die Kachel zeigt Pflanze, Standort, Upload-Datum, den Eigentümer als Verfasser und vorhandene Notizen. Das Menü bietet Foto anzeigen, bearbeiten, löschen und Pflanzendetails. Nur Eigentümer können Foto, optionales Fotodatum und Notizen ändern; Personen mit Freigabe können Foto und Pflanzendetails ansehen.",
-          "In der Fotovorschau öffnet Vorheriges ein älteres Foto derselben Pflanze und Nächstes ein neueres, auch wenn es noch nicht in der Tagebuchliste geladen wurde. Unter dem Bild stehen Datum und Uhrzeit des Hochladens. Bei nur einem Foto werden die Schaltflächen ausgeblendet; nicht verfügbare Richtungen sind deaktiviert."
+          "Fotoeinträge verwenden kompakte Verlaufskacheln ohne Bildvorschau. Das Bildsymbol öffnet das vollständige Foto. Die Kachel zeigt die Pflanze, den Standort, das Upload-Datum, die Person, die es hinzugefügt hat, und eine eventuelle Notiz. Besitzer können ihre Fotos bearbeiten oder löschen; Geteilte Betrachter können sie nur ansehen.",
+          "Die Galerie im Menü „+“ öffnet alle zugänglichen Tagebuchfotos, die neuesten zuerst. Das Pflanzen-Dropdown beschränkt die Galerie auf eine Pflanze oder zeigt alle Pflanzen an, wenn keine Pflanze ausgewählt ist.",
+          "Wenn Sie ein Foto über seine Kachel öffnen, wird diese Pflanze im Dropdown-Menü ausgewählt und das ausgewählte Foto geöffnet. Wischen oder verwenden Sie „Zurück“ für ein älteres Foto und „Weiter“ für ein neueres. Nur das Foto ändert sich; Der Dialog bleibt geöffnet. Es scrollt, um das vollständige Bild anzuzeigen, und zeigt Datum und Uhrzeit des Uploads an."
         ]
       },
       {
         "heading": "Sortieren und Filtern",
         "body": [
-          "Sortiere nach Eintragsdatum, Pflanzenname oder Standort. Filtere nach Pflanze, Standort, Art oder Zeitraum. Mit Foto werden nur Fotos angezeigt. Das Eintragsdatum eines Fotos ist der Zeitpunkt des Hinzufügens; das optionale Aufnahmedatum steht separat dabei.",
-          "Ältere Einträge werden beim Scrollen automatisch geladen. Sortierung und Filter gelten für das gesamte Tagebuch, auch für noch nicht angezeigte Einträge."
+          "Sortieren Sie nach Eintragsdatum, Pflanzenname oder Standort. Der Aufgabentypfilter enthält reguläre Pflegeaufgabentypen, nicht Foto. Verwenden Sie die Galerie zum Durchsuchen von Fotos und deren Pflanzenauswahl.",
+          "Für das Journal gelten Pflanzen-, Orts- und Datumsfilter sowie eine serverseitige Paginierung. Ältere Einträge werden beim Scrollen geladen; Das Upload-Datum eines Fotos unterscheidet sich vom optionalen Fotodatum."
         ]
       },
       {

@@ -1,15 +1,17 @@
 # Mobile BLE pairing (Phase 4)
 
-Implemented locally on top of the Phase 2 control plane and Phase 3 universal
-firmware. This does not deploy the backend, enroll/flash boards, or prove physical
-Android/iOS interoperability. Existing DIY firmware and its account-secret workflow
-remain available. No GPIO, pump duration, cooldown or offline-watering policy changes.
+The mobile pairing flow uses the control plane and universal ESP32 firmware.
+Automated tests do not prove physical Android/iOS interoperability or hardware
+safety. Existing DIY firmware and its account-secret workflow remain available.
+Manufacture, enrollment and flashing are separate operations; see
+[manufacturing](MANUFACTURING.md). There is no offline watering or OTA update.
 
 ## User flow
 
 1. Create a logical device in Readings and associate it with an owned plant.
-2. Open Device Setup â†’ Pair device. This opens the existing Scanner in device-only
-   mode. Its regular mode still recognizes plant QRs and also accepts device QRs.
+2. Open Device Setup > Pair device. This opens the shared Scanner with both plant
+   and device QR instructions. A target device can constrain the pairing operation;
+   the instructions and camera layout remain shared.
 3. Scan the factory JSON QR. Choose an owned logical device if scanning normally.
 4. Power on the board to open its five-minute BLE window. Enter a 2.4 GHz SSID and
    password (empty only for an open network). No phone Wi-Fi password discovery.

@@ -5,11 +5,10 @@
       {
         "heading": "Suivre tes appareils et les conditions de tes plantes",
         "body": [
-          "L’écran « Relevés » permet de consulter et de gérer les appareils connectés associés à tes plantes.",
-          "Chaque appareil peut envoyer à Flovers des mesures de température de l’air, d’humidité de l’air, de luminosité et d’humidité du sol.",
-          "Cette fonction s’adresse aux personnes qui utilisent ou fabriquent leurs propres appareils, par exemple à base d’Arduino ou d’ESP, pour suivre les conditions dans la durée.",
-          "Un appareil peut aussi être équipé d’une pompe, avec des demandes d’arrosage depuis l’application et un arrosage automatique selon l’humidité du sol.",
-          "Durée de fonctionnement de la pompe (secondes): Choisissez entre 1 et 300 secondes (20 par défaut). Cette valeur est intégrée au code généré pour l’appareil. Après une modification, générez à nouveau le code et chargez-le sur la carte. Un arrosage programmé peut avoir une durée différente. L’arrosage programmé est lui aussi réglé sur 20 secondes par défaut. Les appareils existants conservent leur ancien réglage de 30 secondes tant que vous ne le modifiez pas."
+          "Readings gère les appareils liés aux plantes que vous possédez et affiche leurs mesures de température, d'humidité, de lumière et d'humidité du sol.",
+          "Deux chemins de périphériques sont pris en charge : les anciennes cartes DIY utilisant le code Arduino généré et le micrologiciel ESP32 universel compatible fourni via Bluetooth et une étiquette QR d'usine.",
+          "La mise en œuvre universelle du micrologiciel ne signifie pas que Flovers fournit actuellement des cartes assemblées. Le câblage du matériel, l'étalonnage et les tests physiques de la pompe restent la responsabilité du constructeur.",
+          "Une pompe est facultative. Son temps d'exécution automatique est de 1–300 secondes, par défaut 20. Une demande d'arrosage programmée manuellement a sa propre durée, également par défaut 20 secondes."
         ]
       },
       {
@@ -44,10 +43,9 @@
       {
         "heading": "Les actions de l’appareil",
         "body": [
-          "Chaque carte possède un menu à trois points avec d’autres actions.",
-          "Tu peux ouvrir l’historique, les détails de la plante ou de l’appareil, modifier l’appareil ou le supprimer.",
-          "Les détails de l’appareil présentent ses identifiants, les capteurs activés, les réglages de la pompe et la clé secrète du compte utilisée pour communiquer.",
-          "La suppression retire définitivement l’appareil et son association à la plante."
+          "Ouvrez le menu 3-dot d'un appareil pour connaître ses actions disponibles, notamment l'historique, les détails de l'installation, la configuration, la modification et la suppression.",
+          "La configuration de l'appareil contient des commandes de couplage et de synchronisation. Sa section Avancé contient l'identité technique et les détails de diagnostic ; ne partagez pas les informations d’identification.",
+          "Seul le propriétaire peut modifier les appareils, coupler ou remplacer le matériel, révoquer l'accès à la carte ou contrôler une pompe. Le partage d'une plante n'accorde pas ces autorisations."
         ]
       },
       {
@@ -73,37 +71,36 @@
       {
         "heading": "Associer un appareil",
         "body": [
-          "L’option « Associer un appareil » permet de créer un appareil de mesure et de le relier à une plante.",
-          "Tu peux régler son nom, la plante associée, son activation, la fréquence des relevés, les capteurs, les alertes de sol sec par e-mail ou push, la pompe, son démarrage automatique, le seuil d’arrosage et les notifications de fin d’arrosage.",
-          "Chaque appareil reçoit une Device Key. Le compte possède aussi une Auth Secret Key. Ces deux clés permettent à l’appareil de communiquer avec les serveurs.",
-          "Choisissez de 1 à 1440 minutes (60 par défaut). Après une modification, générez le code à jour et téléversez-le sur la carte.",
-          "Réglez la pause d’arrosage automatique dans le formulaire de l’appareil : 1–32767 minutes, 60 par défaut. La carte la récupère lors d’une prochaine requête et le serveur la contrôle aussi. AUTO_PUMP_MIN_INTERVAL_MS est uniquement une valeur locale de secours."
+          "Ajoutez ou associez un périphérique logique à une installation que vous possédez. La liste déroulante des plantes affiche le nom et l'emplacement de la plante ensemble ; il n'y a pas de champ d'emplacement séparé.",
+          "Choisissez les capteurs activés et si l'appareil comprend une pompe à eau. Configurez l'arrosage automatique dans la configuration de l'appareil plutôt que dans le sélecteur de plantes initial.",
+          "L'intervalle de lecture est de 1–1440 minutes, par défaut 60. Un avertissement de lecture manquante démarre après deux fois cet intervalle sans nouvelle lecture ; la vignette clignote en rouge et les alertes par e-mail ou push ne sont envoyées que lorsqu'elles sont activées.",
+          "Les esquisses générées héritées doivent être régénérées et téléchargées lorsqu'un paramètre compilé dans l'esquisse change. Les cartes universelles compatibles reçoivent les paramètres d'exécution pris en charge via Enregistrer et synchroniser."
         ]
       },
       {
         "heading": "L’authentification de l’appareil",
         "body": [
-          "L’appareil utilise l’Auth Secret Key, la Device Key et, facultativement, le Device ID pour s’authentifier.",
-          "Les adresses de réception des relevés ne demandent pas de jeton de connexion utilisateur : elles vérifient les identifiants de l’appareil.",
-          "La carte peut ainsi envoyer ses mesures directement à Flovers.",
-          "Le code Arduino ou ESP généré contient les adresses et les identifiants nécessaires. Avant de l’installer, renseigne le nom de ton réseau Wi-Fi (SSID) et son mot de passe."
+          "Les croquis de bricolage hérités utilisent la clé secrète d'authentification du compte et la clé de périphérique générée, avec l'ID de périphérique si nécessaire.",
+          "Les cartes universelles utilisent des informations d'identification de carte à portée individuelle établies lors du couplage autorisé par le propriétaire. Ne mettez jamais un jeton de connexion mobile ou un secret de compte dans un QR d'usine.",
+          "La carte envoie des lectures et vérifie la configuration du backend et les demandes d'arrosage. Il doit rester connecté pour utiliser ces fonctionnalités contrôlées par le backend."
         ]
       },
       {
         "heading": "Configurer le matériel",
         "body": [
-          "L’option de configuration présente les informations techniques utiles à ton montage.",
-          "Elle donne l’adresse ingest pour envoyer les relevés, l’adresse feed pour lire les dernières valeurs, des exemples de données, l’Auth Secret Key du compte et une option pour renouveler cette clé.",
-          "Le renouvellement invalide l’ancienne clé. Tu dois donc mettre à jour le code de tous les appareils qui l’utilisaient."
+          "La configuration de l'appareil affiche l'état d'appairage suivi de l'intervalle de lecture. Enregistrer et synchroniser envoie les paramètres souhaités au backend ; la carte applique et reconnaît une version de configuration.",
+          "Un tableau hors ligne peut laisser la synchronisation en attente. Un paramètre enregistré ne constitue pas une preuve que le matériel l'a déjà appliqué. Le statut distingue la configuration souhaitée et appliquée.",
+          "Le temps de fonctionnement de la pompe, le temps de refroidissement et les commandes d'arrosage automatique restent visibles mais désactivés lorsque l'appareil n'a pas de pompe. Le seuil d'humidité du sol est inférieur au bouton d'arrosage automatique et est désactivé lorsque l'arrosage automatique est désactivé.",
+          "Développez Avancé pour la clé de l'appareil, l'ID du matériel, le micrologiciel, le dernier contact, la dernière lecture et l'état du diagnostic. Le code hérité et les outils secrets de compte s'appliquent aux anciens appareils DIY.",
+          "Utilisez l'appareil Associer pour une carte compatible étiquetée en usine. La modification du Wi-Fi, le remplacement et la révocation sont des actions explicites du propriétaire. Le couplage ou le remplacement laisse l’arrosage automatique désactivé jusqu’à ce que vous l’activiez délibérément."
         ]
       },
       {
         "heading": "Les détails d’un appareil",
         "body": [
-          "Cette fenêtre rassemble les informations de l’appareil sélectionné.",
-          "Elle indique son nom, sa Device Key, l’Auth Secret Key, la plante associée, les capteurs activés et la présence d’une pompe.",
-          "Tu peux aussi recevoir par e-mail le code Arduino généré pour cet appareil. Le message contient le code dans son texte et dans un fichier .ino joint.",
-          "Ce code reprend la configuration de l’appareil : capteurs, pompe, réglages d’arrosage automatique, Device Key, Device ID et Auth Secret Key."
+          "Pour un appareil DIY existant, ouvrez les informations sur l'appareil et choisissez Code de courrier électronique pour recevoir un croquis généré dans l'e-mail et sous forme de pièce jointe .ino.",
+          "Le croquis utilise les paramètres du capteur et de la pompe de l'appareil. Fournissez vos détails Wi-Fi, vérifiez l'affectation des broches et l'étalonnage, puis compilez-les et téléchargez-les pour votre carte.",
+          "Les cartes universelles utilisent à la place leur micrologiciel compatible et leur identité d'usine ; ils n'ont pas besoin d'une esquisse nouvellement envoyée par courrier électronique pour les modifications des paramètres d'exécution prises en charge."
         ]
       },
       {
@@ -115,14 +112,14 @@
           "Une demande manuelle ne tient pas compte de l’humidité actuelle du sol, du seuil automatique ni de la pause entre les arrosages automatiques.",
           "Elle est traitée comme une instruction explicite de ta part.",
           "Tu peux annuler cette demande avant que l’appareil ne la récupère.",
-          "Choisissez une durée manuelle de 1–300 secondes et utilisez le firmware généré à jour. L’arrosage automatique garde PUMP_RUN_MS du sketch. Une demande manuelle non récupérée expire au bout de deux heures."
+          "Choisissez 1–300 secondes pour chaque demande manuelle. Le firmware compatible utilise cette durée. L'arrosage automatique utilise la durée automatique configurée. Une demande manuelle non collectée expire après deux heures."
         ]
       },
       {
         "heading": "À quel moment la demande est-elle exécutée ?",
         "body": [
           "Le code généré sépare l’envoi des relevés de la recherche des demandes d’arrosage.",
-          "Le programme généré envoie les relevés toutes les 60 minutes par défaut. Le formulaire de l’appareil permet de choisir de 1 à 1440 minutes entières. Générez puis téléversez le nouveau code après toute modification. Les demandes d’arrosage manuel sont vérifiées séparément, chaque minute par défaut.",
+          "L'intervalle de lecture par défaut est de 60 minutes. Les esquisses héritées compilent cet intervalle dans le code ; les cartes universelles compatibles le reçoivent via la synchronisation de la configuration. L'arrosage manuel est interrogé séparément, une fois par minute par défaut.",
           "Les conditions d’arrosage automatique sont vérifiées pendant le cycle de relevé configuré.",
           "Les demandes manuelles sont recherchées plus souvent : une fois par minute par défaut.",
           "Elles peuvent ainsi être exécutées rapidement sans envoyer tous les relevés chaque minute.",
@@ -140,7 +137,7 @@
           "Cela demande une pompe et un capteur d’humidité activés, le démarrage automatique autorisé, un seuil valide, un appareil actif et la confirmation du serveur.",
           "Réglez la pause d’arrosage automatique dans le formulaire de l’appareil : 1–32767 minutes, 60 par défaut. La carte la récupère lors d’une prochaine requête et le serveur la contrôle aussi. AUTO_PUMP_MIN_INTERVAL_MS est uniquement une valeur locale de secours.",
           "Une demande manuelle est prioritaire. Si elle est exécutée, l’arrosage automatique n’est pas effectué pendant ce même cycle.",
-          "La pompe fonctionne par défaut pendant 20 secondes en mode automatique ou manuel, avec une durée autorisée de 1 à 300 secondes. Réglez la durée automatique dans le formulaire de l’appareil, puis générez et téléversez le nouveau code. La durée manuelle se choisit pour chaque demande."
+          "Les durées automatiques et manuelles sont par défaut de 20 secondes et autorisent 1–300 secondes. Définissez le temps d'exécution automatique dans la configuration du périphérique. Le micrologiciel universel pris en charge le synchronise ; les esquisses héritées devront peut-être être régénérées et téléchargées."
         ]
       },
       {
@@ -188,7 +185,7 @@
           "Le code proposé est un point de départ à adapter aux cartes de type ESP32.",
           "Il gère le Wi-Fi, la mise à l’heure, l’initialisation et la lecture des capteurs, l’envoi des relevés, les demandes manuelles, les réglages automatiques fournis par le serveur, la pompe et le compte rendu d’arrosage.",
           "L’envoi des mesures et la recherche des demandes manuelles sont gérés séparément.",
-          "Le programme généré envoie les relevés toutes les 60 minutes par défaut. Le formulaire de l’appareil permet de choisir de 1 à 1440 minutes entières. Générez puis téléversez le nouveau code après toute modification. Les demandes d’arrosage manuel sont vérifiées séparément, chaque minute par défaut.",
+          "L'intervalle de lecture par défaut est de 60 minutes. Les esquisses héritées compilent cet intervalle dans le code ; les cartes universelles compatibles le reçoivent via la synchronisation de la configuration. L'arrosage manuel est interrogé séparément, une fois par minute par défaut.",
           "Avant le téléversement, vérifiez le Wi-Fi, les broches, l’étalonnage d’humidité, PUMP_RUN_MS et les intervalles de requête. Réglez la pause automatique en ligne dans le formulaire de l’appareil."
         ]
       },
@@ -211,7 +208,7 @@
       {
         "heading": "Relevés manquants",
         "body": [
-          "La tuile d’un appareil actif pulse en rouge dès qu’un intervalle complet s’est écoulé depuis son dernier relevé. Si l’appareil n’a encore rien envoyé, le délai commence à sa création. Les appareils désactivés ne déclenchent pas cet avertissement.",
+          "L'intervalle de lecture est de 1–1440 minutes, par défaut 60. Un avertissement de lecture manquante démarre après deux fois cet intervalle sans nouvelle lecture ; la vignette clignote en rouge et les alertes par e-mail ou push ne sont envoyées que lorsqu'elles sont activées.",
           "Dans Ajouter/Modifier un appareil → Notifications, le propriétaire peut activer séparément les alertes par e-mail et push en cas de relevés manquants. Désactivées par défaut, elles sont indépendantes des récapitulatifs quotidiens et des alertes d’humidité ou d’arrosage. Le serveur vérifie chaque minute et envoie une alerte par canal pour chaque interruption. Un nouveau relevé permet de signaler une interruption ultérieure. Les alertes par e-mail et push pour les relevés manquants sont envoyées après deux intervalles configurés sans relevé (par exemple, après 120 minutes pour un intervalle de 60 minutes)."
         ]
       }

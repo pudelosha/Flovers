@@ -29,15 +29,16 @@
       {
         "heading": "Photo tiles and editing",
         "body": [
-          "Photo entries use the same compact gradient layout, without an image preview. The left circle opens the full photo; the tile shows plant, location, upload date and the owner who added it, plus any note. Tap the tile for View photo, Edit photo, Plant details or Delete photo. Owners can replace the photo and edit its optional photo date and notes. Shared viewers can view the full photo and plant details.",
-          "In the photo preview, Previous opens an older photo of the same plant and Next opens a newer one, including photos not yet loaded in the journal list. The upload date and time appear beneath the image. Navigation is hidden for a single photo, and unavailable directions are disabled."
+          "Photo entries use compact gradient tiles without an image preview. The image icon opens the full photo. The tile shows the plant, location, upload date, the person who added it and any note. Owners can edit or delete their photos; shared viewers can only view them.",
+          "Gallery in the + menu opens all accessible journal photos, newest first. The plant dropdown limits the gallery to one plant or shows all plants when no plant is selected.",
+          "Opening a photo from its tile selects that plant in the dropdown and opens the selected photo. Swipe or use Previous for an older photo and Next for a newer one. Only the photo changes; the dialog stays open. It scrolls to show the full image and displays its upload date and time."
         ]
       },
       {
         "heading": "Sorting and filtering",
         "body": [
-          "Sort by entry date, plant name or location. Filter by plant, location, type or entry date range; choose Photo to show only photos. A photo’s entry date is when it was added, while its optional photo date is shown separately.",
-          "Older entries load automatically as you scroll. Sorting and filters apply to the whole journal, including entries that are not yet on screen."
+          "Sort by entry date, plant name or location. The task-type filter contains regular care task types, not Photo. Use Gallery for photo browsing and its plant selector.",
+          "Plant, location and date filters and server-side pagination apply to the journal. Older entries load as you scroll; a photo's upload date is distinct from its optional photo date."
         ]
       },
       {

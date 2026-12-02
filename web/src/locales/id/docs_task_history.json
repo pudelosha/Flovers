@@ -29,15 +29,16 @@
       {
         "heading": "Kartu foto dan pengeditan",
         "body": [
-          "Foto memakai kartu ringkas dengan latar gradien yang sama tanpa pratinjau gambar. Ikon dalam lingkaran di kiri membuka foto lengkap. Kartu menampilkan tanaman, lokasi, tanggal unggah, pemilik yang menambahkannya, dan catatan. Menu menyediakan lihat, edit, hapus foto serta detail tanaman. Hanya pemilik yang dapat mengganti foto, tanggal foto opsional, dan catatan; pengguna berbagi dapat melihat foto dan detail.",
-          "Dalam pratinjau foto, Sebelumnya membuka foto yang lebih lama dari tanaman yang sama dan Berikutnya membuka foto yang lebih baru, termasuk foto yang belum dimuat dalam daftar jurnal. Tanggal dan waktu unggah ditampilkan di bawah gambar. Tombol tidak ditampilkan jika hanya ada satu foto; arah yang tidak tersedia dinonaktifkan."
+          "Entri foto menggunakan ubin gradien ringkas tanpa pratinjau gambar. Ikon gambar membuka foto penuh. Ubin menunjukkan tanaman, lokasi, tanggal pengunggahan, orang yang menambahkannya, dan catatan apa pun. Pemilik dapat mengedit atau menghapus fotonya; pemirsa bersama hanya dapat melihatnya.",
+          "Galeri di menu + membuka semua foto jurnal yang dapat diakses, yang terbaru terlebih dahulu. Dropdown tanaman membatasi galeri pada satu tanaman atau menampilkan semua tanaman ketika tidak ada tanaman yang dipilih.",
+          "Membuka foto dari ubinnya akan memilih tanaman tersebut di dropdown dan membuka foto yang dipilih. Gesek atau gunakan Sebelumnya untuk foto lama dan Berikutnya untuk foto baru. Hanya fotonya yang berubah; dialognya tetap terbuka. Ini bergulir untuk menampilkan gambar penuh dan menampilkan tanggal dan waktu pengunggahannya."
         ]
       },
       {
         "heading": "Pengurutan dan filter",
         "body": [
-          "Urutkan berdasarkan tanggal entri, nama tanaman, atau lokasi. Filter berdasarkan tanaman, lokasi, jenis, atau rentang tanggal. Pilih Foto untuk menampilkan foto saja. Tanggal entri foto adalah waktu penambahannya; tanggal foto opsional ditampilkan terpisah.",
-          "Entri lama dimuat secara otomatis saat Anda menggulir. Pengurutan dan filter berlaku untuk seluruh jurnal, termasuk entri yang belum tampil di layar."
+          "Urutkan berdasarkan tanggal masuk, nama tanaman atau lokasi. Filter jenis tugas berisi jenis tugas perawatan rutin, bukan Foto. Gunakan Galeri untuk menelusuri foto dan pemilih tanamannya.",
+          "Filter tanaman, lokasi dan tanggal serta penomoran halaman sisi server berlaku untuk jurnal. Entri lama dimuat saat Anda menggulir; tanggal pengunggahan foto berbeda dengan tanggal foto opsionalnya."
         ]
       },
       {

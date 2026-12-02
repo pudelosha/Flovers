@@ -192,3 +192,24 @@ Production uses a separate VPS Compose configuration. See the [deployment guide]
 See the checked-in [workflows](.github/workflows/) for exact triggers and the [deployment documentation](deployment/README.md) for operational limits. An image rollback does not automatically reverse database migrations.
 
 Automated check details and local commands are documented in [CI checks](.github/QUALITY_CHECKS.md).
+
+### Catalogue localization maintenance
+
+All 734 seed definitions include names, descriptions and trait text in the 15
+supported languages. The Indonesian, Russian and Turkish additions are
+machine-assisted with targeted manual corrections; native editorial review is
+still recommended. Botanical identifiers, care flags, intervals and existing
+translations are preserved. Catalogue tests enforce coverage, numeric guidance,
+trait length and encoding.
+
+Updating JSON files does not update an existing database automatically. After an
+approved backend release, preview `python manage.py update_catalogue_translations`.
+Use `--apply` only after reviewing the preview. The command updates only existing
+definitions' Indonesian, Russian and Turkish translations and trait text; it does
+not create plants, change care recommendations, attach images or modify user
+plants. It is idempotent and is not run by startup or deployment. `--languages`
+allows an explicit set of other supported non-English locales when needed.
+
+API error prose is localized for an explicit `lang` query or `Accept-Language`
+header. Machine-readable keys/codes and successful payloads remain unchanged;
+unsupported languages and unknown error strings retain the English fallback.

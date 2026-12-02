@@ -13,10 +13,9 @@
       {
         "heading": "Étape 01 — Choisir une fiche d’espèce (facultatif)",
         "body": [
-          "Utilise la recherche pour trouver une fiche décrivant ton espèce de plante.",
-          "Une sélection de plantes d’intérieur courantes est proposée sous le champ de recherche pour aller plus vite.",
-          "Tu peux aussi utiliser l’identification par photo : touche le bouton de scan, prends une photo ou choisis-en une dans ta galerie. Les 3 résultats les plus proches s’affichent.",
-          "Si tu retiens une suggestion, la fiche correspondante est sélectionnée pour ta nouvelle plante."
+          "La première vignette contient un bouton Analyser une plante pleine largeur et un champ de recherche pleine largeur. La reconnaissance propose jusqu'à trois définitions de candidats à partir d'une photo.",
+          "Les plantes populaires apparaissent ci-dessous dans une grille d’images à deux colonnes. En appuyant sur une plante populaire, vous la sélectionnez et ouvrez les détails de définition à l'étape 2.",
+          "La sélection d'un résultat de recherche sélectionne la définition mais reste à l'étape 1 ; appuyez sur Suivant pour continuer. Lier une définition est facultatif."
         ]
       },
       {
@@ -29,19 +28,21 @@
       {
         "heading": "Étape 03 — Choisir un emplacement (obligatoire)",
         "body": [
-          "Indique où se trouve ta plante, par exemple dans la cuisine, le salon ou sur le balcon.",
-          "Tu peux aussi ajouter un nouvel emplacement directement à cette étape.",
-          "Pour le moment, tu dois choisir un emplacement pour continuer."
+          "Choisissez l'emplacement où la plante est conservée (par exemple, cuisine, salon, balcon).",
+          "Vous pouvez également ajouter un nouvel emplacement directement à partir de cette étape.",
+          "Pour le moment, la sélection d'un emplacement est obligatoire pour continuer.",
+          "Le formulaire d'emplacement utilise le même sélecteur Intérieur, Extérieur et Autre que l'écran Emplacements. Vous pouvez créer un emplacement ici sans quitter l'assistant."
         ]
       },
       {
         "heading": "Étape 04 — Préciser l’exposition (facultatif)",
         "body": [
-          "Tu peux renseigner l’orientation, la luminosité et la distance entre la plante et la fenêtre.",
-          "L’orientation peut être mesurée avec la boussole du téléphone si tu accordes l’autorisation nécessaire.",
-          "La mesure automatique de lumière fonctionne uniquement sur les appareils Android compatibles. Sous iOS, choisissez le niveau manuellement. La mesure de direction dépend aussi des capteurs disponibles.",
-          "Passer cette étape conserve les valeurs par défaut : lumière vive indirecte, est et 20 cm. Ces valeurs inchangées ne modifient pas à elles seules les intervalles d’entretien.",
-          "L’assistant et Modifier la plante utilisent des abréviations locales des points cardinaux pour que chaque bouton tienne sur une ligne. Les détails de la plante conservent les noms complets."
+          "Cette étape vous aide à capturer le contexte d’exposition de la plante : direction, niveau de lumière et distance par rapport à la fenêtre.",
+          "La direction peut être mesurée à l'aide de la boussole du téléphone si les autorisations relatives à la boussole sont accordées.",
+          "La mesure automatique de la lumière est disponible uniquement sur les appareils Android pris en charge. Sur iOS, sélectionnez le niveau de lumière manuellement. Les lectures de la boussole dépendent également du matériel compatible.",
+          "Sauter cette étape conserve les valeurs par défaut : lumière indirecte brillante, Est et 20 cm. Le fait de laisser ces paramètres par défaut intacts ne permet pas en soi de réajuster les intervalles de soins.",
+          "L'assistant et l'usine d'édition utilisent des étiquettes de boussole courtes et localisées afin que les boutons de direction tiennent sur une seule ligne. Les noms complets des directions restent disponibles dans les détails de l'usine.",
+          "Direction utilise un sélecteur segmenté localisé. Mesurer la lumière et la direction ouvre une mesure de cinq secondes avec un compte à rebours et une barre de progression. Tenez le téléphone à plat, pointez son bord supérieur vers la fenêtre, appuyez sur Mesurer, puis Appliquez le résultat ; les sélections manuelles restent disponibles."
         ]
       },
       {
@@ -55,7 +56,7 @@
         "heading": "Étape 06 — Préparer les tâches automatiques (facultatif, avec une fiche d’espèce)",
         "body": [
           "Si tu as choisi une fiche d’espèce, Flovers peut créer automatiquement des rappels et des tâches à partir de ses conseils d’entretien.",
-          "Coche la case principale, puis choisis les soins à prévoir : arrosage, brumisation, fertilisation, rempotage ou entretien général.",
+          "Activez la création automatique de tâches, puis choisissez les types de tâches recommandés pris en charge : arrosage, brumisation, fertilisation, taille, entretien et rempotage. Les types et intervalles recommandés proviennent de la définition sélectionnée ; toutes les plantes n’ont pas besoin de tous les types.",
           "Les intervalles proposés dépendent de la fiche choisie. Ils peuvent tenir compte des informations sur l’exposition, le pot et le substrat si tu les as renseignées.",
           "Tu peux passer cette étape et créer toi-même les rappels plus tard."
         ]

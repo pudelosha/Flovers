@@ -5,11 +5,10 @@
       {
         "heading": "Sensores e dispositivos",
         "body": [
-          "Na tela Leituras, você consulta e gerencia os dispositivos IoT associados às plantas.",
-          "Eles podem enviar temperatura do ar, umidade do ar, luz e umidade do solo ao Flovers.",
-          "Essa função atende a quem usa ou monta seus próprios dispositivos, como placas Arduino ou ESP, para acompanhar as condições das plantas.",
-          "Você também pode configurar uma bomba para receber pedidos de rega pelo aplicativo ou regar automaticamente conforme a umidade do solo.",
-          "Tempo de funcionamento da bomba (segundos): Escolha entre 1 e 300 segundos (20 por predefinição). Este valor é incluído no código gerado para o dispositivo. Após uma alteração, volte a gerar o código e carregue-o na placa. A rega agendada pode ter uma duração diferente. A rega agendada também tem uma duração predefinida de 20 segundos. Os dispositivos existentes mantêm os anteriores 30 segundos até alterar essa definição."
+          "O Readings gerencia dispositivos vinculados às plantas que você possui e exibe suas medições de temperatura, umidade, luz e umidade do solo.",
+          "Dois caminhos de dispositivos são suportados: placas DIY legadas usando código Arduino gerado e firmware ESP32 universal compatível provisionado por Bluetooth e uma etiqueta QR de fábrica.",
+          "A implementação universal do firmware não significa que a Flovers atualmente fornece placas montadas. A fiação do hardware, a calibração e os testes físicos da bomba permanecem de responsabilidade do construtor.",
+          "Uma bomba é opcional. Seu tempo de execução automático é de 1–300 segundos, padrão 20. Uma solicitação de irrigação programada manualmente tem sua própria duração, também padronizada para 20 segundos."
         ]
       },
       {
@@ -44,10 +43,9 @@
       {
         "heading": "Menu do dispositivo",
         "body": [
-          "Os três pontos de cada cartão abrem as ações do dispositivo.",
-          "Você encontra Histórico de leituras, Detalhes da planta, Detalhes do dispositivo, Editar dispositivo e Excluir dispositivo.",
-          "Detalhes do dispositivo abre uma janela com identificadores, sensores ativos, configuração da bomba e a chave secreta da conta usada pelo aparelho.",
-          "Excluir dispositivo remove o aparelho e sua associação à planta permanentemente."
+          "Abra o menu 3-dot de um dispositivo para ver suas ações disponíveis, incluindo histórico, detalhes da planta, configuração, edição e exclusão.",
+          "A configuração do dispositivo contém controles de emparelhamento e sincronização. Sua seção Avançado contém identidade técnica e detalhes de diagnóstico; não compartilhe credenciais.",
+          "Somente o proprietário pode editar dispositivos, emparelhar ou substituir hardware, revogar acesso à placa ou controlar uma bomba. Compartilhar uma planta não concede essas permissões."
         ]
       },
       {
@@ -73,37 +71,36 @@
       {
         "heading": "Vincule um dispositivo",
         "body": [
-          "Escolha Vincular dispositivo para configurar um novo aparelho e associá-lo a uma planta.",
-          "Defina nome, planta, estado ativo ou inativo, intervalo de leitura e sensores. Você também pode configurar alertas de baixa umidade do solo, os canais de aviso, a bomba, a rega automática, seu limite de umidade e os avisos de conclusão da rega.",
-          "Cada aparelho recebe uma Chave do Dispositivo. A conta também tem uma Chave Secreta de Autenticação. Juntas, elas permitem que o aparelho se comunique com o servidor.",
-          "Escolha de 1 a 1440 minutos (60 por predefinição). Depois de alterar, gere o código atualizado e carregue-o na placa.",
-          "Define a pausa da rega automática no formulário do dispositivo: 1–32767 minutos, com 60 por predefinição. A placa recebe-a numa consulta posterior e o servidor também a aplica. AUTO_PUMP_MIN_INTERVAL_MS é apenas um valor local de recurso."
+          "Adicione ou vincule um dispositivo lógico a uma planta de sua propriedade. O menu suspenso da planta mostra o nome e a localização da planta juntos; não há campo de localização separado.",
+          "Escolha os sensores habilitados e se o dispositivo inclui bomba d'água. Configure a rega automática na configuração do dispositivo em vez de no seletor de planta inicial.",
+          "O intervalo de leitura é de 1–1440 minutos, padrão 60. Um aviso de leitura perdida começa após o dobro desse intervalo sem uma nova leitura; o bloco pulsa em vermelho e alertas por e-mail ou push são enviados somente quando ativados.",
+          "Os esboços gerados legados devem ser regenerados e carregados quando uma configuração compilada no esboço for alterada. Placas universais compatíveis recebem configurações de tempo de execução suportadas por meio de Salvar e sincronizar."
         ]
       },
       {
         "heading": "Como o dispositivo envia dados",
         "body": [
-          "O dispositivo se identifica com a Chave Secreta de Autenticação, a Chave do Dispositivo e, opcionalmente, o ID do Dispositivo.",
-          "Os endpoints de envio de dados não exigem o token de login do usuário. A autorização usa as credenciais do próprio dispositivo.",
-          "Assim, a placa pode enviar dados diretamente ao Flovers.",
-          "O código gerado para Arduino ou ESP já inclui os endpoints e as credenciais do aparelho escolhido. Antes de enviar à placa, preencha o SSID e a senha da sua rede Wi-Fi."
+          "Os esboços DIY legados usam a chave secreta de autenticação da conta e a chave do dispositivo gerada, com o ID do dispositivo quando necessário.",
+          "As placas universais usam credenciais de placa com escopo individual estabelecidas durante o emparelhamento autorizado pelo proprietário. Nunca coloque um token de login móvel ou segredo de conta em um QR de fábrica.",
+          "A placa envia leituras e verifica a configuração de back-end e solicitações de irrigação. Ele deve permanecer conectado para usar esses recursos controlados pelo backend."
         ]
       },
       {
         "heading": "Configuração do dispositivo",
         "body": [
-          "Em Configuração do dispositivo, você encontra os dados técnicos para preparar o hardware.",
-          "Essa opção mostra o endpoint ingest para enviar leituras, feed para consultar as últimas, exemplos de dados e a Chave Secreta de Autenticação da conta. Você também pode trocar essa chave.",
-          "Trocar a chave invalida a anterior. Atualize o código de todos os dispositivos que ainda usam a chave antiga."
+          "A configuração do dispositivo mostra o status de emparelhamento seguido do intervalo de leitura. Salvar e sincronizar envia as configurações desejadas para o backend; a placa aplica e reconhece uma versão de configuração.",
+          "Um quadro offline pode deixar a sincronização pendente. Uma configuração salva não é prova de que o hardware já a tenha aplicado. O status distingue a configuração desejada da aplicada.",
+          "O tempo de funcionamento da bomba, o arrefecimento e os controlos de rega automática permanecem visíveis, mas desativados quando o dispositivo não tem bomba. O limite de umidade do solo está abaixo do botão de rega automática e fica desativado enquanto a rega automática está desligada.",
+          "Expanda Avançado para chave do dispositivo, ID de hardware, firmware, último contato, última leitura e status de diagnóstico. Código legado e ferramentas secretas de conta se aplicam a dispositivos DIY legados.",
+          "Use o dispositivo Emparelhar para uma placa compatível rotulada de fábrica. Alterar Wi-Fi, substituição e revogação são ações explícitas do proprietário. O emparelhamento ou substituição deixa a rega automática desativada até que você a ative deliberadamente."
         ]
       },
       {
         "heading": "Detalhes do dispositivo",
         "body": [
-          "A janela Detalhes do dispositivo reúne as informações daquele aparelho.",
-          "Ela mostra nome, Chave do Dispositivo, Chave Secreta de Autenticação, planta associada, sensores ativos e a presença de uma bomba.",
-          "Você pode enviar por e-mail o código Arduino gerado para esse dispositivo. Ele aparece no corpo da mensagem e como anexo .ino.",
-          "O código usa a configuração escolhida: sensores, bomba, rega automática, Chave do Dispositivo, ID do Dispositivo e Chave Secreta de Autenticação."
+          "Para um dispositivo DIY legado, abra as informações do dispositivo e escolha Código de e-mail para receber um esboço gerado no e-mail e como um anexo .ino.",
+          "O esboço usa o sensor do dispositivo e as configurações da bomba. Forneça os detalhes do seu Wi-Fi, verifique as atribuições e calibração dos pinos e, em seguida, compile e carregue-os para a sua placa.",
+          "As placas universais usam seu firmware compatível e identidade de fábrica; eles não precisam de um esboço recém-enviado por e-mail para alterações nas configurações de tempo de execução suportadas."
         ]
       },
       {
@@ -115,14 +112,14 @@
           "A rega manual não verifica a umidade atual do solo, o limite ou o intervalo mínimo da rega automática.",
           "Ela é tratada como um pedido explícito seu para regar.",
           "Você pode cancelar o pedido antes que o dispositivo o receba.",
-          "Escolhe 1–300 segundos para a rega manual e usa o firmware gerado atualizado. A rega automática continua a usar PUMP_RUN_MS do sketch. Um pedido manual não recolhido expira após duas horas."
+          "Escolha 1–300 segundos para cada solicitação manual. O firmware compatível usa essa duração. A rega automática utiliza a duração automática configurada. Uma solicitação manual não coletada expira após duas horas."
         ]
       },
       {
         "heading": "Quando os pedidos são verificados",
         "body": [
           "O código gerado usa intervalos diferentes para enviar leituras e procurar pedidos manuais.",
-          "O código gerado envia leituras a cada 60 minutos por predefinição. O formulário do dispositivo permite escolher de 1 a 1440 minutos inteiros; depois, gere e carregue o código atualizado. Os pedidos de rega manual são verificados separadamente, uma vez por minuto por predefinição.",
+          "O intervalo de leitura padrão é 60 minutos. Os esboços legados compilam esse intervalo no código; placas universais compatíveis recebem-no através da sincronização de configuração. A rega manual é pesquisada separadamente, uma vez por minuto por padrão.",
           "As condições de rega automática são verificadas no ciclo de leitura configurado.",
           "Os pedidos manuais são verificados com mais frequência: por padrão, a cada minuto.",
           "Isso permite atender ao pedido rapidamente sem enviar todas as leituras a cada minuto.",
@@ -140,7 +137,7 @@
           "Para funcionar, a bomba, o sensor de umidade e a rega automática precisam estar ativados. Também são necessários um limite válido, um dispositivo ativo e a confirmação das configurações pelo servidor.",
           "Define a pausa da rega automática no formulário do dispositivo: 1–32767 minutos, com 60 por predefinição. A placa recebe-a numa consulta posterior e o servidor também a aplica. AUTO_PUMP_MIN_INTERVAL_MS é apenas um valor local de recurso.",
           "A rega manual tem prioridade. Se ela acontecer, a placa não faz uma rega automática no mesmo ciclo.",
-          "A duração automática e manual da bomba é de 20 segundos por predefinição, entre 1 e 300 segundos. Define a duração automática no formulário do dispositivo e depois gera e carrega o novo código. A duração manual é escolhida em cada pedido."
+          "As durações automáticas e manuais são padronizadas para segundos 20 e permitem segundos 1–300. Defina o tempo de execução automático na configuração do dispositivo. O firmware universal suportado sincroniza-o; esboços legados podem precisar ser regenerados e carregados."
         ]
       },
       {
@@ -188,7 +185,7 @@
           "O código é um ponto de partida para placas como a ESP32. Revise e adapte antes de usar.",
           "Ele se conecta ao Wi-Fi, sincroniza a hora, inicializa e lê os sensores, envia as leituras e verifica os pedidos manuais. Também consulta as configurações da rega automática, pede autorização ao servidor, aciona a bomba quando necessário e informa o resultado.",
           "O envio das leituras e a busca de pedidos manuais são feitos separadamente.",
-          "O código gerado envia leituras a cada 60 minutos por predefinição. O formulário do dispositivo permite escolher de 1 a 1440 minutos inteiros; depois, gere e carregue o código atualizado. Os pedidos de rega manual são verificados separadamente, uma vez por minuto por predefinição.",
+          "O intervalo de leitura padrão é 60 minutos. Os esboços legados compilam esse intervalo no código; placas universais compatíveis recebem-no através da sincronização de configuração. A rega manual é pesquisada separadamente, uma vez por minuto por padrão.",
           "Antes de carregar, revê Wi-Fi, pinos, calibração de humidade, PUMP_RUN_MS e intervalos de consulta. Define a pausa automática online no formulário do dispositivo."
         ]
       },
@@ -211,7 +208,7 @@
       {
         "heading": "Leituras em falta",
         "body": [
-          "O cartão de um dispositivo ativo pulsa a vermelho quando passa o intervalo definido desde a última leitura. Se nunca tiver enviado leituras, o prazo começa na criação do dispositivo. Os dispositivos desativados não geram este aviso.",
+          "O intervalo de leitura é de 1–1440 minutos, padrão 60. Um aviso de leitura perdida começa após o dobro desse intervalo sem uma nova leitura; o bloco pulsa em vermelho e alertas por e-mail ou push são enviados somente quando ativados.",
           "Em Adicionar/Editar dispositivo → Notificações, o proprietário pode ativar separadamente email e push para leituras em falta. Ambas as opções começam desativadas e são independentes dos resumos diários e dos alertas de humidade ou rega. O servidor verifica a cada minuto e envia um alerta por canal em cada interrupção. Uma nova leitura permite alertar para outra interrupção posterior. Os alertas por email e push por falta de leituras são enviados após dois intervalos configurados sem leituras (por exemplo, após 120 minutos para um intervalo de 60 minutos)."
         ]
       }

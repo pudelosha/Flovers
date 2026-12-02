@@ -13,10 +13,9 @@
       {
         "heading": "Langkah 01 — Pilih definisi tanaman hias (opsional)",
         "body": [
-          "Anda dapat mencari Definisi tanaman hias (profil spesies bawaan) menggunakan kolom pencarian.",
-          "Di bawah masukan pencarian, Anda akan menemukan daftar tanaman hias dalam ruangan yang populer sebagai pintasan cepat.",
-          "Secara opsional, Anda dapat menggunakan Pengenalan tanaman hias: ketuk tombol pindai, ambil atau pilih foto, dan sistem akan mengembalikan 3 yang paling cocok.",
-          "Jika Anda menerima saran pengenalan, Definisi tanaman hias yang dipilih diterapkan pada contoh tanaman hias baru."
+          "Ubin pertama berisi tombol Pindai tanaman dengan lebar penuh dan bidang pencarian dengan lebar penuh. Pengakuan menawarkan hingga tiga definisi kandidat dari sebuah foto.",
+          "Tanaman populer muncul di bawah dalam kotak gambar dua kolom. Mengetuk tanaman populer akan memilihnya dan membuka detail definisi pada langkah 2.",
+          "Memilih hasil pencarian akan memilih definisi tetapi tetap pada langkah 1; tekan Berikutnya untuk melanjutkan. Menghubungkan definisi adalah opsional."
         ]
       },
       {
@@ -29,19 +28,21 @@
       {
         "heading": "Langkah 03 — Pilih lokasi (wajib)",
         "body": [
-          "Pilih Lokasi di mana tanaman hias disimpan (misalnya Dapur, Ruang Tamu, Balkon).",
+          "Pilih Lokasi dimana tanaman disimpan (misalnya Dapur, Ruang Tamu, Balkon).",
           "Anda juga dapat menambahkan Lokasi baru langsung dari langkah ini.",
-          "Saat ini, memilih Lokasi adalah wajib untuk melanjutkan."
+          "Saat ini, memilih Lokasi adalah wajib untuk melanjutkan.",
+          "Formulir lokasi menggunakan pemilih Dalam Ruangan, Luar Ruangan, dan Lainnya yang sama dengan layar Lokasi. Anda dapat membuat lokasi di sini tanpa keluar dari wizard."
         ]
       },
       {
         "heading": "Langkah 04 — Eksposur (pengukuran opsional)",
         "body": [
-          "Langkah ini membantu Anda menangkap konteks paparan tanaman hias: arah, tingkat cahaya, dan jarak dari jendela.",
+          "Langkah ini membantu Anda menangkap konteks paparan tanaman: arah, tingkat cahaya, dan jarak dari jendela.",
           "Arah dapat diukur menggunakan kompas telepon jika izin kompas diberikan.",
-          "Pengukuran cahaya otomatis hanya tersedia pada perangkat Android yang mendukungnya. Di iOS, pilih tingkat cahaya secara manual. Pengukuran arah juga memerlukan sensor yang sesuai.",
-          "Melewati langkah ini mempertahankan cahaya terang tidak langsung, timur, dan 20 cm. Membiarkan nilai bawaan ini tidak otomatis mengubah interval perawatan.",
-          "Wizard dan Edit tanaman memakai singkatan arah mata angin setempat agar teks tombol tetap satu baris. Nama arah lengkap tetap tersedia di detail tanaman."
+          "Pengukuran cahaya otomatis hanya tersedia pada perangkat Android yang didukung. Di iOS, pilih tingkat cahaya secara manual. Pembacaan kompas juga bergantung pada perangkat keras yang kompatibel.",
+          "Melewatkan langkah ini akan mempertahankan default: cahaya terang tidak langsung, Timur dan 20 cm. Membiarkan standar ini tidak tersentuh tidak dengan sendirinya mengembalikan interval perawatan.",
+          "Wizard dan Edit plant menggunakan label kompas pendek dan terlokalisasi sehingga tombol arah pas dalam satu baris. Nama arah lengkap tetap tersedia di detail Pabrik.",
+          "Arah menggunakan pemilih tersegmentasi yang dilokalkan. Ukur cahaya & arah membuka pengukuran lima detik dengan hitungan mundur dan bilah kemajuan. Pegang ponsel secara mendatar, arahkan tepi atasnya ke arah jendela, tekan Ukur, lalu Terapkan hasilnya; pilihan manual tetap tersedia."
         ]
       },
       {
@@ -55,7 +56,7 @@
         "heading": "Langkah 06 — Tugas otomatis (opsional, saat menggunakan Definisi tanaman hias)",
         "body": [
           "Jika tanaman hias Anda ditautkan ke Definisi tanaman hias, Flovers dapat menghasilkan pengingat/tugas secara otomatis berdasarkan preferensi perawatan definisi tersebut.",
-          "Aktifkan kotak centang utama untuk memungkinkan pembuatan tugas otomatis, lalu pilih jenis tugas mana yang harus dibuat (misalnya, penyiraman, gerimis, pemupukan, repotting, perawatan).",
+          "Aktifkan pembuatan tugas otomatis, lalu pilih jenis tugas yang direkomendasikan dan didukung: menyiram, menyemprot, memupuk, memangkas, merawat, dan merepoting. Jenis dan interval yang direkomendasikan berasal dari definisi yang dipilih; tidak setiap tanaman membutuhkan setiap jenis.",
           "Interval yang disarankan didasarkan pada Definisi tanaman hias yang dipilih dan dapat disesuaikan menggunakan nilai dari Eksposur dan Wadah/Tanah bila tersedia.",
           "Anda dapat melewati langkah ini sepenuhnya jika nanti Anda lebih suka membuat pengingat secara manual."
         ]

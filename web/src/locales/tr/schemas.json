@@ -8,8 +8,11 @@
   "retrySafety": "Support_task_retry seçeneğini true olarak ayarlayın, yalnızca ürün yazılımınız pompayı çalıştırmadan önce görev kimliklerini ve sonuçları kaydederse ve tekrarlanan bir görevi iki kez sulamadan raporlayabiliyorsa. Oluşturulan örnek bu korumayı içerir. Güvenli yeniden denemelere olanak sağlamak için mevcut cihazları yeniden oluşturun ve yeniden başlatın; eski donanım yazılımı tek seferde görev teslimini sağlar.",
   "lead": [
     "Bu sayfada IoT cihazlarının Flovers ile nasıl entegre olduğu belgelenmektedir.",
-    "Cihazlar, çevresel sensör okumalarını arka uca gönderebilir, mobil uygulamadan manuel bir sulama işinin planlanıp planlanmadığını kontrol edebilir ve tamamlanan pompa çalışmalarını Flovers'ye geri bildirebilir.",
-    "Oluşturulan Arduino/ESP donanım yazılımı, tek bir çizimde hem sensör okumalarını hem de sulama kontrolünü destekleyebilir. Bağlı cihaz bir su pompasıyla yapılandırılmışsa oluşturulan kod, pompa uç noktalarını ve pompa kontrol mantığını içerir. Cihaz pompasız yapılandırılmışsa oluşturulan ürün yazılımı, yalnızca sensör okumalarını gönderecek şekilde basitleştirilebilir."
+    "Cihazlar arka uca çevresel okumalar gönderebilir, mobil uygulamadan manuel bir sulama işinin planlanıp planlanmadığını kontrol edebilir ve tamamlanan pompa çalışmalarını Flovers'a rapor edebilir.",
+    "İki yol desteklenir: eski oluşturulan Arduino çizimleri ve BLE provizyonlu uyumlu evrensel ESP32 ürün yazılımı.",
+    "Evrensel eşleştirme, sahibi tarafından doğrulanan eşleştirme oturumlarını ve fabrika donanım kimliğini kullanır. Konfigürasyonun yönetim kurulu tarafından onaylanan istenen ve uygulanan versiyonları vardır. Bu uygulamada SoftAP sağlama, OTA güncellemesi veya çevrimdışı sulama özelliği yoktur.",
+    "Çalışma zamanı ayarları okuma aralığını, pompa süresini, otomatik sulama durumunu, eşiği ve soğumayı içerir. Çevrimdışı bir pano, bir güncellemeyi beklemede bırakabilir. Eşleştirme ve değiştirme, pompayı otomatik olarak etkinleştirmez.",
+    "Bir cihazın oluşturulması voltajın, kabloların, kalibrasyonun, röle davranışının ve suya karşı korumanın kontrol edilmesini gerektirir. Gözetimsiz sulama için test edilmemiş bir cihaza güvenmeyin."
   ],
   "firmwareIntro": {
     "title": "Oluşturulan ürün yazılımı ne yapar?",
@@ -26,7 +29,7 @@
       "Sulamanın tamamlandığını arka uca bildirin"
     ],
     "defaultTiming": "Varsayılan olarak sensör okumaları saatte bir gönderilir. Manuel sulama işleri, örneğin dakikada bir kez daha sık kontrol edilir, böylece mobil uygulamadan oluşturulan bir sulama talebi, bir sonraki saatlik okuma döngüsünü beklemeden alınabilir.",
-    "adjustmentNote": "Özellikle Wi-Fi kimlik bilgileri, pin numaraları, toprak nemi kalibrasyonu, pompa çalışma süresi, okuma aralığı, manuel iş yoklama aralığı ve otomatik sulama soğuma süresi gibi bazı değerlerin donanımınıza ve tercihlerinize göre ayarlanması gerekir."
+    "adjustmentNote": "Eski DIY çizimleri için yüklemeden önce Wi-Fi'yi, pinleri, sensör kalibrasyonunu ve derlenmiş zamanlamayı kontrol edin. Evrensel ürün yazılımı, Güvenlik 1 ve sahiplik kanıtı ile BLE üzerinden sağlanır; desteklenen çalışma zamanı ayarları Cihaz Kurulumu'ndan senkronize edilir. Her iki yol da donanım ve su güvenliğini test etme ihtiyacını ortadan kaldırmaz."
   },
   "endpoints": {
     "title": "API uç noktaları",
@@ -35,7 +38,7 @@
       "direction": "Cihaz → arka uç",
       "desc": [
         "Cihazlar, sensör okumalarını göndermek için bu uç noktayı kullanır.",
-        "Arka uç, isteğin kimliğini aşağıdakileri kullanarak doğrular:",
+        "Eski cihazlar, hesap sırrı ve cihaz anahtarıyla kimlik doğrulaması yapar. Eşleştirilmiş evrensel cihazlar, cihaz kapsamlı bir kimlik bilgisi kullanır. Asla hesap veya oturum açma kimlik bilgilerini fabrika QR etiketine koymayın.",
         "Arka uç, sensör okumalarını eşleşen cihazın altında saklar. sensör okumaları sıcaklık, nem, ışık, toprak nemi veya etkin ölçümlerin herhangi bir alt kümesini içerebilir."
       ],
       "authItems": [

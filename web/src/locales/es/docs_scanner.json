@@ -5,9 +5,9 @@
       {
         "heading": "Abrir tu planta rápidamente",
         "body": [
-          "El escáner lee los códigos QR de Flovers que has creado para tus plantas.",
-          "Puedes imprimir el código y pegarlo en la maceta para abrir la planta correspondiente más adelante.",
-          "Así no tienes que buscarla manualmente en la lista."
+          "El escáner reconoce tanto códigos QR de planta como códigos QR de dispositivos de fábrica. Códigos de planta abiertos Detalles de planta; Los códigos de dispositivo comienzan el emparejamiento de dispositivos solo para el propietario.",
+          "Imprima un código de planta y adjúntelo a la maceta para acceder rápidamente. Un código QR no otorga acceso a la planta ni reemplaza los permisos de la cuenta.",
+          "Se utilizan el mismo escáner e instrucciones cuando elige Emparejar dispositivo en Configuración del dispositivo."
         ]
       },
       {
@@ -21,25 +21,25 @@
       {
         "heading": "Qué contiene un código QR de Flovers",
         "body": [
-          "Un QR de Flovers contiene una referencia única y opaca a la planta, no su identificador numérico en la base de datos.",
-          "Cuando la aplicación lo lee y lo reconoce, abre la planta correspondiente.",
-          "Un código QR no otorga acceso por sí solo. Debe iniciar sesión como propietario o tener acceso activo para compartir la planta. Los propietarios generan y exportan el código; Los destinatarios pueden escanear el mismo código para abrir la planta."
+          "Un QR de planta contiene una referencia de planta opaca, no su ID de base de datos numérica. Debes ser propietario de la planta o tener acceso compartido activo para abrirla.",
+          "Un QR de dispositivo de fábrica contiene la identidad del hardware y la información de prueba de posesión que se utilizan para el aprovisionamiento seguro de Bluetooth. Mantenga la etiqueta en privado; no es un código de planta.",
+          "Sólo el propietario puede emparejar una placa. Escanear el código de un dispositivo no habilita el riego ni confirma una conexión exitosa."
         ]
       },
       {
         "heading": "Qué ocurre después del escaneo",
         "body": [
-          "Si el escaneo tiene éxito, se abren los detalles de la planta.",
-          "Allí puedes consultar sus datos, sus tareas y las últimas lecturas si tiene un dispositivo vinculado.",
-          "El escáner da acceso directo a toda la información de esa planta."
+          "Un código de planta reconocido abre los detalles de la planta si su cuenta tiene acceso.",
+          "Un código de dispositivo reconocido abre el emparejamiento para un dispositivo lógico propio. Encienda la placa, otorgue los permisos de Bluetooth solicitados y proporcione los detalles de la red Wi-Fi 2.4 GHz.",
+          "El emparejamiento se confirma solo después de que el servidor verifique la identidad de la placa, el contacto autenticado reciente y la configuración aplicada. Una conexión Bluetooth o Wi-Fi por sí sola no es una confirmación."
         ]
       },
       {
         "heading": "Dónde consultar el código de una planta",
         "body": [
-          "En la lista «Plantas», abre el menú de la planta y elige la opción de código QR.",
-          "Detalles de la planta → ⋯ → Código QR.",
-          "Ambas pantallas muestran el mismo código de la planta seleccionada."
+          "Plantas → menú de la planta → Mostrar código QR.",
+          "Detalles de la planta → ⋯ → QR Code.",
+          "Estas acciones muestran el mismo código de planta. Las etiquetas de los dispositivos de fábrica están separadas y no se generan desde el cuadro de diálogo QR de la planta."
         ]
       },
       {

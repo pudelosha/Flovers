@@ -13,10 +13,9 @@
       {
         "heading": "Schritt 01 — Pflanzenprofil auswählen (optional)",
         "body": [
-          "Über das Suchfeld findest du Pflanzenprofile mit Informationen zu den einzelnen Arten.",
-          "Unter dem Suchfeld kannst du häufige Zimmerpflanzen direkt auswählen.",
-          "Du kannst auch die Fotobestimmung nutzen: Tippe auf die Schaltfläche zum Scannen und mache ein Foto oder wähle eines aus deiner Galerie. Du erhältst die 3 am besten passenden Vorschläge.",
-          "Wenn du einen Vorschlag übernimmst, wird das zugehörige Pflanzenprofil für deine neue Pflanze ausgewählt."
+          "Die erste Kachel enthält eine Schaltfläche „Eine Pflanze scannen“ in voller Breite und ein Suchfeld in voller Breite. Die Erkennung bietet bis zu drei Kandidatendefinitionen aus einem Foto.",
+          "Beliebte Pflanzen erscheinen unten in einem zweispaltigen Bildraster. Durch Tippen auf eine beliebte Pflanze wird diese ausgewählt und die Definitionsdetails im Schritt 2 geöffnet.",
+          "Wenn Sie ein Suchergebnis auswählen, wird die Definition ausgewählt, aber es bleibt bei Schritt 1; Drücken Sie Weiter, um fortzufahren. Das Verknüpfen einer Definition ist optional."
         ]
       },
       {
@@ -29,19 +28,21 @@
       {
         "heading": "Schritt 03 — Standort auswählen (erforderlich)",
         "body": [
-          "Wähle aus, wo deine Pflanze steht, zum Beispiel in der Küche, im Wohnzimmer oder auf dem Balkon.",
-          "Du kannst hier auch direkt einen neuen Standort hinzufügen.",
-          "Aktuell musst du einen Standort auswählen, um fortzufahren."
+          "Wählen Sie den Standort, an dem die Pflanze aufbewahrt wird (z. B. Küche, Wohnzimmer, Balkon).",
+          "Sie können in diesem Schritt auch direkt einen neuen Standort hinzufügen.",
+          "Derzeit ist die Auswahl eines Standorts zwingend erforderlich, um fortzufahren.",
+          "Das Standortformular verwendet die gleichen Innen-, Außen- und Andere-Auswahlmöglichkeiten wie der Standortbildschirm. Sie können hier einen Standort erstellen, ohne den Assistenten zu verlassen."
         ]
       },
       {
         "heading": "Schritt 04 — Lichtverhältnisse erfassen (optional)",
         "body": [
-          "Hier kannst du die Himmelsrichtung, die Lichtstärke und den Abstand zum Fenster festhalten.",
-          "Die Himmelsrichtung lässt sich mit dem Kompass deines Telefons messen, wenn du die nötige Berechtigung erteilt hast.",
-          "Die automatische Lichtmessung funktioniert nur auf unterstützten Android-Geräten. Wähle unter iOS die Lichtstufe manuell. Auch die Richtungsbestimmung benötigt passende Sensoren.",
-          "Beim Überspringen bleiben helles indirektes Licht, Osten und 20 cm eingestellt. Diese unveränderten Standardwerte passen die Pflegeintervalle nicht automatisch an.",
-          "Der Assistent und Pflanze bearbeiten verwenden kurze, übersetzte Himmelsrichtungen, damit die Beschriftungen in eine Zeile passen. In den Pflanzendetails bleiben die vollständigen Namen erhalten."
+          "Dieser Schritt hilft Ihnen, den Belichtungskontext der Pflanze zu erfassen: Richtung, Lichtstärke und Abstand vom Fenster.",
+          "Die Richtung kann mit dem Telefonkompass gemessen werden, wenn Kompassberechtigungen erteilt wurden.",
+          "Die automatische Lichtmessung ist nur auf unterstützten Android-Geräten verfügbar. Wählen Sie unter iOS die Lichtstärke manuell aus. Kompasswerte hängen auch von kompatibler Hardware ab.",
+          "Wenn Sie diesen Schritt überspringen, bleiben die Standardeinstellungen erhalten: helles indirektes Licht, Osten und 20 cm. Die Beibehaltung dieser Vorgaben führt nicht automatisch zu einer Neuanpassung der Pflegeintervalle.",
+          "Der Assistent und die Bearbeitungsanlage verwenden kurze, lokalisierte Kompassbeschriftungen, sodass Richtungsschaltflächen in eine Zeile passen. Die vollständigen Richtungsnamen bleiben in den Werksdetails verfügbar.",
+          "Die Richtung verwendet einen lokalisierten segmentierten Selektor. „Licht und Richtung messen“ öffnet eine Fünf-Sekunden-Messung mit Countdown und Fortschrittsbalken. Halten Sie das Telefon flach, richten Sie die Oberkante auf das Fenster, drücken Sie auf „Messen“ und dann auf „Anwenden des Ergebnisses“. Die manuelle Auswahl bleibt weiterhin verfügbar."
         ]
       },
       {
@@ -55,7 +56,7 @@
         "heading": "Schritt 06 — Automatische Aufgaben einrichten (optional, mit Pflanzenprofil)",
         "body": [
           "Wenn du ein Pflanzenprofil ausgewählt hast, kann Flovers anhand der Pflegeempfehlungen automatisch Erinnerungen und Aufgaben erstellen.",
-          "Aktiviere das oberste Kontrollkästchen und wähle anschließend die gewünschten Aufgabenarten aus, etwa Gießen, Besprühen, Düngen, Umtopfen oder allgemeine Pflege.",
+          "Aktivieren Sie die automatische Aufgabenerstellung und wählen Sie dann die unterstützten empfohlenen Aufgabentypen aus: Bewässerung, Besprühen, Düngen, Beschneiden, Pflege und Umtopfen. Empfohlene Typen und Intervalle ergeben sich aus der ausgewählten Definition; Nicht jede Pflanze braucht jede Sorte.",
           "Die vorgeschlagenen Intervalle richten sich nach dem Pflanzenprofil. Angaben zu Licht, Topf und Substrat können dabei berücksichtigt werden.",
           "Du kannst diesen Schritt überspringen und später selbst Erinnerungen anlegen."
         ]

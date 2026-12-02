@@ -29,15 +29,16 @@
       {
         "heading": "Les tuiles photo et leur modification",
         "body": [
-          "Les photos utilisent le même format compact sur fond dégradé, sans aperçu. L’icône dans le cercle à gauche ouvre la photo complète. La tuile affiche plante, emplacement, date d’ajout, propriétaire ayant ajouté la photo et notes éventuelles. Le menu permet de voir, modifier ou supprimer la photo et d’ouvrir les détails de la plante. Seul le propriétaire peut modifier la photo, sa date facultative et ses notes ; les personnes autorisées peuvent consulter photo et détails.",
-          "Dans l’aperçu, Précédente ouvre une photo plus ancienne de la même plante et Suivante une photo plus récente, même si elle n’est pas encore chargée dans la liste du journal. La date et l’heure d’ajout s’affichent sous l’image. Les boutons sont masqués s’il n’y a qu’une photo ; les directions indisponibles sont désactivées."
+          "Les entrées de photos utilisent des carreaux de dégradé compacts sans aperçu de l'image. L'icône d'image ouvre la photo complète. La vignette affiche la plante, l'emplacement, la date de téléchargement, la personne qui l'a ajoutée et toute note. Les propriétaires peuvent modifier ou supprimer leurs photos ; les spectateurs partagés peuvent uniquement les visualiser.",
+          "La galerie dans le menu + ouvre toutes les photos du journal accessibles, les plus récentes en premier. La liste déroulante des plantes limite la galerie à une seule plante ou affiche toutes les plantes lorsqu'aucune plante n'est sélectionnée.",
+          "L'ouverture d'une photo à partir de sa vignette sélectionne cette plante dans la liste déroulante et ouvre la photo sélectionnée. Faites glisser ou utilisez Précédent pour une photo plus ancienne et Suivant pour une photo plus récente. Seule la photo change ; la boîte de dialogue reste ouverte. Il défile pour afficher l’image complète et affiche sa date et son heure de téléchargement."
         ]
       },
       {
         "heading": "Trier et filtrer",
         "body": [
-          "Trie par date d’entrée, nom de plante ou emplacement. Filtre par plante, emplacement, type ou période ; choisis Photo pour ne voir que les photos. La date d’entrée correspond à l’ajout de la photo. Sa date de prise de vue, facultative, est indiquée séparément.",
-          "Les anciennes entrées se chargent automatiquement lorsque vous faites défiler la liste. Le tri et les filtres s’appliquent à tout le journal, y compris aux entrées qui ne sont pas encore affichées."
+          "Trier par date d'entrée, nom d'usine ou emplacement. Le filtre de type de tâche contient les types de tâches de soins classiques, pas les photos. Utilisez Galerie pour parcourir les photos et son sélecteur de plantes.",
+          "Les filtres d'usine, de lieu et de date ainsi que la pagination côté serveur s'appliquent au journal. Les entrées plus anciennes se chargent au fur et à mesure que vous faites défiler ; La date de téléchargement d'une photo est distincte de sa date de photo facultative."
         ]
       },
       {

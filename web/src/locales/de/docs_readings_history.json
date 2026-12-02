@@ -20,8 +20,9 @@
       {
         "heading": "Messgröße auswählen",
         "body": [
-          "Du kannst Lufttemperatur, Luftfeuchtigkeit, Lichtstärke und Bodenfeuchte im Diagramm ansehen. Welche Werte verfügbar sind, hängt von den Sensoren deines Geräts ab.",
-          "Die Messgröße wählst du mit den Schaltflächen unter dem Diagramm (Temp, Feuchte, Licht, Boden)."
+          "Diagramme sind für die folgenden Parameter verfügbar: Lufttemperatur, Luftfeuchtigkeit, Lichtstärke und Bodenfeuchtigkeit (je nachdem, was das Gerät bereitstellt).",
+          "Sie wählen den Parameter mit den Schaltflächen unter der Tabelle aus (Temp, Hum, Light, Moist).",
+          "Wählen Sie im Diagrammmenü Durchschnitt, Minimum oder Maximum. Die Beschriftung der kleinen Einheit enthält die ausgewählte Aggregation, zum Beispiel avg %, min °C oder max lx, übersetzt in Ihre Sprache. Durch Ändern des Zeitraums oder der Aggregation werden die Diagrammdaten aktualisiert, ohne die gesamte Kachel zu ersetzen."
         ]
       },
       {

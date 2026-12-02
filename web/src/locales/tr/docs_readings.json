@@ -5,11 +5,10 @@
       {
         "heading": "Bu ekranın amacı",
         "body": [
-          "Sensör okumaları ekranı, ev bitkilerinize bağlı IoT cihazlarını görüntülemenize ve yönetmenize olanak tanır.",
-          "Her cihaz, hava sıcaklığı, hava nemi, ışık seviyesi ve toprak nemi gibi çevresel ölçümleri Flovers'ye gönderebilir.",
-          "Bu özellik, örneğin Arduino veya ESP tabanlı kartlar gibi kendi cihazlarını oluşturan veya kullanan ve evdeki bitki koşullarını zaman içinde izlemek isteyen kullanıcılar için tasarlanmıştır.",
-          "Cihazlar ayrıca manuel programlı sulama ve otomatik toprak nemi bazlı sulama için bir su pompasıyla da yapılandırılabilir.",
-          "Pompa çalışma süresi (saniye): 1–300 saniye seçin (varsayılan 20). Bu değer, cihaz için oluşturulan koda eklenir. Değişiklikten sonra kodu yeniden oluşturup karta yükleyin. Planlanan sulama için farklı bir süre seçebilirsiniz. Planlanan sulamanın varsayılan süresi de 20 saniyedir. Mevcut cihazlar, siz değiştirene kadar önceki 30 saniyelik ayarlarını korur."
+          "Okumalar, sahip olduğunuz bitkilere bağlı cihazları yönetir ve sıcaklık, nem, ışık ve toprak nemi ölçümlerini görüntüler.",
+          "İki cihaz yolu desteklenir: oluşturulan Arduino kodunu kullanan eski DIY kartları ve Bluetooth ve fabrika QR etiketi aracılığıyla sağlanan uyumlu evrensel ESP32 ürün yazılımı.",
+          "Evrensel ürün yazılımı uygulaması, Flovers'ın şu anda monte edilmiş kartlar sağladığı anlamına gelmez. Donanım kablolaması, kalibrasyonu ve fiziksel pompa testi üreticinin sorumluluğundadır.",
+          "Bir pompa isteğe bağlıdır. Otomatik çalışma süresi 1–300 saniyedir, varsayılan 20'dur. Manuel olarak programlanan bir sulama isteğinin kendi süresi vardır ve ayrıca varsayılan olarak 20 saniyeye ayarlanır."
         ]
       },
       {
@@ -44,10 +43,9 @@
       {
         "heading": "Cihaz işlemleri",
         "body": [
-          "Her cihaz kutucuğu, ek eylemlerin yer aldığı 3 noktalı bir menü içerir.",
-          "Mevcut seçenekler arasında sensör okuma geçmişi, ev bitkisi ayrıntıları, Cihaz ayrıntıları, Cihazı düzenle ve Cihazı sil yer alır.",
-          "Cihaz ayrıntıları eylemi, seçilen cihaz için oluşturulan tanımlayıcılar, etkin sensörler, pompa konfigürasyonu ve cihaz tarafından kullanılan hesap sırrı dahil olmak üzere kurulum bilgilerinin yer aldığı bir mod açar.",
-          "Bir cihazın silinmesi, cihazı ve ev bitkisiyle olan ilişkisini kalıcı olarak kaldırır."
+          "Geçmiş, tesis ayrıntıları, kurulum, düzenleme ve silme dahil olmak üzere mevcut eylemler için bir cihazın 3 noktalı menüsünü açın.",
+          "Cihaz Kurulumu eşleştirme ve senkronizasyon kontrollerini içerir. Gelişmiş bölümü teknik kimliği ve teşhis ayrıntılarını içerir; kimlik bilgilerini paylaşmayın.",
+          "Yalnızca sahibi cihazları düzenleyebilir, donanımı eşleştirebilir veya değiştirebilir, panel erişimini iptal edebilir veya bir pompayı kontrol edebilir. Bir bitkinin paylaşılması bu izinleri vermez."
         ]
       },
       {
@@ -73,37 +71,36 @@
       {
         "heading": "Bir cihazı bağlama",
         "body": [
-          "Bağlantı cihazı, yeni bir okuma cihazı kurmak ve onu bir ev bitkisiyle ilişkilendirmek için kullanılır.",
-          "Kurulum sırasında cihaz adını, bağlantılı ev bitkisini, etkin veya devre dışı durumunu, okuma aralığını, etkin sensörleri, düşük toprak nemi uyarılarını, düşük toprak nemi için e-posta ve anlık bildirimleri, su pompası desteğini, otomatik pompa başlatmayı, otomatik sulama toprağı nem eşiğini ve sulama tamamlandıktan sonra e-posta ve anlık bildirimleri yapılandırabilirsiniz.",
-          "Her cihaz, oluşturulan bir Cihaz Anahtarını alır. Kullanıcı hesabının ayrıca bir Kimlik Doğrulama Gizli Anahtarı vardır. Bu kimlik bilgileri birlikte, fiziksel cihazın arka uçla iletişim kurmasına olanak tanır.",
-          "1–1440 dakika seçin (varsayılan 60). Aralığı değiştirdikten sonra güncel kodu oluşturup karta yükleyin.",
-          "Otomatik sulama beklemesini cihaz formunda 1–32767 dakika olarak ayarlayın; varsayılan 60’tır. Kart bunu sonraki sorguda alır ve sunucu da uygular. AUTO_PUMP_MIN_INTERVAL_MS yalnızca yerel yedek değerdir."
+          "Sahip olduğunuz bir tesise mantıksal bir cihaz ekleyin veya bağlayın. Tesis açılır menüsü tesis adını ve konumunu birlikte gösterir; ayrı bir konum alanı yoktur.",
+          "Etkinleştirilen sensörleri ve cihazın su pompası içerip içermediğini seçin. Otomatik sulamayı ilk tesis seçici yerine Cihaz Kurulumu'nda yapılandırın.",
+          "Okuma aralığı 1–1440 dakikadır, varsayılan 60'dur. Yeni bir okuma yapılmadan bu aralığın iki katı geçtikten sonra eksik okuma uyarısı başlar; kutucuk kırmızı renkte yanıp söner ve e-posta veya anlık uyarılar yalnızca etkinleştirildiğinde gönderilir.",
+          "Eski oluşturulan çizimler, çizimde derlenen bir ayar değiştiğinde yeniden oluşturulmalı ve yüklenmelidir. Uyumlu evrensel kartlar, Kaydet ve senkronize et aracılığıyla desteklenen çalışma zamanı ayarlarını alır."
         ]
       },
       {
         "heading": "Cihaz kimlik doğrulaması ve veri akışı",
         "body": [
-          "Cihazlar, Kimlik Doğrulama Gizli Anahtarını, Cihaz Anahtarını ve isteğe bağlı Cihaz Kimliğini kullanarak kimlik doğrulaması yapar.",
-          "Cihaz besleme uç noktaları için kullanıcı oturum açma belirtecine gerek yoktur. Yetkilendirme, cihaz kimlik bilgileri aracılığıyla gerçekleştirilir.",
-          "Bu, kartın verileri doğrudan Flovers'ye gönderebildiği basit IoT entegrasyonlarına olanak tanır.",
-          "Oluşturulan Arduino veya ESP kodu, seçilen cihaz için gerekli uç noktaları ve kimlik bilgilerini içerir. Kodu yüklemeden önce kullanıcının kendi WiFi SSID'sini ve şifresini doldurması gerekir."
+          "Eski Kendin Yap çizimleri, gerektiğinde cihaz kimliğiyle birlikte hesap Kimlik Doğrulama Gizli Anahtarını ve oluşturulan Cihaz Anahtarını kullanır.",
+          "Evrensel kartlar, sahibin yetkilendirdiği eşleştirme sırasında oluşturulan ayrı ayrı kapsamlandırılmış kart kimlik bilgilerini kullanır. Fabrika QR'sine asla mobil giriş belirteci veya hesap sırrı koymayın.",
+          "Kart okumalar gönderir ve arka uç yapılandırmasını ve sulama isteklerini kontrol eder. Bu arka uç tarafından kontrol edilen özellikleri kullanmak için bağlı kalması gerekir."
         ]
       },
       {
         "heading": "Cihaz kurulumu",
         "body": [
-          "Cihaz kurulumu seçeneği, donanımın yapılandırılmasına ilişkin teknik bilgiler sağlar.",
-          "Sensör okumalarını göndermek için alım uç noktasını, en son sensör okumalarını almak için besleme uç noktasını, örnek yükleri, hesap Kimlik Doğrulama Gizli Anahtarını ve Kimlik Doğrulama Gizli Anahtarını döndürme seçeneğini içerir.",
-          "Kimlik Doğrulama Gizli Anahtarının döndürülmesi eski sırrı geçersiz kılar, dolayısıyla önceki sırrı kullanan mevcut cihaz kodlarının güncellenmesi gerekir."
+          "Cihaz Kurulumu, eşleştirme durumunu ve ardından okuma aralığını gösterir. Kaydet ve senkronize et, istenen ayarları arka uca gönderir; kart bir konfigürasyon versiyonunu uygular ve onaylar.",
+          "Çevrimdışı bir pano senkronizasyonu beklemede bırakabilir. Kaydedilmiş bir ayar, donanımın onu zaten uyguladığının kanıtı değildir. Durum istenen ve uygulanan konfigürasyonu birbirinden ayırır.",
+          "Pompa çalışma süresi, soğuma ve otomatik sulama kontrolleri görünür kalır ancak cihazda pompa olmadığında devre dışı bırakılır. Toprak nemi eşiği, otomatik sulama geçişinin altındadır ve otomatik sulama kapalıyken devre dışı bırakılır.",
+          "Cihaz Anahtarı, donanım kimliği, ürün yazılımı, son iletişim, son okuma ve tanılama durumu için Gelişmiş'i genişletin. Eski kod ve hesap sırrı araçları, eski Kendin Yap cihazları için geçerlidir.",
+          "Fabrika etiketli uyumlu bir kart için Cihazı Eşleştir'i kullanın. Wi-Fi'yi değiştirme, değiştirme ve iptal etme, sahibinin açık eylemleridir. Eşleştirme veya değiştirme, siz bilinçli olarak etkinleştirene kadar otomatik sulamayı devre dışı bırakır."
         ]
       },
       {
         "heading": "Cihaz ayrıntıları",
         "body": [
-          "Cihaz ayrıntıları modu, belirli bir cihaza ilişkin bilgileri gösterir.",
-          "Cihaz adını, Cihaz Anahtarını, Kimlik Doğrulama Gizli Anahtarını, bağlantılı ev bitkisini, etkin sensörleri ve bir su pompasının bağlı olup olmadığını içerir.",
-          "Modal ayrıca kullanıcının seçilen cihaz için oluşturulan Arduino kodunu e-postayla göndermesine de olanak tanır. E-posta, oluşturulan kodu e-posta gövdesinde ve bir .ino eki olarak içerir.",
-          "Oluşturulan kod, etkinleştirilmiş sensörler, pompa desteği, otomatik sulama ayarları, Cihaz Anahtarı, Cihaz Kimliği ve Kimlik Doğrulama Gizli Anahtarı dahil olmak üzere seçilen cihaz yapılandırmasını temel alır."
+          "Eski bir Kendin Yap cihazı için, cihaz bilgilerini açın ve oluşturulan taslağı e-postayla ve .ino eki olarak almak için E-posta kodunu seçin.",
+          "Çizimde cihazın sensör ve pompa ayarları kullanılmaktadır. Wi-Fi ayrıntılarınızı sağlayın, pin atamalarını ve kalibrasyonu kontrol edin, ardından bunu derleyip panonuz için yükleyin.",
+          "Evrensel kartlar bunun yerine uyumlu donanım yazılımlarını ve fabrika kimliklerini kullanır; desteklenen çalışma zamanı ayarı değişiklikleri için yeni e-postayla gönderilen bir taslağa ihtiyaçları yoktur."
         ]
       },
       {
@@ -115,14 +112,14 @@
           "Manuel programlı sulama, mevcut toprak nemi değerini, otomatik sulama eşiğini ve otomatik sulama soğuma süresini dikkate almaz.",
           "Bu, manuel sulamanın açık bir kullanıcı isteği olarak ele alındığı anlamına gelir.",
           "Planlanmış bir manuel sulama talebi, cihaz bunu almadan önce de geri çağrılabilir.",
-          "Elle sulama için 1–300 saniye seçin ve güncel oluşturulan firmware’i kullanın. Otomatik sulama sketch içindeki PUMP_RUN_MS değerini kullanmayı sürdürür. Alınmayan elle sulama isteği iki saatte sona erer."
+          "Her manuel istek için 1–300 saniyeyi seçin. Uyumlu ürün yazılımı bu süreyi kullanır. Otomatik sulama, yapılandırılan otomatik süreyi kullanır. Toplanmayan bir manuel isteğin süresi iki saat sonra sona erer."
         ]
       },
       {
         "heading": "Manuel sulama görevi zamanlaması",
         "body": [
           "Oluşturulan cihaz kodu, sensör okumaları ve manuel sulama kontrolleri için ayrı zamanlama kullanır.",
-          "Oluşturulan kod varsayılan olarak 60 dakikada bir okuma gönderir. Cihaz formunda 1–1440 tam dakika seçin, ardından güncel kodu oluşturup yükleyin. Elle sulama istekleri ayrı olarak, varsayılan olarak dakikada bir kontrol edilir.",
+          "Varsayılan okuma aralığı 60 dakikadır. Eski çizimler bu aralığı kodda derler; uyumlu evrensel kartlar bunu konfigürasyon senkronizasyonu yoluyla alır. Manuel sulama, varsayılan olarak dakikada bir kez olmak üzere ayrı olarak yoklanır.",
           "Otomatik sulama koşulları, ayarlanan okuma döngüsü sırasında kontrol edilir.",
           "Bekleyen manuel sulama görevleri, varsayılan olarak dakikada bir kez olmak üzere daha sık kontrol edilir.",
           "Bu, her dakika sensör okumaları gönderilmeden manuel sulama taleplerinin daha hızlı alınmasını sağlar.",
@@ -140,7 +137,7 @@
           "Otomatik sulama, su pompası desteğinin etkinleştirilmesine, toprak nemi sensörünün etkinleştirilmesine, otomatik pompa başlatmanın etkinleştirilmesine, geçerli bir toprak nemi eşiğine, cihazın etkin olmasına ve mevcut pompa ayarlarının arka uç onayına bağlıdır.",
           "Otomatik sulama beklemesini cihaz formunda 1–32767 dakika olarak ayarlayın; varsayılan 60’tır. Kart bunu sonraki sorguda alır ve sunucu da uygular. AUTO_PUMP_MIN_INTERVAL_MS yalnızca yerel yedek değerdir.",
           "Aynı döngüde manuel sulamanın otomatik sulamaya göre önceliği vardır. Manuel sulama çalışıyorsa, o döngü için otomatik sulama atlanır.",
-          "Otomatik ve manuel pompa süresi varsayılan olarak 20 saniyedir ve 1–300 saniye olabilir. Otomatik süreyi cihaz formunda ayarlayıp yeni kodu üretin ve karta yükleyin. Manuel süre her sulama isteği için ayrı seçilir."
+          "Otomatik ve manuel süreler varsayılan olarak 20 saniyedir ve 1–300 saniyeye izin verir. Cihaz Kurulumunda otomatik çalışma süresini ayarlayın. Desteklenen evrensel ürün yazılımı onu senkronize eder; eski eskizlerin yeniden oluşturulması ve yüklenmesi gerekebilir."
         ]
       },
       {
@@ -188,7 +185,7 @@
           "Oluşturulan kod, ESP32 tarzı kartlar için düzenlemeye hazır bir başlangıç noktası olarak tasarlanmıştır.",
           "Wi-Fi bağlantısı mantığını, zaman senkronizasyonunu, sensörü başlatmayı, etkin sensörleri okumayı, sensör okumalarını arka uca göndermeyi, manuel sulama görevlerini kontrol etmeyi, arka uç kontrollü otomatik sulama ayarlarını kontrol etmeyi, gerektiğinde bir pompayı çalıştırmayı ve pompanın tamamlandığını raporlamayı içerir.",
           "Oluşturulan kod, okuma yükleme ve manuel sulama görevi kontrollerini ayrı tutar.",
-          "Oluşturulan kod varsayılan olarak 60 dakikada bir okuma gönderir. Cihaz formunda 1–1440 tam dakika seçin, ardından güncel kodu oluşturup yükleyin. Elle sulama istekleri ayrı olarak, varsayılan olarak dakikada bir kontrol edilir.",
+          "Varsayılan okuma aralığı 60 dakikadır. Eski çizimler bu aralığı kodda derler; uyumlu evrensel kartlar bunu konfigürasyon senkronizasyonu yoluyla alır. Manuel sulama, varsayılan olarak dakikada bir kez olmak üzere ayrı olarak yoklanır.",
           "Yüklemeden önce Wi-Fi, pinler, nem kalibrasyonu, PUMP_RUN_MS ve sorgu aralıklarını kontrol edin. Çevrimiçi otomatik sulama beklemesini cihaz formundan ayarlayın."
         ]
       },
@@ -211,7 +208,7 @@
       {
         "heading": "Alınamayan okumalar",
         "body": [
-          "Etkin bir cihazın son okumasından itibaren belirlenen aralık geçtiğinde kart kırmızı renkte yanıp söner. Hiç okuma göndermemiş cihazlarda süre, cihaz oluşturulduğunda başlar. Devre dışı cihazlar bu uyarıyı tetiklemez.",
+          "Okuma aralığı 1–1440 dakikadır, varsayılan 60'dur. Yeni bir okuma yapılmadan bu aralığın iki katı geçtikten sonra eksik okuma uyarısı başlar; kutucuk kırmızı renkte yanıp söner ve e-posta veya anlık uyarılar yalnızca etkinleştirildiğinde gönderilir.",
           "Cihaz ekle/düzenle → Bildirimler bölümünde cihaz sahibi, eksik okumalar için e-posta ve anlık bildirimleri ayrı ayrı açabilir. İkisi de başlangıçta kapalıdır; günlük özetlerden, nem ve sulama uyarılarından bağımsızdır. Sunucu dakikada bir kontrol eder ve her kesintide kanal başına bir uyarı gönderir. Yeni bir okuma geldikten sonra sonraki kesinti yeniden uyarı oluşturabilir. Eksik okuma e-posta ve anlık bildirimleri, ayarlanan okuma aralığının iki katı boyunca okuma alınmadığında gönderilir (örneğin 60 dakikalık aralık için 120 dakika sonra)."
         ]
       }

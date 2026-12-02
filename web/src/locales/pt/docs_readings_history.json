@@ -20,8 +20,9 @@
       {
         "heading": "Escolha o que medir",
         "body": [
-          "Há gráficos de temperatura do ar, umidade do ar, luz e umidade do solo, conforme os sensores do dispositivo.",
-          "Escolha a medição nos botões abaixo do gráfico: Temp, Umid, Luz e Solo."
+          "Estão disponíveis gráficos para os seguintes parâmetros: temperatura do ar, umidade do ar, nível de luz e umidade do solo (dependendo do que o dispositivo fornece).",
+          "Você seleciona o parâmetro usando os botões abaixo do gráfico (Temp, Hum, Light, Moist).",
+          "Escolha média, mínimo ou máximo no menu do gráfico. O rótulo da unidade pequena inclui a agregação selecionada, por exemplo avg %, min °C ou max lx, traduzida para o seu idioma. A alteração do período ou da agregação atualiza os dados do gráfico sem substituir o bloco inteiro."
         ]
       },
       {

@@ -20,8 +20,9 @@
       {
         "heading": "Scegliere la misurazione",
         "body": [
-          "Puoi visualizzare temperatura e umidità dell’aria, intensità della luce e umidità del terreno. I dati disponibili dipendono dai sensori del dispositivo.",
-          "Scegli la misurazione con i pulsanti sotto il grafico (Temp, Umid, Luce, Suolo)."
+          "Sono disponibili grafici per i seguenti parametri: temperatura dell'aria, umidità dell'aria, livello di luce e umidità del suolo (a seconda di ciò che fornisce il dispositivo).",
+          "Si seleziona il parametro utilizzando i pulsanti sotto la tabella (Temp, Hum, Light, Moist).",
+          "Scegli media, minimo o massimo nel menu grafico. L'etichetta dell'unità piccola include l'aggregazione selezionata, ad esempio avg %, min °C o max lx, tradotta nella tua lingua. La modifica del periodo o dell'aggregazione aggiorna i dati del grafico senza sostituire l'intero riquadro."
         ]
       },
       {
