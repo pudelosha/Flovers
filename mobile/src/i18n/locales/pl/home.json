@@ -138,7 +138,11 @@
     "groups": {
       "tasks": "Zadania: {{count}}",
       "noUpcomingTitle": "Brak nadchodzących zadań",
-      "noUpcomingBody": "Brak zadań pasujących do wybranych kryteriów. Wybierz inną opcję na pasku u góry lub zmień filtry."
+      "noUpcomingBody": "Brak zadań pasujących do wybranych kryteriów. Wybierz inną opcję na pasku u góry lub zmień filtry.",
+      "tasks_one": "{{count}} zadanie",
+      "tasks_few": "{{count}} zadania",
+      "tasks_many": "{{count}} zadań",
+      "tasks_other": "{{count}} zadania"
     }
   },
   "inbox": {

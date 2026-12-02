@@ -156,7 +156,7 @@ function normalizeLightLevelKey(
   if (!v) return null;
 
   const raw = String(v).trim();
-  const x = raw.toLowerCase().replace(/[\s_-]+/g, '');
+  const x = raw.toLowerCase().replace(/[\s_/-]+/g, '').replace(/light$/, '');
 
   if (x === 'low' || x === 'lowlight') return 'low';
   if (x === 'high' || x === 'highlight') return 'high';
@@ -164,7 +164,8 @@ function normalizeLightLevelKey(
     x === 'medium' ||
     x === 'mid' ||
     x === 'mediumlight' ||
-    x === 'partialshade'
+    x === 'partialshade' ||
+    x === 'mediumdappled'
   )
     return 'medium';
   if (x === 'brightdirect' || x === 'direct') return 'brightDirect';

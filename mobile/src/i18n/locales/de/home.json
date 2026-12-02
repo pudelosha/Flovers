@@ -138,7 +138,9 @@
     "groups": {
       "tasks": "{{count}} Aufgaben",
       "noUpcomingTitle": "Keine anstehenden Aufgaben",
-      "noUpcomingBody": "Keine Aufgaben entsprechen der aktuellen Auswahl. Wähle oben in der Leiste eine andere Option oder passe die Filter an."
+      "noUpcomingBody": "Keine Aufgaben entsprechen der aktuellen Auswahl. Wähle oben in der Leiste eine andere Option oder passe die Filter an.",
+      "tasks_one": "{{count}} Aufgabe",
+      "tasks_other": "{{count}} Aufgaben"
     }
   },
   "inbox": {

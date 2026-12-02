@@ -138,7 +138,9 @@
     "groups": {
       "tasks": "{{count}} tarefas",
       "noUpcomingTitle": "Sem tarefas futuras",
-      "noUpcomingBody": "Não há tarefas que correspondam à seleção atual. Escolhe outra opção na barra de cima ou altera os filtros."
+      "noUpcomingBody": "Não há tarefas que correspondam à seleção atual. Escolhe outra opção na barra de cima ou altera os filtros.",
+      "tasks_one": "{{count}} tarefa",
+      "tasks_other": "{{count}} tarefas"
     }
   },
   "inbox": {

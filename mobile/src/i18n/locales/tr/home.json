@@ -138,7 +138,9 @@
     "groups": {
       "tasks": "{{count}} görev",
       "noUpcomingTitle": "Yaklaşan görev yok",
-      "noUpcomingBody": "Geçerli seçime uyan görev yok. Üstteki çubuktan başka bir seçenek seçin veya filtreleri değiştirin."
+      "noUpcomingBody": "Geçerli seçime uyan görev yok. Üstteki çubuktan başka bir seçenek seçin veya filtreleri değiştirin.",
+      "tasks_one": "{{count}} görev",
+      "tasks_other": "{{count}} görev"
     }
   },
   "inbox": {
