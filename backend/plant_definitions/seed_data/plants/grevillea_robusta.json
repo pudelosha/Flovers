@@ -42,7 +42,10 @@
           "hi": "पूर्ण सूर्यप्रकाश",
           "zh": "全日照",
           "ja": "直射日光",
-          "ko": "직사광선"
+          "ko": "직사광선",
+          "id": "Sinar matahari penuh",
+          "ru": "Полный солнечный свет",
+          "tr": "Tam güneş ışığı"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी तरह से जल निकासी",
           "zh": "排水良好",
           "ja": "排水性の良い土",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "適度",
-          "ko": "적당한"
+          "ko": "적당한",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "गर्मी सहन करता है",
           "zh": "耐高温",
           "ja": "暑さに強い",
-          "ko": "더위를 견딘다"
+          "ko": "더위를 견딘다",
+          "id": "Menoleransi panas",
+          "ru": "Переносит жару",
+          "tr": "Isıyı tolere eder"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "नमीयां कम",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज़ी से बढ़ने वाला",
           "zh": "生长迅速",
           "ja": "急速に成長",
-          "ko": "빠르게 자라는"
+          "ko": "빠르게 자라는",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물 주기 피하기"
+          "ko": "과도한 물 주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔的害虫",
           "ja": "時折の害虫",
-          "ko": "가끔 있는 해충"
+          "ko": "가끔 있는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "실크 오크",
       "description": "Grevillea robusta, 실크 오크로 알려진 이 나무는 호주 원산지의 빠르게 성장하는 나무입니다. 직사광선과 배수가 좋은 토양에서 가장 잘 자랍니다."
+    },
+    "id": {
+      "common_name": "kayu ek sutra",
+      "description": "Grevillea robusta, dikenal sebagai Silk Oak, adalah pohon asli Australia yang tumbuh cepat. Ia tumbuh subur di bawah sinar matahari penuh dan tanah yang dikeringkan dengan baik."
+    },
+    "ru": {
+      "common_name": "Шелковый Дуб",
+      "description": "Grevillea robusta, известный как Шелковый дуб, — это быстрорастущее дерево, произрастающее в Австралии. Он хорошо растет при полном солнечном свете и хорошо дренированной почве."
+    },
+    "tr": {
+      "common_name": "İpek Meşe",
+      "description": "İpek Meşe olarak bilinen Grevillea robusta, Avustralya'ya özgü, hızla büyüyen bir ağaçtır. Tam güneş ışığı ve iyi drenajlı toprakta yetişir."
     }
   },
   "sources": {

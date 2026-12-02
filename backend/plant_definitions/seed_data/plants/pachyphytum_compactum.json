@@ -41,7 +41,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 밝기"
+          "ko": "중간 밝기",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "कैक्टस मिट्टी",
           "zh": "仙人掌土壤",
           "ja": "サボテン用土",
-          "ko": "선인장 토양"
+          "ko": "선인장 토양",
+          "id": "Media kaktus dan sukulen",
+          "ru": "Смесь для кактусов и суккулентов",
+          "tr": "Kaktüs ve sukulent harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "कम पानी",
           "zh": "少量浇水",
           "ja": "少量の水",
-          "ko": "적은 물"
+          "ko": "적은 물",
+          "id": "Air rendah",
+          "ru": "Низкая вода",
+          "tr": "Düşük su"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬운"
+          "ko": "쉬운",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "कम आर्द्रता",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमी वृद्धि",
           "zh": "生长缓慢",
           "ja": "成長が遅い",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अفر सिचाई से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避けて",
-          "ko": "과도한 급수를 피하십시오"
+          "ko": "과도한 급수를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "सामान्य कीट",
           "zh": "偶尔出现害虫",
           "ja": "時々害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "컴팩트 파키피텀",
       "description": "Pachyphytum compactum은 푸른 회색의 작은 로제트를 가진 다육 식물입니다. 최소한의 물로 잘 자라며 배수가 좋은 토양을 선호합니다."
+    },
+    "id": {
+      "common_name": "Pachyphytum Kompak",
+      "description": "Pachyphytum compactum adalah tanaman sukulen yang terkenal dengan roset kompak daun abu-abu kebiruan. Ia tumbuh subur dengan sedikit air dan lebih menyukai tanah yang dikeringkan dengan baik."
+    },
+    "ru": {
+      "common_name": "Компактный Пахифитум",
+      "description": "Pachyphytum compactum — суккулентное растение, известное своей компактной розеткой голубовато-серых листьев. Он растет при минимальном количестве воды и предпочитает хорошо дренированную почву."
+    },
+    "tr": {
+      "common_name": "Kompakt Pachyphytum",
+      "description": "Pachyphytum compactum, mavimsi gri yapraklarından oluşan kompakt rozetiyle bilinen etli bir bitkidir. Minimum su ile büyür ve iyi drenajlı toprakları tercih eder."
     }
   },
   "sources": {

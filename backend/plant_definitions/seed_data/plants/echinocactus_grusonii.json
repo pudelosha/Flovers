@@ -40,7 +40,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "直射日光",
-          "ko": "직사광선"
+          "ko": "직사광선",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "कैक्टस मिट्टी",
           "zh": "仙人掌土",
           "ja": "サボテン用土",
-          "ko": "선인장 흙"
+          "ko": "선인장 흙",
+          "id": "Media kaktus dan sukulen",
+          "ru": "Смесь для кактусов и суккулентов",
+          "tr": "Kaktüs ve sukulent harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "कम, सूखने पर",
           "zh": "少浇, 干透再浇",
           "ja": "乾いてから少量",
-          "ko": "건조 후 소량"
+          "ko": "건조 후 소량",
+          "id": "Bulanan; mengering",
+          "ru": "Ежемесячно; высохнуть",
+          "tr": "Aylık; kurumak"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "गरम; न्यून 4°C",
           "zh": "温暖, 最低4°C",
           "ja": "暖かい, 最低4°C",
-          "ko": "따뜻함, 최저4°C"
+          "ko": "따뜻함, 최저4°C",
+          "id": "18–27°C; min 4°C",
+          "ru": "18–27°C; мин 4°C",
+          "tr": "18–27°C; min 4°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "कम नमी",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमी वृद्धि",
           "zh": "生长缓慢",
           "ja": "生長ゆっくり",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Tumbuh lambat",
+          "ru": "Медленнорастущий",
+          "tr": "Yavaş büyüyen"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी न दें",
           "zh": "忌过度浇水",
           "ja": "水のやり過ぎ注意",
-          "ko": "과습 금지"
+          "ko": "과습 금지",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "मीलीबग, स्केल",
           "zh": "粉蚧、介壳虫",
           "ja": "コナカイガラムシ",
-          "ko": "깍지벌레, 깍지"
+          "ko": "깍지벌레, 깍지",
+          "id": "Kutu putih, kutu perisai",
+          "ru": "Мучнистые червецы, щитовки",
+          "tr": "Unlu bit, kabuklu bit"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "금호선인장",
       "description": "멕시코 중동부 원산의 느리게 자라는 배럴형 선인장으로, 노란 가시가 촘촘합니다. 가능한 한 강한 빛을 주고 흙이 완전히 마른 뒤에만 물을 주세요. 겨울에는 더 건조하고 약간 서늘하게 관리하며 배수가 좋은 선인장용 흙을 사용하세요."
+    },
+    "id": {
+      "common_name": "Kaktus tong emas",
+      "description": "Kaktus barel yang tumbuh lambat berasal dari Meksiko timur-tengah dengan duri emas yang lebat. Berikan cahaya seterang mungkin dan biarkan campuran pot mengering sepenuhnya sebelum disiram. Jaga agar tetap kering dan sejuk di musim dingin dan selalu gunakan campuran kaktus yang cepat kering."
+    },
+    "ru": {
+      "common_name": "Кактус «Золотая бочка»",
+      "description": "Медленнорастущий бочкообразный кактус, произрастающий в восточно-центральной Мексике, с густыми золотистыми колючками. Дайте как можно более яркий свет и дайте почвенной смеси полностью высохнуть перед поливом. Зимой держите его более сухим и прохладным и всегда используйте быстроосушаемую смесь для кактусов."
+    },
+    "tr": {
+      "common_name": "Altın varil kaktüs",
+      "description": "Yoğun altın dikenlere sahip, doğu-orta Meksika'ya özgü, yavaş büyüyen bir fıçı kaktüsü. Mümkün olan en parlak ışığı verin ve sulamadan önce saksı karışımının tamamen kurumasını bekleyin. Kışın daha kuru ve serin tutun ve her zaman hızlı boşalan bir kaktüs karışımı kullanın."
     }
   },
   "sources": {

@@ -4,13 +4,13 @@ Plant photos are stored separately from public catalogue media. Uploading, repla
 
 The server generates a display JPEG up to 1280 pixels on its longest edge and a thumbnail up to 320 pixels. It removes EXIF/GPS metadata, normalizes orientation and discards the original upload. Stored variants are bounded to 300 KiB and 40 KiB. Uploads are limited to 5 MiB and processing is bounded in a separate process. JPEG and PNG input are supported; the mobile picker requests compatible JPEG output.
 
-The backend keeps one current cover image per plant. A replacement commits its files and database reference before the previous image's files are removed. Database deletion creates a durable cleanup receipt; failed filesystem cleanup is retried. A periodic sweep catches old directories left by interrupted uploads. Removing a plant or account also schedules its image files for deletion. Journal attachments are not implemented.
+The backend keeps one current cover image per plant. A replacement commits its files and database reference before the previous image's files are removed. Database deletion creates a durable cleanup receipt; failed filesystem cleanup is retried. A periodic sweep catches old directories left by interrupted uploads. Removing a plant or account also schedules its image files for deletion. Journal photos use the same private image storage and durable cleanup, separately from the cover image. Owners can add one journal photo per plant every seven days and replace or delete their entries; authorized shared users can view them. Deleting a plant or account schedules cleanup of its cover and journal photos.
 
 Older photos saved only on an owner's phone are not uploaded automatically. The image editor offers an explicit upload choice. If an older full-resolution file exceeds the upload or pixel limit, choosing the image again from the gallery lets the picker resize it before upload. A failed wizard upload retains the source and retries against the already-created plant rather than creating a second plant.
 
 ## Photo framing API
 
-Photo metadata includes `framing: {focal_x, focal_y, zoom}` and `framing_revision`. The focal coordinates are finite numbers between 0 and 1 in the stored, orientation-normalized image; `(0.5, 0.5)` is its center. Zoom ranges from 1 to 4. The mobile views use one common framing canvas, with the wide plant tile showing its middle band. The server retains both complete resized variants so the owner can adjust the framing later without uploading the image again.
+Photo metadata includes `framing: {focal_x, focal_y, zoom}` and `framing_revision`. The focal coordinates are finite numbers between 0 and 1 in the stored, orientation-normalized image; `(0.5, 0.5)` is its center. Zoom ranges from 1 to 4. The mobile views use one common framing canvas, with a square Plant Details view and a 1.2-aspect-ratio Plants grid crop derived from the saved framing. The server retains both complete resized variants so the owner can adjust the framing later without uploading the image again.
 
 All following operations require the plant owner and use `/plant-instances/<plant_id>/photo/`:
 

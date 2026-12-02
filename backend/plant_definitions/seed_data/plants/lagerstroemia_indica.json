@@ -42,7 +42,10 @@
           "hi": "पूर्ण सूर्य",
           "zh": "完全阳光",
           "ja": "直射日光",
-          "ko": "완전한 햇볕"
+          "ko": "완전한 햇볕",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "排水良好",
-          "ko": "배수가 잘되는"
+          "ko": "배수가 잘되는",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适度",
           "ja": "適度",
-          "ko": "적당한"
+          "ko": "적당한",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "20-30°C",
           "zh": "20-30°C",
           "ja": "20-30°C",
-          "ko": "20-30°C"
+          "ko": "20-30°C",
+          "id": "20-30°C",
+          "ru": "20-30°C",
+          "tr": "20-30°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम",
           "zh": "低",
           "ja": "低",
-          "ko": "낮은"
+          "ko": "낮은",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 급수를 피하세요"
+          "ko": "과도한 급수를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि-वार कीट",
           "zh": "偶尔有害虫",
           "ja": "時折の害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "크레이프 머틀",
       "description": "크레이프 머틀은 아시아가 원산지인 꽃이 피는 관목 또는 작은 나무입니다. 여름에 피는 화려하고 눈에 띄는 꽃으로 유명합니다."
+    },
+    "id": {
+      "common_name": "kain sutera myrtle",
+      "description": "Crape Myrtle adalah semak berbunga atau pohon kecil asli Asia. Ia dihargai karena bunganya yang berwarna-warni dan mencolok yang mekar di musim panas."
+    },
+    "ru": {
+      "common_name": "Креп Миртл",
+      "description": "Креп-мирт — цветущий кустарник или небольшое деревце, произрастающее в Азии. Его ценят за яркие, эффектные цветы, которые распускаются летом."
+    },
+    "tr": {
+      "common_name": "Krep Mersin",
+      "description": "Crape Myrtle, Asya'ya özgü çiçekli bir çalı veya küçük ağaçtır. Yaz aylarında açan rengarenk, gösterişli çiçekleriyle beğeni topluyor."
     }
   },
   "sources": {

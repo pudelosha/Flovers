@@ -20,8 +20,9 @@
       {
         "heading": "Wybór pomiaru",
         "body": [
-          "Na wykresie możesz sprawdzić temperaturę i wilgotność powietrza, natężenie światła oraz wilgotność gleby. Dostępność pomiarów zależy od czujników urządzenia.",
-          "Rodzaj pomiaru wybierzesz przyciskami pod wykresem (Temp, Wilg, Światło, Gleba)."
+          "Dostępne są wykresy dla następujących parametrów: temperatura powietrza, wilgotność powietrza, poziom oświetlenia oraz wilgotność gleby (w zależności od tego, co zapewnia urządzenie).",
+          "Wyboru parametru dokonuje się przyciskami pod wykresem (Temp, Hum, Light, Moist).",
+          "Wybierz średnią, minimalną lub maksymalną wartość w menu wykresu. Etykieta małej jednostki zawiera wybraną agregację, na przykład średni %, min. °C lub maks. lx, przetłumaczone na Twój język. Zmiana okresu lub agregacji powoduje odświeżenie danych wykresu bez wymiany całego kafelka."
         ]
       },
       {

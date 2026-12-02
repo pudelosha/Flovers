@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中くらいの光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "排水良好",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适量",
           "ja": "適度",
-          "ko": "적당히"
+          "ko": "적당히",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "आसान",
           "zh": "简单",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中くらい",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Средний",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज बढ़ने वाला",
           "zh": "生长迅速",
           "ja": "成長が速い",
-          "ko": "빠르게 자람"
+          "ko": "빠르게 자람",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "水のやりすぎを避ける",
-          "ko": "과도한 물주기를 피함"
+          "ko": "과도한 물주기를 피함",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "मौसमी कीट",
           "zh": "偶尔害虫",
           "ja": "時々害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "인치 플랜트",
       "description": "Tradescantia fluminensis(인치 플랜트)는 관상 가치을/를 위해 기르는 관상식물입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 중간 정도의 습도와 약 18-24°C의 온도를 선호합니다. 과습을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Pabrik Inci",
+      "description": "Tradescantia fluminensis biasa disebut Inch Plant merupakan tanaman hias yang ditanam untuk pertumbuhan hiasnya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang memiliki drainase yang baik dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan sedang dan suhu sekitar 18-24°C. Hindari menyiram secara berlebihan; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Дюймовый завод",
+      "description": "Tradescantia fluminensis, обычно называемый дюймовым растением, — декоративное растение, выращиваемое для декоративного роста. Поместите его в яркий, непрямой или фильтрованный свет. Используйте хорошо дренируемую почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает умеренную влажность и температуру около 18-24°C. Избегайте чрезмерного полива; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "İnç Tesisi",
+      "description": "Yaygın olarak İnç Bitki olarak adlandırılan Tradescantia fluminensis, süs büyümesi için yetiştirilen bir süs bitkisidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında, iyi drenajlı bir saksı karışımı ve su kullanın. Orta düzeyde nemi ve 18-24°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

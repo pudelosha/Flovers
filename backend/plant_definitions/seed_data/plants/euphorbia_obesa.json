@@ -40,7 +40,10 @@
           "hi": "तेज़ रोशनी",
           "zh": "明亮光照",
           "ja": "明るい光",
-          "ko": "밝은 빛"
+          "ko": "밝은 빛",
+          "id": "Cahaya terang",
+          "ru": "Яркий свет",
+          "tr": "Parlak ışık"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "अच्छी जलनिकासी",
           "zh": "排水良好",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media yang cepat mengalirkan air",
+          "ru": "Быстро просыхающий субстрат",
+          "tr": "Hızlı drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水やり",
-          "ko": "마른 뒤 물"
+          "ko": "마른 뒤 물",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "10–30°C",
           "zh": "10–30°C",
           "ja": "10–30°C",
-          "ko": "10–30°C"
+          "ko": "10–30°C",
+          "id": "10–30°C",
+          "ru": "10–30°C",
+          "tr": "10–30°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "कम नमी ठीक",
           "zh": "低湿度可",
           "ja": "低湿度に耐えます",
-          "ko": "낮은 습도를 견딥니다"
+          "ko": "낮은 습도를 견딥니다",
+          "id": "Menoleransi kelembaban rendah",
+          "ru": "Переносит низкую влажность",
+          "tr": "Düşük nemi tolere eder"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमी बढ़त",
           "zh": "生长缓慢",
           "ja": "成長はゆっくり",
-          "ko": "느린 생장"
+          "ko": "느린 생장",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "सड़न का खतरा",
           "zh": "易腐烂",
           "ja": "過湿で腐りやすい",
-          "ko": "과습 시 부패"
+          "ko": "과습 시 부패",
+          "id": "Rawan membusuk",
+          "ru": "Склонен к гниению",
+          "tr": "Çürümeye eğilimli"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶有虫害",
           "ja": "害虫はまれ",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "야구공 대극",
       "description": "남아프리카 원산의 구형 다육으로 성장 속도가 느립니다. 밝은 빛과 배수가 좋은 흙을 쓰고, 흙이 완전히 마른 뒤에만 물을 줍니다. 하얀 수액은 독성이 있어 피부와 눈을 자극할 수 있습니다."
+    },
+    "id": {
+      "common_name": "Pabrik bisbol",
+      "description": "Sukulen bulat yang tumbuh lambat dari Afrika Selatan. Berikan cahaya terang dan campuran yang sangat bebas drainase, sirami hanya setelah tanah benar-benar kering. Getah susunya beracun dan dapat mengiritasi kulit dan mata."
+    },
+    "ru": {
+      "common_name": "Бейсбольный завод",
+      "description": "Медленнорастущий шаровидный суккулент из Южной Африки. Дайте яркий свет и очень хорошо дренируемую смесь, поливайте только после полного высыхания почвы. Млечный сок токсичен и может раздражать кожу и глаза."
+    },
+    "tr": {
+      "common_name": "Beyzbol tesisi",
+      "description": "Güney Afrika'ya özgü, yavaş büyüyen, küresel bir sukkulent. Parlak ışık ve oldukça serbest drenajlı bir karışım verin, ancak toprak tamamen kuruduktan sonra sulayın. Sütlü özsu zehirlidir ve cildi ve gözleri tahriş edebilir."
     }
   },
   "sources": {

@@ -41,7 +41,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "直射日光",
-          "ko": "직사광선"
+          "ko": "직사광선",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "排水性良好",
-          "ko": "배수 좋은"
+          "ko": "배수 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "अल्प जल देने वाला",
           "zh": "不频繁浇水",
           "ja": "頻繁でない水やり",
-          "ko": "드문 물주기"
+          "ko": "드문 물주기",
+          "id": "Jarang",
+          "ru": "Нечасто",
+          "tr": "seyrek"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "15–30°C",
           "zh": "15–30°C",
           "ja": "15–30°C",
-          "ko": "15–30°C"
+          "ko": "15–30°C",
+          "id": "15–30°C",
+          "ru": "15–30°C",
+          "tr": "15–30°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "नम न्यून",
           "zh": "低湿",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमे",
           "zh": "缓慢生长",
           "ja": "遅い",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Lambat",
+          "ru": "Медленно",
+          "tr": "Yavaş"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अत्यधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "블루 초크스틱",
       "description": "Senecio serpens, 블루 초크스틱으로 알려진 이 식물은 남아프리카 원산의 다육 식물입니다. 직사광선과 잘 배수되는 토양에서 자라며 건조한 환경에 적합합니다."
+    },
+    "id": {
+      "common_name": "Kapur Biru",
+      "description": "Senecio serpens, umumnya dikenal dengan Blue Chalksticks, merupakan tanaman sukulen asli Afrika Selatan. Tanaman ini tumbuh subur di bawah sinar matahari penuh dan tanah yang memiliki drainase baik, membuatnya sempurna untuk kondisi kering."
+    },
+    "ru": {
+      "common_name": "Синие мелки",
+      "description": "Senecio serpens, широко известный как Blue Chalksticks, — суккулентное растение, произрастающее в Южной Африке. Он хорошо растет на солнце и хорошо дренированной почве, что делает его идеальным для засушливых условий."
+    },
+    "tr": {
+      "common_name": "Mavi Tebeşirler",
+      "description": "Genellikle Mavi Tebeşir Çubukları olarak bilinen Senecio serpens, Güney Afrika'ya özgü etli bir bitkidir. Tam güneşte ve iyi drenajlı toprakta gelişir, bu da onu kuru koşullar için mükemmel kılar."
     }
   },
   "sources": {

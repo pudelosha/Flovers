@@ -42,7 +42,10 @@
           "hi": "पूरा सूरज",
           "zh": "充足的阳光",
           "ja": "直射日光",
-          "ko": "직사광선"
+          "ko": "직사광선",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "良好排水的土壤",
           "ja": "排水の良い土",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम जल देना",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 급수"
+          "ko": "적당한 급수",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等护理",
           "ja": "中程度の手入れ",
-          "ko": "중간 관리"
+          "ko": "중간 관리",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम आर्द्रता",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज़ वृद्धि",
           "zh": "生长快速",
           "ja": "速い成長",
-          "ko": "빠른 성장"
+          "ko": "빠른 성장",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyor"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرियों से बचें",
           "zh": "避免过度浇水",
           "ja": "過度の水やりを避ける",
-          "ko": "과도한 급수를 피하십시오"
+          "ko": "과도한 급수를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔害虫",
           "ja": "時折発生する害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "고지 베리",
       "description": "Lycium barbarum(고지 베리)는 잎을/를 위해 기르는 관목입니다. 매우 밝고 약간의 직사광이 드는 곳에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 낮은 습도와 약 18-24°C의 온도를 선호합니다. 과습을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Goji berry",
+      "description": "Lycium barbarum, biasa disebut Goji Berry, adalah semak yang ditanam karena struktur dan dedaunannya. Tempatkan di tempat yang sangat terang dengan sedikit sinar matahari langsung. Gunakan tanah dan air yang dikeringkan dengan baik ketika lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu rendah sekitar 18-24°C. Hindari menyiram secara berlebihan; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Годжи Берри",
+      "description": "Lycium barbarum, обычно называемый ягодой годжи, представляет собой кустарник, выращиваемый из-за его структуры и листвы. Поместите его на очень яркий свет, под прямые солнечные лучи. Используйте хорошо дренированную почву и поливайте, когда верхний слой почвенной смеси начнет высыхать. Предпочитает низкую влажность и температуру около 18-24°C. Избегайте чрезмерного полива; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Goji Çileği",
+      "description": "Yaygın olarak Goji Berry olarak adlandırılan Lycium barbarum, yapısı ve yaprakları nedeniyle yetiştirilen bir çalıdır. Doğrudan güneş ışığı alan, çok parlak bir ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında iyi drenajlı toprak ve su kullanın. Düşük nemi ve 18-24°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

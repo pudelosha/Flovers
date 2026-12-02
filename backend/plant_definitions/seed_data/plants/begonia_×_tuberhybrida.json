@@ -42,7 +42,10 @@
           "hi": "तेज़ छाया",
           "zh": "明亮散射光",
           "ja": "明るい日陰",
-          "ko": "밝은 그늘"
+          "ko": "밝은 그늘",
+          "id": "Teduh dengan cahaya terang",
+          "ru": "Светлая тень",
+          "tr": "Aydınlık gölge"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "उपजाऊ, जलनिकासी",
           "zh": "肥沃且排水好",
           "ja": "肥沃で水はけ良い",
-          "ko": "비옥·배수 좋게"
+          "ko": "비옥·배수 좋게",
+          "id": "Media subur, drainase baik",
+          "ru": "Питательный дренированный субстрат",
+          "tr": "Besinli, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "हल्की नमी रखें",
           "zh": "保持微湿",
           "ja": "軽く湿らせる",
-          "ko": "약간 촉촉하게"
+          "ko": "약간 촉촉하게",
+          "id": "Jaga agar tetap sedikit lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15–24°C",
           "zh": "15–24°C",
           "ja": "15–24°C",
-          "ko": "15–24°C"
+          "ko": "15–24°C",
+          "id": "15–24°C",
+          "ru": "15–24°C",
+          "tr": "15–24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "नमी पसंद",
           "zh": "喜较高湿度",
           "ja": "湿度高めが好み",
-          "ko": "습도 선호"
+          "ko": "습도 선호",
+          "id": "Lebih menyukai udara lembab",
+          "ru": "Предпочитает влажный воздух",
+          "tr": "Nemli havayı tercih eder"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "कंदीय, मौसमी",
           "zh": "块茎型，季节性",
           "ja": "球根性・季節性",
-          "ko": "구근성, 계절성"
+          "ko": "구근성, 계절성",
+          "id": "Berbonggol, musiman",
+          "ru": "Клубневые, сезонные",
+          "tr": "Yumrulu, mevsimsel"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "ज्यादा पानी न दें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari genangan air",
+          "ru": "Избегайте заболачивания",
+          "tr": "Su basmasını önleyin"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "एफिड, मिलीबग",
           "zh": "蚜虫、粉蚧",
           "ja": "アブラムシ、カイガラ",
-          "ko": "진딧물, 깍지벌레"
+          "ko": "진딧물, 깍지벌레",
+          "id": "Kutu daun, kutu putih",
+          "ru": "Тля, мучнистые червецы",
+          "tr": "Yaprak biti, unlu bit"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "구근 베고니아",
       "description": "Begonia × tuberhybrida(구근 베고니아)는 화분 재배 수확을/를 위해 기르는 베고니아입니다. 밝은 간접광 또는 여과광에 두세요. 비옥하고 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 15–24°C의 온도를 선호합니다. 젖어 있는 무거운 흙을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Begonia berbiji",
+      "description": "Begonia × tuberhybrida, biasa disebut Tuberous begonia, merupakan tanaman begonia yang ditanam untuk diambil umbinya yang dapat dimakan. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang banyak dan memiliki drainase yang baik serta air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 15–24°C. Hindari genangan air; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Клубневая бегония",
+      "description": "Begonia × tuberhybrida, обычно называемая клубневой бегонией, представляет собой растение бегонии, выращиваемое ради съедобных клубней. Поместите его в яркий, непрямой или фильтрованный свет. Используйте богатую, хорошо дренированную почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает более высокую влажность и температуру около 15 – 24°C. Избегайте заболачивания; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Yumrulu begonya",
+      "description": "Yaygın olarak Yumrulu begonya olarak adlandırılan Begonia × tuberhybrida, yenilebilir yumruları için yetiştirilen bir begonya bitkisidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında zengin, iyi drenajlı bir saksı karışımı ve su kullanın. Daha yüksek nemi ve 15–24°C civarındaki sıcaklıkları tercih eder. Su basmasını önleyin; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

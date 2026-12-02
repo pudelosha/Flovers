@@ -42,7 +42,10 @@
           "hi": "आंशिक धूप",
           "zh": "部分阳光",
           "ja": "部分日光",
-          "ko": "부분적인 햇빛"
+          "ko": "부분적인 햇빛",
+          "id": "Matahari sebagian hari",
+          "ru": "Солнце часть дня",
+          "tr": "Günün bir bölümünde güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "排水良好",
-          "ko": "배수 좋은"
+          "ko": "배수 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "10–20°C",
           "zh": "10–20°C",
           "ja": "10–20°C",
-          "ko": "10–20°C"
+          "ko": "10–20°C",
+          "id": "10–20°C",
+          "ru": "10–20°C",
+          "tr": "10–20°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च",
           "zh": "高",
           "ja": "高い",
-          "ko": "높은"
+          "ko": "높은",
+          "id": "Tinggi",
+          "ru": "Высокий",
+          "tr": "Yüksek"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेजी से बढ़ता है",
           "zh": "生长迅速",
           "ja": "速い成長",
-          "ko": "빠른 성장"
+          "ko": "빠른 성장",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyor"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避けてください",
-          "ko": "과도한 급수를 피하세요"
+          "ko": "과도한 급수를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時々の害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "히말라야 발삼",
       "description": "Impatiens glandulifera, 히말라야 발삼은 히말라야 지역 원산지의 빠르게 자라는 식물입니다. 습기 있는 그늘에서 자라며 다채로운 꽃을 피웁니다."
+    },
+    "id": {
+      "common_name": "Balsam Himalaya",
+      "description": "Impatiens glandulifera, juga dikenal sebagai balsam Himalaya, adalah tanaman asli pegunungan Himalaya yang tumbuh cepat. Ia tumbuh subur di lingkungan yang lembab dan teduh dan menghasilkan bunga berwarna-warni."
+    },
+    "ru": {
+      "common_name": "Гималайский бальзам",
+      "description": "Impatiens glandulifera, также известный как гималайский бальзам, — это быстрорастущее растение, произрастающее в Гималаях. Он хорошо растет во влажной, затененной среде и дает яркие цветы."
+    },
+    "tr": {
+      "common_name": "Himalaya Balsamı",
+      "description": "Himalaya balsamı olarak da bilinen Impatiens glandulifera, Himalayalara özgü hızlı büyüyen bir bitkidir. Nemli, gölgeli ortamlarda gelişir ve rengarenk çiçekler üretir."
     }
   },
   "sources": {

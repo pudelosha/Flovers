@@ -42,7 +42,10 @@
           "hi": "तेज़ अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "हल्की, जलनिकासी",
           "zh": "疏松排水好",
           "ja": "水はけの良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media gembur, drainase baik",
+          "ru": "Рыхлый дренированный субстрат",
+          "tr": "Havadar, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "हल्की नमी रखें",
           "zh": "保持微湿",
           "ja": "土をやや湿らせる",
-          "ko": "약간 촉촉하게"
+          "ko": "약간 촉촉하게",
+          "id": "Jaga agar tetap lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–24°C",
           "zh": "18–24°C",
           "ja": "18–24°C",
-          "ko": "18–24°C"
+          "ko": "18–24°C",
+          "id": "18–24°C",
+          "ru": "18–24°C",
+          "tr": "18–24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "较高湿度",
           "ja": "高めの湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "लटकने वाली",
           "zh": "垂吊生长",
           "ja": "つる性・垂れる",
-          "ko": "늘어지는 형태"
+          "ko": "늘어지는 형태",
+          "id": "tertinggal",
+          "ru": "Трейлинг",
+          "tr": "Takip eden"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "जलभराव से बचें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari tanah yang basah",
+          "ru": "Избегайте сырой почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "मिलीबग, एफिड",
           "zh": "粉蚧、蚜虫",
           "ja": "カイガラムシ等",
-          "ko": "깍지벌레, 진딧물"
+          "ko": "깍지벌레, 진딧물",
+          "id": "Kutu putih, kutu daun",
+          "ru": "Мучнистые червецы, тля",
+          "tr": "Unlu bit, yaprak biti"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "골드피시 플랜트",
       "description": "Columnea hirta 는 게스네리아과의 늘어지는 식물로, 주황색 관상 꽃과 잔털 있는 잎이 특징입니다. 밝은 간접광에서 키우고 흙은 약간 촉촉하게 유지하되 과습을 피하며, 정기 분무로 습도를 보완합니다."
+    },
+    "id": {
+      "common_name": "Tanaman ikan mas",
+      "description": "Columnea hirta adalah gesneriad yang ditanam untuk bunga berbentuk tabung berwarna oranye dan dedaunan yang lembut dan berbulu. Berikan cahaya terang tidak langsung, jaga agar campuran tetap lembab (tidak basah), dan pertahankan kelembapan lebih tinggi dengan gerimis teratur."
+    },
+    "ru": {
+      "common_name": "Завод «Золотая рыбка»",
+      "description": "Columnea hirta — висячая геснериада, выращиваемая ради оранжевых трубчатых цветков и мягкой волосистой листвы. Дайте яркий непрямой свет, держите смесь слегка влажной (не сырой) и поддерживайте более высокую влажность с помощью регулярного опрыскивания."
+    },
+    "tr": {
+      "common_name": "Japon balığı bitkisi",
+      "description": "Columnea hirta, turuncu boru şeklindeki çiçekler ve yumuşak, tüylü yapraklar için yetiştirilen, takip eden bir gesneriaddır. Parlak dolaylı ışık verin, karışımı hafif nemli tutun (ıslak değil) ve düzenli sisleme ile daha yüksek nemi koruyun."
     }
   },
   "sources": {

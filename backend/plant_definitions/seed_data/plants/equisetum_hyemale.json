@@ -41,7 +41,10 @@
           "hi": "तेज़ परोक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい日陰",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "नम, उपजाऊ मिट्टी",
           "zh": "湿润肥沃土",
           "ja": "湿った肥沃土",
-          "ko": "촉촉한 비옥토"
+          "ko": "촉촉한 비옥토",
+          "id": "Media lembap dan subur",
+          "ru": "Влажный питательный субстрат",
+          "tr": "Nemli ve besinli harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "हमेशा नम रखें",
           "zh": "保持持续湿润",
           "ja": "常に湿らせる",
-          "ko": "항상 촉촉하게"
+          "ko": "항상 촉촉하게",
+          "id": "Jaga agar selalu lembab",
+          "ru": "Держите постоянно влажным",
+          "tr": "Sürekli nemli tutun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "10–24°C",
           "zh": "10–24°C",
           "ja": "10–24°C",
-          "ko": "10–24°C"
+          "ko": "10–24°C",
+          "id": "10–24°C",
+          "ru": "10–24°C",
+          "tr": "10–24°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "मध्यम–उच्च",
           "zh": "中到高",
           "ja": "中〜高",
-          "ko": "보통~높음"
+          "ko": "보통~높음",
+          "id": "Rata-rata – tinggi",
+          "ru": "Средний–высокий",
+          "tr": "Ortalama-yüksek"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "सीधी गुच्छेदार",
           "zh": "直立丛生",
           "ja": "直立して群生",
-          "ko": "곧게 군생"
+          "ko": "곧게 군생",
+          "id": "Gumpalan tegak",
+          "ru": "Вертикальные комки",
+          "tr": "Dik kümeler"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "सूखना पसंद नहीं",
           "zh": "怕干旱",
           "ja": "乾燥に弱い",
-          "ko": "건조에 약함"
+          "ko": "건조에 약함",
+          "id": "Benci mengering",
+          "ru": "Ненавидит высыхание",
+          "tr": "Kurumaktan nefret eder"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "कम कीट समस्याएँ",
           "zh": "虫害少",
           "ja": "害虫は少なめ",
-          "ko": "해충 문제 적음"
+          "ko": "해충 문제 적음",
+          "id": "Jarang terserang hama",
+          "ru": "Редко поражается вредителями",
+          "tr": "Zararlılar nadir görülür"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "속새",
       "description": "Equisetum hyemale(속새)는 잎줄기을/를 위해 기르는 고사리류입니다. 밝은 간접광 또는 여과광에 두세요. 비옥하고 배수가 좋은 흙을 사용하고 흙을 살짝 촉촉하게 유지하되 물이 고이지 않게 하세요. 높은 습도와 약 10–24°C의 온도를 선호합니다. 흙이 완전히 마르지 않게 하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Menjelajahi ekor kuda yang terburu-buru",
+      "description": "Equisetum hyemale, biasa disebut Scouring rush horsetail, adalah pakis yang ditanam untuk diambil daunnya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran yang lembab dan kaya dan jaga agar campuran pot tetap lembab tanpa membiarkannya tergenang air. Ia lebih menyukai kelembapan dan suhu ruangan rata-rata sekitar 10–24°C. Waspadai kebencian yang mengering; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Чистящий хвощ",
+      "description": "Equisetum hyemale, обычно называемый хвощом чистящим, представляет собой папоротник, выращиваемый ради листьев. Поместите его в яркий, непрямой или фильтрованный свет. Используйте влажную, богатую смесь и держите почвенную смесь слегка влажной, не оставляя ее переувлажненной. Предпочитает среднюю комнатную влажность и температуру около 10–24°C. Следите за тем, чтобы ненависть иссякла; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Acele at kuyruğunu ovalama",
+      "description": "Yaygın olarak Ovma atkuyruğu olarak adlandırılan Equisetum hyemale, yaprakları için yetiştirilen bir eğrelti otudur. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Nemli, zengin karışım kullanın ve saksı karışımını suyla dolu bırakmadan hafifçe nemli tutun. Ortalama oda nemini ve 10–24°C civarındaki sıcaklıkları tercih eder. Nefretlerin kurumasını bekleyin; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

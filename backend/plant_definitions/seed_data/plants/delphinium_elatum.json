@@ -42,7 +42,10 @@
           "hi": "पूर्ण सूर्य",
           "zh": "全日照",
           "ja": "直射日光",
-          "ko": "직사광선"
+          "ko": "직사광선",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好",
           "ja": "排水良好",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "適度",
-          "ko": "적당히"
+          "ko": "적당히",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15-25°C",
           "zh": "15-25°C",
           "ja": "15-25°C",
-          "ko": "15-25°C"
+          "ko": "15-25°C",
+          "id": "15-25°C",
+          "ru": "15-25°C",
+          "tr": "15-25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "適度",
-          "ko": "적당히"
+          "ko": "적당히",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "ऊँचा",
           "zh": "高",
           "ja": "高い",
-          "ko": "높은"
+          "ko": "높은",
+          "id": "Tinggi",
+          "ru": "Высокий",
+          "tr": "Uzun"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "水の与えすぎを避ける",
-          "ko": "과도한 급수를 피하십시오"
+          "ko": "과도한 급수를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि-समय में कीड़े",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "델피니움",
       "description": "Delphinium elatum은 파란색, 보라색 또는 흰색 꽃이 달린 높은 꽃 식물입니다. 직사광선과 배수가 좋은 토양을 선호합니다."
+    },
+    "id": {
+      "common_name": "Delphinium",
+      "description": "Delphinium elatum adalah tanaman berbunga tinggi dengan bunga mekar berwarna biru, ungu, atau putih. Ia lebih menyukai sinar matahari penuh dan tanah yang dikeringkan dengan baik."
+    },
+    "ru": {
+      "common_name": "Дельфиниум",
+      "description": "Delphinium elatum — высокое цветущее растение с шипами синих, фиолетовых или белых цветов. Предпочитает полное солнце и хорошо дренированную почву."
+    },
+    "tr": {
+      "common_name": "Delphinium",
+      "description": "Delphinium elatum mavi, mor veya beyaz çiçekli sivri uçlara sahip uzun çiçekli bir bitkidir. Tam güneşi ve iyi drenajlı toprağı tercih eder."
     }
   },
   "sources": {

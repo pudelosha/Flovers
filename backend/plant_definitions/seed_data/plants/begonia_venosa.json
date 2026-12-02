@@ -42,7 +42,10 @@
           "hi": "तेज परोक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "हवादार, जलनिकासी",
           "zh": "疏松排水好",
           "ja": "通気性と排水性",
-          "ko": "통기성·배수성"
+          "ko": "통기성·배수성",
+          "id": "Media gembur, drainase baik",
+          "ru": "Рыхлый дренированный субстрат",
+          "tr": "Havadar, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "ऊपर सूखने दें",
           "zh": "表土干后再浇",
           "ja": "表土が乾いたら",
-          "ko": "겉흙 마르면 물"
+          "ko": "겉흙 마르면 물",
+          "id": "Siram saat permukaan media kering",
+          "ru": "Поливать после подсыхания верха грунта",
+          "tr": "Harç yüzeyi kuruyunca sulayın"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–24°C",
           "zh": "18–24°C",
           "ja": "18–24°C",
-          "ko": "18–24°C"
+          "ko": "18–24°C",
+          "id": "18–24°C",
+          "ru": "18–24°C",
+          "tr": "18–24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "中等湿度",
           "ja": "適度な湿度",
-          "ko": "중간 습도"
+          "ko": "중간 습도",
+          "id": "Kelembapan sedang",
+          "ru": "Умеренная влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमी, सघन",
           "zh": "缓慢紧凑",
           "ja": "ゆっくり・コンパクト",
-          "ko": "느림·컴팩트"
+          "ko": "느림·컴팩트",
+          "id": "Lambat, kompak",
+          "ru": "Медленный, компактный.",
+          "tr": "Yavaş, kompakt"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "सड़न का खतरा",
           "zh": "易烂根",
           "ja": "根腐れ注意",
-          "ko": "과습 시 부패"
+          "ko": "과습 시 부패",
+          "id": "Rawan membusuk",
+          "ru": "Склонен к гниению",
+          "tr": "Çürümeye eğilimli"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶发虫害",
           "ja": "害虫は時々",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "맥무늬 베고니아",
       "description": "Begonia venosa(맥무늬 베고니아)는 잎을/를 위해 기르는 베고니아입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 18–24°C의 온도를 선호합니다. 썩음 위험을 줄이려면 물 고임을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Begonia berurat",
+      "description": "Begonia venosa, biasa disebut Veined begonia, merupakan tanaman begonia yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang lapang dan memiliki drainase yang baik serta air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu sedang sekitar 18–24°C. Hindari kondisi basah untuk mengurangi risiko pembusukan; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Бегония жилковая",
+      "description": "Begonia venosa, обычно называемая бегонией с прожилками, представляет собой растение бегонии, выращиваемое из-за ее листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте воздухопроницаемую, хорошо дренированную почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает умеренную влажность и температуру около 18 – 24°C. Избегайте сырых условий, чтобы снизить риск гниения; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Damarlı begonya",
+      "description": "Yaygın olarak Damarlı begonya olarak adlandırılan Begonia venosa, yaprakları için yetiştirilen bir begonya bitkisidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında havadar, iyi drenajlı bir saksı karışımı ve su kullanın. Orta düzeyde nemi ve 18–24°C civarındaki sıcaklıkları tercih eder. Çürüme riskini azaltmak için ıslak koşullardan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

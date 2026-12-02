@@ -41,7 +41,10 @@
           "hi": "तेज रोशनी",
           "zh": "明亮光照",
           "ja": "明るい光",
-          "ko": "밝은 빛"
+          "ko": "밝은 빛",
+          "id": "Cahaya terang",
+          "ru": "Яркий свет",
+          "tr": "Parlak ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "कैक्टस मिट्टी",
           "zh": "多肉土",
           "ja": "多肉用土",
-          "ko": "다육이 흙"
+          "ko": "다육이 흙",
+          "id": "Media kaktus dan sukulen",
+          "ru": "Смесь для кактусов и суккулентов",
+          "tr": "Kaktüs ve sukulent harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水",
-          "ko": "마른 뒤 물"
+          "ko": "마른 뒤 물",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "15–27°C",
           "zh": "15–27°C",
           "ja": "15–27°C",
-          "ko": "15–27°C"
+          "ko": "15–27°C",
+          "id": "15–27°C",
+          "ru": "15–27°C",
+          "tr": "15–27°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "कम नमी",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "लटकने वाली",
           "zh": "下垂生长",
           "ja": "垂れ下がる",
-          "ko": "늘어짐"
+          "ko": "늘어짐",
+          "id": "tertinggal",
+          "ru": "Трейлинг",
+          "tr": "Takip eden"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "सड़न का खतरा",
           "zh": "易烂根",
           "ja": "根腐れ注意",
-          "ko": "과습 주의"
+          "ko": "과습 주의",
+          "id": "Rawan membusuk",
+          "ru": "Склонен к гниению",
+          "tr": "Çürümeye eğilimli"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "मिलीबग, माइट्स",
           "zh": "粉蚧、螨虫",
           "ja": "カイガラムシ等",
-          "ko": "깍지벌레, 응애"
+          "ko": "깍지벌레, 응애",
+          "id": "Kutu putih, tungau",
+          "ru": "Мучнистые червецы, клещи",
+          "tr": "Unlu bit, akar"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "수박 목걸이",
       "description": "줄기에서 구슬처럼 줄줄이 늘어지는 줄무늬 잎을 가진 다육식물로, 행잉 화분에 잘 어울립니다. 밝은 빛과 배수가 좋은 다육이 흙을 사용하고, 흙이 완전히 마른 뒤에만 물을 주세요. 섭취 시 약한 독성이 있는 것으로 알려져 있습니다."
+    },
+    "id": {
+      "common_name": "Untaian Semangka",
+      "description": "Tanaman sukulen dengan daun bergaris seperti manik yang sering ditanam di pot gantung. Berikan cahaya terang dan campuran sukulen kaktus yang cepat kering, dan sirami hanya setelah tanah mengering. Ini dianggap agak beracun jika tertelan."
+    },
+    "ru": {
+      "common_name": "Нитка арбузов",
+      "description": "Висячий суккулент с полосатыми листьями, похожими на бусинки, часто выращивают в подвесных горшках. Обеспечьте яркий свет и быстро дренируемую кактусово-суккулентную смесь, а поливайте только после высыхания почвы. При проглатывании он считается умеренно токсичным."
+    },
+    "tr": {
+      "common_name": "Karpuz Dizisi",
+      "description": "Genellikle asılı saksılarda yetişen, boncuk benzeri, çizgili yaprakları olan, takip eden etli bir bitkidir. Parlak ışık ve hızlı süzülen kaktüs-sukulent karışımı sağlayın ve yalnızca toprak kuruduktan sonra su sağlayın. Yutulması halinde hafif derecede toksik kabul edilir."
     }
   },
   "sources": {

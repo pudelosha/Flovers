@@ -42,7 +42,10 @@
           "hi": "पूरा सूर्य",
           "zh": "完全阳光",
           "ja": "完全な日光",
-          "ko": "완전한 태양"
+          "ko": "완전한 태양",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी तरह से जल निकासी वाली मिट्टी",
           "zh": "良好的排水土壤",
           "ja": "排水の良い土壌",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नियमित पानी देना",
           "zh": "定期浇水",
           "ja": "定期的な水やり",
-          "ko": "정기적인 물주기"
+          "ko": "정기적인 물주기",
+          "id": "Penyiraman secara teratur",
+          "ru": "Регулярный полив",
+          "tr": "Düzenli sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬운"
+          "ko": "쉬운",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–24°C",
           "zh": "18–24°C",
           "ja": "18–24°C",
-          "ko": "18–24°C"
+          "ko": "18–24°C",
+          "id": "18–24°C",
+          "ru": "18–24°C",
+          "tr": "18–24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Средний",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेजी से बढ़ना",
           "zh": "快速生长",
           "ja": "早い成長",
-          "ko": "빠른 성장"
+          "ko": "빠른 성장",
+          "id": "Pertumbuhan cepat",
+          "ru": "Быстрый рост",
+          "tr": "Hızlı büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "블랙아이드 수잔",
       "description": "Rudbeckia hirta, 블랙아이드 수잔으로도 알려진 이 식물은 내건성 다년생 식물입니다. 완전한 햇볕과 잘 배수되는 토양에서 잘 자랍니다."
+    },
+    "id": {
+      "common_name": "Susan bermata hitam",
+      "description": "Rudbeckia hirta, juga dikenal sebagai Susan Bermata Hitam, adalah tanaman tahunan yang kuat dan tahan kekeringan. Ia tumbuh subur di bawah sinar matahari penuh dan tanah yang dikeringkan dengan baik."
+    },
+    "ru": {
+      "common_name": "Черноглазая Сьюзен",
+      "description": "Rudbeckia hirta, также известный как Черноглазая Сьюзан, — выносливое, засухоустойчивое многолетнее растение. Он хорошо растет на полном солнце и хорошо дренированной почве."
+    },
+    "tr": {
+      "common_name": "Kara gözlü Susan",
+      "description": "Kara Gözlü Susan olarak da bilinen Rudbeckia hirta, dayanıklı, kuraklığa dayanıklı çok yıllık bir bitkidir. Tam güneşte ve iyi drenajlı toprakta yetişir."
     }
   },
   "sources": {

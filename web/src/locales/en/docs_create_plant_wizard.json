@@ -13,10 +13,9 @@
       {
         "heading": "Step 01 — Choose a plant definition (optional)",
         "body": [
-          "You can search Plant Definitions (built-in species profiles) using the search field.",
-          "Below the search input you’ll find a list of popular indoor plants as a quick shortcut.",
-          "Optionally, you can use Plant Recognition: tap the scan button, take or select a photo, and the system will return the 3 best matches.",
-          "If you accept a recognition suggestion, the selected Plant Definition is applied to the new plant instance."
+          "The first tile contains a full-width Scan a plant button and a full-width search field. Recognition offers up to three candidate definitions from a photo.",
+          "Popular plants appear below in a two-column image grid. Tapping a popular plant selects it and opens the definition details in step 2.",
+          "Selecting a search result selects the definition but stays on step 1; press Next to continue. Linking a definition is optional."
         ]
       },
       {
@@ -31,7 +30,8 @@
         "body": [
           "Choose the Location where the plant is kept (e.g., Kitchen, Living room, Balcony).",
           "You can also add a new Location directly from this step.",
-          "At the moment, selecting a Location is mandatory to proceed."
+          "At the moment, selecting a Location is mandatory to proceed.",
+          "The location form uses the same Indoor, Outdoor and Other selector as the Locations screen. You can create a location here without leaving the wizard."
         ]
       },
       {
@@ -41,7 +41,8 @@
           "Direction can be measured using the phone compass if compass permissions are granted.",
           "Automatic light measurement is available only on supported Android devices. On iOS, select the light level manually. Compass readings also depend on compatible hardware.",
           "Skipping this step keeps the defaults: bright indirect light, East and 20 cm. Leaving these defaults untouched does not by itself retune care intervals.",
-          "The wizard and Edit plant use short, localized compass labels so direction buttons fit on one line. Full direction names remain available in Plant details."
+          "The wizard and Edit plant use short, localized compass labels so direction buttons fit on one line. Full direction names remain available in Plant details.",
+          "Direction uses a localized segmented selector. Measure light & direction opens a five-second measurement with a countdown and progress bar. Hold the phone flat, point its top edge toward the window, press Measure, then Apply the result; manual selections remain available."
         ]
       },
       {
@@ -55,7 +56,7 @@
         "heading": "Step 06 — Automatic tasks (optional, when using a Plant Definition)",
         "body": [
           "If your plant is linked to a Plant Definition, Flovers can generate reminders/tasks automatically based on the definition’s care preferences.",
-          "Enable the main checkbox to allow automatic task generation, then choose which task types should be created (e.g., watering, misting, fertilising, repotting, care).",
+          "Enable automatic task creation, then choose the supported recommended task types: watering, misting, fertilising, pruning, care and repotting. Recommended types and intervals come from the selected definition; not every plant needs every type.",
           "Suggested intervals are based on the selected Plant Definition and may be adjusted using values from Exposure and Container/Soil when available.",
           "You can skip this step entirely if you prefer to create reminders manually later."
         ]

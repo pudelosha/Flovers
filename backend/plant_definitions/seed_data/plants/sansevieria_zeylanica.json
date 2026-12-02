@@ -42,7 +42,10 @@
           "hi": "कम रोशनी",
           "zh": "低光",
           "ja": "低光",
-          "ko": "저조도"
+          "ko": "저조도",
+          "id": "Cahaya redup",
+          "ru": "Слабое освещение",
+          "tr": "Az ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好的排水",
           "ja": "良好な排水",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "कम",
           "zh": "低",
           "ja": "低",
-          "ko": "낮음"
+          "ko": "낮음",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬운"
+          "ko": "쉬운",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–24°C",
           "zh": "18–24°C",
           "ja": "18–24°C",
-          "ko": "18–24°C"
+          "ko": "18–24°C",
+          "id": "18–24°C",
+          "ru": "18–24°C",
+          "tr": "18–24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम",
           "zh": "低",
           "ja": "低",
-          "ko": "낮음"
+          "ko": "낮음",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमी वृद्धि",
           "zh": "生长缓慢",
           "ja": "遅い成長",
-          "ko": "느리게 자람"
+          "ko": "느리게 자람",
+          "id": "Tumbuh lambat",
+          "ru": "Медленнорастущий",
+          "tr": "Yavaş büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "मौसमी कीट",
           "zh": "偶尔出现的害虫",
           "ja": "たまに発生する害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "스네이크 플랜트",
       "description": "Sansevieria zeylanica(스네이크 플랜트)는 잎을/를 위해 기르는 다육식물입니다. 낮거나 중간 정도의 간접광에 두세요. 배수가 좋은 흙을 사용하고 다시 물 주기 전에 흙이 충분히 마르게 하세요. 낮은 습도와 약 18–24°C의 온도를 선호합니다. 과습을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Tanaman Ular",
+      "description": "Sansevieria zeylanica, biasa disebut Tanaman Ular, merupakan tanaman sukulen yang ditanam untuk diambil dedaunannya. Tempatkan di tempat dengan cahaya tidak langsung rendah hingga sedang. Gunakan campuran pot yang memiliki drainase yang baik dan biarkan campuran pot mengering dengan baik sebelum disiram lagi. Ia lebih menyukai kelembapan dan suhu rendah sekitar 18–24°C. Hindari menyiram secara berlebihan; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Змеиный завод",
+      "description": "Sansevieria zeylanica, обычно называемый змеиным растением, представляет собой суккулент, выращиваемый из-за его листвы. Поместите его в слабое или среднее непрямое освещение. Используйте хорошо дренируемую почвенную смесь и дайте ей хорошо высохнуть, прежде чем снова поливать. Предпочитает низкую влажность и температуру около 18–24°C. Избегайте чрезмерного полива; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Yılan Bitkisi",
+      "description": "Genellikle Yılan Bitkisi olarak adlandırılan Sansevieria zeylanica, yaprakları için yetiştirilen etli bir bitkidir. Düşük ila orta derecede dolaylı ışığa yerleştirin. İyi drenajlı bir saksı karışımı kullanın ve tekrar sulamadan önce saksı karışımının iyice kurumasını bekleyin. Düşük nemi ve 18–24°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

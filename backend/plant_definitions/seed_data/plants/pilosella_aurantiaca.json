@@ -42,7 +42,10 @@
           "hi": "पूरा सूर्य",
           "zh": "全日照",
           "ja": "完全な日光",
-          "ko": "완전한 햇볕"
+          "ko": "완전한 햇볕",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好的排水",
           "ja": "良好な排水",
-          "ko": "잘 배수됨"
+          "ko": "잘 배수됨",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "適度",
-          "ko": "적당히"
+          "ko": "적당히",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "10-25°C",
           "zh": "10-25°C",
           "ja": "10-25°C",
-          "ko": "10-25°C"
+          "ko": "10-25°C",
+          "id": "10-25°C",
+          "ru": "10-25°C",
+          "tr": "10-25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "नमिता कम से मध्यम",
           "zh": "低至中等",
           "ja": "低から中",
-          "ko": "낮은에서 중간"
+          "ko": "낮은에서 중간",
+          "id": "Rendah hingga sedang",
+          "ru": "От низкого до среднего",
+          "tr": "Düşük ila orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज",
           "zh": "快速",
           "ja": "速い",
-          "ko": "빠른"
+          "ko": "빠른",
+          "id": "Cepat",
+          "ru": "Быстро",
+          "tr": "Hızlı"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी न दें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりは避けて",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Tidak ada penyiraman yang berlebihan",
+          "ru": "Нет чрезмерного полива",
+          "tr": "Aşırı sulama yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि कीट",
           "zh": "偶尔的害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "오렌지 호크위드",
       "description": "Pilosella aurantiaca(오렌지 호크위드)는 향기 나는 잎이나 씨앗을/를 위해 기르는 요리용 허브입니다. 매우 밝고 약간의 직사광이 드는 곳에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 낮은 습도와 약 10-25°C의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Jeruk Hawkweed",
+      "description": "Pilosella aurantiaca, biasa disebut Orange Hawkweed, adalah ramuan yang ditanam untuk diambil daun atau bijinya yang aromatik. Tempatkan di tempat yang sangat terang dengan sedikit sinar matahari langsung. Gunakan tanah dan air yang dikeringkan dengan baik ketika lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan rendah hingga sedang dan suhu sekitar 10-25°C. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Оранжевый ястреб",
+      "description": "Pilosella aurantiaca, обычно называемый оранжевым ястребом, представляет собой траву, выращиваемую ради ароматных листьев или семян. Поместите его на очень яркий свет, под прямые солнечные лучи. Используйте хорошо дренированную почву и поливайте, когда верхний слой почвенной смеси начнет высыхать. Предпочитает низкую или среднюю влажность и температуру около 10-25°C. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Turuncu Şahin Otu",
+      "description": "Yaygın olarak Orange Hawkweed olarak adlandırılan Pilosella aurantiaca, aromatik yapraklar veya tohumlar için yetiştirilen bir bitkidir. Doğrudan güneş ışığı alan, çok parlak bir ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında iyi drenajlı toprak ve su kullanın. Düşük ila orta nem ve 10-25°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

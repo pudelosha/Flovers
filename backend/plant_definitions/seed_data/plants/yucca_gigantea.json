@@ -41,7 +41,10 @@
           "hi": "पूरा सूरज",
           "zh": "全日照",
           "ja": "直射日光",
-          "ko": "직사광선"
+          "ko": "직사광선",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好",
           "ja": "排水の良い",
-          "ko": "배수 좋은"
+          "ko": "배수 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "सूखा होने पर पानी दें",
           "zh": "干时浇水",
           "ja": "乾いたら水をやる",
-          "ko": "건조할 때 물 주기"
+          "ko": "건조할 때 물 주기",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "कम",
           "zh": "低",
           "ja": "低",
-          "ko": "낮음"
+          "ko": "낮음",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीरे बढ़ने वाला",
           "zh": "生长缓慢",
           "ja": "成長が遅い",
-          "ko": "성장 느림"
+          "ko": "성장 느림",
+          "id": "Tumbuh lambat",
+          "ru": "Медленнорастущий",
+          "tr": "Yavaş büyüyen"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अधिक पानी नहीं देना",
           "zh": "不要过度浇水",
           "ja": "水やり過多を避ける",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Tidak ada penyiraman yang berlebihan",
+          "ru": "Нет чрезмерного полива",
+          "tr": "Aşırı sulama yok"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶尔出现害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "자이언트 유카",
       "description": "Yucca gigantea는 긴 칼날 모양의 잎을 가진 대형 나무 같은 식물입니다. 직사광선에서 잘 자라며 건조한 조건도 견딥니다."
+    },
+    "id": {
+      "common_name": "Yucca Raksasa",
+      "description": "Yucca gigantea merupakan tumbuhan besar mirip pohon dengan daun panjang berbentuk pedang. Tanaman ini tumbuh subur di bawah sinar matahari langsung dan terang serta tahan terhadap kondisi kering."
+    },
+    "ru": {
+      "common_name": "Гигантская Юкка",
+      "description": "Yucca gigantea — большое древовидное растение с длинными мечевидными листьями. Он хорошо растет при ярком прямом солнечном свете и может переносить засушливые условия."
+    },
+    "tr": {
+      "common_name": "Dev Yucca",
+      "description": "Yucca gigantea uzun, kılıç şeklinde yaprakları olan büyük, ağaca benzer bir bitkidir. Parlak, doğrudan güneş ışığında gelişir ve kuru koşulları tolere edebilir."
     }
   },
   "sources": {

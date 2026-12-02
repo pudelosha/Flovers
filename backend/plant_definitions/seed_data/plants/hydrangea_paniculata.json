@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 정도의 빛"
+          "ko": "중간 정도의 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "排水良好的土壤",
           "ja": "排水性の良い土壌",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी देना",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 급수"
+          "ko": "적당한 급수",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम कठिनाई",
           "zh": "中等难度",
           "ja": "中程度の難易度",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "10-30°C",
           "zh": "10-30°C",
           "ja": "10-30°C",
-          "ko": "10-30°C"
+          "ko": "10-30°C",
+          "id": "10-30°C",
+          "ru": "10-30°C",
+          "tr": "10-30°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "适度湿度",
           "ja": "適度な湿度",
-          "ko": "적당한 습도"
+          "ko": "적당한 습도",
+          "id": "Kelembapan sedang",
+          "ru": "Умеренная влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेजी से बढ़ने वाला",
           "zh": "快速生长",
           "ja": "急速成長",
-          "ko": "빠르게 자라는"
+          "ko": "빠르게 자라는",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرोट पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 급수를 피하세요"
+          "ko": "과도한 급수를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवसरिक कीट",
           "zh": "偶尔有害虫",
           "ja": "たまに害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "팬더 하이드레인지아",
       "description": "Hydrangea paniculata는 큰 원뿔 모양의 꽃 송이를 만드는 낙엽관목입니다. 중간 정도의 빛에서 잘 자라며 배수가 좋은 산성 토양을 선호합니다."
+    },
+    "id": {
+      "common_name": "Hydrangea Malai",
+      "description": "Hydrangea paniculata adalah semak daun yang menghasilkan kepala bunga besar berbentuk kerucut. Ia tumbuh subur di bawah sinar matahari sedang dan lebih menyukai tanah yang memiliki drainase baik dan asam."
+    },
+    "ru": {
+      "common_name": "Метельчатая гортензия",
+      "description": "Hydrangea paniculata — листопадный кустарник с большими цветочными головками конической формы. Он хорошо растет при умеренном солнечном свете и предпочитает хорошо дренированную, кислую почву."
+    },
+    "tr": {
+      "common_name": "Salkım Ortanca",
+      "description": "Hydrangea paniculata büyük, konik çiçek başları üreten yaprak döken bir çalıdır. Orta derecede güneş ışığında büyür ve iyi drenajlı, asitli toprakları tercih eder."
     }
   },
   "sources": {

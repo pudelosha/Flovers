@@ -42,7 +42,10 @@
           "hi": "पूर्ण सूर्य",
           "zh": "全日照",
           "ja": "直射日光",
-          "ko": "직사광선"
+          "ko": "직사광선",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "排水良好的土壤",
           "ja": "排水性の良い土",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम जल देना",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "20-30°C",
           "zh": "20-30°C",
           "ja": "20-30°C",
-          "ko": "20-30°C"
+          "ko": "20-30°C",
+          "id": "20-30°C",
+          "ru": "20-30°C",
+          "tr": "20-30°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "适度湿度",
           "ja": "中程度の湿度",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Kelembapan sedang",
+          "ru": "Умеренная влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज़ी से बढ़ने वाला",
           "zh": "生长迅速",
           "ja": "成長が早い",
-          "ko": "빠르게 자라는"
+          "ko": "빠르게 자라는",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyor"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अत्यधिक पानी न दें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避けて",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Tidak ada penyiraman yang berlebihan",
+          "ru": "Нет чрезмерного полива",
+          "tr": "Aşırı sulama yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "सामान्य कीट",
           "zh": "偶尔害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "진니아",
       "description": "Zinnia elegans(진니아)는 관상 가치을/를 위해 기르는 관상식물입니다. 매우 밝고 약간의 직사광이 드는 곳에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 20-30°C의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Zinnia",
+      "description": "Zinnia elegans biasa disebut Zinnia merupakan tanaman hias yang ditanam untuk pertumbuhan hiasnya. Tempatkan di tempat yang sangat terang dengan sedikit sinar matahari langsung. Gunakan tanah dan air yang dikeringkan dengan baik ketika lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan sedang dan suhu sekitar 20-30°C. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Цинния",
+      "description": "Zinnia elegans, обычно называемая циннией, представляет собой декоративное растение, выращиваемое для декоративного роста. Поместите его на очень яркий свет, под прямые солнечные лучи. Используйте хорошо дренированную почву и поливайте, когда верхний слой почвенной смеси начнет высыхать. Предпочитает умеренную влажность и температуру около 20-30°C. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Zinya",
+      "description": "Yaygın olarak Zinnia olarak adlandırılan Zinnia elegans, süs bitkisi olarak yetiştirilen bir süs bitkisidir. Doğrudan güneş ışığı alan, çok parlak bir ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında iyi drenajlı toprak ve su kullanın. Orta düzeyde nemi ve 20-30°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

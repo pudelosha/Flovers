@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "एरोइड मिश्रण",
           "zh": "阿罗伊混合土",
           "ja": "アロイドミックス",
-          "ko": "아로이드 혼합"
+          "ko": "아로이드 혼합",
+          "id": "Media aroid gembur, drainase baik",
+          "ru": "Рыхлая дренажная смесь для ароидных",
+          "tr": "Havadar, drenajlı aroid harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी देना",
           "zh": "适量浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等护理",
           "ja": "中程度のケア",
-          "ko": "중간 수준의 관리"
+          "ko": "중간 수준의 관리",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "20-25°C",
           "zh": "20-25°C",
           "ja": "20-25°C",
-          "ko": "20-25°C"
+          "ko": "20-25°C",
+          "id": "20-25°C",
+          "ru": "20-25°C",
+          "tr": "20-25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम वृद्धि",
           "zh": "适度生长",
           "ja": "適度な成長",
-          "ko": "중간 성장"
+          "ko": "중간 성장",
+          "id": "Pertumbuhan sedang",
+          "ru": "Умеренный рост",
+          "tr": "Orta büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "सीधी धूप से बचें",
           "zh": "避免直射阳光",
           "ja": "直射日光を避ける",
-          "ko": "직사광선 피하기"
+          "ko": "직사광선 피하기",
+          "id": "Tidak ada sinar matahari langsung",
+          "ru": "Нет прямого солнца",
+          "tr": "Doğrudan güneş yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि में कीट",
           "zh": "偶尔的害虫",
           "ja": "時々の害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "필로덴드론 캄포스포르토아눔",
       "description": "Philodendron camposportoanum(필로덴드론 캄포스포르토아눔)는 잎을/를 위해 기르는 열대 천남성과 식물입니다. 밝은 간접광 또는 여과광에 두세요. 통기성 좋은 천남성과 배합토을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 20-25°C의 온도를 선호합니다. 강한 직사광선을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Philodendron Kamposporto",
+      "description": "Philodendron camposportoanum, biasa disebut Camposportoan Philodendron, adalah aroid tropis yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran aroid dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 20-25°C. Hindari sinar matahari langsung; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Кампоспортоан Филодендрон",
+      "description": "Philodendron camposportoanum, обычно называемый Camposportoan Philodendron, представляет собой тропический ароид, выращиваемый из-за его листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте смесь ароидов и воду, когда верхний слой почвенной смеси начнет высыхать. Предпочитает более высокую влажность и температуру около 20-25°C. Избегайте прямых солнечных лучей; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Kamposportoan Philodendron",
+      "description": "Yaygın olarak Camposportoan Philodendron olarak adlandırılan Philodendron camposportoanum, yaprakları için yetiştirilen tropikal bir aroiddir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında aroid karışımı ve su kullanın. 20-25°C civarında daha yüksek nem ve sıcaklıkları tercih eder. Doğrudan güneşten kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

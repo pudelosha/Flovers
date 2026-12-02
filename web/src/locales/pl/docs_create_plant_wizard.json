@@ -13,10 +13,9 @@
       {
         "heading": "Krok 1 — Wybierz gatunek (opcjonalnie)",
         "body": [
-          "Wyszukaj gatunek w bazie Flovers, aby skorzystać z jego opisu i zaleceń pielęgnacyjnych.",
-          "Pod wyszukiwarką znajdziesz listę popularnych roślin domowych. Możesz od razu wybrać jedną z nich.",
-          "Możesz też rozpoznać roślinę ze zdjęcia. Uruchom skanowanie, zrób zdjęcie lub wybierz je z galerii. Aplikacja zaproponuje 3 najlepiej pasujące gatunki.",
-          "Po zaakceptowaniu propozycji dodawana roślina zostanie powiązana z opisem wybranego gatunku."
+          "Pierwszy kafelek zawiera przycisk Skanuj roślinę o pełnej szerokości i pole wyszukiwania o pełnej szerokości. Funkcja rozpoznawania oferuje maksymalnie trzy definicje kandydatów na podstawie zdjęcia.",
+          "Popularne rośliny pojawiają się poniżej w dwukolumnowej siatce obrazów. Dotknięcie popularnej rośliny powoduje jej wybranie i otwarcie szczegółów definicji w kroku 2.",
+          "Wybranie wyniku wyszukiwania powoduje wybranie definicji, ale pozostaje w kroku 1; naciśnij Dalej, aby kontynuować. Łączenie definicji jest opcjonalne."
         ]
       },
       {
@@ -29,19 +28,21 @@
       {
         "heading": "Krok 3 — Wybierz lokalizację (wymagane)",
         "body": [
-          "Wybierz miejsce, w którym trzymasz roślinę, na przykład kuchnię, salon lub balkon.",
-          "Jeśli na liście nie ma odpowiedniego miejsca, możesz tutaj dodać nową lokalizację.",
-          "Aby przejść dalej, musisz wybrać lokalizację."
+          "Wybierz lokalizację, w której trzymana jest roślina (np. kuchnia, pokój dzienny, balkon).",
+          "Możesz także dodać nową lokalizację bezpośrednio w tym kroku.",
+          "W tej chwili wybranie lokalizacji jest obowiązkowe, aby móc kontynuować.",
+          "Formularz lokalizacji korzysta z tego samego selektora Wewnątrz, Na zewnątrz i Inne, co ekran Lokalizacje. Możesz tutaj utworzyć lokalizację bez opuszczania kreatora."
         ]
       },
       {
         "heading": "Krok 4 — Określ stanowisko (opcjonalnie)",
         "body": [
-          "Podaj stronę świata, natężenie światła i odległość rośliny od okna.",
-          "Stronę świata możesz sprawdzić za pomocą kompasu w telefonie, jeśli aplikacja ma dostęp do odpowiednich czujników.",
-          "Automatyczny pomiar światła działa tylko na obsługiwanych urządzeniach z Androidem. W iOS wybierz poziom światła ręcznie. Pomiar kierunku również wymaga odpowiednich czujników.",
-          "Pominięcie tego kroku zachowuje ustawienia domyślne: jasne, rozproszone światło, wschód i 20 cm. Samo pozostawienie tych wartości nie zmienia proponowanych odstępów pielęgnacji.",
-          "W kreatorze i edycji rośliny kierunki mają krótkie etykiety: Płn, Płd, Wsch i Zach. Dzięki temu mieszczą się w jednej linii. W szczegółach rośliny pozostają pełne nazwy kierunków."
+          "Ten krok pomoże Ci uchwycić kontekst ekspozycji rośliny: kierunek, poziom światła i odległość od okna.",
+          "Kierunek można zmierzyć za pomocą kompasu w telefonie, jeśli udzielono uprawnień kompasu.",
+          "Automatyczny pomiar światła jest dostępny tylko na obsługiwanych urządzeniach z systemem Android. W systemie iOS wybierz poziom światła ręcznie. Odczyty kompasu zależą również od kompatybilnego sprzętu.",
+          "Pominięcie tego kroku powoduje zachowanie ustawień domyślnych: jasne światło pośrednie, wschód i 20 cm. Pozostawienie tych ustawień domyślnych bez zmian samo w sobie nie powoduje ponownego dostrojenia odstępów między przeglądami.",
+          "Kreator i obiekt Edytuj korzystają z krótkich, zlokalizowanych etykiet kompasu, dzięki czemu przyciski kierunku mieszczą się w jednej linii. Pełne nazwy kierunków pozostają dostępne w szczegółach zakładu.",
+          "Kierunek wykorzystuje zlokalizowany selektor segmentowy. Zmierz światło i kierunek otwiera pięciosekundowy pomiar z paskiem odliczania i postępu. Trzymaj telefon płasko, skieruj jego górną krawędź w stronę okna, naciśnij Zmierz, a następnie Zastosuj wynik; ręczne opcje wyboru pozostają dostępne."
         ]
       },
       {
@@ -55,7 +56,7 @@
         "heading": "Krok 6 — Ustaw automatyczne zadania (opcjonalnie, po wybraniu gatunku)",
         "body": [
           "Jeśli wybierzesz opis gatunku, Flovers może na podstawie jego wymagań automatycznie utworzyć przypomnienia i zadania.",
-          "Zaznacz główne pole wyboru, aby włączyć tę opcję. Następnie wybierz czynności, o których aplikacja ma przypominać: podlewanie, zraszanie, nawożenie, przesadzanie lub inne zabiegi pielęgnacyjne.",
+          "Włącz automatyczne tworzenie zadań, a następnie wybierz obsługiwane zalecane typy zadań: podlewanie, opryskiwanie, nawożenie, przycinanie, pielęgnacja i przesadzanie. Zalecane typy i interwały pochodzą z wybranej definicji; nie każda roślina potrzebuje każdego rodzaju.",
           "Sugerowana częstotliwość wynika z wymagań gatunku. Aplikacja może ją dopasować do stanowiska, doniczki i podłoża, jeśli podasz te informacje.",
           "Możesz pominąć ten krok i później samodzielnie dodać przypomnienia."
         ]

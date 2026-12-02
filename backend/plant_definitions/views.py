@@ -11,24 +11,8 @@ from .serializers import (
 )
 from .utils import resolve_plant_definition_by_key
 
-def _pick_language(request) -> str:
-    """
-    Pick the language from the request, either from query parameters or the Accept-Language header.
-    Defaults to 'en' if no language is provided.
-    """
-    if request is None:
-        return "en"
-    
-    lang = (request.query_params.get("lang") or "").strip().lower()
-    if lang:
-        return lang
-    
-    accept = (request.headers.get("Accept-Language") or "").strip().lower()
-    if accept:
-        first = accept.split(",")[0].strip()
-        return first.split("-")[0] if first else "en"
-    
-    return "en"
+from core.languages import request_language as _pick_language
+
 
 class PopularPlantDefinitionsView(APIView):
     permission_classes = [IsAuthenticated]

@@ -41,7 +41,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "हवादार एरॉइड मिक्स",
           "zh": "疏松天南星土",
           "ja": "通気性の良い土",
-          "ko": "통기성 좋은 흙"
+          "ko": "통기성 좋은 흙",
+          "id": "Media aroid gembur, drainase baik",
+          "ru": "Рыхлая дренажная смесь для ароидных",
+          "tr": "Havadar, drenajlı aroid harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "ऊपर सूखे तब पानी",
           "zh": "表土干再浇水",
           "ja": "表土が乾いたら水",
-          "ko": "겉흙 마르면 물"
+          "ko": "겉흙 마르면 물",
+          "id": "Siram saat permukaan media kering",
+          "ru": "Поливать после подсыхания верха грунта",
+          "tr": "Harç yüzeyi kuruyunca sulayın"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "संवेदनशील देखभाल",
           "zh": "较难养护",
           "ja": "管理が難しい",
-          "ko": "관리 어려움"
+          "ko": "관리 어려움",
+          "id": "Perawatan sensitif",
+          "ru": "Чувствительный уход",
+          "tr": "Hassas bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18–29°C",
           "zh": "18–29°C",
           "ja": "18–29°C",
-          "ko": "18–29°C"
+          "ko": "18–29°C",
+          "id": "18–29°C",
+          "ru": "18–29°C",
+          "tr": "18–29°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "उच्च नमी",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमी, सघन",
           "zh": "生长慢且紧凑",
           "ja": "ゆっくり小型",
-          "ko": "느리고 컴팩트"
+          "ko": "느리고 컴팩트",
+          "id": "Lambat, kompak",
+          "ru": "Медленный, компактный.",
+          "tr": "Yavaş, kompakt"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "जड़ सड़न का जोखिम",
           "zh": "易烂根",
           "ja": "根腐れ注意",
-          "ko": "뿌리썩음 주의"
+          "ko": "뿌리썩음 주의",
+          "id": "Rawan busuk akar",
+          "ru": "Склонен к корневой гнили",
+          "tr": "Kök çürümesine eğilimli"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "स्पाइडर माइट्स",
           "zh": "红蜘蛛",
           "ja": "ハダニ",
-          "ko": "응애"
+          "ko": "응애",
+          "id": "Tungau laba-laba",
+          "ru": "Паутинные клещи",
+          "tr": "Örümcek akarı"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "블랙 벨벳 알로카시아",
       "description": "짙은 벨벳 질감의 잎과 밝은 잎맥이 특징인 소형 알로카시아입니다. 밝은 간접광, 따뜻한 온도, 통기성 좋은 아로이드 흙에서 약간 촉촉하게 관리합니다. 과습은 뿌리썩음을 유발할 수 있으며 섭취 시 독성이 있습니다."
+    },
+    "id": {
+      "common_name": "Alocasia Beludru Hitam",
+      "description": "Alocasia permata kompak dengan daun gelap seperti beludru dan urat pucat. Ia lebih menyukai cahaya terang dan tidak langsung, suhu hangat, dan campuran aroid yang sejuk dan tetap lembab. Hindari tanah yang tergenang air karena rawan busuk akar dan beracun jika tertelan."
+    },
+    "ru": {
+      "common_name": "Черная бархатная алоказия",
+      "description": "Компактная алоказия с темными бархатистыми листьями и светлыми прожилками. Он предпочитает яркий, непрямой свет, теплые температуры и воздушную смесь ароидов, слегка влажную. Избегайте переувлажненной почвы, поскольку она склонна к корневой гнили и токсична при проглатывании."
+    },
+    "tr": {
+      "common_name": "Siyah Kadife Alocasia",
+      "description": "Koyu, kadifemsi yaprakları ve soluk damarları olan kompakt bir mücevher alocasia. Parlak, dolaylı ışığı, sıcak sıcaklıkları ve hafif nemli tutulan havadar bir aroid karışımını tercih eder. Suyla dolu topraktan kaçının çünkü kök çürümesine yatkındır ve yutulduğunda zehirlidir."
     }
   },
   "sources": {

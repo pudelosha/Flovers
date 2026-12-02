@@ -41,7 +41,10 @@
           "hi": "धूप, आंशिक छाया",
           "zh": "全日照/半阴",
           "ja": "日向〜半日陰",
-          "ko": "양지/반그늘"
+          "ko": "양지/반그늘",
+          "id": "Matahari penuh hingga teduh sebagian",
+          "ru": "Солнце или полутень",
+          "tr": "Güneş veya yarı gölge"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अम्लीय, जल-निकासी",
           "zh": "酸性、排水好",
           "ja": "酸性・水はけ良",
-          "ko": "산성, 배수 양호"
+          "ko": "산성, 배수 양호",
+          "id": "Media asam, drainase baik",
+          "ru": "Кислый дренированный субстрат",
+          "tr": "Asidik, iyi drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "हल्का नम रखें",
           "zh": "保持微湿",
           "ja": "やや湿り気",
-          "ko": "약간 촉촉하게"
+          "ko": "약간 촉촉하게",
+          "id": "Jaga agar tetap lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "养护中等",
           "ja": "手入れふつう",
-          "ko": "관리 보통"
+          "ko": "관리 보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "ठंड सहनशील",
           "zh": "喜凉，耐霜",
           "ja": "涼しい・耐寒性",
-          "ko": "서늘함, 내한성"
+          "ko": "서늘함, 내한성",
+          "id": "Keren, tahan beku",
+          "ru": "Холодный, морозостойкий",
+          "tr": "Serin, dona dayanıklı"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "सामान्य आर्द्रता",
           "zh": "普通湿度",
           "ja": "普通の湿度",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Kelembaban rata-rata",
+          "ru": "Средняя влажность",
+          "tr": "Ortalama nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "नीची सदाबहार झाड़ी",
           "zh": "低矮常绿灌木",
           "ja": "低木の常緑低木",
-          "ko": "낮은 상록 관목"
+          "ko": "낮은 상록 관목",
+          "id": "Semak cemara rendah",
+          "ru": "Низкий вечнозеленый кустарник",
+          "tr": "Düşük yaprak dökmeyen çalı"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "पानी जमाव न करें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari genangan air",
+          "ru": "Избегайте заболачивания",
+          "tr": "Su basmasını önleyin"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "आम तौर पर कीट-रहित",
           "zh": "通常少虫害",
           "ja": "害虫は少なめ",
-          "ko": "해충 드묾"
+          "ko": "해충 드묾",
+          "id": "Jarang terserang hama",
+          "ru": "Редко поражается вредителями",
+          "tr": "Zararlılar nadir görülür"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "겨울헤더",
       "description": "Erica carnea(겨울헤더)는 관상 가치을/를 위해 기르는 관상식물입니다. 매우 밝고 약간의 직사광이 드는 곳에 두세요. 약산성이고 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도를 선호합니다. 젖어 있는 무거운 흙을 피하세요."
+    },
+    "id": {
+      "common_name": "kesehatan musim dingin",
+      "description": "Erica carnea biasa disebut Winter heath merupakan tanaman hias yang ditanam untuk pertumbuhan hiasnya. Tempatkan di tempat yang sangat terang dengan sedikit sinar matahari langsung. Gunakan campuran pot yang bersifat asam dan memiliki drainase yang baik serta air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembaban ruangan rata-rata. Hindari genangan air."
+    },
+    "ru": {
+      "common_name": "Зимняя вереск",
+      "description": "Erica carnea, обычно называемый Зимней вереском, — декоративное растение, выращиваемое для декоративного роста. Поместите его на очень яркий свет, под прямые солнечные лучи. Используйте кислую, хорошо дренированную почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает среднюю комнатную влажность. Избегайте заболачивания."
+    },
+    "tr": {
+      "common_name": "Kış fundalığı",
+      "description": "Yaygın olarak Kış fundalığı olarak adlandırılan Erica carnea, süs bitkisi olarak yetiştirilen bir süs bitkisidir. Doğrudan güneş ışığı alan, çok parlak bir ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında asidik, iyi drenajlı bir saksı karışımı ve su kullanın. Ortalama oda nemini tercih eder. Su basmasından kaçının."
     }
   },
   "sources": {

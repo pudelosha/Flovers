@@ -41,7 +41,10 @@
           "hi": "आंशिक सूर्य",
           "zh": "部分阳光",
           "ja": "部分的な太陽",
-          "ko": "부분적인 햇볕"
+          "ko": "부분적인 햇볕",
+          "id": "Matahari sebagian hari",
+          "ru": "Солнце часть дня",
+          "tr": "Günün bir bölümünde güneş"
         }
       }
     },
@@ -82,7 +85,10 @@
           "hi": "मध्यम",
           "zh": "适量",
           "ja": "適度",
-          "ko": "적당히"
+          "ko": "적당히",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -101,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -120,7 +129,10 @@
           "hi": "5-20°C",
           "zh": "5-20°C",
           "ja": "5-20°C",
-          "ko": "5-20°C"
+          "ko": "5-20°C",
+          "id": "5-20°C",
+          "ru": "5-20°C",
+          "tr": "5-20°C"
         }
       }
     },
@@ -139,7 +151,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Средний",
+          "tr": "Orta"
         }
       }
     },
@@ -180,7 +195,10 @@
           "hi": "धीमा",
           "zh": "慢",
           "ja": "遅い",
-          "ko": "느린"
+          "ko": "느린",
+          "id": "Lambat",
+          "ru": "Медленно",
+          "tr": "Yavaş"
         }
       }
     },
@@ -199,7 +217,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물 주기를 피하십시오"
+          "ko": "과도한 물 주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -218,7 +239,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔出现害虫",
           "ja": "時折の害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -271,6 +295,18 @@
     "ko": {
       "common_name": "블루베리",
       "description": "Vaccinium myrtillus(블루베리)는 잎을/를 위해 기르는 관목입니다. 밝은 간접광 또는 여과광에 두세요. 약산성이고 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 중간 정도의 습도와 약 5-20°C의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Bilberry",
+      "description": "Vaccinium myrtillus, biasa disebut Bilberry, adalah semak yang ditanam karena struktur dan dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan tanah asam dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan sedang dan suhu sekitar 5-20°C. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Черника",
+      "description": "Vaccinium myrtillus, обычно называемый Черникой, представляет собой кустарник, выращиваемый из-за его структуры и листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте кислую почву и воду, когда верхний слой почвенной смеси начнет высыхать. Предпочитает умеренную влажность и температуру около 5-20°C. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Yaban mersini",
+      "description": "Yaygın olarak Yabanmersini olarak adlandırılan Vaccinium myrtillus, yapısı ve yaprakları nedeniyle yetiştirilen bir çalıdır. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında asidik toprak ve su kullanın. Orta düzeyde nemi ve 5-20°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

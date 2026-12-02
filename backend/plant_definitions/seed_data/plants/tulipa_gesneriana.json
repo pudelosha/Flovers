@@ -42,7 +42,10 @@
           "hi": "मध्यम धूप",
           "zh": "中等阳光",
           "ja": "中程度の日光",
-          "ko": "중간 햇빛"
+          "ko": "중간 햇빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "良好排水的土壤",
           "ja": "よく排水される土壌",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी देना",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम कठिनाई",
           "zh": "中等难度",
           "ja": "中程度の難易度",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "10-15°C",
           "zh": "10-15°C",
           "ja": "10-15°C",
-          "ko": "10-15°C"
+          "ko": "10-15°C",
+          "id": "10-15°C",
+          "ru": "10-15°C",
+          "tr": "10-15°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "中等湿度",
           "ja": "中程度の湿度",
-          "ko": "중간 습도"
+          "ko": "중간 습도",
+          "id": "Kelembaban sedang",
+          "ru": "Средняя влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "30 सेंटीमीटर तक",
           "zh": "最高30厘米",
           "ja": "最大30cm",
-          "ko": "최대 30cm"
+          "ko": "최대 30cm",
+          "id": "Hingga 30 cm",
+          "ru": "До 30 см",
+          "tr": "30 cm'ye kadar"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔害虫",
           "ja": "時々害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "튤립",
       "description": "Tulipa gesneriana(튤립)는 잎을/를 위해 기르는 봄꽃 구근식물입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 10-15°C의 온도를 선호합니다. 과습을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요. 꽃이 진 뒤 잎이 자연스럽게 노랗게 변한 후 구근을 쉬게 하세요."
+    },
+    "id": {
+      "common_name": "bunga tulp",
+      "description": "Tulipa gesneriana, biasa disebut Tulip, adalah umbi berbunga musim semi yang ditanam untuk pajangan pot musiman dan mekarnya taman. Tempatkan di tempat yang terang benderang dan sejuk saat sedang tumbuh. Gunakan tanah dan air yang memiliki drainase baik saat lapisan atas mulai mengering. Setelah berbunga, biarkan dedaunan menguning secara alami sebelum mengistirahatkan umbi."
+    },
+    "ru": {
+      "common_name": "Тюльпан",
+      "description": "Tulipa gesneriana, обычно называемый тюльпаном, представляет собой луковицу весеннего цветения, выращиваемую для сезонных выставок в горшках и цветения в саду. Пока он растет, поместите его в яркий свет и прохладные условия. Используйте хорошо дренируемую почву и поливайте, когда верхний слой начнет высыхать. После цветения дайте листве пожелтеть естественным путем, прежде чем давать луковице отдых."
+    },
+    "tr": {
+      "common_name": "Lale",
+      "description": "Genellikle Lale olarak adlandırılan Tulipa gesneriana, mevsimlik saksı teşhirleri ve bahçe çiçekleri için yetiştirilen, baharda çiçek açan bir soğandır. Büyüme sırasında parlak ışıklı ve serin koşullara yerleştirin. Üst katman kurumaya başladığında iyi drenajlı toprak ve su kullanın. Çiçek açtıktan sonra, ampulü dinlendirmeden önce yaprakların doğal olarak sararmasını bekleyin."
     }
   },
   "sources": {

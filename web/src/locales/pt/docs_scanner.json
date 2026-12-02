@@ -5,9 +5,9 @@
       {
         "heading": "Abra a planta pelo código QR",
         "body": [
-          "O Scanner lê os códigos QR que você gerou para suas plantas no Flovers.",
-          "Imprima o código e cole no vaso. Depois, basta escanear para abrir a planta certa no aplicativo.",
-          "Assim, você acessa as informações sem procurar a planta na lista."
+          "O Scanner reconhece códigos QR da planta e códigos QR do dispositivo de fábrica. Códigos da planta abrem Detalhes da planta; os códigos do dispositivo iniciam o emparelhamento do dispositivo somente para o proprietário.",
+          "Imprima um código de planta e anexe-o ao vaso para acesso rápido. Um código QR não concede acesso à planta nem substitui permissões de conta.",
+          "O mesmo scanner e instruções são usados quando você escolhe Emparelhar dispositivo em Configuração do dispositivo."
         ]
       },
       {
@@ -21,25 +21,25 @@
       {
         "heading": "O que há no código",
         "body": [
-          "Um QR do Flovers contém uma referência única e opaca à planta, em vez do seu identificador numérico na base de dados.",
-          "Quando reconhece o código, o aplicativo abre a planta correspondente.",
-          "Um código QR não concede acesso por si só. Você deve estar logado como proprietário ou ter acesso de compartilhamento ativo à planta de casa. Os proprietários geram e exportam o código; os destinatários podem escanear o mesmo código para abrir a planta de casa."
+          "Um QR de planta contém uma referência de planta opaca, e não seu ID numérico do banco de dados. Você deve possuir a planta ou ter acesso de compartilhamento ativo para abri-la.",
+          "Um QR do dispositivo de fábrica contém a identidade do hardware e as informações de comprovante de posse usadas para o provisionamento seguro do Bluetooth. Mantenha o rótulo privado; não é um código de planta.",
+          "Somente o proprietário pode emparelhar uma prancha. A leitura do código de um dispositivo não permite a rega nem confirma uma ligação bem-sucedida."
         ]
       },
       {
         "heading": "Depois de escanear",
         "body": [
-          "Quando o Scanner reconhece o código, abre os Detalhes da planta automaticamente.",
-          "Lá você encontra os dados, as tarefas e as últimas leituras, se houver um dispositivo associado.",
-          "É uma forma rápida de consultar todas as informações da planta."
+          "Um código de planta reconhecido abre os detalhes da planta se sua conta tiver acesso.",
+          "Um código de dispositivo reconhecido abre o emparelhamento para um dispositivo lógico próprio. Ligue a placa, conceda as permissões Bluetooth solicitadas e forneça os detalhes da rede Wi-Fi 2.4 GHz.",
+          "O emparelhamento é confirmado somente após o backend verificar a identidade da placa, o contato autenticado recente e a configuração aplicada. Uma conexão Bluetooth ou Wi-Fi por si só não é uma confirmação."
         ]
       },
       {
         "heading": "Onde encontrar o código QR",
         "body": [
-          "Na tela Plantas, abra o menu da planta e escolha a opção de código QR.",
-          "Detalhes da planta → ⋯ → Código QR.",
-          "Os dois lugares mostram o mesmo código, associado àquela planta."
+          "Plantas → menu da planta → Mostrar código QR.",
+          "Detalhes da planta → ⋯ → QR Code.",
+          "Estas ações mostram o mesmo código da planta. Os rótulos dos dispositivos de fábrica são separados e não são gerados na caixa de diálogo QR da planta."
         ]
       },
       {

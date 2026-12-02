@@ -40,7 +40,10 @@
           "hi": "तेज़ रोशनी/धूप",
           "zh": "全日照",
           "ja": "日当たり良い",
-          "ko": "강한 빛/직사광"
+          "ko": "강한 빛/직사광",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "कैक्टस मिट्टी",
           "zh": "多肉/仙人掌土",
           "ja": "多肉・サボテン用土",
-          "ko": "다육·선인장 흙"
+          "ko": "다육·선인장 흙",
+          "id": "Media kaktus dan sukulen",
+          "ru": "Смесь для кактусов и суккулентов",
+          "tr": "Kaktüs ve sukulent harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水やり",
-          "ko": "완전 건조 후 물"
+          "ko": "완전 건조 후 물",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "10–30°C",
           "zh": "10–30°C",
           "ja": "10–30°C",
-          "ko": "10–30°C"
+          "ko": "10–30°C",
+          "id": "10–30°C",
+          "ru": "10–30°C",
+          "tr": "10–30°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "कम नमी ठीक",
           "zh": "耐干燥",
           "ja": "乾燥に強い",
-          "ko": "건조한 공기를 견딥니다"
+          "ko": "건조한 공기를 견딥니다",
+          "id": "Menoleransi kelembaban rendah",
+          "ru": "Переносит низкую влажность",
+          "tr": "Düşük nemi tolere eder"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "नीची, फैलती",
           "zh": "矮生蔓延",
           "ja": "低く広がる",
-          "ko": "낮고 퍼짐"
+          "ko": "낮고 퍼짐",
+          "id": "Rendah, menyebar",
+          "ru": "Низкий, раскидистый",
+          "tr": "Düşük, yayılan"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी नहीं",
           "zh": "怕积水",
           "ja": "過湿に注意",
-          "ko": "과습 금지"
+          "ko": "과습 금지",
+          "id": "Rawan membusuk",
+          "ru": "Склонен к гниению",
+          "tr": "Çürümeye eğilimli"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "मिलीबग",
           "zh": "介壳虫/粉蚧",
           "ja": "コナカイガラムシ",
-          "ko": "깍지벌레"
+          "ko": "깍지벌레",
+          "id": "Kutu putih",
+          "ru": "Мучнистые червецы",
+          "tr": "Unlu bit"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "캠파이어 크라슐라",
       "description": "Crassula capitella는 낮고 퍼지는 다육으로 강한 빛에서 붉게 물듭니다. 배수가 좋은 다육·선인장 흙에 심고 흙이 완전히 마른 뒤에만 물을 주세요(실내 보통 약 14일 간격). 약 10°C 이상 유지하고 봄·여름에는 한 달에 한 번 비료를 주며, 깍지벌레/밀깍지벌레를 점검하고 반려동물과는 거리를 두세요."
+    },
+    "id": {
+      "common_name": "Crassula api unggun",
+      "description": "Crassula capitella adalah tanaman sukulen rendah dan menyebar yang berwarna merah di bawah sinar matahari yang terik. Tanam dalam campuran kaktus/sukulen yang cepat kering dan sirami hanya setelah tanah mengering (kira-kira setiap 14 hari di dalam ruangan). Jaga agar di atas kira-kira 10°C, beri pupuk setiap bulan di musim semi–musim panas, dan waspadai kutu putih; jauhkan dari hewan peliharaan."
+    },
+    "ru": {
+      "common_name": "Крассула костра",
+      "description": "Crassula capitella — невысокий, раскидистый суккулент, окрашивающийся в красный цвет на ярком солнце. Выращивайте его в быстро дренируемой смеси кактусов и суккулентов и поливайте только после высыхания почвы (примерно каждые 14 дней в помещении). Поддерживайте температуру примерно при температуре 10°C, вносите удобрения ежемесячно весной-летом и следите за мучнистыми червецами; держитесь подальше от домашних животных."
+    },
+    "tr": {
+      "common_name": "Kamp ateşi yeşim bitkisi",
+      "description": "Crassula capitella güçlü güneşte kırmızıya dönen alçak, yayılan bir sukkulenttir. Hızlı drenajlı bir kaktüs/etli karışım ve suyla yalnızca toprak kuruduktan sonra büyütün (iç mekanda yaklaşık her 14 günde bir). Sıcaklığı kabaca 10°C'nin üzerinde tutun, ilkbahar-yaz aylarında aylık gübreleyin ve unlubitlere dikkat edin; evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "よく排水される",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "अक्सर पानी देना",
           "zh": "频繁浇水",
           "ja": "頻繁な水やり",
-          "ko": "자주 물주기"
+          "ko": "자주 물주기",
+          "id": "Sering menyiram",
+          "ru": "Частый полив",
+          "tr": "Sık sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "ठंडी तापमान",
           "zh": "凉爽温度",
           "ja": "涼しい温度",
-          "ko": "시원한 온도"
+          "ko": "시원한 온도",
+          "id": "Suhu dingin",
+          "ru": "Прохладная температура",
+          "tr": "Soğuk sıcaklıklar"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज वृद्धि",
           "zh": "快速生长",
           "ja": "速い成長",
-          "ko": "빠른 성장"
+          "ko": "빠른 성장",
+          "id": "Pertumbuhan cepat",
+          "ru": "Быстрый рост",
+          "tr": "Hızlı büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "수경 재배 물냉이",
       "description": "수경 재배 물냉이는 빠르게 자라는 수생 식물로, 높은 영양 가치를 자랑합니다. 시원한 온도와 높은 습도에서 잘 자랍니다."
+    },
+    "id": {
+      "common_name": "selada air",
+      "description": "Selada air merupakan tanaman air yang tumbuh cepat dan terkenal dengan nilai gizinya yang tinggi. Ia tumbuh subur di suhu dingin dan kelembapan tinggi."
+    },
+    "ru": {
+      "common_name": "Кресс-салат",
+      "description": "Кресс-салат – быстрорастущее водное растение, известное своей высокой питательной ценностью. Он хорошо себя чувствует при прохладных температурах и высокой влажности."
+    },
+    "tr": {
+      "common_name": "Su teresi",
+      "description": "Su teresi, yüksek besin değeriyle bilinen, hızlı büyüyen bir su bitkisidir. Soğuk sıcaklıklarda ve yüksek nemde gelişir."
     }
   },
   "sources": {

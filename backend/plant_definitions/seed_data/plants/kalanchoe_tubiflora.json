@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 조명"
+          "ko": "중간 조명",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "排水良好的土壤",
           "ja": "排水性の良い土壌",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "सूखा होने पर पानी देना",
           "zh": "干时浇水",
           "ja": "乾いたら水をやる",
-          "ko": "마르면 물주기"
+          "ko": "마르면 물주기",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम कठिनाई",
           "zh": "中等难度",
           "ja": "中程度の難易度",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15-30°C",
           "zh": "15-30°C",
           "ja": "15-30°C",
-          "ko": "15-30°C"
+          "ko": "15-30°C",
+          "id": "15-30°C",
+          "ru": "15-30°C",
+          "tr": "15-30°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "中等湿度",
           "ja": "中程度の湿度",
-          "ko": "중간 습도"
+          "ko": "중간 습도",
+          "id": "Kelembaban sedang",
+          "ru": "Средняя влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेजी से वृद्धि",
           "zh": "快速生长",
           "ja": "速い成長",
-          "ko": "빠른 성장"
+          "ko": "빠른 성장",
+          "id": "Pertumbuhan cepat",
+          "ru": "Быстрый рост",
+          "tr": "Hızlı büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرों से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Tidak ada penyiraman yang berlebihan",
+          "ru": "Нет чрезмерного полива",
+          "tr": "Aşırı sulama yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि कीट",
           "zh": "偶尔害虫",
           "ja": "時々害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "샹들리에 식물",
       "description": "Kalanchoe tubiflora는 빠르게 자라는 다육 식물로, 그 튜브형 꽃들이 떨어져 있는 모습이 특징입니다. 밝고 간접적인 빛과 적당한 물주기를 좋아합니다."
+    },
+    "id": {
+      "common_name": "Pabrik Lampu Gantung",
+      "description": "Kalanchoe tubiflora adalah tanaman sukulen yang tumbuh cepat dan terkenal dengan bunga berbentuk tabung yang mengalir. Ia tumbuh subur dalam cahaya terang tidak langsung dan penyiraman sedang."
+    },
+    "ru": {
+      "common_name": "Люстровый завод",
+      "description": "Kalanchoe tubiflora — быстрорастущий суккулент, известный своими каскадными трубчатыми цветками. Он хорошо себя чувствует при ярком непрямом освещении и умеренном поливе."
+    },
+    "tr": {
+      "common_name": "Avize Fabrikası",
+      "description": "Kalanchoe tubiflora, basamaklı boru şeklindeki çiçekleriyle bilinen, hızlı büyüyen etli bir bitkidir. Parlak dolaylı ışıkta ve orta derecede sulamada gelişir."
     }
   },
   "sources": {

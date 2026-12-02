@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 광량"
+          "ko": "중간 광량",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好",
           "ja": "排水性の良い",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "適度",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Sedang",
+          "ru": "Средний",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "適度",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرत से पानी नहीं देना",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물 주지 않기"
+          "ko": "과도한 물 주지 않기",
+          "id": "Tidak ada penyiraman yang berlebihan",
+          "ru": "Нет чрезмерного полива",
+          "tr": "Aşırı sulama yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶尔有害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "불꽃 프리지아",
       "description": "Tritonia crocata, 일반적으로 불꽃 프리지아로 알려진 이 식물은 남아프리카 원산지의 구근 식물입니다. 다양한 색상의 밝은 나팔 모양 꽃을 피웁니다."
+    },
+    "id": {
+      "common_name": "Api Freesia",
+      "description": "Tritonia crocata, umumnya dikenal sebagai Flame Freesia, adalah tanaman berumbi asli Afrika Selatan. Menghasilkan bunga cerah berbentuk terompet dalam berbagai warna."
+    },
+    "ru": {
+      "common_name": "Пламенная Фрезия",
+      "description": "Tritonia crocata, широко известная как Пламенная фрезия, — луковичное растение, произрастающее в Южной Африке. Цветет яркими трубчатыми цветками различных окрасок."
+    },
+    "tr": {
+      "common_name": "Alev Frezya",
+      "description": "Yaygın olarak Alev Frezya olarak bilinen Tritonia crocata, Güney Afrika'ya özgü soğanlı bir bitkidir. Çeşitli renklerde parlak, trompet şeklinde çiçekler üretir."
     }
   },
   "sources": {

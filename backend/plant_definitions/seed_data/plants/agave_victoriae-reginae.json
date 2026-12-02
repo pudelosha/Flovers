@@ -40,7 +40,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "日なた",
-          "ko": "강한 햇빛"
+          "ko": "강한 햇빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "कैक्टस मिट्टी",
           "zh": "多肉土",
           "ja": "多肉用土",
-          "ko": "다육이 흙"
+          "ko": "다육이 흙",
+          "id": "Media kaktus dan sukulen",
+          "ru": "Смесь для кактусов и суккулентов",
+          "tr": "Kaktüs ve sukulent harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水",
-          "ko": "마른 뒤 물"
+          "ko": "마른 뒤 물",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "10–30°C",
           "zh": "10–30°C",
           "ja": "10–30°C",
-          "ko": "10–30°C"
+          "ko": "10–30°C",
+          "id": "10–30°C",
+          "ru": "10–30°C",
+          "tr": "10–30°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "कम नमी",
           "zh": "低湿度",
           "ja": "乾燥気味",
-          "ko": "건조한 공기"
+          "ko": "건조한 공기",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमा",
           "zh": "生长慢",
           "ja": "成長は遅い",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Lambat",
+          "ru": "Медленно",
+          "tr": "Yavaş"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "सड़न का खतरा",
           "zh": "易烂根",
           "ja": "根腐れ注意",
-          "ko": "뿌리썩음 주의"
+          "ko": "뿌리썩음 주의",
+          "id": "Rawan membusuk",
+          "ru": "Склонен к гниению",
+          "tr": "Çürümeye eğilimli"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "मिलीबग/स्केल",
           "zh": "粉蚧/介壳虫",
           "ja": "カイガラムシ類",
-          "ko": "깍지벌레류"
+          "ko": "깍지벌레류",
+          "id": "Kutu putih, kutu perisai",
+          "ru": "Мучнистые червецы, щитовки",
+          "tr": "Unlu bit, kabuklu bit"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "빅토리아아가베",
       "description": "Agave victoriae-reginae(빅토리아아가베)는 잎을/를 위해 기르는 로제트형 다육식물입니다. 매우 밝고 약간의 직사광이 드는 곳에 두세요. 선인장·다육식물용 배합토을 사용하고 다시 물 주기 전에 흙이 충분히 마르게 하세요. 낮은 습도와 약 10–30°C의 온도를 선호합니다. 썩음 위험을 줄이려면 물 고임을 피하세요."
+    },
+    "id": {
+      "common_name": "Ratu Victoria menyerah",
+      "description": "Agave victoriae-reginae, biasa disebut Queen Victoria agave, adalah sukulen pembentuk roset yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang sangat terang dengan sedikit sinar matahari langsung. Gunakan campuran kaktus dan biarkan campuran pot mengering dengan baik sebelum disiram kembali. Ia lebih menyukai kelembapan dan suhu rendah sekitar 10–30°C. Hindari kondisi basah untuk mengurangi risiko pembusukan."
+    },
+    "ru": {
+      "common_name": "Агава королевы Виктории",
+      "description": "Agave victoriae-reginae, обычно называемая агавой королевы Виктории, представляет собой суккулент, образующий розетку, выращиваемый из-за ее листвы. Поместите его на очень яркий свет, под прямые солнечные лучи. Используйте смесь для кактусов и дайте почвенной смеси хорошо высохнуть, прежде чем снова поливать. Предпочитает низкую влажность и температуру около 10–30°C. Избегайте сырых условий, чтобы снизить риск гниения."
+    },
+    "tr": {
+      "common_name": "Kraliçe Victoria agav",
+      "description": "Yaygın olarak Kraliçe Victoria agavı olarak adlandırılan Agave victoriae-reginae, yaprakları için yetiştirilen, rozet oluşturan bir sukulenttir. Doğrudan güneş ışığı alan, çok parlak bir ışığa yerleştirin. Bir kaktüs karışımı kullanın ve tekrar sulamadan önce saksı karışımının iyice kurumasını bekleyin. Düşük nemi ve 10–30°C civarındaki sıcaklıkları tercih eder. Çürüme riskini azaltmak için ıslak koşullardan kaçının."
     }
   },
   "sources": {

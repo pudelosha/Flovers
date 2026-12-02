@@ -5,11 +5,10 @@
       {
         "heading": "Do czego służą Odczyty",
         "body": [
-          "Na ekranie Odczyty sprawdzisz pomiary z urządzeń IoT połączonych z twoimi roślinami i zmienisz ustawienia tych urządzeń.",
-          "Urządzenia mogą przesyłać do Flovers temperaturę i wilgotność powietrza, natężenie światła oraz wilgotność gleby.",
-          "To funkcja dla osób, które korzystają z własnych urządzeń, np. płytek Arduino lub ESP, i chcą śledzić warunki, w jakich rosną ich rośliny.",
-          "Do urządzenia możesz też podłączyć pompę. Pozwoli ci to zlecać podlewanie z aplikacji lub włączyć podlewanie automatyczne, zależne od wilgotności gleby.",
-          "Czas pracy pompy (sekundy): Wybierz od 1 do 300 sekund (domyślnie 20). Ta wartość trafia do wygenerowanego kodu urządzenia. Po zmianie wygeneruj kod ponownie i wgraj go na płytkę. Przy ręcznym planowaniu podlewania możesz ustawić inny czas. Przy planowaniu podlewania domyślny czas też wynosi 20 sekund. Istniejące urządzenia zachowują wcześniejsze ustawienie 30 sekund, dopóki go nie zmienisz."
+          "W Odczytach możesz zarządzać urządzeniami przypisanymi do Twoich roślin i sprawdzać temperaturę, wilgotność powietrza, natężenie światła oraz wilgotność gleby.",
+          "Obsługiwane są dwa sposoby konfiguracji: własna płytka z wygenerowanym kodem Arduino oraz zgodna płytka ESP32 z uniwersalnym oprogramowaniem, parowana przez Bluetooth i fabryczny kod QR.",
+          "Flovers nie dostarcza obecnie gotowych urządzeń. Za dobór podzespołów, połączenia, kalibrację i sprawdzenie pompy odpowiada osoba budująca urządzenie.",
+          "Pompa jest opcjonalna. Czas automatycznego podlewania wynosi od 1 do 300 sekund, domyślnie 20. Dla każdego ręcznego zlecenia podlewania wybierasz osobny czas, również domyślnie 20 sekund."
         ]
       },
       {
@@ -44,10 +43,9 @@
       {
         "heading": "Menu urządzenia",
         "body": [
-          "Na każdym kafelku urządzenia znajduje się menu z trzema kropkami.",
-          "Znajdziesz w nim opcje: Historia odczytów, Szczegóły rośliny, Szczegóły urządzenia, Edytuj urządzenie i Usuń urządzenie.",
-          "W Szczegółach urządzenia sprawdzisz jego identyfikatory, włączone czujniki, ustawienia pompy i tajny klucz konta, z którego korzysta urządzenie.",
-          "Usunięcie urządzenia jest trwałe i usuwa także jego powiązanie z rośliną."
+          "Otwórz menu kropkowe 3 urządzenia, aby wyświetlić dostępne akcje, w tym historię, szczegóły instalacji, konfigurację, edycję i usuwanie.",
+          "Konfiguracja urządzenia zawiera elementy sterujące parowaniem i synchronizacją. Sekcja Zaawansowane zawiera dane techniczne i diagnostyczne; nie udostępniaj danych uwierzytelniających.",
+          "Tylko właściciel może edytować urządzenia, łączyć lub wymieniać sprzęt, odbierać dostęp do tablicy lub sterować pompą. Udostępnienie rośliny nie powoduje przyznania tych uprawnień."
         ]
       },
       {
@@ -73,37 +71,36 @@
       {
         "heading": "Łączenie urządzenia z rośliną",
         "body": [
-          "Wybierz Połącz urządzenie, aby dodać nowe urządzenie pomiarowe i przypisać je do rośliny.",
-          "Podczas konfiguracji nadajesz nazwę, wybierasz roślinę, włączasz lub wyłączasz urządzenie i ustalasz częstotliwość odczytów. Wybierasz też czujniki, alerty i powiadomienia e-mail lub push o niskiej wilgotności gleby. Jeśli korzystasz z pompy, włączasz jej obsługę, automatyczne podlewanie, próg wilgotności i powiadomienia o zakończeniu podlewania.",
-          "Każde urządzenie otrzymuje Klucz urządzenia, a twoje konto ma Tajny klucz uwierzytelniania. Te dwa klucze pozwalają płytce komunikować się z serwerem Flovers.",
-          "Wybierz od 1 do 1440 minut (domyślnie 60). Po zmianie wygeneruj nowy kod i wgraj go na płytkę.",
-          "Przerwę między automatycznymi podlewaniami ustawisz w formularzu urządzenia: od 1 do 32767 minut, domyślnie 60. Płytka pobiera ją przy kolejnym sprawdzeniu, a serwer również jej pilnuje. AUTO_PUMP_MIN_INTERVAL_MS to tylko wartość awaryjna w programie."
+          "Dodaj urządzenie i przypisz je do jednej ze swoich roślin. Lista pokazuje nazwę rośliny i lokalizację; nie trzeba podawać lokalizacji osobno.",
+          "Wybierz czujniki i zaznacz, czy urządzenie ma pompę. Automatyczne podlewanie skonfigurujesz później w ustawieniach urządzenia.",
+          "Odstęp między odczytami wynosi od 1 do 1440 minut, domyślnie 60. Ostrzeżenie pojawia się po upływie dwukrotności tego czasu od ostatniego odczytu. Kafelek pulsuje wtedy na czerwono. E-mail lub powiadomienie push otrzymasz tylko wtedy, gdy włączysz odpowiednią opcję.",
+          "Przy starszym kodzie Arduino zmiana ustawień zapisanych w programie wymaga ponownego wygenerowania i wgrania kodu. Zgodne urządzenie z uniwersalnym oprogramowaniem pobiera obsługiwane ustawienia po wybraniu Zapisz i synchronizuj."
         ]
       },
       {
         "heading": "Jak urządzenie łączy się z Flovers",
         "body": [
-          "Urządzenie potwierdza swoją tożsamość za pomocą Tajnego klucza uwierzytelniania, Klucza urządzenia i opcjonalnie ID urządzenia.",
-          "Do przesyłania odczytów nie jest potrzebny token logowania użytkownika. Serwer sprawdza klucze urządzenia.",
-          "Dzięki temu płytka może wysyłać pomiary bezpośrednio do Flovers.",
-          "Wygenerowany kod Arduino lub ESP zawiera adresy API i klucze wybranego urządzenia. Przed wgraniem go na płytkę wpisz nazwę swojej sieci Wi-Fi (SSID) i hasło."
+          "Starsze szkice DIY korzystają z tajnego klucza uwierzytelniania konta i wygenerowanego klucza urządzenia, wraz z identyfikatorem urządzenia, jeśli jest to wymagane.",
+          "Płyty uniwersalne korzystają z danych uwierzytelniających o indywidualnym zakresie, ustalonych podczas parowania autoryzowanego przez właściciela. Nigdy nie umieszczaj mobilnego tokena logowania ani sekretu konta w fabrycznym kodzie QR.",
+          "Płyta wysyła odczyty i sprawdza konfigurację zaplecza oraz żądania nawadniania. Aby móc korzystać z funkcji kontrolowanych przez zaplecze, musi pozostać podłączony."
         ]
       },
       {
         "heading": "Konfiguracja urządzenia",
         "body": [
-          "W opcji Konfiguracja urządzenia znajdziesz dane techniczne potrzebne do połączenia sprzętu z Flovers.",
-          "Są tam adresy API: ingest do wysyłania odczytów i feed do pobierania najnowszych danych, przykłady przesyłanych danych, Tajny klucz uwierzytelniania konta oraz opcja jego zmiany.",
-          "Zmiana Tajnego klucza uwierzytelniania unieważnia poprzedni klucz. Musisz wtedy zaktualizować kod na wszystkich urządzeniach, które z niego korzystają."
+          "Ustawienia urządzenia pokazują stan parowania i odstęp między odczytami. Zapisz i synchronizuj wysyła ustawienia na serwer. Płytka musi je jeszcze pobrać, zastosować i potwierdzić.",
+          "Jeśli płytka jest offline, synchronizacja pozostaje w toku. Sam zapis nie oznacza, że urządzenie już działa z nowymi ustawieniami.",
+          "Czas pracy pompy, przerwa między automatycznymi podlewaniami i pozostałe opcje pompy są widoczne, ale nieaktywne, gdy urządzenie nie ma pompy. Próg wilgotności znajduje się pod przełącznikiem automatycznego podlewania i staje się aktywny po jego włączeniu.",
+          "W sekcji Zaawansowane znajdziesz klucz urządzenia, identyfikator sprzętu, wersję oprogramowania, ostatni kontakt, ostatni odczyt i dane diagnostyczne. Narzędzia związane z kodem Arduino i sekretem konta dotyczą starszego sposobu konfiguracji.",
+          "Wybierz Sparuj urządzenie, jeśli masz zgodną płytkę z fabrycznym kodem QR. Zmiana Wi-Fi, wymiana płytki i cofnięcie dostępu wymagają osobnego działania właściciela. Po sparowaniu lub wymianie płytki automatyczne podlewanie pozostaje wyłączone."
         ]
       },
       {
         "heading": "Szczegóły urządzenia",
         "body": [
-          "Okno Szczegóły urządzenia pokazuje ustawienia wybranej płytki.",
-          "Znajdziesz w nim nazwę urządzenia, Klucz urządzenia, Tajny klucz uwierzytelniania, przypisaną roślinę, włączone czujniki i informację o podłączonej pompie.",
-          "Możesz stąd wysłać sobie e-mailem kod Arduino dla tego urządzenia. Otrzymasz go w treści wiadomości i w załączniku .ino.",
-          "Kod uwzględnia ustawienia urządzenia: wybrane czujniki, obsługę pompy, automatyczne podlewanie, Klucz urządzenia, ID urządzenia i Tajny klucz uwierzytelniania."
+          "W przypadku starszego urządzenia typu „zrób to sam” otwórz informacje o urządzeniu i wybierz opcję Kod e-mail, aby otrzymać wygenerowany szkic w wiadomości e-mail oraz jako załącznik .ino.",
+          "Szkic wykorzystuje ustawienia czujnika i pompy urządzenia. Podaj dane swojej sieci Wi-Fi, sprawdź przypisania pinów i kalibrację, a następnie skompiluj i prześlij je na swoją tablicę.",
+          "Zamiast tego płyty uniwersalne używają kompatybilnego oprogramowania sprzętowego i tożsamości fabrycznej; nie potrzebują nowo przesłanego e-mailem szkicu w celu wprowadzenia obsługiwanych zmian ustawień środowiska wykonawczego."
         ]
       },
       {
@@ -115,14 +112,14 @@
           "Ręczne podlewanie nie zależy od bieżącej wilgotności gleby, progu automatycznego podlewania ani minimalnej przerwy ustawionej dla automatycznego podlewania.",
           "Jest wykonywane na twoje wyraźne polecenie.",
           "Możesz anulować zaplanowane podlewanie, zanim urządzenie odbierze polecenie.",
-          "Dla ręcznego podlewania wybierz czas od 1 do 300 sekund. Płytka musi mieć aktualny wygenerowany program obsługujący ten parametr. Podlewanie automatyczne nadal korzysta z PUMP_RUN_MS w szkicu. Nieodebrane zlecenie ręczne wygasa po dwóch godzinach."
+          "Dla ręcznego podlewania wybierz od 1 do 300 sekund. Zgodne oprogramowanie płytki użyje tego czasu. Automatyczne podlewanie ma osobno ustawiony czas pracy. Nieodebrane zlecenie ręczne wygasa po dwóch godzinach."
         ]
       },
       {
         "heading": "Kiedy urządzenie odbiera polecenie podlewania",
         "body": [
           "Wygenerowany kod osobno ustala, kiedy wysyłać odczyty, a kiedy sprawdzać polecenia ręcznego podlewania.",
-          "Wygenerowany program domyślnie przesyła odczyty co 60 minut. W formularzu urządzenia ustaw od 1 do 1440 pełnych minut, a następnie wygeneruj i wgraj nowy kod. Zaplanowane ręczne podlewanie jest sprawdzane osobno, domyślnie co minutę.",
+          "Domyślny interwał odczytu to 60 minut. Starsze szkice kompilują ten przedział do kodu; kompatybilne płyty uniwersalne odbierają je poprzez synchronizację konfiguracji. Nawadnianie ręczne jest odpytywane oddzielnie, domyślnie raz na minutę.",
           "Warunki automatycznego podlewania są sprawdzane w każdym cyklu odczytów, zgodnie z ustawionym odstępem.",
           "Polecenia ręcznego podlewania sprawdza częściej: domyślnie raz na minutę.",
           "Dzięki temu szybciej reaguje na twoje polecenia bez konieczności wysyłania pomiarów co minutę.",
@@ -140,7 +137,7 @@
           "Do działania potrzebne są: aktywne urządzenie, włączona obsługa pompy, włączony czujnik wilgotności gleby, włączone automatyczne podlewanie, poprawny próg wilgotności i potwierdzenie bieżących ustawień przez serwer.",
           "Przerwę między automatycznymi podlewaniami ustawisz w formularzu urządzenia: od 1 do 32767 minut, domyślnie 60. Płytka pobiera ją przy kolejnym sprawdzeniu, a serwer również jej pilnuje. AUTO_PUMP_MIN_INTERVAL_MS to tylko wartość awaryjna w programie.",
           "Ręczne podlewanie ma pierwszeństwo. Jeśli urządzenie wykona je w danym cyklu, pominie w nim podlewanie automatyczne.",
-          "Czas automatycznego i ręcznego podlewania domyślnie wynosi 20 sekund; zakres to 1–300 sekund. Czas automatyczny ustaw w formularzu urządzenia, a potem wygeneruj i wgraj nowy kod na płytkę. Czas ręczny wybierasz osobno dla każdego zlecenia podlewania."
+          "Automatyczne i ręczne podlewanie trwa domyślnie 20 sekund; dostępny zakres to 1–300 sekund. Czas automatycznego podlewania ustawisz w konfiguracji urządzenia. Uniwersalne oprogramowanie pobiera tę zmianę podczas synchronizacji, a starszy kod może wymagać ponownego wygenerowania i wgrania."
         ]
       },
       {
@@ -188,7 +185,7 @@
           "Wygenerowany kod to punkt wyjścia do przygotowania programu na płytkę, np. ESP32.",
           "Obsługuje połączenie z Wi-Fi, synchronizację czasu, uruchamianie czujników, odczyt pomiarów i wysyłanie ich na serwer. Sprawdza też polecenia ręcznego podlewania i ustawienia podlewania automatycznego, steruje pompą i potwierdza zakończenie podlewania.",
           "Wysyłanie odczytów i sprawdzanie poleceń ręcznego podlewania odbywa się niezależnie.",
-          "Wygenerowany program domyślnie przesyła odczyty co 60 minut. W formularzu urządzenia ustaw od 1 do 1440 pełnych minut, a następnie wygeneruj i wgraj nowy kod. Zaplanowane ręczne podlewanie jest sprawdzane osobno, domyślnie co minutę.",
+          "Domyślny interwał odczytu to 60 minut. Starsze szkice kompilują ten przedział do kodu; kompatybilne płyty uniwersalne odbierają je poprzez synchronizację konfiguracji. Nawadnianie ręczne jest odpytywane oddzielnie, domyślnie raz na minutę.",
           "Przed wgraniem sprawdź dane Wi-Fi, piny, kalibrację wilgotności, PUMP_RUN_MS i odstępy sprawdzania. Przerwę między automatycznymi podlewaniami ustaw w formularzu urządzenia."
         ]
       },
@@ -211,7 +208,7 @@
       {
         "heading": "Brak odczytów",
         "body": [
-          "Kafelek aktywnego urządzenia pulsuje na czerwono, gdy od ostatniego odczytu minie ustawiony odstęp. Jeśli urządzenie nie przesłało jeszcze żadnego odczytu, czas liczymy od jego dodania. Wyłączone urządzenia nie wywołują tego ostrzeżenia.",
+          "Odstęp między odczytami wynosi od 1 do 1440 minut, domyślnie 60. Ostrzeżenie pojawia się po upływie dwukrotności tego czasu od ostatniego odczytu. Kafelek pulsuje wtedy na czerwono. E-mail lub powiadomienie push otrzymasz tylko wtedy, gdy włączysz odpowiednią opcję.",
           "W formularzu dodawania lub edycji urządzenia, w sekcji Powiadomienia, właściciel może osobno włączyć e-mail i push o braku odczytów. Obie opcje są domyślnie wyłączone i niezależne od podsumowań dnia oraz alertów wilgotności i podlewania. Serwer sprawdza urządzenia co minutę i wysyła po jednym alercie na kanał podczas danej przerwy. Po otrzymaniu nowego odczytu kolejna przerwa może wywołać nowy alert. Alerty e-mail i push o braku odczytów są wysyłane dopiero po upływie dwóch ustawionych interwałów bez odczytu (np. po 120 minutach przy interwale 60 minut)."
         ]
       }

@@ -40,7 +40,10 @@
           "hi": "तेज़ धूप",
           "zh": "充足日照",
           "ja": "明るい日光",
-          "ko": "밝은 햇빛"
+          "ko": "밝은 햇빛",
+          "id": "Matahari cerah",
+          "ru": "Яркое солнце",
+          "tr": "Parlak güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "कैक्टस मिट्टी",
           "zh": "多肉土",
           "ja": "多肉用土",
-          "ko": "다육용 흙"
+          "ko": "다육용 흙",
+          "id": "Media kaktus dan sukulen",
+          "ru": "Смесь для кактусов и суккулентов",
+          "tr": "Kaktüs ve sukulent harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水",
-          "ko": "마른 뒤 물"
+          "ko": "마른 뒤 물",
+          "id": "Biarkan media kering antarpenyiraman",
+          "ru": "Давать грунту просохнуть между поливами",
+          "tr": "Sulamalar arasında harç kurusun"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "10–30°C",
           "zh": "10–30°C",
           "ja": "10–30°C",
-          "ko": "10–30°C"
+          "ko": "10–30°C",
+          "id": "10–30°C",
+          "ru": "10–30°C",
+          "tr": "10–30°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सामान्य नमी",
           "zh": "普通室内湿度",
           "ja": "普通の湿度",
-          "ko": "일반 실내습도"
+          "ko": "일반 실내습도",
+          "id": "Biasa di dalam ruangan",
+          "ru": "Нормальный закрытый",
+          "tr": "Normal iç mekan"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमी बढ़त",
           "zh": "缓慢丛生",
           "ja": "ゆっくり群生",
-          "ko": "느리게 군생"
+          "ko": "느리게 군생",
+          "id": "Penggumpalan lambat",
+          "ru": "Медленное слипание",
+          "tr": "Yavaş topaklanma"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी न दें",
           "zh": "避免积水",
           "ja": "過湿に注意",
-          "ko": "과습 주의"
+          "ko": "과습 주의",
+          "id": "Hindari tanah yang basah",
+          "ru": "Избегайте сырой почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶见虫害",
           "ja": "害虫は時々",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "포스터 디키아",
       "description": "Dyckia fosteriana는 브라질 원산의 지생 브로멜리아드로, 단단하고 가시가 있는 로제트를 이룹니다. 매우 밝은 빛~햇빛과 배수가 좋은 다육/선인장 흙이 필요합니다. 흙이 충분히 마른 뒤 물을 주고, 약 10°C 이상을 유지하며 생장기에는 약하게 비료를 줍니다."
+    },
+    "id": {
+      "common_name": "Dyckia Foster",
+      "description": "Dyckia fosteriana adalah bromeliad terestrial dari Brazil yang membentuk roset kaku dan berduri. Berikan sinar matahari yang sangat terang dan campuran kaktus/sukulen yang cepat kering. Siram hanya setelah campuran mengering dengan baik; pertahankan di atas sekitar 10°C dan beri makan sedikit selama pertumbuhan aktif."
+    },
+    "ru": {
+      "common_name": "Диккия Фостера",
+      "description": "Dyckia fosteriana — наземная бромелия из Бразилии, образующая жесткую колючую розетку. Дайте ему очень яркий солнечный свет и быстроосушаемую смесь кактусов и суккулентов. Поливайте только после того, как смесь хорошо высохнет; держите температуру выше 10°C и слегка подкармливайте во время активного роста."
+    },
+    "tr": {
+      "common_name": "Foster'ın diskia'sı",
+      "description": "Dyckia fosteriana, Brezilya'dan sert, dikenli bir rozet oluşturan karasal bir bromeliaddır. Güneşe çok parlak bir ışık verin ve hızlı süzülen bir kaktüs/sukulent karışımı verin. Sadece karışım iyice kuruduktan sonra su; 10°C civarında tutun ve aktif büyüme sırasında hafifçe besleyin."
     }
   },
   "sources": {

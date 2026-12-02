@@ -40,7 +40,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "日当たり良好",
-          "ko": "강한 햇빛"
+          "ko": "강한 햇빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "अच्छी जल-निकासी",
           "zh": "排水良好",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media yang cepat mengalirkan air",
+          "ru": "Быстро просыхающий субстрат",
+          "tr": "Hızlı drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干透再浇水",
           "ja": "乾いてから水やり",
-          "ko": "완전 건조 후 물"
+          "ko": "완전 건조 후 물",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "10–30°C उपयुक्त",
           "zh": "适宜10–30°C",
           "ja": "適温10–30°C",
-          "ko": "적정 10–30°C"
+          "ko": "적정 10–30°C",
+          "id": "10–30°C ideal",
+          "ru": "10–30°C идеально",
+          "tr": "10–30°C ideal"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "कम नमी ठीक",
           "zh": "低湿度可",
           "ja": "低湿度で可",
-          "ko": "낮은 습도를 견딥니다"
+          "ko": "낮은 습도를 견딥니다",
+          "id": "Menoleransi kelembaban rendah",
+          "ru": "Переносит низкую влажность",
+          "tr": "Düşük nemi tolere eder"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमी, स्तंभाकार",
           "zh": "生长缓慢，柱状",
           "ja": "成長ゆっくり柱状",
-          "ko": "느린 성장, 기둥형"
+          "ko": "느린 성장, 기둥형",
+          "id": "Lambat, berbentuk kolom",
+          "ru": "Медленный, столбчатый",
+          "tr": "Yavaş, sütunlu"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "ज्यादा पानी से सड़न",
           "zh": "易烂根",
           "ja": "過湿で腐りやすい",
-          "ko": "과습 시 부패"
+          "ko": "과습 시 부패",
+          "id": "Rawan busuk akar",
+          "ru": "Склонен к корневой гнили",
+          "tr": "Kök çürümesine eğilimli"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "मिलीबग, माइट्स",
           "zh": "粉蚧、螨",
           "ja": "カイガラムシ等",
-          "ko": "깍지벌레, 응애"
+          "ko": "깍지벌레, 응애",
+          "id": "Kutu putih, tungau",
+          "ru": "Мучнистые червецы, клещи",
+          "tr": "Unlu bit, akar"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "레인보우 고슴도치 선인장",
       "description": "미국 남서부와 멕시코 북부의 사막 지대가 원산인 단생형 선인장입니다. 강한 빛과 배수가 매우 좋은 선인장 흙이 필요합니다. 흙이 완전히 마른 뒤에만 물을 주고, 겨울에는 물을 크게 줄여 부패를 예방하세요."
+    },
+    "id": {
+      "common_name": "Kaktus landak pelangi",
+      "description": "Kaktus berduri soliter yang berasal dari gurun di Amerika Serikat bagian barat daya dan Meksiko bagian utara. Simpan di tempat yang cahayanya sangat terang dan gunakan campuran kaktus yang cepat kering. Siram hanya setelah tanah benar-benar kering, dan jaga agar lebih kering di musim dingin untuk mengurangi risiko pembusukan."
+    },
+    "ru": {
+      "common_name": "Кактус Радужный ежик",
+      "description": "Одиночный колючий кактус, произрастающий в пустынях юго-запада США и северной Мексики. Держите его при очень ярком освещении и используйте быстроосушаемую смесь для кактусов. Поливайте только после того, как почва полностью высохнет, а зимой держите ее более сухой, чтобы снизить риск гниения."
+    },
+    "tr": {
+      "common_name": "Gökkuşağı kirpi kaktüsü",
+      "description": "Amerika Birleşik Devletleri'nin güneybatısındaki ve Meksika'nın kuzeyindeki çöllere özgü, yalnız, dikenli bir kaktüs. Çok parlak ışıkta tutun ve hızlı boşalan bir kaktüs karışımı kullanın. Sadece toprak tamamen kuruduktan sonra sulayın ve çürüme riskini azaltmak için kışın daha kuru tutun."
     }
   },
   "sources": {

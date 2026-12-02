@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "एरोइड मिश्रण",
           "zh": "阿罗伊土壤混合物",
           "ja": "アロイドミックス",
-          "ko": "아로이드 혼합물"
+          "ko": "아로이드 혼합물",
+          "id": "Media aroid gembur, drainase baik",
+          "ru": "Рыхлая дренажная смесь для ароидных",
+          "tr": "Havadar, drenajlı aroid harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नियमित पानी देना",
           "zh": "定期浇水",
           "ja": "定期的な水やり",
-          "ko": "정기적인 급수"
+          "ko": "정기적인 급수",
+          "id": "Penyiraman secara teratur",
+          "ru": "Регулярный полив",
+          "tr": "Düzenli sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेजी से वृद्धि",
           "zh": "快速生长",
           "ja": "速い成長",
-          "ko": "빠른 성장"
+          "ko": "빠른 성장",
+          "id": "Pertumbuhan cepat",
+          "ru": "Быстрый рост",
+          "tr": "Hızlı büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अत्यधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "水やり過多を避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवसरिक कीड़े",
           "zh": "偶尔出现的害虫",
           "ja": "時々害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "몬스테라 두비아",
       "description": "몬스테라 두비아는 심장 모양의 잎을 가진 열대 식물로 빠르게 성장합니다. 밝은 간접광과 규칙적인 물주기를 선호합니다."
+    },
+    "id": {
+      "common_name": "Monstera dubia",
+      "description": "Monstera dubia merupakan tanaman tropis dengan daun berbentuk hati yang tumbuh dengan cepat. Ia lebih menyukai cahaya terang tidak langsung dan penyiraman teratur."
+    },
+    "ru": {
+      "common_name": "Monstera dubia",
+      "description": "Monstera dubia — тропическое растение с листьями сердцевидной формы, которое быстро растет. Предпочитает яркий непрямой свет и регулярный полив."
+    },
+    "tr": {
+      "common_name": "Monstera dubia",
+      "description": "Monstera dubia, hızla büyüyen, kalp şeklinde yaprakları olan tropik bir bitkidir. Parlak dolaylı ışığı ve düzenli sulamayı tercih eder."
     }
   },
   "sources": {

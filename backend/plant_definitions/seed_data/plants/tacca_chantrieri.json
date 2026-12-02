@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 밝기"
+          "ko": "중간 밝기",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "排水が良い",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम जलिंग",
           "zh": "适量浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等护理",
           "ja": "中程度のケア",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–24°C",
           "zh": "18–24°C",
           "ja": "18–24°C",
-          "ko": "18–24°C"
+          "ko": "18–24°C",
+          "id": "18–24°C",
+          "ru": "18–24°C",
+          "tr": "18–24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमे विकास",
           "zh": "生长缓慢",
           "ja": "成長が遅い",
-          "ko": "성장이 느림"
+          "ko": "성장이 느림",
+          "id": "Tumbuh lambat",
+          "ru": "Медленнорастущий",
+          "tr": "Yavaş büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرत पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि में कीट",
           "zh": "偶尔出现的害虫",
           "ja": "時折害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "타카 찬트리에리",
       "description": "타카 찬트리에리는 밤날개처럼 보이는 어두운 보라색 꽃을 가진 열대 식물입니다. 성장 속도가 느리고 높은 습도가 필요합니다."
+    },
+    "id": {
+      "common_name": "Tacca Chantrier",
+      "description": "Tacca chantrieri yang dikenal dengan nama Chantrier's Tacca merupakan tanaman tropis dengan bunga berwarna ungu tua menyerupai sayap kelelawar. Ini adalah tanaman yang tumbuh lambat dan tumbuh subur dalam kelembapan tinggi."
+    },
+    "ru": {
+      "common_name": "Такка Шантриера",
+      "description": "Tacca chantrieri, известный как Такка Шантриера, представляет собой тропическое растение с темно-фиолетовыми цветками, напоминающими крылья летучей мыши. Это медленнорастущий сорт, который хорошо себя чувствует при высокой влажности."
+    },
+    "tr": {
+      "common_name": "Chantrier'in Tacca'sı",
+      "description": "Chantrier's Tacca olarak bilinen Tacca chantrieri, yarasa kanatlarını andıran koyu mor çiçekleri olan tropik bir bitkidir. Yüksek nemde gelişen yavaş bir yetiştiricidir."
     }
   },
   "sources": {

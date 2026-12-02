@@ -42,7 +42,10 @@
           "hi": "कम रोशनी",
           "zh": "低光",
           "ja": "低光",
-          "ko": "약한 빛"
+          "ko": "약한 빛",
+          "id": "Cahaya redup",
+          "ru": "Слабое освещение",
+          "tr": "Az ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी तरह से जल निकासी",
           "zh": "良好排水",
           "ja": "排水性の良い土壌",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "適度",
-          "ko": "적당한"
+          "ko": "적당한",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "20-25°C",
           "zh": "20-25°C",
           "ja": "20-25°C",
-          "ko": "20-25°C"
+          "ko": "20-25°C",
+          "id": "20-25°C",
+          "ru": "20-25°C",
+          "tr": "20-25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च",
           "zh": "高",
           "ja": "高い",
-          "ko": "높음"
+          "ko": "높음",
+          "id": "Tinggi",
+          "ru": "Высокий",
+          "tr": "Yüksek"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा",
           "zh": "缓慢",
           "ja": "遅い",
-          "ko": "느림"
+          "ko": "느림",
+          "id": "Lambat",
+          "ru": "Медленно",
+          "tr": "Yavaş"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرोरी से बचें",
           "zh": "避免过度浇水",
           "ja": "水やり過多を避ける",
-          "ko": "과도한 물 주기를 피하세요"
+          "ko": "과도한 물 주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "보석 난초",
       "description": "Ludisia discolor(보석 난초)는 잎을/를 위해 기르는 난초입니다. 낮거나 중간 정도의 간접광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 20-25°C의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Anggrek Permata",
+      "description": "Ludisia discolor, biasa disebut Jewel Orchid, merupakan anggrek yang ditanam untuk diambil dedaunannya. Tempatkan di tempat dengan cahaya tidak langsung rendah hingga sedang. Gunakan tanah dan air yang dikeringkan dengan baik ketika lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 20-25°C. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Драгоценная орхидея",
+      "description": "Ludisia discolor, обычно называемая драгоценной орхидеей, — это орхидея, выращиваемая ради листвы. Поместите его в слабое или среднее непрямое освещение. Используйте хорошо дренированную почву и поливайте, когда верхний слой почвенной смеси начнет высыхать. Предпочитает более высокую влажность и температуру около 20-25°C. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Mücevher Orkide",
+      "description": "Yaygın olarak Mücevher Orkidesi olarak adlandırılan Ludisia discolor, yaprakları için yetiştirilen bir orkidedir. Düşük ila orta derecede dolaylı ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında iyi drenajlı toprak ve su kullanın. Daha yüksek nemi ve 20-25°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

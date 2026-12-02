@@ -41,7 +41,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "हवादार, जल-निकासी",
           "zh": "疏松排水基质",
           "ja": "通気の良い用土",
-          "ko": "통기성 좋은 배양토"
+          "ko": "통기성 좋은 배양토",
+          "id": "Media aroid gembur, drainase baik",
+          "ru": "Рыхлая дренажная смесь для ароидных",
+          "tr": "Havadar, drenajlı aroid harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "हल्का नम रखें",
           "zh": "保持微湿",
           "ja": "軽く湿らせる",
-          "ko": "살짝 촉촉하게"
+          "ko": "살짝 촉촉하게",
+          "id": "Jaga agar tetap lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "थोड़ी नाज़ुक",
           "zh": "较难养",
           "ja": "やや難しい",
-          "ko": "관리 난이도 높음"
+          "ko": "관리 난이도 높음",
+          "id": "Sulit dirawat di dalam ruangan",
+          "ru": "Требователен в помещении",
+          "tr": "İç mekânda bakımı zor"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "अधिक आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "मध्यम बढ़वार",
           "zh": "中等生长",
           "ja": "中程度の生長",
-          "ko": "중간 생장"
+          "ko": "중간 생장",
+          "id": "Pertumbuhan sedang",
+          "ru": "Умеренный рост",
+          "tr": "Orta büyüme"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "ज्यादा पानी नहीं",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari tanah yang basah",
+          "ru": "Избегайте сырой почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "माइट्स, मिलीबग्स",
           "zh": "红蜘蛛, 粉蚧",
           "ja": "ハダニ, カイガラムシ",
-          "ko": "응애, 깍지벌레"
+          "ko": "응애, 깍지벌레",
+          "id": "Tungau laba-laba, kutu putih",
+          "ru": "Паутинные клещи, мучнистые червецы",
+          "tr": "Örümcek akarı, unlu bit"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "크리스 알로카시아",
       "description": "Alocasia sanderiana는 좁고 뚜렷한 잎맥의 잎을 가진 열대 아로이드입니다. 밝은 간접광에서 키우고 흙 표면이 마르기 시작하면 물을 주되 과습은 피하세요. 따뜻한 온도와 높은 습도를 선호하며, 섭취 시 유독합니다."
+    },
+    "id": {
+      "common_name": "tanaman Kris",
+      "description": "Alocasia sanderiana adalah aroid tropis yang ditanam karena daunnya yang sempit dan berurat dalam. Simpan di tempat yang terang dan tidak langsung, serta air saat lapisan atas campuran mulai mengering, hindari tanah yang basah. Ia lebih menyukai suhu hangat dan kelembapan yang lebih tinggi, dan beracun jika dikunyah atau tertelan."
+    },
+    "ru": {
+      "common_name": "Крис завод",
+      "description": "Alocasia sanderiana — тропический ароид, выращиваемый из-за его узких листьев с глубокими прожилками. Держите его при ярком непрямом свете и поливайте, когда верхний слой смеси начнет высыхать, избегая сырой почвы. Он предпочитает теплые температуры и более высокую влажность и токсичен при жевании или проглатывании."
+    },
+    "tr": {
+      "common_name": "Kris bitkisi",
+      "description": "Alocasia sanderiana, dar, derin damarlı yaprakları nedeniyle yetiştirilen tropikal bir aroiddir. Karışımın üst tabakası kurumaya başladığında parlak, dolaylı ışık ve su altında tutun, ıslak topraktan kaçının. Sıcak sıcaklıkları ve yüksek nemi tercih eder ve çiğnenmesi veya yutulması halinde zehirlidir."
     }
   },
   "sources": {

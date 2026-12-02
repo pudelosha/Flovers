@@ -41,7 +41,10 @@
           "hi": "तेज़ अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "हवादार एरॉइड मिक्स",
           "zh": "疏松天南星土",
           "ja": "粗めのアロイド土",
-          "ko": "통기성 아로이드토"
+          "ko": "통기성 아로이드토",
+          "id": "Media aroid gembur, drainase baik",
+          "ru": "Рыхлая дренажная смесь для ароидных",
+          "tr": "Havadar, drenajlı aroid harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "मिट्टी हल्की नम",
           "zh": "保持微湿",
           "ja": "やや湿り気",
-          "ko": "약간 촉촉하게"
+          "ko": "약간 촉촉하게",
+          "id": "Jaga agar tetap lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "थोड़ा कठिन",
           "zh": "较难养护",
           "ja": "やや難しい",
-          "ko": "관리 어려움"
+          "ko": "관리 어려움",
+          "id": "Perlu perhatian khusus",
+          "ru": "Требовательный уход",
+          "tr": "Özenli bakım gerekir"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "गरम 16–30°C",
           "zh": "温暖 16–30°C",
           "ja": "16–30°Cの暖かさ",
-          "ko": "따뜻함 16–30°C"
+          "ko": "따뜻함 16–30°C",
+          "id": "16–30°C hangat",
+          "ru": "Теплый 16–30°C",
+          "tr": "Sıcak 16–30°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमी–मध्यम",
           "zh": "生长缓慢到中等",
           "ja": "遅め〜普通",
-          "ko": "느림~보통"
+          "ko": "느림~보통",
+          "id": "Lambat–sedang",
+          "ru": "Медленный–умеренный",
+          "tr": "Yavaş-orta"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "ठंड व जलभराव नहीं",
           "zh": "避免低温积水",
           "ja": "寒さと過湿NG",
-          "ko": "저온·과습 피하기"
+          "ko": "저온·과습 피하기",
+          "id": "Tidak ada tanah yang dingin atau basah",
+          "ru": "Никакой холодной или сырой почвы",
+          "tr": "Soğuk veya ıslak toprak yok"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "मकड़ी कण, मिलीबग",
           "zh": "红蜘蛛、粉蚧",
           "ja": "ハダニ、コナカイガラ",
-          "ko": "응애, 깍지벌레"
+          "ko": "응애, 깍지벌레",
+          "id": "Tungau laba-laba, kutu putih",
+          "ru": "Паутинные клещи, мучнистые червецы",
+          "tr": "Örümcek akarı, unlu bit"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "주얼 알로카시아",
       "description": "Alocasia azlanii 는 보르네오 원산의 아로이드로, 어두운 금속광 잎과 분홍색 맥이 특징입니다. 밝은 간접광과 따뜻한 온도, 배수 좋은 아로이드 배합토를 사용하고 흙은 약간 촉촉하게 유지하되 과습은 피하세요. 섭취 시 유독합니다."
+    },
+    "id": {
+      "common_name": "Alocasia permata",
+      "description": "Alocasia azlanii adalah permata aroid dari Kalimantan yang ditanam untuk menghasilkan daun metalik berwarna gelap dengan urat merah muda. Berikan cahaya terang dan tidak langsung, suhu hangat, dan campuran aroid tebal yang dijaga agar tetap lembab tetapi tidak tergenang air. Semua bagian beracun jika tertelan."
+    },
+    "ru": {
+      "common_name": "Драгоценная алоказия",
+      "description": "Alocasia azlanii — драгоценный ароид с острова Борнео, выращенный ради темных металлических листьев с розовыми прожилками. Обеспечьте яркий, непрямой свет, теплую температуру и густую смесь ароидов, слегка влажную, но не переувлажненную. Все части токсичны при проглатывании."
+    },
+    "tr": {
+      "common_name": "Mücevher alocasia",
+      "description": "Alocasia azlanii, pembe damarlı koyu metalik yapraklar için yetiştirilen Borneo'lu bir mücevher aroididir. Parlak, dolaylı ışık, sıcak sıcaklıklar ve hafif nemli fakat suya doymamış yoğun bir aroid karışımı sağlayın. Yutulması halinde tüm parçalar zehirlidir."
     }
   },
   "sources": {

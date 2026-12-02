@@ -5,9 +5,9 @@
       {
         "heading": "Do czego służy skaner QR",
         "body": [
-          "Skaner odczytuje kody QR wygenerowane w Flovers dla twoich roślin.",
-          "Możesz wydrukować kod i umieścić go na doniczce. Później wystarczy go zeskanować, aby otworzyć właściwą roślinę w aplikacji.",
-          "Dzięki temu szybko znajdziesz roślinę bez przeszukiwania listy."
+          "Skaner rozpoznaje zarówno fabryczne kody QR, jak i kody QR urządzeń fabrycznych. Kody roślin otwarte Szczegóły roślin; kody urządzeń rozpoczynają parowanie urządzeń tylko dla właścicieli.",
+          "Wydrukuj kod rośliny i przymocuj go do doniczki, aby uzyskać szybki dostęp. Kod QR nie zapewnia dostępu do instalacji ani nie zastępuje uprawnień do konta.",
+          "Ten sam skaner i instrukcje są używane w przypadku wybrania opcji Paruj urządzenie w Konfiguracji urządzenia."
         ]
       },
       {
@@ -21,25 +21,25 @@
       {
         "heading": "Co jest zapisane w kodzie QR",
         "body": [
-          "Kod QR zawiera unikalne odwołanie do rośliny, a nie jej liczbowy identyfikator w bazie danych.",
-          "Po rozpoznaniu kodu aplikacja otwiera przypisaną do niego roślinę.",
-          "Sam kod QR nie daje dostępu do rośliny. Musisz być zalogowanym właścicielem albo osobą, której udostępniono roślinę i która nadal ma do niej dostęp. Właściciel tworzy i eksportuje kod, a odbiorca może zeskanować ten sam kod, aby otworzyć roślinę."
+          "Kod QR rośliny zawiera nieprzejrzyste odniesienie do rośliny, a nie numeryczny identyfikator bazy danych. Aby ją otworzyć, musisz być właścicielem zakładu lub mieć aktywne uprawnienia do udostępniania.",
+          "Fabryczny kod QR urządzenia zawiera tożsamość sprzętu i informacje o potwierdzeniu posiadania używane do bezpiecznego udostępniania Bluetooth. Zachowaj prywatność etykiety; to nie jest kod roślinny.",
+          "Tylko właściciel może sparować deskę. Zeskanowanie kodu urządzenia samo w sobie nie umożliwia nawadniania ani nie potwierdza pomyślnego połączenia."
         ]
       },
       {
         "heading": "Co zobaczysz po zeskanowaniu",
         "body": [
-          "Po zeskanowaniu kodu aplikacja automatycznie otworzy Szczegóły rośliny.",
-          "Znajdziesz tam informacje o roślinie, jej zadania i najnowsze odczyty, jeśli jest połączona z urządzeniem.",
-          "W ten sposób szybko sprawdzisz wszystko, co dotyczy danej rośliny."
+          "Rozpoznany kod zakładu otwiera szczegóły zakładu, jeśli Twoje konto ma do niego dostęp.",
+          "Rozpoznany kod urządzenia otwiera parowanie z posiadanym urządzeniem logicznym. Włącz płytę, przyznaj wymagane uprawnienia Bluetooth i podaj szczegóły sieci Wi-Fi 2.4 GHz.",
+          "Parowanie zostanie potwierdzone dopiero po zweryfikowaniu przez backend tożsamości płytki, ostatniego uwierzytelnionego kontaktu i zastosowanej konfiguracji. Samo połączenie Bluetooth lub Wi-Fi nie jest potwierdzeniem."
         ]
       },
       {
         "heading": "Gdzie znaleźć kod QR rośliny",
         "body": [
-          "Na ekranie Rośliny otwórz menu wybranej rośliny i wybierz opcję kodu QR.",
-          "Szczegóły rośliny → ⋯ → Kod QR.",
-          "W obu miejscach znajdziesz ten sam kod przypisany do tej rośliny."
+          "Rośliny → menu kafelka rośliny → Pokaż kod QR.",
+          "Szczegóły rośliny → ⋯ → QR Code.",
+          "Działania te pokazują ten sam kod zakładu. Fabryczne etykiety urządzeń są oddzielne i nie są generowane z okna dialogowego QR fabryki."
         ]
       },
       {

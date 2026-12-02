@@ -42,7 +42,10 @@
           "hi": "आंशिक धूप",
           "zh": "部分阳光",
           "ja": "部分日光",
-          "ko": "부분 일광"
+          "ko": "부분 일광",
+          "id": "Matahari sebagian hari",
+          "ru": "Солнце часть дня",
+          "tr": "Günün bir bölümünde güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "良好的排水土壤",
           "ja": "良好な排水性土壌",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी देना",
           "zh": "适量浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 급수"
+          "ko": "적당한 급수",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15-30°C",
           "zh": "15-30°C",
           "ja": "15-30°C",
-          "ko": "15-30°C"
+          "ko": "15-30°C",
+          "id": "15-30°C",
+          "ru": "15-30°C",
+          "tr": "15-30°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "适度湿度",
           "ja": "適度な湿度",
-          "ko": "적당한 습도"
+          "ko": "적당한 습도",
+          "id": "Kelembapan sedang",
+          "ru": "Умеренная влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज वृद्धि",
           "zh": "快速生长",
           "ja": "急速成長",
-          "ko": "빠른 성장"
+          "ko": "빠른 성장",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyor"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過度な水やりを避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि अवधि की कीट",
           "zh": "偶尔有害虫",
           "ja": "時折害虫",
-          "ko": "간헐적인 해충"
+          "ko": "간헐적인 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "시리아 히비스커스",
       "description": "Hibiscus syriacus, 시리아 히비스커스로도 알려진 이 식물은 강한 관목입니다. 여름에 꽃을 피우고 크고 화려한 꽃을 피웁니다."
+    },
+    "id": {
+      "common_name": "Mawar Sharon",
+      "description": "Hibiscus syriacus, juga dikenal sebagai Mawar Sharon, adalah semak yang kuat. Ini mekar di musim panas dan menghasilkan bunga besar berwarna-warni."
+    },
+    "ru": {
+      "common_name": "Роза Шарона",
+      "description": "Hibiscus syriacus, также известный как Роза Саронская, представляет собой выносливый кустарник. Цветет летом и дает большие яркие цветы."
+    },
+    "tr": {
+      "common_name": "Şaron'un Gülü",
+      "description": "Sharon'un Gülü olarak da bilinen Hibiscus syriacus, dayanıklı bir çalıdır. Yaz aylarında çiçek açar ve büyük, rengarenk çiçekler üretir."
     }
   },
   "sources": {

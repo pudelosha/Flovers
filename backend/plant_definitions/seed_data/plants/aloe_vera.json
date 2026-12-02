@@ -41,7 +41,10 @@
           "hi": "तेज़ रोशनी",
           "zh": "明亮光照",
           "ja": "明るい光",
-          "ko": "밝은 빛"
+          "ko": "밝은 빛",
+          "id": "Cahaya terang",
+          "ru": "Яркий свет",
+          "tr": "Parlak ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अच्छी जल निकास",
           "zh": "疏松排水好",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berbutir, drainase baik",
+          "ru": "Крупнозернистый дренированный грунт",
+          "tr": "İri taneli, iyi drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水",
-          "ko": "말랐을 때 물"
+          "ko": "말랐을 때 물",
+          "id": "Biarkan media kering antarpenyiraman",
+          "ru": "Давать грунту просохнуть между поливами",
+          "tr": "Sulamalar arasında harç kurusun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "15–27°C",
           "zh": "15–27°C",
           "ja": "15–27°C",
-          "ko": "15–27°C"
+          "ko": "15–27°C",
+          "id": "15–27°C",
+          "ru": "15–27°C",
+          "tr": "15–27°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "सूखी हवा ठीक",
           "zh": "干燥空气可",
           "ja": "乾燥に強い",
-          "ko": "건조한 공기를 견딥니다"
+          "ko": "건조한 공기를 견딥니다",
+          "id": "Menoleransi udara kering",
+          "ru": "Переносит сухой воздух",
+          "tr": "Kuru havayı tolere eder"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमा, पिल्ले बनते",
           "zh": "生长慢，易分株",
           "ja": "遅い、子株が出る",
-          "ko": "느림, 새끼 나옴"
+          "ko": "느림, 새끼 나옴",
+          "id": "Tumbuh lambat, menghasilkan anakan",
+          "ru": "Медленный рост; образует детки",
+          "tr": "Yavaş büyür, yavru verir"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अधिक पानी न दें",
           "zh": "忌积水烂根",
           "ja": "過湿で腐りやすい",
-          "ko": "과습 주의"
+          "ko": "과습 주의",
+          "id": "Rawan busuk akar",
+          "ru": "Склонен к корневой гнили",
+          "tr": "Kök çürümesine eğilimli"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "मिलीबग, स्केल",
           "zh": "粉蚧、介壳虫",
           "ja": "コナカイガラムシ",
-          "ko": "깍지벌레, 밀깍지"
+          "ko": "깍지벌레, 밀깍지",
+          "id": "Kutu putih, kutu perisai",
+          "ru": "Мучнистые червецы, щитовки",
+          "tr": "Unlu bit, kabuklu bit"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "알로에 베라",
       "description": "건조에 강한 다육식물로, 두꺼운 잎과 잎의 젤로 알려져 있습니다. 밝은 곳에서 키우고 흙이 완전히 마른 뒤에만 물을 주세요. 따뜻하게 유지하고 반려동물과 분리하세요."
+    },
+    "id": {
+      "common_name": "Aloe vera",
+      "description": "Sukulen tahan kekeringan yang ditanam di dalam ruangan karena daunnya yang berdaging dan gel yang menenangkan. Berikan cahaya terang dan sirami hanya setelah campuran pot mengering sepenuhnya. Simpan di atas sekitar 15°C dan jauh dari hewan peliharaan."
+    },
+    "ru": {
+      "common_name": "Aloe vera",
+      "description": "Засухоустойчивый суккулент, выращиваемый в помещении из-за его мясистых листьев и успокаивающего геля. Дайте ему яркий свет и поливайте только после того, как почвенная смесь полностью высохнет. Храните при температуре выше 15°C и вдали от домашних животных."
+    },
+    "tr": {
+      "common_name": "Aloe vera",
+      "description": "Etli yaprakları ve rahatlatıcı jeli nedeniyle iç mekanda yetiştirilen, kuraklığa dayanıklı etli bir bitkidir. Sadece saksı karışımı tamamen kuruduktan sonra parlak ışık ve su verin. Yaklaşık 15°C'nin üzerinde ve evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

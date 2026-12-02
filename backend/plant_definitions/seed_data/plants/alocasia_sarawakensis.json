@@ -42,7 +42,10 @@
           "hi": "तेज़ अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "हवादार ऐरॉइड मिक्स",
           "zh": "疏松排水基质",
           "ja": "通気性の良い用土",
-          "ko": "통기성 좋은 배합토"
+          "ko": "통기성 좋은 배합토",
+          "id": "Media aroid gembur, drainase baik",
+          "ru": "Рыхлая дренажная смесь для ароидных",
+          "tr": "Havadar, drenajlı aroid harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "हल्की नमी रखें",
           "zh": "保持微湿",
           "ja": "軽く湿らせる",
-          "ko": "약간 촉촉하게"
+          "ko": "약간 촉촉하게",
+          "id": "Jaga agar tetap lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "बड़ी, तेज़ बढ़त",
           "zh": "大型，生长旺盛",
           "ja": "大型で旺盛",
-          "ko": "대형, 왕성함"
+          "ko": "대형, 왕성함",
+          "id": "Besar, kuat",
+          "ru": "Большой, энергичный",
+          "tr": "Büyük, kuvvetli"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "ज्यादा पानी से सड़न",
           "zh": "积水易烂根",
           "ja": "過湿で根腐れ",
-          "ko": "과습 시 뿌리썩음"
+          "ko": "과습 시 뿌리썩음",
+          "id": "Membusuk jika basah",
+          "ru": "Гнить, если сырой",
+          "tr": "Islaksa çürür"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶见虫害",
           "ja": "害虫は時々",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "유카탄 프린세스 알로카시아",
       "description": "Alocasia sarawakensis 는 크고 윤기 있는 잎을 감상하는 열대 아로이드입니다. 밝은 간접광에 두고 약 15°C 이상으로 따뜻하게 유지하세요. 겉흙이 마르기 시작하면 물을 주고 봄~가을에 비료를 주며, 섭취 시 유독합니다."
+    },
+    "id": {
+      "common_name": "Putri Yucatan (telinga gajah)",
+      "description": "Alocasia sarawakensis adalah aroid tropis yang ditanam untuk menghasilkan daun besar dan mengkilap. Simpan di tempat yang terang, cahaya terfilter, dan kondisi hangat di atas sekitar 15°C. Siram saat lapisan atas mulai mengering dan beri makan di musim semi hingga musim gugur; itu beracun jika dimakan."
+    },
+    "ru": {
+      "common_name": "Юкатанская принцесса (слоновье ухо)",
+      "description": "Alocasia sarawakensis — тропический ароид, выращиваемый ради больших блестящих листьев. Храните его при ярком, фильтрованном свете и в теплых условиях при температуре выше 15°C. Поливайте, когда верхний слой начнет подсыхать, и подкармливайте весной и осенью; если его съесть, он токсичен."
+    },
+    "tr": {
+      "common_name": "Yucatan prensesi (fil kulağı)",
+      "description": "Alocasia sarawakensis büyük, parlak yapraklar için yetiştirilen tropikal bir aroiddir. Yaklaşık 15°C'nin üzerindeki parlak, filtrelenmiş ışıkta ve sıcak koşullarda saklayın. İlkbahardan sonbahara kadar üst tabaka kurumaya ve beslenmeye başladığında su; yenildiğinde zehirlidir."
     }
   },
   "sources": {

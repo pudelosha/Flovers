@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "よく排水された土壌",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适度",
           "ja": "適度",
-          "ko": "적당한"
+          "ko": "적당한",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च",
           "zh": "高",
           "ja": "高い",
-          "ko": "높은"
+          "ko": "높은",
+          "id": "Tinggi",
+          "ru": "Высокий",
+          "tr": "Yüksek"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम",
           "zh": "适度",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अत्यधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "水のやりすぎを避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "Sanchezia",
       "description": "Sanchezia speciosa(Sanchezia)는 잎을/를 위해 기르는 관상식물입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 18-24°C의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Sanchezia",
+      "description": "Sanchezia speciosa, biasa disebut Sanchezia, merupakan tanaman hias yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan tanah dan air yang dikeringkan dengan baik ketika lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 18-24°C. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Санчеция",
+      "description": "Sanchezia speciosa, обычно называемая Санчеция, — декоративное растение, выращиваемое ради листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте хорошо дренированную почву и поливайте, когда верхний слой почвенной смеси начнет высыхать. Предпочитает более высокую влажность и температуру около 18-24°C. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Sanchezia",
+      "description": "Yaygın olarak Sanchezia olarak adlandırılan Sanchezia speciosa, yaprakları için yetiştirilen bir süs bitkisidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında iyi drenajlı toprak ve su kullanın. Daha yüksek nemi ve 18-24°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

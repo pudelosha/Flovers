@@ -5,9 +5,9 @@
       {
         "heading": "Retrouver rapidement ta plante",
         "body": [
-          "Le scanner lit les codes QR Flovers que tu as créés pour tes plantes.",
-          "Tu peux imprimer un code et le coller sur le pot pour ouvrir facilement la bonne plante par la suite.",
-          "Un scan suffit pour accéder à sa fiche sans chercher dans la liste."
+          "Le scanner reconnaît à la fois les codes QR de l'usine et les codes QR des appareils d'usine. Codes d'usine ouverts Détails de l'usine ; les codes d'appareil commencent le couplage d'appareils réservé au propriétaire.",
+          "Imprimez un code de plante et attachez-le au pot pour un accès rapide. Un code QR n'accorde pas l'accès à l'usine et ne remplace pas les autorisations de compte.",
+          "Le même scanner et les mêmes instructions sont utilisés lorsque vous choisissez Associer un appareil dans Configuration du périphérique."
         ]
       },
       {
@@ -21,25 +21,25 @@
       {
         "heading": "Ce que contient un code QR Flovers",
         "body": [
-          "Un QR code Flovers contient une référence unique et opaque à la plante, plutôt que son identifiant numérique dans la base.",
-          "Une fois le code lu et reconnu, l’application ouvre la plante correspondante.",
-          "Un code QR n’accorde pas l’accès en lui-même. Vous devez être connecté en tant que propriétaire ou disposer d'un accès de partage actif à la plante. Les propriétaires génèrent et exportent le code ; les destinataires peuvent scanner le même code pour ouvrir la plante."
+          "Un QR de plante contient une référence de plante opaque, et non son ID de base de données numérique. Vous devez posséder l'usine ou disposer d'un accès de partage actif pour l'ouvrir.",
+          "Un QR d'appareil d'usine contient l'identité du matériel et les informations de preuve de possession utilisées pour l'approvisionnement Bluetooth sécurisé. Gardez l'étiquette privée ; ce n'est pas un code d'usine.",
+          "Seul le propriétaire peut jumeler une planche. La numérisation d'un code d'appareil ne permet pas en soi l'arrosage ni ne confirme une connexion réussie."
         ]
       },
       {
         "heading": "Après le scan",
         "body": [
-          "Si le scan réussit, l’application ouvre les détails de la plante.",
-          "Tu y retrouves ses informations, ses tâches et les derniers relevés si un appareil lui est associé.",
-          "Le scanner donne ainsi un accès direct à tout ce qui concerne cette plante."
+          "Un code d'usine reconnu ouvre les détails de l'usine si votre compte y a accès.",
+          "Un code de périphérique reconnu ouvre le couplage pour un périphérique logique détenu. Allumez la carte, accordez les autorisations Bluetooth demandées et fournissez les détails du réseau Wi-Fi 2.4 GHz.",
+          "Le couplage n'est confirmé qu'une fois que le backend a vérifié l'identité de la carte, le contact authentifié récent et la configuration appliquée. Une connexion Bluetooth ou Wi-Fi à elle seule ne constitue pas une confirmation."
         ]
       },
       {
         "heading": "Où trouver le code d’une plante",
         "body": [
-          "Dans la liste « Plantes », ouvre le menu de la plante et choisis l’option du code QR.",
-          "Détails de la plante → ⋯ → Code QR.",
-          "Ces deux endroits donnent accès au même code pour la plante sélectionnée."
+          "Plantes → menu de la plante → Afficher le code QR.",
+          "Détails de la plante → ⋯ → QR Code.",
+          "Ces actions affichent le même code d'installation. Les étiquettes des appareils d'usine sont distinctes et ne sont pas générées à partir de la boîte de dialogue QR de l'usine."
         ]
       },
       {

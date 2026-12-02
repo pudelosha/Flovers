@@ -41,7 +41,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अच्छी जलनिकासी",
           "zh": "排水良好土",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "ऊपर सूखने दें",
           "zh": "表土干再浇",
           "ja": "表土が乾いてから",
-          "ko": "겉흙 마르면 물"
+          "ko": "겉흙 마르면 물",
+          "id": "Siram saat permukaan media kering",
+          "ru": "Поливать после подсыхания верха грунта",
+          "tr": "Harç yüzeyi kuruyunca sulayın"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "मध्यम–उच्च",
           "zh": "中到高湿度",
           "ja": "中〜高湿度",
-          "ko": "중~높은 습도"
+          "ko": "중~높은 습도",
+          "id": "Sedang–tinggi",
+          "ru": "Средне-высокий",
+          "tr": "Orta-yüksek"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "पेड़ जैसा, तेज",
           "zh": "树形，生长快",
           "ja": "樹形・成長早い",
-          "ko": "나무형, 성장 빠름"
+          "ko": "나무형, 성장 빠름",
+          "id": "Bentuk pohon, cepat",
+          "ru": "Древовидная, быстрая",
+          "tr": "Ağaç şeklinde, hızlı"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "ज्यादा पानी नहीं",
           "zh": "避免积水",
           "ja": "過湿にしない",
-          "ko": "과습 금지"
+          "ko": "과습 금지",
+          "id": "Tidak ada tanah yang basah",
+          "ru": "Никакой сырой почвы",
+          "tr": "Islak toprak yok"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶有害虫",
           "ja": "害虫は時々",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "벵갈고무나무",
       "description": "Ficus benghalensis는 상록성 무화과류로, 실내에서는 나무 형태의 관엽으로 키웁니다. 밝은 간접광을 주고 겉흙이 마른 뒤 물을 주세요. 흰 수액은 피부를 자극할 수 있고 반려동물이 섭취하면 유해할 수 있습니다."
+    },
+    "id": {
+      "common_name": "Gambar beringin",
+      "description": "Ficus benghalensis adalah buah ara hijau yang ditanam di dalam ruangan sebagai tanaman hias berbentuk pohon. Berikan cahaya terang dan tersaring serta air saat lapisan atas mengering. Getah lateks susu dapat mengiritasi kulit dan dianggap beracun jika tertelan oleh hewan peliharaan."
+    },
+    "ru": {
+      "common_name": "Баньяновый инжир",
+      "description": "Ficus benghalensis — вечнозеленый инжир, выращиваемый в помещении как древесное комнатное растение. Дайте яркий, фильтрованный свет и полейте, когда верхний слой высохнет. Млечный сок латекса может раздражать кожу и считается токсичным при проглатывании домашними животными."
+    },
+    "tr": {
+      "common_name": "Banyan incir",
+      "description": "Ficus benghalensis, ağaç biçiminde bir ev bitkisi olarak iç mekanlarda yetiştirilen, yaprak dökmeyen bir incirdir. Üst katman kuruduğunda parlak, filtrelenmiş ışık ve su verin. Sütlü lateks özsuyu cildi tahriş edebilir ve evcil hayvanlar tarafından yutulursa toksik kabul edilir."
     }
   },
   "sources": {

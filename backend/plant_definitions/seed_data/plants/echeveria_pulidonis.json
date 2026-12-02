@@ -41,7 +41,10 @@
           "hi": "तेज़ रोशनी",
           "zh": "明亮光照",
           "ja": "明るい光",
-          "ko": "밝은 빛"
+          "ko": "밝은 빛",
+          "id": "Cahaya terang",
+          "ru": "Яркий свет",
+          "tr": "Parlak ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अच्छी जल-निकासी",
           "zh": "排水良好",
           "ja": "水はけ良い",
-          "ko": "배수 잘됨"
+          "ko": "배수 잘됨",
+          "id": "Media berbutir, drainase baik",
+          "ru": "Крупнозернистый дренированный грунт",
+          "tr": "İri taneli, iyi drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "भिगोएँ, फिर सुखाएँ",
           "zh": "浇透再干",
           "ja": "乾いてから水",
-          "ko": "흠뻑 후 완전 건조"
+          "ko": "흠뻑 후 완전 건조",
+          "id": "Rendam, lalu biarkan media kering",
+          "ru": "Замачивать, затем давать просохнуть",
+          "tr": "Suya daldırıp kurumaya bırakın"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "10–24°C बेहतर",
           "zh": "适宜10–24°C",
           "ja": "適温10–24°C",
-          "ko": "적정 10–24°C"
+          "ko": "적정 10–24°C",
+          "id": "10–24°C ideal",
+          "ru": "10–24°C идеально",
+          "tr": "10–24°C ideal"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "सामान्य, सूखा बेहतर",
           "zh": "一般偏干",
           "ja": "普通で乾燥気味",
-          "ko": "보통, 건조 선호"
+          "ko": "보통, 건조 선호",
+          "id": "Rata-rata, di sisi kering",
+          "ru": "Средний, на сухой стороне",
+          "tr": "Ortalama, kuru tarafta"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमी, ऑफसेट बनती",
           "zh": "缓慢，会分株",
           "ja": "遅め・子株出る",
-          "ko": "느림, 자구 생성"
+          "ko": "느림, 자구 생성",
+          "id": "Tumbuh lambat, menghasilkan anakan",
+          "ru": "Медленный рост; образует детки",
+          "tr": "Yavaş büyür, yavru verir"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "ज्यादा पानी से सड़न",
           "zh": "积水易腐烂",
           "ja": "過湿で腐りやすい",
-          "ko": "과습 시 부패"
+          "ko": "과습 시 부패",
+          "id": "Rawan membusuk jika basah",
+          "ru": "Склонен к гниению при намокании",
+          "tr": "Islaksa çürümeye eğilimli"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "मीलीबग, एफिड",
           "zh": "粉蚧、蚜虫",
           "ja": "コナカイガラムシ",
-          "ko": "깍지벌레, 진딧물"
+          "ko": "깍지벌레, 진딧물",
+          "id": "Kutu putih, kutu daun",
+          "ru": "Мучнистые червецы, тля",
+          "tr": "Unlu bit, yaprak biti"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "풀리도니스 에케베리아",
       "description": "Echeveria pulidonis 는 멕시코 원산의 컴팩트한 로제트형 다육식물입니다. 매우 밝은 빛과 배수가 좋은 다육/선인장용 흙을 사용하고, 흙이 완전히 마른 뒤에 물을 주세요. 겨울에는 더 서늘하고 건조하게 관리해 부패를 줄입니다."
+    },
+    "id": {
+      "common_name": "Echeveria Pulido",
+      "description": "Echeveria pulidonis adalah sukulen pembentuk roset kompak dari Meksiko. Berikan cahaya yang sangat terang dan campuran kaktus yang cepat kering, siram hanya setelah media mengering. Jaga agar tetap dingin dan kering di musim dingin untuk mengurangi risiko pembusukan."
+    },
+    "ru": {
+      "common_name": "Эхеверия Пулидо",
+      "description": "Echeveria pulidonis — компактный суккулент, образующий розетку, из Мексики. Обеспечьте очень яркий свет и быстро дренируемую смесь для кактусов, поливайте только после высыхания субстрата. Зимой держите прохладнее и суше, чтобы снизить риск гниения."
+    },
+    "tr": {
+      "common_name": "Pulido'nun echeveria'sı",
+      "description": "Echeveria pulidonis, Meksika'dan kompakt, rozet oluşturan bir sukkulenttir. Çok parlak ışık ve hızlı süzülen bir kaktüs karışımı sağlayın; yalnızca alt tabaka kuruduktan sonra sulayın. Çürüme riskini azaltmak için kışın daha serin ve daha kuru tutun."
     }
   },
   "sources": {

@@ -42,7 +42,10 @@
           "hi": "तेज़ अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "नम, जल-निकास",
           "zh": "湿润且排水好",
           "ja": "湿り気と排水",
-          "ko": "촉촉·배수 좋게"
+          "ko": "촉촉·배수 좋게",
+          "id": "Media lembap, drainase baik",
+          "ru": "Влажный дренированный субстрат",
+          "tr": "Nemli, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मिट्टी नम रखें",
           "zh": "保持均匀湿润",
           "ja": "乾かさない",
-          "ko": "항상 촉촉하게"
+          "ko": "항상 촉촉하게",
+          "id": "Jaga agar tetap lembab secara merata",
+          "ru": "Держите равномерно влажным",
+          "tr": "Eşit derecede nemli tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "नाज़ुक",
           "zh": "较难养护",
           "ja": "繊細",
-          "ko": "예민함"
+          "ko": "예민함",
+          "id": "Membutuhkan perawatan yang stabil",
+          "ru": "Нужен постоянный уход",
+          "tr": "Sürekli bakıma ihtiyacı var"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15–21°C, न्यून 10°C",
           "zh": "15–21°C，最低10°C",
           "ja": "15–21°C、最低10°C",
-          "ko": "15–21°C, 최저 10°C"
+          "ko": "15–21°C, 최저 10°C",
+          "id": "15–21°C, min 10°C",
+          "ru": "15–21°C, мин 10°C",
+          "tr": "15–21°C, minimum 10°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "गुच्छेदार फर्न",
           "zh": "丛生蕨类",
           "ja": "株立ちシダ",
-          "ko": "포기형 고사리"
+          "ko": "포기형 고사리",
+          "id": "Pakis yang menggumpal",
+          "ru": "Комкующийся папоротник",
+          "tr": "Topaklanan eğreltiotu"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "सूखापन नापसंद",
           "zh": "怕干燥与直晒",
           "ja": "乾燥と直射に弱い",
-          "ko": "건조·직사광 주의"
+          "ko": "건조·직사광 주의",
+          "id": "Tidak menyukai udara/tanah yang kering",
+          "ru": "Ненавидит сухой воздух/почву",
+          "tr": "Kuru hava/topraktan nefret eder"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "स्केल, मिलीबग",
           "zh": "介壳虫、粉蚧",
           "ja": "カイガラムシ等",
-          "ko": "깍지벌레·깍지진딧물"
+          "ko": "깍지벌레·깍지진딧물",
+          "id": "Kutu perisai, kutu putih",
+          "ru": "Щитовки, мучнистые червецы",
+          "tr": "Kabuklu bit, unlu bit"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "메이든헤어 고사리",
       "description": "Adiantum raddianum은 밝은 간접광에서 키우는 섬세한 고사리입니다. 흙을 고르게 촉촉하게 유지하고 습도를 높여 잎끝 마름과 갈변을 줄이세요."
+    },
+    "id": {
+      "common_name": "Pakis Delta Maidenhair",
+      "description": "Adiantum raddianum adalah pakis halus yang ditanam di dalam ruangan dengan cahaya terang dan tidak langsung. Jaga agar campuran pot tetap lembab dan berikan kelembapan tinggi untuk mencegah daun menjadi coklat."
+    },
+    "ru": {
+      "common_name": "Дельта-адиантийский папоротник",
+      "description": "Adiantum raddianum — нежный папоротник, выращиваемый в помещении при ярком непрямом свете. Поддерживайте почвенную смесь равномерно влажной и обеспечивайте высокую влажность, чтобы предотвратить потемнение листьев."
+    },
+    "tr": {
+      "common_name": "Delta kızkılıç eğreltiotu",
+      "description": "Adiantum raddianum, iç mekanda parlak, dolaylı ışıkta yetiştirilen hassas bir eğreltiotudur. Saksı karışımını eşit derecede nemli tutun ve yaprakların kızarmasını önlemek için yüksek nem sağlayın."
     }
   },
   "sources": {

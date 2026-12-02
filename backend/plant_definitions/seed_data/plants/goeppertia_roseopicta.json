@@ -40,7 +40,10 @@
           "hi": "तेज़ परोक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "नम, जल-निकासी",
           "zh": "湿润且排水好",
           "ja": "湿り気と排水性",
-          "ko": "촉촉, 배수성"
+          "ko": "촉촉, 배수성",
+          "id": "Media lembap, drainase baik",
+          "ru": "Влажный дренированный субстрат",
+          "tr": "Nemli, iyi drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "मिट्टी समान नम",
           "zh": "保持均匀湿润",
           "ja": "均一に湿らせる",
-          "ko": "고르게 촉촉"
+          "ko": "고르게 촉촉",
+          "id": "Jaga agar tetap lembab secara merata",
+          "ru": "Держите равномерно влажным",
+          "tr": "Eşit derecede nemli tutun"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "उच्च नमी",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमी–मध्यम",
           "zh": "生长缓慢",
           "ja": "ゆっくり成長",
-          "ko": "느림~보통"
+          "ko": "느림~보통",
+          "id": "Lambat hingga sedang",
+          "ru": "От медленного до умеренного",
+          "tr": "Yavaştan orta seviyeye"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "सूखी हवा से बचें",
           "zh": "避免干燥空气",
           "ja": "乾燥を避ける",
-          "ko": "건조함 피하기"
+          "ko": "건조함 피하기",
+          "id": "Hindari udara kering",
+          "ru": "Избегайте сухого воздуха",
+          "tr": "Kuru havadan kaçının"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "माइट्स, मिलीबग",
           "zh": "红蜘蛛、粉蚧",
           "ja": "ハダニ・カイガラムシ",
-          "ko": "응애, 깍지벌레"
+          "ko": "응애, 깍지벌레",
+          "id": "Tungau laba-laba, kutu putih",
+          "ru": "Паутинные клещи, мучнистые червецы",
+          "tr": "Örümcek akarı, unlu bit"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "로즈페인티드 칼라테아",
       "description": "Goeppertia roseopicta는 무늬 잎과 보랏빛 잎뒷면이 특징인 열대 관엽식물입니다. 밝은 간접광에서 키우고 흙은 고르게 촉촉하게 유지하되 과습은 피하세요. 따뜻한 온도와 높은 습도를 선호하며 반려동물에게 무독성으로 알려져 있습니다."
+    },
+    "id": {
+      "common_name": "Calathea yang dicat mawar",
+      "description": "Goeppertia roseopicta adalah tanaman dedaunan tropis yang ditanam di dalam ruangan karena daunnya yang bermotif dan bagian bawah berwarna ungu. Berikan cahaya terang dan tidak langsung dan jaga agar campuran pot tetap lembab tetapi tidak tergenang air. Ia lebih menyukai suhu hangat dan kelembapan yang lebih tinggi serta dianggap tidak beracun bagi kucing dan anjing."
+    },
+    "ru": {
+      "common_name": "Калатея розовая",
+      "description": "Goeppertia roseopicta — тропическое лиственное растение, выращиваемое в помещении из-за его узорчатых листьев и пурпурной нижней стороны. Обеспечьте яркий непрямой свет и следите за тем, чтобы почвенная смесь была равномерно влажной, но не переувлажненной. Он предпочитает теплые температуры и повышенную влажность и считается нетоксичным для кошек и собак."
+    },
+    "tr": {
+      "common_name": "Gül boyalı calathea",
+      "description": "Goeppertia roseopicta, desenli yaprakları ve mor alt kısımlarıyla iç mekanlarda yetiştirilen tropik yapraklı bir bitkidir. Parlak, dolaylı ışık verin ve saksı karışımını eşit derecede nemli tutun, ancak suya batırmayın. Sıcak sıcaklıkları ve daha yüksek nemi tercih eder ve kediler ve köpekler için toksik olmadığı kabul edilir."
     }
   },
   "sources": {

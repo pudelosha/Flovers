@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "排水良好",
-          "ko": "배수가 잘 되는"
+          "ko": "배수가 잘 되는",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नियमित पानी देना",
           "zh": "定期浇水",
           "ja": "定期的な水やり",
-          "ko": "정기적인 급수"
+          "ko": "정기적인 급수",
+          "id": "Penyiraman secara teratur",
+          "ru": "Регулярный полив",
+          "tr": "Düzenli sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–24°C",
           "zh": "18–24°C",
           "ja": "18–24°C",
-          "ko": "18–24°C"
+          "ko": "18–24°C",
+          "id": "18–24°C",
+          "ru": "18–24°C",
+          "tr": "18–24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा से मध्यम",
           "zh": "缓慢到中等",
           "ja": "遅いから中程度",
-          "ko": "느리거나 중간"
+          "ko": "느리거나 중간",
+          "id": "Lambat hingga sedang",
+          "ru": "От медленного до умеренного",
+          "tr": "Yavaştan orta seviyeye"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過度の水やりを避ける",
-          "ko": "과잉 급수를 피하십시오"
+          "ko": "과잉 급수를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "얼룩말 식물",
       "description": "Goeppertia zebrina, 얼룩말 식물로 알려진 이 식물은 중간 정도의 빛과 높은 습도에서 자라는 열대 식물입니다. 보라색 표시가 있는 녹색 잎을 가지고 있습니다."
+    },
+    "id": {
+      "common_name": "Tanaman Zebra",
+      "description": "Goeppertia zebrina yang dikenal dengan nama Tanaman Zebra merupakan tanaman tropis yang tumbuh subur pada kondisi cahaya sedang dan kelembapan tinggi. Daunnya berwarna hijau mencolok dengan corak ungu."
+    },
+    "ru": {
+      "common_name": "Зебра Завод",
+      "description": "Goeppertia zebrina, известное как растение «Зебра», — тропическое растение, которое хорошо себя чувствует при среднем освещении и высокой влажности. У него яркие зеленые листья с фиолетовыми отметинами."
+    },
+    "tr": {
+      "common_name": "Zebra Fabrikası",
+      "description": "Zebra Bitkisi olarak bilinen Goeppertia zebrina, orta ışıkta ve yüksek nemde gelişen tropikal bir bitkidir. Mor işaretli çarpıcı yeşil yaprakları vardır."
     }
   },
   "sources": {

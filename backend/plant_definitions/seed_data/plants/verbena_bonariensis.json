@@ -42,7 +42,10 @@
           "hi": "पूरा सूरज",
           "zh": "完全阳光",
           "ja": "直射日光",
-          "ko": "직사광선"
+          "ko": "직사광선",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好",
           "ja": "排水良好",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适度",
           "ja": "適度",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "गर्म",
           "zh": "温暖",
           "ja": "暖かい",
-          "ko": "따뜻한"
+          "ko": "따뜻한",
+          "id": "Hangat",
+          "ru": "Теплый",
+          "tr": "Sıcak"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "निम्न से मध्यम",
           "zh": "低至中等",
           "ja": "低から中程度",
-          "ko": "낮음에서 중간"
+          "ko": "낮음에서 중간",
+          "id": "Rendah hingga sedang",
+          "ru": "От низкого до среднего",
+          "tr": "Düşük ila orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज़ी से बढ़ने वाला",
           "zh": "快速生长",
           "ja": "急速成長",
-          "ko": "빠르게 자라는"
+          "ko": "빠르게 자라는",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過水を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶尔的害虫",
           "ja": "時折の害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "버베나 보나리엔시스",
       "description": "버베나 보나리엔시스는 섬세한 보라색 꽃을 가진 키 큰 다년생 식물입니다. 완전한 햇빛에서 잘 자라며 가뭄에 강합니다."
+    },
+    "id": {
+      "common_name": "Verbena tinggi",
+      "description": "Verbena bonariensis adalah tanaman tahunan tinggi dengan bunga ungu halus. Ini tumbuh subur di bawah sinar matahari penuh dan toleran terhadap kekeringan."
+    },
+    "ru": {
+      "common_name": "Высокая Вербена",
+      "description": "Verbena bonariensis — высокое многолетнее растение с нежными фиолетовыми цветками. Он хорошо растет на солнце и устойчив к засухе."
+    },
+    "tr": {
+      "common_name": "Uzun Verbena",
+      "description": "Verbena bonariensis narin, mor çiçekleri olan uzun, çok yıllık bir bitkidir. Tam güneşte gelişir ve kuraklığa dayanıklıdır."
     }
   },
   "sources": {

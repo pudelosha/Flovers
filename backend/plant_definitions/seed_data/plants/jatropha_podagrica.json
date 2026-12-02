@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 밝기"
+          "ko": "중간 밝기",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "よく排水された土壌",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Средний",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "गर्म 20-30°C",
           "zh": "温暖 20-30°C",
           "ja": "暖かい 20-30°C",
-          "ko": "따뜻한 20-30°C"
+          "ko": "따뜻한 20-30°C",
+          "id": "20-30°C hangat",
+          "ru": "Теплый 20-30°C",
+          "tr": "Sıcak 20-30°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Средний",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा से मध्यम",
           "zh": "慢至中等",
           "ja": "遅いから中くらい",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Lambat hingga sedang",
+          "ru": "От медленного до умеренного",
+          "tr": "Yavaştan orta seviyeye"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفر ज्यादा पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि के कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "자트로파 포다그리카",
       "description": "Jatropha podagrica는 부풀어 오른 덩어리 모양의 줄기로 알려진 인상적인 식물입니다. 중간 정도의 빛과 적당한 물주기가 필요하며 성장 속도는 느리거나 중간 정도입니다. 섭취하면 독성이 있으며 배수가 좋은 토양을 선호합니다."
+    },
+    "id": {
+      "common_name": "Tanaman Perut Buddha",
+      "description": "Jatropha podagrica adalah tanaman mencolok yang terkenal dengan batangnya yang bengkak dan bulat. Ini membutuhkan cahaya sedang, penyiraman sedang, dan tumbuh perlahan hingga sedang. Ini beracun jika tertelan dan lebih menyukai tanah yang dikeringkan dengan baik."
+    },
+    "ru": {
+      "common_name": "Растение живота Будды",
+      "description": "Jatropha podagrica — поразительное растение, известное своими раздутыми луковичными стеблями. Требует среднего освещения, умеренного полива, растет медленно или умеренно. Он токсичен при попадании в организм и предпочитает хорошо дренированную почву."
+    },
+    "tr": {
+      "common_name": "Buda Göbek Bitkisi",
+      "description": "Jatropha podagrica şişmiş, soğanlı gövdeleriyle bilinen çarpıcı bir bitkidir. Orta ışık, orta derecede sulama gerektirir ve yavaş ila orta derecede büyür. Yutulması halinde zehirlidir ve iyi drenajlı toprağı tercih eder."
     }
   },
   "sources": {

@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 밝기"
+          "ko": "중간 밝기",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好",
           "ja": "排水性良好",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी देना",
           "zh": "中等浇水",
           "ja": "中くらいの水やり",
-          "ko": "중간 급수"
+          "ko": "중간 급수",
+          "id": "Penyiraman sedang",
+          "ru": "Средний полив",
+          "tr": "Orta sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीरे-धीरे बढ़ता है",
           "zh": "生长缓慢",
           "ja": "成長が遅い",
-          "ko": "느리게 성장"
+          "ko": "느리게 성장",
+          "id": "Tumbuh lambat",
+          "ru": "Медленнорастущий",
+          "tr": "Yavaş büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرोवरवॉटरिंग से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि कीट",
           "zh": "偶尔害虫",
           "ja": "時々の害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "캐롤라이나 네오레겔리아",
       "description": "Neoregelia carolinae는 열대 지역이 원산지인 성장 느린 무독성 브로멜리아입니다. 높은 습도와 중간 정도의 빛이 필요합니다."
+    },
+    "id": {
+      "common_name": "Neoregelia Carolina",
+      "description": "Neoregelia carolinae adalah bromeliad tidak beracun yang tumbuh lambat dan berasal dari daerah tropis. Ini membutuhkan kelembapan tinggi dan cahaya sedang."
+    },
+    "ru": {
+      "common_name": "Неорегелия Каролины",
+      "description": "Neoregelia carolinae — медленнорастущая нетоксичная бромелия, произрастающая в тропических регионах. Требует высокой влажности и среднего освещения."
+    },
+    "tr": {
+      "common_name": "Carolina'nın Neoregelia'sı",
+      "description": "Neoregelia carolinae, tropik bölgelere özgü, yavaş büyüyen, toksik olmayan bir bromeliaddır. Yüksek nem ve orta düzeyde ışık gerektirir."
     }
   },
   "sources": {

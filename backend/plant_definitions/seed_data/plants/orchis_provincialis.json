@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 정도의 빛"
+          "ko": "중간 정도의 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "ऑर्किड मिश्रण",
           "zh": "兰花土壤",
           "ja": "オーキッドミックス",
-          "ko": "오키드 믹스"
+          "ko": "오키드 믹스",
+          "id": "Campuran anggrek",
+          "ru": "Орхидея микс",
+          "tr": "Orkide karışımı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी देना",
           "zh": "中等浇水",
           "ja": "中程度の水やり",
-          "ko": "중간 물주기"
+          "ko": "중간 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Средний полив",
+          "tr": "Orta sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15-25°C",
           "zh": "15-25°C",
           "ja": "15-25°C",
-          "ko": "15-25°C"
+          "ko": "15-25°C",
+          "id": "15-25°C",
+          "ru": "15-25°C",
+          "tr": "15-25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा विकास",
           "zh": "生长缓慢",
           "ja": "遅い成長",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過度な水やりを避ける",
-          "ko": "과도한 물주기를 피하다"
+          "ko": "과도한 물주기를 피하다",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "मौसम के कीड़े",
           "zh": "偶尔出现害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "지방 난초",
       "description": "Orchis provincialis는 남유럽 원산지의 난초 종류입니다. 배수가 좋은 토양에서 적당한 물주기로 잘 자랍니다."
+    },
+    "id": {
+      "common_name": "Anggrek Provinsi",
+      "description": "Orchis provincialis adalah spesies anggrek asli Eropa Selatan. Ini tumbuh subur di tanah yang memiliki drainase baik dengan penyiraman sedang."
+    },
+    "ru": {
+      "common_name": "Провинциальная орхидея",
+      "description": "Orchis provincialis — вид орхидеи, произрастающий в Южной Европе. Хорошо растет на хорошо дренированной почве при умеренном поливе."
+    },
+    "tr": {
+      "common_name": "İl Orkidesi",
+      "description": "Orchis provincialis, Güney Avrupa'ya özgü bir orkide türüdür. Orta derecede sulama ile iyi drenajlı toprakta gelişir."
     }
   },
   "sources": {

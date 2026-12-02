@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 밝기"
+          "ko": "중간 밝기",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "排水良好的土壤",
           "ja": "排水性の良い土壌",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "अच्छे से पानी देना",
           "zh": "慷慨浇水",
           "ja": "たっぷり水をやる",
-          "ko": "넉넉히 물주기"
+          "ko": "넉넉히 물주기",
+          "id": "Siram dengan banyak air",
+          "ru": "Обильно поливайте",
+          "tr": "Cömertçe su"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等护理",
           "ja": "中程度のケア",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "20–30°C",
           "zh": "20–30°C",
           "ja": "20–30°C",
-          "ko": "20–30°C"
+          "ko": "20–30°C",
+          "id": "20–30°C",
+          "ru": "20–30°C",
+          "tr": "20–30°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज बढ़ने वाली पौध",
           "zh": "生长迅速的植物",
           "ja": "速成型植物",
-          "ko": "빠르게 성장하는 식물"
+          "ko": "빠르게 성장하는 식물",
+          "id": "Tanaman yang tumbuh cepat",
+          "ru": "Быстрорастущее растение",
+          "tr": "Hızlı büyüyen bitki"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرो पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰水やりを避ける",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔出现害虫",
           "ja": "たまに害虫",
-          "ko": "가끔 있는 해충"
+          "ko": "가끔 있는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "바나나 식물",
       "description": "Musa acuminata(바나나 식물)는 관상 가치을/를 위해 기르는 관상식물입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 흙을 살짝 촉촉하게 유지하되 물이 고이지 않게 하세요. 높은 습도와 약 20–30°C의 온도를 선호합니다. 과습을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Tanaman Pisang",
+      "description": "Musa acuminata biasa disebut Tanaman Pisang merupakan tanaman hias yang ditanam untuk wadah panen. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan tanah yang memiliki drainase yang baik dan jaga agar campuran pot tetap lembab tanpa membiarkannya tergenang air. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 20–30°C. Hindari menyiram secara berlebihan; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Банановый завод",
+      "description": "Musa acuminata, обычно называемый банановым растением, представляет собой декоративное растение, выращиваемое для сбора урожая в контейнерах. Поместите его в яркий, непрямой или фильтрованный свет. Используйте хорошо дренированную почву и держите почвенную смесь слегка влажной, не оставляя ее переувлажненной. Предпочитает более высокую влажность и температуру около 20 – 30°C. Избегайте чрезмерного полива; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Muz Bitkisi",
+      "description": "Yaygın olarak Muz Bitkisi olarak adlandırılan Musa acuminata, konteyner hasadı için yetiştirilen bir süs bitkisidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. İyi drenajlı toprak kullanın ve saksı karışımını suyla dolu bırakmadan hafif nemli tutun. Daha yüksek nemi ve 20–30°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

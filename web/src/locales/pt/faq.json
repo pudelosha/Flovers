@@ -51,7 +51,7 @@
     },
     {
       "q": "As fotos enviadas para reconhecimento de plantas são armazenadas?",
-      "a": "Não. O servidor processa as fotos apenas para reconhecer a planta e não as armazena permanentemente. Ao guardar, a fotografia é reduzida e enviada para um espaço privado no servidor. Só tu e as pessoas com acesso partilhado ativo a esta planta a podem ver."
+      "a": "As fotos enviadas apenas para reconhecimento de plantas não são salvas como fotos de sua planta ou diário. Se você salvar separadamente uma foto de planta ou adicionar uma foto de diário, ela será redimensionada e armazenada de forma privada no servidor. Somente você e usuários com acesso de compartilhamento ativo a essa planta poderão visualizá-la. Os arquivos substituídos e excluídos são limpos; excluir a planta ou conta também remove as fotos associadas por meio desse processo de limpeza."
     },
     {
       "q": "Posso acompanhar várias plantas ao mesmo tempo?",
@@ -87,11 +87,11 @@
     },
     {
       "q": "Com que frequência os dados dos sensores são atualizados?",
-      "a": "O código gerado usa o intervalo do dispositivo, 60 minutos por predefinição; o formulário aceita de 1 a 1440 minutos inteiros. Após uma alteração, é necessário carregar o novo código. Código personalizado pode enviar mais vezes, mas os dados continuam agrupados por hora."
+      "a": "O intervalo de leitura padrão é 60 minutos. Os esboços legados compilam esse intervalo no código; placas universais compatíveis recebem-no através da sincronização de configuração. A rega manual é pesquisada separadamente, uma vez por minuto por padrão. O servidor mantém um registro por hora. Se receber outras leituras da mesma hora, atualiza esse registro em vez de criar cópias."
     },
     {
       "q": "E se meu dispositivo ficar desconectado?",
-      "a": "O cartão de um dispositivo ativo pulsa a vermelho quando passa o intervalo definido desde a última leitura. Se nunca tiver enviado leituras, o prazo começa na criação do dispositivo. Os dispositivos desativados não geram este aviso. Em Adicionar/Editar dispositivo → Notificações, o proprietário pode ativar separadamente email e push para leituras em falta. Ambas as opções começam desativadas e são independentes dos resumos diários e dos alertas de humidade ou rega. O servidor verifica a cada minuto e envia um alerta por canal em cada interrupção. Uma nova leitura permite alertar para outra interrupção posterior. Os alertas por email e push por falta de leituras são enviados após dois intervalos configurados sem leituras (por exemplo, após 120 minutos para um intervalo de 60 minutos)."
+      "a": "O intervalo de leitura é de 1–1440 minutos, padrão 60. Um aviso de leitura perdida começa após o dobro desse intervalo sem uma nova leitura; o bloco pulsa em vermelho e alertas por e-mail ou push são enviados somente quando ativados. Em Adicionar/Editar dispositivo → Notificações, o proprietário pode ativar separadamente email e push para leituras em falta. Ambas as opções começam desativadas e são independentes dos resumos diários e dos alertas de humidade ou rega. O servidor verifica a cada minuto e envia um alerta por canal em cada interrupção. Uma nova leitura permite alertar para outra interrupção posterior. Os alertas por email e push por falta de leituras são enviados após dois intervalos configurados sem leituras (por exemplo, após 120 minutos para um intervalo de 60 minutos)."
     },
     {
       "q": "Os dados dos sensores são armazenados na nuvem?",

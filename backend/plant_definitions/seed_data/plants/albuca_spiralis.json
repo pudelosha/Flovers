@@ -40,7 +40,10 @@
           "hi": "तेज रोशनी",
           "zh": "明亮光照",
           "ja": "明るい光",
-          "ko": "밝은 빛"
+          "ko": "밝은 빛",
+          "id": "Cahaya terang",
+          "ru": "Яркий свет",
+          "tr": "Parlak ışık"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "कैक्टस मिट्टी",
           "zh": "仙人掌颗粒土",
           "ja": "サボテン用土",
-          "ko": "다육이 배양토"
+          "ko": "다육이 배양토",
+          "id": "Media kaktus berbutir",
+          "ru": "Крупнозернистая смесь для кактусов",
+          "tr": "İri taneli kaktüs harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水",
-          "ko": "흙 마르면 물"
+          "ko": "흙 마르면 물",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "15–24°C घर में",
           "zh": "15–24°C 室内",
           "ja": "室内15–24°C",
-          "ko": "실내 15–24°C"
+          "ko": "실내 15–24°C",
+          "id": "15–24°C di dalam ruangan",
+          "ru": "15–24°C в помещении",
+          "tr": "15–24°C iç mekan"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "कम से सामान्य",
           "zh": "偏低到一般",
           "ja": "低め〜普通",
-          "ko": "낮음~보통"
+          "ko": "낮음~보통",
+          "id": "Rendah hingga rata-rata",
+          "ru": "От низкого до среднего",
+          "tr": "Düşük ila ortalama"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमा, कंदीय",
           "zh": "生长慢，球根",
           "ja": "遅い・球根性",
-          "ko": "느림, 구근"
+          "ko": "느림, 구근",
+          "id": "Lambat, bulat",
+          "ru": "Медленный, выпуклый",
+          "tr": "Yavaş, soğanlı"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "ज्यादा पानी से सड़न",
           "zh": "忌积水，易腐烂",
           "ja": "過湿で腐りやすい",
-          "ko": "과습하면 썩음"
+          "ko": "과습하면 썩음",
+          "id": "Umbi membusuk jika terlalu basah",
+          "ru": "Луковица гниёт при переувлажнении",
+          "tr": "Fazla ıslaklıkta soğan çürür"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "कभी-कभी माइट्स",
           "zh": "偶见螨虫",
           "ja": "まれにハダニ",
-          "ko": "가끔 응애"
+          "ko": "가끔 응애",
+          "id": "Kadang: tungau",
+          "ru": "Иногда: клещи",
+          "tr": "Bazen: akar"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "알부카 스피랄리스 (프리즐 시즐)",
       "description": "Albuca spiralis 는 구근성 다육으로 자연스러운 곱슬 잎과 향기 나는 황록색 꽃이 특징입니다. 밝은 빛과 배수가 좋은 다육/선인장용 흙이 필요합니다. 흙이 완전히 마른 뒤 물을 주고, 여름 휴면기에는 물주기를 크게 줄이세요."
+    },
+    "id": {
+      "common_name": "Keriting Mendesis (Pembuka Botol Albuca)",
+      "description": "Albuca spiralis adalah tanaman sukulen bulat yang ditanam karena daunnya yang keriting alami dan bunganya yang beraroma kuning-hijau. Berikan cahaya terang dan campuran kaktus/sukulen yang sangat cepat kering. Siram hanya setelah tanah mengering; kurangi penyiraman secara drastis selama dormansi musim panas."
+    },
+    "ru": {
+      "common_name": "Frizzle Sizzle (Штопор Альбука)",
+      "description": "Albuca spiralis — луковичный суккулент, выращиваемый из-за его естественно вьющихся листьев и ароматных желто-зеленых цветов. Дайте ему яркий свет и быстро истощающую смесь кактусов и суккулентов. Поливайте только после высыхания почвы; сильно сократите полив во время летнего покоя."
+    },
+    "tr": {
+      "common_name": "Kıvırcık Cızırtı (Tirbuşon Albuca)",
+      "description": "Albuca spiralis, doğal olarak kıvırcık yaprakları ve kokulu sarı-yeşil çiçekleri ile yetiştirilen soğanlı, etli bir bitkidir. Parlak ışık ve çok hızlı süzülen bir kaktüs/sukulent karışımı verin. Sadece toprak kuruduktan sonra su; Yaz dinlenme döneminde sulamayı büyük ölçüde azaltın."
     }
   },
   "sources": {

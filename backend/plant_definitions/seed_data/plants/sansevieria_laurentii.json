@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 정도의 빛"
+          "ko": "중간 정도의 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好的排水",
           "ja": "良好な排水",
-          "ko": "잘 배수되는"
+          "ko": "잘 배수되는",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "कम पानी",
           "zh": "少量浇水",
           "ja": "少ない水やり",
-          "ko": "적은 물주기"
+          "ko": "적은 물주기",
+          "id": "Penyiraman rendah",
+          "ru": "Низкий полив",
+          "tr": "Düşük sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬운"
+          "ko": "쉬운",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–30°C",
           "zh": "18–30°C",
           "ja": "18–30°C",
-          "ko": "18–30°C"
+          "ko": "18–30°C",
+          "id": "18–30°C",
+          "ru": "18–30°C",
+          "tr": "18–30°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम",
           "zh": "低",
           "ja": "低",
-          "ko": "낮은"
+          "ko": "낮은",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीरे बढ़ता है",
           "zh": "生长缓慢",
           "ja": "成長が遅い",
-          "ko": "느리게 자라는"
+          "ko": "느리게 자라는",
+          "id": "Tumbuh lambat",
+          "ru": "Медленнорастущий",
+          "tr": "Yavaş büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी न दें",
           "zh": "不要过度浇水",
           "ja": "水をやり過ぎない",
-          "ko": "과도하게 물주지 않기"
+          "ko": "과도하게 물주지 않기",
+          "id": "Tidak ada penyiraman yang berlebihan",
+          "ru": "Нет чрезмерного полива",
+          "tr": "Aşırı sulama yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "뱀초",
       "description": "Sansevieria laurentii(뱀초)는 조형적인 형태을/를 위해 기르는 다육식물입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 다시 물 주기 전에 흙이 충분히 마르게 하세요. 낮은 습도와 약 18–30°C의 온도를 선호합니다. 과습을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Tanaman Ular",
+      "description": "Sansevieria laurentii, biasa disebut Tanaman Ular, merupakan tanaman sukulen yang ditanam karena bentuk pahatannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang memiliki drainase yang baik dan biarkan campuran pot mengering dengan baik sebelum disiram lagi. Ia lebih menyukai kelembapan dan suhu rendah sekitar 18–30°C. Hindari menyiram secara berlebihan; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Змеиный завод",
+      "description": "Sansevieria laurentii, обычно называемый змеиным растением, представляет собой суккулент, выращиваемый из-за его скульптурной формы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте хорошо дренируемую почвенную смесь и дайте ей хорошо высохнуть, прежде чем снова поливать. Предпочитает низкую влажность и температуру около 18–30°C. Избегайте чрезмерного полива; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Yılan Bitkisi",
+      "description": "Genellikle Yılan Bitkisi olarak adlandırılan Sansevieria laurentii, heykelsi formu nedeniyle yetiştirilen etli bir bitkidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. İyi drenajlı bir saksı karışımı kullanın ve tekrar sulamadan önce saksı karışımının iyice kurumasını bekleyin. Düşük nemi ve 18–30°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

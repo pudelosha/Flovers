@@ -42,7 +42,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "日向",
-          "ko": "강한 햇빛"
+          "ko": "강한 햇빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好土壤",
           "ja": "水はけ良好",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नियमित पानी",
           "zh": "定期浇水",
           "ja": "定期給水",
-          "ko": "규칙적 물주기"
+          "ko": "규칙적 물주기",
+          "id": "Penyiraman secara teratur",
+          "ru": "Регулярный полив",
+          "tr": "Düzenli sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "ठंडा से गर्म",
           "zh": "凉到温暖",
           "ja": "涼〜暖",
-          "ko": "서늘~따뜻"
+          "ko": "서늘~따뜻",
+          "id": "Dinginkan hingga hangat",
+          "ru": "От прохладного до теплого",
+          "tr": "Isınmak için serin"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम नमी",
           "zh": "中等湿度",
           "ja": "普通湿度",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Kelembaban rata-rata",
+          "ru": "Средняя влажность",
+          "tr": "Ortalama nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज़ वृद्धि",
           "zh": "生长迅速",
           "ja": "成長が早い",
-          "ko": "빠른 성장"
+          "ko": "빠른 성장",
+          "id": "Pertumbuhan tahunan yang cepat",
+          "ru": "Быстрый годовой рост",
+          "tr": "Hızlı yıllık büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "जलभराव न करें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 주의"
+          "ko": "과습 주의",
+          "id": "Hindari genangan air",
+          "ru": "Избегайте заболачивания",
+          "tr": "Su basmasını önleyin"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶见害虫",
           "ja": "害虫はまれ",
-          "ko": "해충 드묾"
+          "ko": "해충 드묾",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "보리지",
       "description": "Borago officinalis 는 빠르게 자라는 한해살이 허브입니다. 강한 햇빛과 배수 좋은 흙을 좋아합니다. 잎과 꽃은 식용입니다."
+    },
+    "id": {
+      "common_name": "Borage",
+      "description": "Borago officinalis adalah ramuan tahunan yang tumbuh cepat dan terkenal dengan bunganya yang berbentuk bintang berwarna biru. Ia lebih menyukai sinar matahari penuh dan tanah yang dikeringkan dengan baik. Daun dan bunganya bisa dimakan."
+    },
+    "ru": {
+      "common_name": "Бурачник",
+      "description": "Borago officinalis — быстрорастущее однолетнее растение, известное своими голубыми звездчатыми цветками. Предпочитает полное солнце и хорошо дренированную почву. Листья и цветы съедобны."
+    },
+    "tr": {
+      "common_name": "Hodan",
+      "description": "Borago officinalis, mavi yıldız şeklindeki çiçekleriyle bilinen, hızla büyüyen, yıllık bir bitkidir. Tam güneşi ve iyi drenajlı toprağı tercih eder. Yapraklar ve çiçekler yenilebilir."
     }
   },
   "sources": {

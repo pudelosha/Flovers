@@ -42,7 +42,10 @@
           "hi": "पूरा सूरज",
           "zh": "完全阳光",
           "ja": "直射日光",
-          "ko": "강한 햇빛"
+          "ko": "강한 햇빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "良好排水的土壤",
           "ja": "良好な排水性の土壌",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "अल्पकालिक पानी देना",
           "zh": "不频繁浇水",
           "ja": "まれに水やり",
-          "ko": "드물게 물주기"
+          "ko": "드물게 물주기",
+          "id": "Penyiraman yang jarang",
+          "ru": "Редкий полив",
+          "tr": "Seyrek sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15-25°C",
           "zh": "15-25°C",
           "ja": "15-25°C",
-          "ko": "15-25°C"
+          "ko": "15-25°C",
+          "id": "15-25°C",
+          "ru": "15-25°C",
+          "tr": "15-25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम आर्द्रता",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा बढ़ना",
           "zh": "生长缓慢",
           "ja": "成長が遅い",
-          "ko": "성장 느림"
+          "ko": "성장 느림",
+          "id": "Tumbuh lambat",
+          "ru": "Медленнорастущий",
+          "tr": "Yavaş büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶尔出现害虫",
           "ja": "時折の害虫",
-          "ko": "가끔 나타나는 해충"
+          "ko": "가끔 나타나는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "진주목걸이",
       "description": "Senecio rowleyanus(진주목걸이)는 잎을/를 위해 기르는 늘어지는 식물입니다. 매우 밝고 약간의 직사광이 드는 곳에 두세요. 배수가 좋은 흙을 사용하고 다시 물 주기 전에 흙이 충분히 마르게 하세요. 낮은 습도와 약 15-25°C의 온도를 선호합니다. 과습을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Untaian Mutiara",
+      "description": "Senecio rowleyanus, biasa disebut Untaian Mutiara, merupakan tanaman merambat yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang sangat terang dengan sedikit sinar matahari langsung. Gunakan tanah yang memiliki drainase yang baik dan biarkan campuran pot mengering dengan baik sebelum disiram kembali. Ia lebih menyukai kelembapan dan suhu rendah sekitar 15-25°C. Hindari menyiram secara berlebihan; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Нитка жемчуга",
+      "description": "Senecio rowleyanus, обычно называемый «Жемчужная нить», — это висячее растение, выращиваемое ради листвы. Поместите его на очень яркий свет, под прямые солнечные лучи. Используйте хорошо дренированную почву и дайте почвенной смеси хорошо высохнуть, прежде чем снова поливать. Предпочитает низкую влажность и температуру около 15-25°C. Избегайте чрезмерного полива; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "İnci Dizisi",
+      "description": "Yaygın olarak İnci Dizisi olarak adlandırılan Senecio rowleyanus, yaprakları için yetiştirilen bir bitkidir. Doğrudan güneş ışığı alan, çok parlak bir ışığa yerleştirin. İyi drenajlı toprak kullanın ve tekrar sulamadan önce saksı karışımının iyice kurumasını bekleyin. Düşük nemi ve 15-25°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

@@ -40,7 +40,10 @@
           "hi": "पूरा सूरज",
           "zh": "全日照",
           "ja": "日なた",
-          "ko": "직사광"
+          "ko": "직사광",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "अच्छी जलनिकासी",
           "zh": "排水良好",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berbutir, drainase baik",
+          "ru": "Крупнозернистый дренированный грунт",
+          "tr": "İri taneli, iyi drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水やり",
-          "ko": "마르면 물주기"
+          "ko": "마르면 물주기",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "かんたん",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "पाला नहीं",
           "zh": "避免霜冻",
           "ja": "霜に弱い",
-          "ko": "서리 피함"
+          "ko": "서리 피함",
+          "id": "Tidak ada embun beku di dalam ruangan",
+          "ru": "Нет мороза в помещении",
+          "tr": "İç mekanda don yok"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सूखी हवा ठीक",
           "zh": "干燥空气可",
           "ja": "乾燥した空気に耐えます",
-          "ko": "건조한 공기를 견딥니다"
+          "ko": "건조한 공기를 견딥니다",
+          "id": "Menoleransi udara kering",
+          "ru": "Переносит сухой воздух",
+          "tr": "Kuru havayı tolere eder"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमी बढ़त",
           "zh": "生长较慢",
           "ja": "生長ゆっくり",
-          "ko": "성장 느림"
+          "ko": "성장 느림",
+          "id": "Lambat hingga sedang",
+          "ru": "От медленного до умеренного",
+          "tr": "Yavaştan orta seviyeye"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी नहीं",
           "zh": "避免积水",
           "ja": "過湿に注意",
-          "ko": "과습 주의"
+          "ko": "과습 주의",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "स्केल, मिलीबग",
           "zh": "介壳虫, 粉蚧",
           "ja": "カイガラムシ",
-          "ko": "깍지벌레, 밀깍지"
+          "ko": "깍지벌레, 밀깍지",
+          "id": "Kutu perisai, kutu putih",
+          "ru": "Щитовки, мучнистые червецы",
+          "tr": "Kabuklu bit, unlu bit"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "말로티 알로에",
       "description": "Aloe marlothii 는 강한 빛을 좋아하는 큰 알로에로, 가시가 있는 로제트를 만들며 어린 개체는 밝은 실내에서 키울 수 있습니다. 흙이 완전히 마른 뒤에 물을 주고 배수가 좋은 다육이용 흙을 사용하세요. 사람이나 반려동물이 먹으면 해로울 수 있습니다."
+    },
+    "id": {
+      "common_name": "lidah buaya Marloth",
+      "description": "Aloe marlothii adalah lidah buaya besar yang menyukai sinar matahari dengan roset berduri yang dapat ditanam sebagai spesimen dalam ruangan yang cerah saat masih muda. Biarkan campuran pot mengering sepenuhnya di antara penyiraman, gunakan campuran sukulen yang berpasir. Dianggap berbahaya jika dimakan oleh hewan peliharaan atau manusia."
+    },
+    "ru": {
+      "common_name": "алоэ Марлота",
+      "description": "Aloe marlothii — большое солнцелюбивое алоэ с колючей розеткой, которое в молодом возрасте можно выращивать как яркий комнатный экземпляр. Дайте почвенной смеси полностью высохнуть между поливами, используя песчаную сочную смесь. Считается вредным, если его едят домашние животные или люди."
+    },
+    "tr": {
+      "common_name": "Marloth'un aloe'si",
+      "description": "Aloe marlothii, gençken parlak bir iç mekan örneği olarak yetiştirilebilen, dikenli bir rozete sahip, güneşi seven, büyük bir aloe'dir. Cesur, etli bir karışım kullanarak saksı karışımının sulamalar arasında tamamen kurumasını bekleyin. Evcil hayvanlar veya insanlar tarafından yenmesi zararlı kabul edilir."
     }
   },
   "sources": {

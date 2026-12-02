@@ -41,7 +41,10 @@
           "hi": "तेज़ रोशनी",
           "zh": "强光照",
           "ja": "強い日光",
-          "ko": "강한 햇빛"
+          "ko": "강한 햇빛",
+          "id": "Matahari cerah",
+          "ru": "Яркое солнце",
+          "tr": "Parlak güneş"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "कैक्टस मिट्टी",
           "zh": "多孔仙人掌土",
           "ja": "サボテン用土",
-          "ko": "다육이 배양토"
+          "ko": "다육이 배양토",
+          "id": "Media kaktus berbutir",
+          "ru": "Крупнозернистая смесь для кактусов",
+          "tr": "İri taneli kaktüs harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水",
-          "ko": "완전 건조 후"
+          "ko": "완전 건조 후",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "10–30°C",
           "zh": "10–30°C",
           "ja": "10–30°C",
-          "ko": "10–30°C"
+          "ko": "10–30°C",
+          "id": "10–30°C",
+          "ru": "10–30°C",
+          "tr": "10–30°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "कम नमी ठीक",
           "zh": "低湿度也行",
           "ja": "低湿度で可",
-          "ko": "낮은 습도를 견딥니다"
+          "ko": "낮은 습도를 견딥니다",
+          "id": "Menoleransi kelembaban rendah",
+          "ru": "Переносит низкую влажность",
+          "tr": "Düşük nemi tolere eder"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "झाड़ीदार रसीला",
           "zh": "灌木状多肉",
           "ja": "低木状多肉",
-          "ko": "관목형 다육"
+          "ko": "관목형 다육",
+          "id": "Sukulen semak",
+          "ru": "Кустарниковый суккулент",
+          "tr": "Çalı etli"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "ज्यादा पानी नहीं",
           "zh": "忌积水烂根",
           "ja": "過湿は腐れ",
-          "ko": "과습 주의"
+          "ko": "과습 주의",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "मिलीबग, स्केल",
           "zh": "粉蚧、介壳虫",
           "ja": "カイガラムシ",
-          "ko": "깍지벌레"
+          "ko": "깍지벌레",
+          "id": "Kutu putih, kutu perisai",
+          "ru": "Мучнистые червецы, щитовки",
+          "tr": "Unlu bit, kabuklu bit"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "키다치알로에",
       "description": "Aloe arborescens 는 군생하는 관목형 알로에로, 톱니가 있는 다육질 잎과 겨울~봄의 꽃대가 특징입니다. 강한 빛과 배수가 좋은 다육이용 흙이 필요합니다. 흙이 완전히 마른 뒤 물을 주고 겨울에는 더 줄이며, 생장기에는 약하게 비료를 줍니다."
+    },
+    "id": {
+      "common_name": "Lidah buaya lilin",
+      "description": "Aloe arborescens adalah lidah buaya yang lebat dan menggumpal yang ditanam untuk diambil daunnya yang bergigi dan segar serta paku bunga dari musim dingin hingga musim semi. Berikan cahaya yang sangat terang dan campuran kaktus berpasir dengan drainase yang sangat baik. Siram hanya setelah pot mengering, kurangi lebih banyak di musim dingin, dan beri makan sedikit selama musim tanam."
+    },
+    "ru": {
+      "common_name": "Канделябры алоэ",
+      "description": "Aloe arborescens — это кустарниковое комковатое алоэ, выращиваемое ради зубчатых сочных листьев и цветочных колосьев, способных зимовать и весенне. Дайте ему очень яркий свет и песчаную смесь кактусов с отличным дренажем. Поливайте только после того, как горшок высохнет, зимой уменьшайте количество воды, а в течение вегетационного периода слегка подкармливайте."
+    },
+    "tr": {
+      "common_name": "Şamdan aloe",
+      "description": "Aloe arborescens, dişli, etli yaprakları ve kıştan ilkbahara kadar olan çiçek sivri uçları için yetiştirilen, çalı gibi, topaklaşan bir aloe'dir. Çok parlak bir ışık ve mükemmel drenaja sahip kumlu bir kaktüs karışımı verin. Sadece saksı kuruduktan sonra sulayın, kışın daha da azaltın ve büyüme mevsimi boyunca hafifçe besleyin."
     }
   },
   "sources": {

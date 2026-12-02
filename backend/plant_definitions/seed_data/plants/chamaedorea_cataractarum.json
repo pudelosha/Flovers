@@ -41,7 +41,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अच्छी जल-निकासी मिट्टी",
           "zh": "排水良好基质",
           "ja": "水はけの良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "समान रूप से नम",
           "zh": "保持均匀湿润",
           "ja": "均一に湿らせる",
-          "ko": "고르게 촉촉하게"
+          "ko": "고르게 촉촉하게",
+          "id": "Lembab secara merata",
+          "ru": "Равномерно влажный",
+          "tr": "Eşit derecede nemli"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "अधिक नमी",
           "zh": "偏高湿度",
           "ja": "高めの湿度",
-          "ko": "습도 높게"
+          "ko": "습도 높게",
+          "id": "Kelembapan lebih tinggi",
+          "ru": "Повышенная влажность",
+          "tr": "Daha yüksek nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "गुच्छेदार, धीमी",
           "zh": "丛生，生长慢",
           "ja": "株立ち・ゆっくり",
-          "ko": "포기형, 느림"
+          "ko": "포기형, 느림",
+          "id": "Menggumpal, lambat",
+          "ru": "Комкующийся, медленный",
+          "tr": "Topaklanma, yavaş"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "पानी भराव नहीं",
           "zh": "避免积水",
           "ja": "過湿にしない",
-          "ko": "과습 금지"
+          "ko": "과습 금지",
+          "id": "Tidak ada tanah yang basah",
+          "ru": "Никакой сырой почвы",
+          "tr": "Islak toprak yok"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "स्पाइडर माइट्स",
           "zh": "红蜘蛛",
           "ja": "ハダニ",
-          "ko": "응애"
+          "ko": "응애",
+          "id": "Tungau laba-laba",
+          "ru": "Паутинные клещи",
+          "tr": "Örümcek akarı"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "캣야자",
       "description": "포기형으로 자라고 뚜렷한 줄기가 없는 야자로, 휘어진 잎이 특징입니다. 밝은 간접광에서 잘 자라며 흙은 고르게 촉촉하게 유지하되 과습은 피하세요. 따뜻한 실내 온도와 중간~높은 습도를 선호합니다."
+    },
+    "id": {
+      "common_name": "Telapak tangan kucing",
+      "description": "Pohon palem yang menggumpal dan tidak berbatang dengan daun melengkung, biasanya ditanam di dalam ruangan dengan cahaya terang dan tidak langsung. Jaga agar campuran pot tetap lembab tetapi tidak tergenang air, dan hindari angin dingin. Ia lebih menyukai suhu ruangan yang hangat dan kelembapan sedang hingga tinggi."
+    },
+    "ru": {
+      "common_name": "Кошачья пальма",
+      "description": "Компактная пальма без ствола с изогнутыми ветвями, обычно выращиваемая в помещении при ярком непрямом освещении. Держите почвенную смесь равномерно влажной, но не переувлажненной, и избегайте холодных сквозняков. Предпочитает теплые комнатные температуры и влажность от умеренной до высокой."
+    },
+    "tr": {
+      "common_name": "Kedi hurması",
+      "description": "Genellikle iç mekanlarda parlak, dolaylı ışık altında yetişen, kavisli yaprakları olan, topaklaşan, gövdesiz bir palmiye. Saksı karışımını eşit derecede nemli tutun, ancak suyla tıkanmayın ve soğuk hava akımlarından kaçının. Sıcak oda sıcaklıklarını ve orta ila yüksek nemi tercih eder."
     }
   },
   "sources": {

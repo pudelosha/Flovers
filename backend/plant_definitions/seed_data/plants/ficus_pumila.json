@@ -40,7 +40,10 @@
           "hi": "तेज़ अप्रत्यक्ष",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "अच्छी जल-निकासी",
           "zh": "排水良好基质",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "हल्की नमी रखें",
           "zh": "保持微湿",
           "ja": "やや湿り気",
-          "ko": "약간 촉촉하게"
+          "ko": "약간 촉촉하게",
+          "id": "Jaga agar tetap sedikit lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "15–27°C",
           "zh": "15–27°C",
           "ja": "15–27°C",
-          "ko": "15–27°C"
+          "ko": "15–27°C",
+          "id": "15–27°C",
+          "ru": "15–27°C",
+          "tr": "15–27°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "मध्यम-उच्च",
           "zh": "中到高湿度",
           "ja": "普通〜高湿度",
-          "ko": "보통~높음"
+          "ko": "보통~높음",
+          "id": "Rata-rata hingga tinggi",
+          "ru": "От среднего до высокого",
+          "tr": "Ortalama yüksek"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "तेज़ लता",
           "zh": "快速攀爬",
           "ja": "成長が早い",
-          "ko": "빠른 덩굴성"
+          "ko": "빠른 덩굴성",
+          "id": "Tanaman merambat cepat tumbuh",
+          "ru": "Быстрорастущее вьющееся растение",
+          "tr": "Hızlı büyüyen sarılıcı"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "जलभराव नहीं",
           "zh": "避免积水",
           "ja": "過湿に注意",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Tidak ada tanah yang basah",
+          "ru": "Никакой сырой почвы",
+          "tr": "Islak toprak yok"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "माइट्स, स्केल",
           "zh": "红蜘蛛与介壳虫",
           "ja": "ハダニ・カイガラムシ",
-          "ko": "응애·깍지벌레"
+          "ko": "응애·깍지벌레",
+          "id": "Tungau, kutu perisai, kutu putih",
+          "ru": "Клещи, щитовки, мучнистые червецы",
+          "tr": "Akar, kabuklu bit, unlu bit"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "담쟁이무화과",
       "description": "Ficus pumila(담쟁이무화과)는 잎을/를 위해 기르는 목질성 관엽식물입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 15–27°C의 온도를 선호합니다. 젖어 있는 무거운 흙을 피하세요."
+    },
+    "id": {
+      "common_name": "Gambar merayap",
+      "description": "Ficus pumila, biasa disebut Creeping fig, merupakan tanaman dedaunan berkayu yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang memiliki drainase yang baik dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu rata-rata tinggi sekitar 15–27°C. Hindari tanah yang basah."
+    },
+    "ru": {
+      "common_name": "Ползучий инжир",
+      "description": "Ficus pumila, обычно называемый ползучим инжиром, представляет собой древесно-лиственное растение, выращиваемое ради его листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте хорошо дренируемую почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Он предпочитает среднюю влажность и температуру около 15 – 27°C. Избегайте сырой почвы."
+    },
+    "tr": {
+      "common_name": "Sürünen incir",
+      "description": "Yaygın olarak Sürünen incir olarak adlandırılan Ficus pumila, yaprakları için yetiştirilen odunsu yapraklı bir bitkidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında, iyi drenajlı bir saksı karışımı ve su kullanın. Ortalamadan yüksek neme ve 15–27°C civarındaki sıcaklıklara tercih eder. Islak topraktan kaçının."
     }
   },
   "sources": {

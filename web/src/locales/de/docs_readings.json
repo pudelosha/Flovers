@@ -5,11 +5,10 @@
       {
         "heading": "Wofür Messwerte da sind",
         "body": [
-          "Unter Messwerte siehst du die IoT-Geräte, die mit deinen Pflanzen verbunden sind, und kannst ihre Einstellungen ändern.",
-          "Die Geräte können Lufttemperatur, Luftfeuchtigkeit, Lichtstärke und Bodenfeuchte an Flovers senden.",
-          "Die Funktion ist für dich gedacht, wenn du eigene Geräte nutzt oder baust, etwa mit Arduino- oder ESP-Platinen, und die Bedingungen deiner Pflanzen über längere Zeit beobachten möchtest.",
-          "Du kannst auch eine Wasserpumpe anschließen. Damit lässt sich Gießen aus der App beauftragen oder automatisch anhand der Bodenfeuchte auslösen.",
-          "Pumpenlaufzeit (Sekunden): Wähle 1–300 Sekunden (Standard: 20). Dieser Wert wird in den erzeugten Gerätecode übernommen. Erzeuge den Code nach einer Änderung erneut und lade ihn auf das Board. Für geplantes Gießen kannst du eine andere Dauer wählen. Auch beim Planen des Gießens sind 20 Sekunden voreingestellt. Bestehende Geräte behalten ihre bisherige Einstellung von 30 Sekunden, bis du sie änderst."
+          "Readings verwaltet Geräte, die mit Ihren Pflanzen verbunden sind, und zeigt deren Temperatur-, Feuchtigkeits-, Licht- und Bodenfeuchtigkeitsmessungen an.",
+          "Es werden zwei Gerätepfade unterstützt: ältere DIY-Boards mit generiertem Arduino-Code und kompatible universelle ESP32-Firmware, die über Bluetooth und ein werkseitiges QR-Label bereitgestellt wird.",
+          "Die universelle Firmware-Implementierung bedeutet nicht, dass Flovers derzeit bestückte Platinen liefert. Die Hardware-Verkabelung, Kalibrierung und physische Pumpenprüfung liegen weiterhin in der Verantwortung des Herstellers.",
+          "Eine Pumpe ist optional. Die automatische Laufzeit beträgt 1–300 Sekunden, der Standardwert ist 20. Eine manuell geplante Bewässerungsanforderung hat ihre eigene Dauer und beträgt standardmäßig ebenfalls 20 Sekunden."
         ]
       },
       {
@@ -44,10 +43,9 @@
       {
         "heading": "Gerätemenü",
         "body": [
-          "Auf jeder Gerätekachel findest du ein Drei-Punkte-Menü.",
-          "Es enthält Messwertverlauf, Pflanzendetails, Gerätedetails, Gerät bearbeiten und Gerät löschen.",
-          "Unter Gerätedetails siehst du die Kennungen des Geräts, die eingeschalteten Sensoren, die Pumpeneinstellungen und den geheimen Schlüssel deines Kontos, den das Gerät verwendet.",
-          "Wenn du ein Gerät löschst, wird es samt seiner Zuordnung zur Pflanze dauerhaft entfernt."
+          "Öffnen Sie das 3-dot-Menü eines Geräts für die verfügbaren Aktionen, einschließlich Verlauf, Anlagendetails, Einrichtung, Bearbeitung und Löschung.",
+          "Das Geräte-Setup enthält Kopplungs- und Synchronisierungssteuerungen. Der Abschnitt „Erweitert“ enthält technische Identitäts- und Diagnosedetails. Geben Sie keine Anmeldeinformationen weiter.",
+          "Nur der Besitzer kann Geräte bearbeiten, Hardware koppeln oder ersetzen, den Kartenzugriff widerrufen oder eine Pumpe steuern. Durch das Teilen einer Anlage werden diese Berechtigungen nicht gewährt."
         ]
       },
       {
@@ -73,37 +71,36 @@
       {
         "heading": "Ein Gerät mit einer Pflanze verbinden",
         "body": [
-          "Wähle Gerät verknüpfen, um ein neues Messgerät einzurichten und einer Pflanze zuzuordnen.",
-          "Bei der Einrichtung legst du Namen, Pflanze, Aktivierungsstatus, Messintervall und Sensoren fest. Du kannst Warnungen bei niedriger Bodenfeuchte sowie E-Mail- und Push-Benachrichtigungen dafür einstellen. Für eine Pumpe kannst du die Pumpenfunktion, den automatischen Start, den Grenzwert für automatisches Gießen und Benachrichtigungen nach dem Gießen festlegen.",
-          "Jedes Gerät erhält einen Device Key. Dein Konto hat außerdem einen Auth Secret Key. Mit diesen Zugangsdaten kann die Platine mit dem Flovers-Server kommunizieren.",
-          "Wähle 1–1440 Minuten (Standard: 60). Erzeuge nach einer Änderung neuen Code und lade ihn auf das Board.",
-          "Stelle die automatische Gießpause im Geräteformular auf 1–32767 Minuten ein; Standard sind 60. Das Board übernimmt sie bei einer späteren Abfrage, und auch der Server prüft sie. AUTO_PUMP_MIN_INTERVAL_MS dient nur als lokaler Ersatzwert."
+          "Fügen Sie einer Anlage, die Sie besitzen, ein logisches Gerät hinzu oder verknüpfen Sie es mit dieser. In der Pflanzen-Dropdown-Liste werden der Pflanzenname und der Standort zusammen angezeigt. Es gibt kein separates Standortfeld.",
+          "Wählen Sie die aktivierten Sensoren und ob das Gerät über eine Wasserpumpe verfügt. Konfigurieren Sie die automatische Bewässerung im Geräte-Setup und nicht im anfänglichen Pflanzenwähler.",
+          "Das Leseintervall beträgt 1–1440 Minuten, der Standardwert ist 60. Eine Warnung wegen fehlender Messwerte beginnt nach dem Doppelten dieser Zeitspanne, ohne dass ein neuer Messwert vorliegt. Die Kachel blinkt rot und E-Mail- oder Push-Benachrichtigungen werden nur gesendet, wenn sie aktiviert sind.",
+          "Ältere generierte Skizzen müssen neu generiert und hochgeladen werden, wenn sich eine in der Skizze kompilierte Einstellung ändert. Kompatible Universalplatinen erhalten unterstützte Laufzeiteinstellungen durch Speichern und Synchronisieren."
         ]
       },
       {
         "heading": "Wie sich das Gerät mit Flovers verbindet",
         "body": [
-          "Das Gerät weist sich mit dem Auth Secret Key, dem Device Key und optional der Device ID aus.",
-          "Zum Senden der Messwerte braucht es keinen Anmeldetoken deines Benutzerkontos. Der Server prüft stattdessen die Gerätezugangsdaten.",
-          "So kann die Platine ihre Messwerte direkt an Flovers senden.",
-          "Der erzeugte Arduino- oder ESP-Code enthält die API-Adressen und Zugangsdaten für das gewählte Gerät. Trage vor dem Übertragen auf die Platine den Namen deines WLANs (SSID) und das Passwort ein."
+          "Ältere DIY-Skizzen verwenden den geheimen Authentifizierungsschlüssel des Kontos und den generierten Geräteschlüssel sowie gegebenenfalls die Geräte-ID.",
+          "Universal-Boards verwenden individuell begrenzte Board-Anmeldeinformationen, die während der vom Eigentümer autorisierten Kopplung erstellt wurden. Legen Sie niemals ein mobiles Anmeldetoken oder ein Kontogeheimnis in einen Fabrik-QR ein.",
+          "Das Board sendet Messwerte und prüft die Backend-Konfiguration und Bewässerungsanfragen. Um diese Backend-gesteuerten Funktionen nutzen zu können, muss die Verbindung bestehen bleiben."
         ]
       },
       {
         "heading": "Geräteeinrichtung",
         "body": [
-          "Unter Geräteeinrichtung findest du die technischen Angaben, mit denen du deine Hardware mit Flovers verbindest.",
-          "Dazu gehören der ingest-Endpunkt zum Senden von Messwerten, der feed-Endpunkt zum Abrufen aktueller Werte, Beispieldaten und der Auth Secret Key deines Kontos. Du kannst dort auch einen neuen Auth Secret Key erzeugen.",
-          "Ein neuer Auth Secret Key macht den bisherigen Schlüssel ungültig. Du musst dann den Code auf allen Geräten aktualisieren, die den alten Schlüssel verwenden."
+          "Das Geräte-Setup zeigt den Kopplungsstatus gefolgt vom Leseintervall an. Save & Sync sendet die gewünschten Einstellungen an das Backend; Die Karte wendet eine Konfigurationsversion an und erkennt sie an.",
+          "Bei einem Offline-Board kann die Synchronisierung ausstehen. Eine gespeicherte Einstellung ist kein Beweis dafür, dass die Hardware sie bereits angewendet hat. Der Status unterscheidet gewünschte und angewendete Konfiguration.",
+          "Pumpenlaufzeit, Abkühlzeit und automatische Bewässerungssteuerung bleiben sichtbar, werden jedoch deaktiviert, wenn das Gerät keine Pumpe hat. Der Bodenfeuchtigkeitsschwellenwert liegt unter dem automatischen Bewässerungsschalter und ist deaktiviert, während die automatische Bewässerung ausgeschaltet ist.",
+          "Erweitern Sie „Erweitert“ für Geräteschlüssel, Hardware-ID, Firmware, letzter Kontakt, letzter Messwert und Diagnosestatus. Ältere Code- und Kontogeheimnis-Tools gelten für ältere DIY-Geräte.",
+          "Verwenden Sie „Gerät koppeln“ für eine kompatible, werkseitig gekennzeichnete Platine. WLAN-Änderung, Austausch und Widerruf sind ausdrückliche Handlungen des Eigentümers. Beim Koppeln oder Ersetzen bleibt die automatische Bewässerung deaktiviert, bis Sie sie bewusst aktivieren."
         ]
       },
       {
         "heading": "Gerätedetails",
         "body": [
-          "Das Fenster Gerätedetails zeigt die Angaben zum ausgewählten Gerät.",
-          "Du findest dort Gerätename, Device Key, Auth Secret Key, zugeordnete Pflanze, eingeschaltete Sensoren und die Angabe, ob eine Wasserpumpe verbunden ist.",
-          "Du kannst dir von hier aus den erzeugten Arduino-Code für dieses Gerät per E-Mail senden. Er steht in der Nachricht und liegt zusätzlich als .ino-Datei bei.",
-          "Der Code berücksichtigt die Geräteeinstellungen: Sensoren, Pumpenfunktion, automatisches Gießen, Device Key, Device ID und Auth Secret Key."
+          "Öffnen Sie für ein älteres DIY-Gerät dessen Geräteinformationen und wählen Sie „E-Mail-Code“, um eine generierte Skizze in der E-Mail und als .ino-Anhang zu erhalten.",
+          "Die Skizze verwendet die Sensor- und Pumpeneinstellungen des Geräts. Geben Sie Ihre WLAN-Daten ein, überprüfen Sie die Pinbelegung und Kalibrierung, kompilieren Sie sie und laden Sie sie für Ihr Board hoch.",
+          "Universalplatinen verwenden stattdessen ihre kompatible Firmware und Werksidentität; Sie benötigen keine neu per E-Mail gesendete Skizze für unterstützte Änderungen der Laufzeiteinstellungen."
         ]
       },
       {
@@ -115,14 +112,14 @@
           "Manuelles Gießen ist unabhängig von der aktuellen Bodenfeuchte, dem Grenzwert für automatisches Gießen und der dafür festgelegten Mindestpause.",
           "Es wird auf deinen ausdrücklichen Wunsch ausgeführt.",
           "Du kannst den Gießauftrag zurücknehmen, solange das Gerät ihn noch nicht abgeholt hat.",
-          "Wähle für manuelles Gießen 1–300 Sekunden und nutze aktuelle generierte Firmware. Automatisches Gießen verwendet weiterhin PUMP_RUN_MS aus dem Sketch. Ein nicht abgeholter manueller Auftrag verfällt nach zwei Stunden."
+          "Wählen Sie für jede manuelle Anforderung 1–300 Sekunden aus. Kompatible Firmware verwendet diese Dauer. Die automatische Bewässerung verwendet die konfigurierte automatische Dauer. Eine nicht abgeholte manuelle Anfrage läuft nach zwei Stunden ab."
         ]
       },
       {
         "heading": "Wann das Gerät Gießaufträge abholt",
         "body": [
           "Der erzeugte Gerätecode regelt getrennt, wann Messwerte gesendet und manuelle Gießaufträge geprüft werden.",
-          "Die erzeugte Firmware sendet standardmäßig alle 60 Minuten. Im Geräteformular sind 1–1440 ganze Minuten möglich. Erzeuge nach einer Änderung neuen Code und lade ihn auf das Board. Manuelle Bewässerungsaufträge werden unabhängig davon standardmäßig jede Minute geprüft.",
+          "Das Standardleseintervall beträgt 60 Minuten. Ältere Skizzen kompilieren dieses Intervall in den Code; Kompatible Universalplatinen erhalten es durch Konfigurationssynchronisation. Die manuelle Bewässerung wird standardmäßig einmal pro Minute separat abgefragt.",
           "Die automatische Bewässerung wird im jeweils eingestellten Messzyklus geprüft.",
           "Auf offene manuelle Gießaufträge prüft es häufiger: standardmäßig einmal pro Minute.",
           "So reagiert es schneller auf deine Aufträge, ohne jede Minute Messwerte senden zu müssen.",
@@ -140,7 +137,7 @@
           "Dafür müssen das Gerät aktiv, die Pumpenfunktion und der Bodenfeuchtesensor eingeschaltet sowie der automatische Pumpenstart aktiviert sein. Außerdem braucht es einen gültigen Grenzwert und die Bestätigung der aktuellen Pumpeneinstellungen durch den Server.",
           "Stelle die automatische Gießpause im Geräteformular auf 1–32767 Minuten ein; Standard sind 60. Das Board übernimmt sie bei einer späteren Abfrage, und auch der Server prüft sie. AUTO_PUMP_MIN_INTERVAL_MS dient nur als lokaler Ersatzwert.",
           "Manuelles Gießen hat Vorrang. Führt das Gerät in einem Zyklus einen manuellen Gießauftrag aus, überspringt es das automatische Gießen in diesem Zyklus.",
-          "Automatische und manuelle Pumpenläufe dauern standardmäßig 20 Sekunden, zulässig sind 1–300 Sekunden. Stelle die automatische Dauer im Geräteformular ein und lade neu erzeugten Code auf die Platine. Die manuelle Dauer wird je Bewässerungsauftrag gewählt."
+          "Die automatische und manuelle Dauer beträgt standardmäßig 20 Sekunden und erlaubt 1–300 Sekunden. Stellen Sie die automatische Laufzeit im Geräte-Setup ein. Unterstützte universelle Firmware synchronisiert es; Ältere Skizzen müssen möglicherweise neu generiert und hochgeladen werden."
         ]
       },
       {
@@ -188,7 +185,7 @@
           "Der erzeugte Code dient als Ausgangspunkt für deine eigene Anpassung, etwa für eine ESP32-Platine.",
           "Er verbindet das Gerät mit dem WLAN, synchronisiert die Zeit, startet die Sensoren, liest sie aus und sendet die Messwerte an den Server. Außerdem prüft er manuelle Gießaufträge und die vom Server vorgegebenen Einstellungen für automatisches Gießen, steuert die Pumpe und meldet den Abschluss.",
           "Das Senden von Messwerten und das Prüfen manueller Gießaufträge erfolgen getrennt.",
-          "Die erzeugte Firmware sendet standardmäßig alle 60 Minuten. Im Geräteformular sind 1–1440 ganze Minuten möglich. Erzeuge nach einer Änderung neuen Code und lade ihn auf das Board. Manuelle Bewässerungsaufträge werden unabhängig davon standardmäßig jede Minute geprüft.",
+          "Das Standardleseintervall beträgt 60 Minuten. Ältere Skizzen kompilieren dieses Intervall in den Code; Kompatible Universalplatinen erhalten es durch Konfigurationssynchronisation. Die manuelle Bewässerung wird standardmäßig einmal pro Minute separat abgefragt.",
           "Prüfe vor dem Hochladen WLAN-Zugang, Pins, Feuchtekalibrierung, PUMP_RUN_MS und Abfrageintervalle. Die Online-Gießpause wird im Geräteformular eingestellt."
         ]
       },
@@ -211,7 +208,7 @@
       {
         "heading": "Ausbleibende Messwerte",
         "body": [
-          "Die Kachel eines aktiven Geräts pulsiert rot, sobald seit der letzten Messung ein eingestelltes Intervall vergangen ist. Hat das Gerät noch nie gesendet, zählt die Zeit ab dem Anlegen. Deaktivierte Geräte lösen diese Warnung nicht aus.",
+          "Das Leseintervall beträgt 1–1440 Minuten, der Standardwert ist 60. Eine Warnung wegen fehlender Messwerte beginnt nach dem Doppelten dieser Zeitspanne, ohne dass ein neuer Messwert vorliegt. Die Kachel blinkt rot und E-Mail- oder Push-Benachrichtigungen werden nur gesendet, wenn sie aktiviert sind.",
           "Unter Gerät hinzufügen/bearbeiten → Mitteilungen kann der Eigentümer E-Mail und Push bei ausbleibenden Messwerten getrennt aktivieren. Beide Optionen sind anfangs aus und unabhängig von Tagesübersichten, Bodenfeuchte- und Bewässerungswarnungen. Der Server prüft jede Minute und sendet pro Ausfall eine Warnung je Kanal. Nach einem neuen Messwert kann ein weiterer Ausfall erneut eine Warnung auslösen. E-Mail- und Push-Warnungen bei fehlenden Messwerten werden erst nach zwei eingestellten Messintervallen ohne Messwert gesendet (z. B. nach 120 Minuten bei einem Intervall von 60 Minuten)."
         ]
       }

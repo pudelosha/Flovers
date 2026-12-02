@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "एरॉयड मिट्टी",
           "zh": "空心菜土壤",
           "ja": "アロイド土",
-          "ko": "아로이드 토양"
+          "ko": "아로이드 토양",
+          "id": "Media aroid gembur, drainase baik",
+          "ru": "Рыхлая дренажная смесь для ароидных",
+          "tr": "Havadar, drenajlı aroid harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम जलिंग",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "22-28°C",
           "zh": "22-28°C",
           "ja": "22-28°C",
-          "ko": "22-28°C"
+          "ko": "22-28°C",
+          "id": "22-28°C",
+          "ru": "22-28°C",
+          "tr": "22-28°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम वृद्धि",
           "zh": "适度生长",
           "ja": "中程度の成長",
-          "ko": "보통 성장"
+          "ko": "보통 성장",
+          "id": "Pertumbuhan sedang",
+          "ru": "Умеренный рост",
+          "tr": "Orta büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "水のやり過ぎを避けてください",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "거대 라피도포라",
       "description": "Rhaphidophora megasperma(거대 라피도포라)는 잎을/를 위해 기르는 덩굴성 천남성과 식물입니다. 밝은 간접광 또는 여과광에 두세요. 통기성 좋은 천남성과 배합토을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 22-28°C의 온도를 선호합니다. 과습을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Rhaphidophora Raksasa",
+      "description": "Rhaphidophora megasperma, biasa disebut Giant Rhaphidophora, adalah tanaman merambat yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan tanah aroid dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 22-28°C. Hindari menyiram secara berlebihan; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Гигантская Рафидофора",
+      "description": "Rhaphidophora megasperma, обычно называемый гигантской рафидофорой, представляет собой вьющееся ароидное растение, выращиваемое из-за его листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте ароидную почву и воду, когда верхний слой почвенной смеси начнет высыхать. Предпочитает более высокую влажность и температуру около 22-28°C. Избегайте чрезмерного полива; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Dev Rhaphidophora",
+      "description": "Yaygın olarak Dev Rhaphidophora olarak adlandırılan Rhaphidophora megasperma, yaprakları için yetiştirilen bir tırmanma aroididir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında aroid toprağı ve su kullanın. Daha yüksek nemi ve 22-28°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

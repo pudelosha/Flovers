@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中くらいの光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "排水良好的土壤",
           "ja": "排水の良い土壌",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी देना",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम कठिनाई",
           "zh": "中等难度",
           "ja": "中程度の難易度",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "12-24°C",
           "zh": "12-24°C",
           "ja": "12-24°C",
-          "ko": "12-24°C"
+          "ko": "12-24°C",
+          "id": "12-24°C",
+          "ru": "12-24°C",
+          "tr": "12-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "适度湿度",
           "ja": "適度な湿度",
-          "ko": "적당한 습도"
+          "ko": "적당한 습도",
+          "id": "Kelembapan sedang",
+          "ru": "Умеренная влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमी से मध्यम वृद्धि",
           "zh": "缓慢至适中生长",
           "ja": "遅いから中程度の成長",
-          "ko": "느리게에서 보통 성장"
+          "ko": "느리게에서 보통 성장",
+          "id": "Lambat hingga sedang",
+          "ru": "От медленного до умеренного",
+          "tr": "Yavaştan orta seviyeye"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि-आधारित कीट",
           "zh": "偶尔有害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "호랑가시나무",
       "description": "호랑가시나무는 가시가 있는 반짝이는 잎과 밝은 빨간색 열매를 가진 인기 있는 상록수입니다."
+    },
+    "id": {
+      "common_name": "Holly",
+      "description": "Holly adalah semak atau pohon cemara yang populer dengan daun berduri mengkilap dan buah beri merah cerah. Ini sering digunakan dalam dekorasi musim dingin dan sebagai pagar tanaman."
+    },
+    "ru": {
+      "common_name": "Холли",
+      "description": "Холли — популярный вечнозеленый кустарник или дерево с колючими блестящими листьями и ярко-красными ягодами. Его часто используют в зимних украшениях и в качестве живой изгороди."
+    },
+    "tr": {
+      "common_name": "Çobanpüskülü",
+      "description": "Holly, dikenli, parlak yaprakları ve parlak kırmızı meyveleri olan popüler, yaprak dökmeyen bir çalı veya ağaçtır. Kış dekorasyonlarında ve çit olarak sıklıkla kullanılır."
     }
   },
   "sources": {

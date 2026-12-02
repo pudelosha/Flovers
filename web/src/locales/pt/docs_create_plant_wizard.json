@@ -13,10 +13,9 @@
       {
         "heading": "Etapa 01 — Escolha a ficha da espécie (opcional)",
         "body": [
-          "Use o campo de busca para procurar a ficha da espécie no catálogo.",
-          "Abaixo da busca há uma lista de plantas de interior comuns para facilitar a escolha.",
-          "Você também pode usar o reconhecimento de plantas: toque no botão de escanear, tire uma foto ou escolha uma da galeria. O sistema mostrará os 3 resultados mais prováveis.",
-          "Ao escolher um resultado, a ficha da espécie será associada à planta que você está adicionando."
+          "O primeiro bloco contém um botão Digitalizar uma planta de largura total e um campo de pesquisa de largura total. O reconhecimento oferece até três definições de candidatos em uma foto.",
+          "As plantas populares aparecem abaixo em uma grade de imagens de duas colunas. Tocar em uma planta popular a seleciona e abre os detalhes de definição na etapa 2.",
+          "Selecionar um resultado de pesquisa seleciona a definição, mas permanece na etapa 1; pressione Próximo para continuar. Vincular uma definição é opcional."
         ]
       },
       {
@@ -29,19 +28,21 @@
       {
         "heading": "Etapa 03 — Escolha a localização (obrigatória)",
         "body": [
-          "Selecione a Localização onde a planta fica, como Cozinha, Sala ou Varanda.",
-          "Você também pode adicionar uma nova Localização nessa etapa.",
-          "No momento, é obrigatório escolher uma Localização para continuar."
+          "Escolha o local onde a planta será guardada (ex.: Cozinha, Sala, Varanda).",
+          "Você também pode adicionar um novo local diretamente nesta etapa.",
+          "No momento, a seleção de um Local é obrigatória para prosseguir.",
+          "O formulário de localização usa o mesmo seletor Interno, Externo e Outros da tela Locais. Você pode criar um local aqui sem sair do assistente."
         ]
       },
       {
         "heading": "Etapa 04 — Luz e orientação (medições opcionais)",
         "body": [
-          "Informe a orientação, a intensidade da luz e a distância da janela.",
-          "Você pode medir a orientação com a bússola do celular, se conceder a permissão necessária.",
-          "A medição automática de luz só funciona em dispositivos Android compatíveis. No iOS, escolhe o nível manualmente. A direção também depende de sensores compatíveis.",
-          "Saltar este passo mantém luz forte indireta, este e 20 cm. Deixar estes valores predefinidos não ajusta, por si só, os intervalos de cuidado.",
-          "O assistente e Editar planta usam abreviaturas locais dos pontos cardeais para que os botões caibam numa linha. Os detalhes da planta mantêm os nomes completos."
+          "Esta etapa ajuda a capturar o contexto de exposição da planta: direção, nível de luz e distância da janela.",
+          "A direção pode ser medida usando a bússola do telefone se as permissões da bússola forem concedidas.",
+          "A medição automática de luz está disponível apenas em dispositivos Android compatíveis. No iOS, selecione o nível de luz manualmente. As leituras da bússola também dependem de hardware compatível.",
+          "Ignorar esta etapa mantém os padrões: luz indireta brilhante, Leste e 20 cm. Deixar esses padrões inalterados não reajusta, por si só, os intervalos de atendimento.",
+          "O assistente e a planta de edição usam rótulos de bússola curtos e localizados para que os botões de direção caibam em uma linha. Os nomes completos das direções permanecem disponíveis nos detalhes da planta.",
+          "Direction usa um seletor segmentado localizado. Medir luz e direção abre uma medição de cinco segundos com uma contagem regressiva e uma barra de progresso. Segure o telefone na horizontal, aponte a borda superior em direção à janela, pressione Medir e aplique o resultado; as seleções manuais permanecem disponíveis."
         ]
       },
       {
@@ -55,7 +56,7 @@
         "heading": "Etapa 06 — Tarefas automáticas (opcional, com ficha da espécie)",
         "body": [
           "Se você associou uma ficha da espécie, o Flovers pode gerar lembretes e tarefas automaticamente a partir das orientações de cuidado.",
-          "Marque a opção principal para ativar a geração automática e escolha os tipos de tarefa, como rega, pulverização, adubação, replantio e cuidados gerais.",
+          "Ative a criação automática de tarefas e escolha os tipos de tarefas recomendados suportados: rega, nebulização, fertilização, poda, cuidado e replantio. Os tipos e intervalos recomendados vêm da definição selecionada; nem toda planta precisa de todo tipo.",
           "Os intervalos sugeridos usam a ficha da espécie e podem considerar a exposição, o vaso e o substrato, quando esses dados estão disponíveis.",
           "Você pode pular esta etapa e criar os lembretes manualmente depois."
         ]

@@ -41,7 +41,10 @@
           "hi": "तेज़, अप्रत्यक्ष",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अम्लीय, जलनिकासी",
           "zh": "酸性排水好",
           "ja": "酸性・水はけ良",
-          "ko": "산성, 배수 좋게"
+          "ko": "산성, 배수 좋게",
+          "id": "Media asam, drainase baik",
+          "ru": "Кислый дренированный субстрат",
+          "tr": "Asidik, iyi drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "मिट्टी नम रखें",
           "zh": "保持微湿",
           "ja": "土を均一に湿らす",
-          "ko": "흙을 촉촉하게"
+          "ko": "흙을 촉촉하게",
+          "id": "Jaga agar tetap lembab secara merata",
+          "ru": "Держите равномерно влажным",
+          "tr": "Eşit derecede nemli tutun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "13–24°C",
           "zh": "13–24°C",
           "ja": "13–24°C",
-          "ko": "13–24°C"
+          "ko": "13–24°C",
+          "id": "13–24°C",
+          "ru": "13–24°C",
+          "tr": "13–24°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "अधिक नमी",
           "zh": "较高湿度",
           "ja": "高めの湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembapan lebih tinggi",
+          "ru": "Повышенная влажность",
+          "tr": "Daha yüksek nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "सदाबहार झाड़ी",
           "zh": "常绿灌木",
           "ja": "常緑低木",
-          "ko": "상록 관목"
+          "ko": "상록 관목",
+          "id": "Semak hijau abadi",
+          "ru": "Вечнозеленый кустарник",
+          "tr": "Yaprak dökmeyen çalı"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "सूखने न दें",
           "zh": "避免干透",
           "ja": "乾かしすぎない",
-          "ko": "건조 금지"
+          "ko": "건조 금지",
+          "id": "Tidak ada tanah kering",
+          "ru": "Нет сухой почвы",
+          "tr": "Kuru toprak yok"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "स्केल, एफिड्स",
           "zh": "介壳虫、蚜虫",
           "ja": "カイガラムシ等",
-          "ko": "깍지벌레, 진딧물"
+          "ko": "깍지벌레, 진딧물",
+          "id": "Kutu perisai, kutu daun",
+          "ru": "Щитовки, тля",
+          "tr": "Kabuklu bit, yaprak biti"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "차나무",
       "description": "Camellia sinensis(차나무)는 잎을/를 위해 기르는 관목입니다. 밝은 간접광 또는 여과광에 두세요. 약산성이고 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 13–24°C의 온도를 선호합니다. 흙이 완전히 마르지 않게 하세요."
+    },
+    "id": {
+      "common_name": "Tanaman teh",
+      "description": "Camellia sinensis, biasa disebut Tanaman teh, merupakan tanaman perdu yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang bersifat asam dan memiliki drainase yang baik serta air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 13–24°C. Hindari tanah kering."
+    },
+    "ru": {
+      "common_name": "Чайное растение",
+      "description": "Camellia sinensis, обычно называемый чайным растением, представляет собой кустарник, выращиваемый ради листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте кислую, хорошо дренированную почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает более высокую влажность и температуру около 13 – 24°C. Избегайте сухой почвы."
+    },
+    "tr": {
+      "common_name": "Çay bitkisi",
+      "description": "Yaygın olarak Çay bitkisi olarak adlandırılan Camellia sinensis, yaprakları için yetiştirilen bir çalıdır. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında asidik, iyi drenajlı bir saksı karışımı ve su kullanın. Daha yüksek nemi ve 13–24°C civarındaki sıcaklıkları tercih eder. Kuru topraktan kaçının."
     }
   },
   "sources": {

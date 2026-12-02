@@ -42,7 +42,10 @@
           "hi": "पूरा सूर्य",
           "zh": "全日照",
           "ja": "直射日光",
-          "ko": "강한 햇빛"
+          "ko": "강한 햇빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "良好な排水",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी देना",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15-25°C",
           "zh": "15-25°C",
           "ja": "15-25°C",
-          "ko": "15-25°C"
+          "ko": "15-25°C",
+          "id": "15-25°C",
+          "ru": "15-25°C",
+          "tr": "15-25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "中等湿度",
           "ja": "中程度の湿度",
-          "ko": "중간 습도"
+          "ko": "중간 습도",
+          "id": "Kelembaban sedang",
+          "ru": "Средняя влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेजी से बढ़ने वाला",
           "zh": "快速生长",
           "ja": "速成型",
-          "ko": "빠르게 자라는"
+          "ko": "빠르게 자라는",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अत्यधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避けてください",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶尔出现的害虫",
           "ja": "時折の害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "보스턴 아이비",
       "description": "보스턴 아이비는 빠르게 자라는 덩굴 식물입니다. 완전한 햇볕과 잘 배수되는 토양에서 자주 물을 주어야 잘 자랍니다."
+    },
+    "id": {
+      "common_name": "Boston Ivy",
+      "description": "Boston Ivy adalah tanaman merambat yang tumbuh cepat. Tanaman ini tumbuh subur di bawah sinar matahari penuh dan tanah yang memiliki drainase baik, dengan penyiraman sedang."
+    },
+    "ru": {
+      "common_name": "Бостон Айви",
+      "description": "Бостонский плющ – быстрорастущее вьющееся растение. Он хорошо растет на солнце и хорошо дренированной почве, при умеренном поливе."
+    },
+    "tr": {
+      "common_name": "Boston Sarmaşığı",
+      "description": "Boston Ivy hızla büyüyen bir tırmanma tesisidir. Tam güneşte ve iyi drenajlı toprakta, orta derecede sulamayla büyür."
     }
   },
   "sources": {

@@ -42,7 +42,10 @@
           "hi": "तेज़, छनित रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "समृद्ध, जलनिकासी",
           "zh": "肥沃且排水好",
           "ja": "肥沃で排水良い",
-          "ko": "비옥, 배수 좋게"
+          "ko": "비옥, 배수 좋게",
+          "id": "Media subur, drainase baik",
+          "ru": "Питательный дренированный субстрат",
+          "tr": "Besinli, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "विकास में नम रखें",
           "zh": "生长期保持湿润",
           "ja": "生育期は湿らせる",
-          "ko": "생장기 촉촉하게"
+          "ko": "생장기 촉촉하게",
+          "id": "Lembab dalam pertumbuhan",
+          "ru": "Влажный в росте",
+          "tr": "Büyümede nemli"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मौसमी सुप्तावस्था",
           "zh": "季节性休眠",
           "ja": "季節の休眠",
-          "ko": "계절 휴면"
+          "ko": "계절 휴면",
+          "id": "Dormansi musiman",
+          "ru": "Сезонный покой",
+          "tr": "Mevsimsel hareketsizlik"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "सामान्य घरेलू",
           "zh": "普通室内湿度",
           "ja": "標準的な室内",
-          "ko": "일반 실내 습도"
+          "ko": "일반 실내 습도",
+          "id": "Rata-rata rumah",
+          "ru": "Средний дом",
+          "tr": "Ortalama ev"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "कंद, 1 पत्ता/वर्ष",
           "zh": "块茎，每年一叶",
           "ja": "球茎、年1葉",
-          "ko": "구경, 연 1잎"
+          "ko": "구경, 연 1잎",
+          "id": "Umbi; 1 daun per tahun",
+          "ru": "Клубень; 1 лист в год",
+          "tr": "Yumrulu; yılda 1 yaprak"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "सड़न का खतरा",
           "zh": "易烂根",
           "ja": "腐りやすい",
-          "ko": "부패 주의"
+          "ko": "부패 주의",
+          "id": "Rawan membusuk",
+          "ru": "Склонен к гниению",
+          "tr": "Çürümeye eğilimli"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶有虫害",
           "ja": "害虫は時々",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "곤약",
       "description": "구경을 만드는 천남성과 식물로, 생장기에 보통 큰 잎 한 장을 내고 이후 휴면에 들어갑니다. 밝은 간접광에서 키우고 생장기에는 흙 표면이 마르기 시작할 때 물을 줍니다. 휴면기에는 물을 크게 줄이고 구경이 젖은 흙에 오래 있지 않게 하세요."
+    },
+    "id": {
+      "common_name": "Konjak",
+      "description": "Aroid berbonggol yang menghasilkan satu daun besar setiap musim tanam dan kemudian tidak aktif. Simpan di tempat yang terang, cahaya tersaring, dan air selama pertumbuhan aktif saat permukaan mulai mengering. Kurangi penyiraman selama dormansi dan hindari meninggalkan umbi di tanah basah."
+    },
+    "ru": {
+      "common_name": "Конжак",
+      "description": "Клубневый ароид, который дает один большой лист каждый вегетационный период, а затем переходит в состояние покоя. Держите при ярком, фильтрованном свете и воде во время активного роста, когда поверхность начинает высыхать. Значительно сократите полив в период покоя и не оставляйте клубень во влажной почве."
+    },
+    "tr": {
+      "common_name": "Konjac",
+      "description": "Her büyüme mevsiminde tek bir büyük yaprak üreten ve daha sonra hareketsiz kalan yumrulu bir aroid. Yüzey kurumaya başladığında aktif büyüme sırasında parlak, filtrelenmiş ışık ve su içinde tutun. Dinlenme döneminde sulamayı büyük ölçüde azaltın ve yumruyu ıslak toprakta bırakmaktan kaçının."
     }
   },
   "sources": {

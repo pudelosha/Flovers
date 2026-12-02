@@ -42,7 +42,10 @@
           "hi": "तेज़ पर परोक्ष",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "समृद्ध, जलनिकासी",
           "zh": "肥沃且排水好",
           "ja": "肥沃で水はけ",
-          "ko": "비옥, 배수 좋게"
+          "ko": "비옥, 배수 좋게",
+          "id": "Media subur, drainase baik",
+          "ru": "Питательный дренированный субстрат",
+          "tr": "Besinli, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "ऊपर सूखने दें",
           "zh": "表土微干再浇",
           "ja": "表土が乾いたら",
-          "ko": "윗흙 마르면 물"
+          "ko": "윗흙 마르면 물",
+          "id": "Biarkan permukaan agak kering",
+          "ru": "Давать верху грунта слегка подсохнуть",
+          "tr": "Harç yüzeyi hafifçe kurusun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "养护中等",
           "ja": "手入れ普通",
-          "ko": "관리 보통"
+          "ko": "관리 보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15–25°C उपयुक्त",
           "zh": "适宜15–25°C",
           "ja": "適温15–25°C",
-          "ko": "15–25°C 적정"
+          "ko": "15–25°C 적정",
+          "id": "15–25°C ideal",
+          "ru": "15–25°C идеально",
+          "tr": "15–25°C ideal"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "अधिक आर्द्रता",
           "zh": "喜较高湿度",
           "ja": "高めの湿度",
-          "ko": "습도 높게"
+          "ko": "습도 높게",
+          "id": "Kelembapan lebih tinggi",
+          "ru": "Повышенная влажность",
+          "tr": "Daha yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "गुच्छेदार पाम",
           "zh": "丛生棕榈",
           "ja": "株立ちヤシ",
-          "ko": "군생 야자"
+          "ko": "군생 야자",
+          "id": "Telapak tangan menggumpal",
+          "ru": "Комкующаяся пальма",
+          "tr": "Topaklanan avuç içi"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अति पानी न दें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari genangan air",
+          "ru": "Избегайте заболачивания",
+          "tr": "Su basmasını önleyin"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "स्पाइडर माइट, स्केल",
           "zh": "红蜘蛛、介壳虫",
           "ja": "ハダニ、カイガラムシ",
-          "ko": "응애, 깍지벌레"
+          "ko": "응애, 깍지벌레",
+          "id": "Tungau laba-laba, kutu perisai",
+          "ru": "Паутинные клещи, щитовки",
+          "tr": "Örümcek akarı, kabuklu bit"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "피쉬테일야자",
       "description": "Caryota mitis(피쉬테일야자)는 잎을/를 위해 기르는 야자식물입니다. 밝은 간접광 또는 여과광에 두세요. 비옥하고 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 15–25°C ideal의 온도를 선호합니다. 젖어 있는 무거운 흙을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Telapak ekor ikan",
+      "description": "Caryota mitis, biasa disebut palem buntut ikan, merupakan palem yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang banyak dan memiliki drainase yang baik serta air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 15–25°C ideal. Hindari genangan air; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Рыбий хвост пальмы",
+      "description": "Caryota mitis, обычно называемая пальмой «Рыбий хвост», — это пальма, выращиваемая из-за ее листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте богатую, хорошо дренируемую почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Он предпочитает более высокую влажность и идеальную температуру около 15 – 25°C. Избегайте заболачивания; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Balık kuyruğu palmiyesi",
+      "description": "Genellikle Balık Kuyruğu palmiyesi olarak adlandırılan Caryota mitis, yaprakları için yetiştirilen bir palmiyedir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında zengin, iyi drenajlı bir saksı karışımı ve su kullanın. İdeal olan 15–25°C civarında daha yüksek nem ve sıcaklıkları tercih eder. Su basmasını önleyin; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

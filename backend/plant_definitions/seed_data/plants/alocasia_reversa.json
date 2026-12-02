@@ -41,7 +41,10 @@
           "hi": "तेज़ परोक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "हवादार एरॉइड मिक्स",
           "zh": "疏松天南星土",
           "ja": "通気性の良い土",
-          "ko": "통기성 좋은 배합토"
+          "ko": "통기성 좋은 배합토",
+          "id": "Media aroid gembur, drainase baik",
+          "ru": "Рыхлая дренажная смесь для ароидных",
+          "tr": "Havadar, drenajlı aroid harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "हल्की नमी रखें",
           "zh": "保持微湿",
           "ja": "軽く湿らせる",
-          "ko": "살짝 촉촉하게"
+          "ko": "살짝 촉촉하게",
+          "id": "Sedikit lembab",
+          "ru": "Слегка влажный",
+          "tr": "Hafif nemli"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "कठिन",
           "zh": "较难养",
           "ja": "やや難しい",
-          "ko": "까다로움"
+          "ko": "까다로움",
+          "id": "Perlu perhatian khusus",
+          "ru": "Требовательный уход",
+          "tr": "Özenli bakım gerekir"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "16–30°C",
           "zh": "16–30°C",
           "ja": "16–30°C",
-          "ko": "16–30°C"
+          "ko": "16–30°C",
+          "id": "16–30°C",
+          "ru": "16–30°C",
+          "tr": "16–30°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "उच्च नमी",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "राइजोम, गुच्छे",
           "zh": "根茎丛生",
           "ja": "根茎で株立ち",
-          "ko": "근경으로 군생"
+          "ko": "근경으로 군생",
+          "id": "Rumpun rimpang",
+          "ru": "Комки корневища",
+          "tr": "Köksap kümeleri"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अधिक पानी न दें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari tanah yang basah",
+          "ru": "Избегайте сырой почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "स्पाइडर माइट्स",
           "zh": "红蜘蛛",
           "ja": "ハダニ",
-          "ko": "응애"
+          "ko": "응애",
+          "id": "Tungau laba-laba",
+          "ru": "Паутинные клещи",
+          "tr": "Örümcek akarı"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "알로카시아 레버사",
       "description": "Alocasia reversa는 보르네오 원산의 열대 아로이드로, 실내에서는 윤기 있는 잎을 감상합니다. 밝은 간접광과 통기성 좋은 배합토를 사용하고, 흙은 살짝 촉촉하게 유지하되 과습은 피하세요. 따뜻한 온도와 높은 습도를 선호하며, 섭취 시 독성이 있습니다."
+    },
+    "id": {
+      "common_name": "Alokasia terbalik",
+      "description": "Alocasia reversa adalah aroid tropis asli Kalimantan, ditanam di dalam ruangan karena dedaunannya yang khas dan berkilau. Berikan cahaya terang dan tidak langsung serta campuran aroid yang lapang, jaga agar media tetap lembab tetapi tidak pernah tergenang air. Kehangatan dan kelembapan yang lebih tinggi mendukung pertumbuhan yang lebih stabil, dan tanaman beracun jika tertelan."
+    },
+    "ru": {
+      "common_name": "Реверса алоказия",
+      "description": "Alocasia reversa — тропический ароид, произрастающий на Борнео, выращиваемый в помещении из-за его характерной блестящей листвы. Обеспечьте яркий, непрямой свет и воздушную ароидную смесь, сохраняя субстрат слегка влажным, но не переувлажненным. Тепло и более высокая влажность способствуют более устойчивому росту, а при проглатывании растение токсично."
+    },
+    "tr": {
+      "common_name": "Ters alocasia",
+      "description": "Alocasia reversa, kendine özgü, parlak yaprakları nedeniyle iç mekanlarda yetiştirilen, Borneo'ya özgü tropikal bir aroiddir. Parlak, dolaylı ışık ve havadar bir aroid karışımı sağlayın, alt tabakayı hafif nemli tutun ancak asla suyla tıkalı tutmayın. Sıcaklık ve daha yüksek nem, daha istikrarlı büyümeyi destekler ve bitki yutulduğunda zehirlidir."
     }
   },
   "sources": {

@@ -6,9 +6,12 @@
   },
   "title": "Sensores, riego y API",
   "lead": [
-    "Aquí verás cómo conectar tus sensores y tu bomba a Flovers y utilizar la API.",
-    "Tu dispositivo puede enviar lecturas, recoger solicitudes de riego de la aplicación y comunicar cuándo ha terminado la bomba.",
-    "El programa Arduino o ESP generado se adapta a los ajustes de tu dispositivo. Si tiene bomba, también controla el riego. Si no, puede limitarse a enviar las medidas."
+    "Esta página documenta cómo los dispositivos IoT se integran con Flovers.",
+    "Los dispositivos pueden enviar lecturas ambientales al backend, verificar si se ha programado un trabajo de riego manual desde la aplicación móvil e informar a Flovers el funcionamiento completo de la bomba.",
+    "Se admiten dos rutas: bocetos de Arduino generados heredados y firmware ESP32 universal compatible con aprovisionamiento BLE.",
+    "El emparejamiento universal utiliza sesiones de emparejamiento autenticadas por el propietario y una identidad de hardware de fábrica. La configuración tiene versiones deseadas y aplicadas, reconocidas por la junta. No hay aprovisionamiento de SoftAP, actualización OTA ni función de riego fuera de línea en esta implementación.",
+    "Las configuraciones de tiempo de ejecución incluyen el intervalo de lectura, la duración de la bomba, el estado de riego automático, el umbral y el enfriamiento. Un tablero fuera de línea puede dejar una actualización pendiente. El emparejamiento y el reemplazo no habilitan automáticamente una bomba.",
+    "Construir un dispositivo requiere verificar el voltaje, el cableado, la calibración, el comportamiento del relé y la protección contra el agua. No confíe en un dispositivo no probado para regar sin supervisión."
   ],
   "firmwareIntro": {
     "title": "Qué hace el programa de tu placa",
@@ -25,7 +28,7 @@
       "comunica el resultado del riego"
     ],
     "defaultTiming": "Por defecto, el programa envía lecturas cada hora y busca solicitudes manuales cada minuto. Así una petición de la aplicación puede ejecutarse sin esperar a la siguiente medición.",
-    "adjustmentNote": "Antes de instalar el programa, introduce los datos de tu Wi-Fi y revisa los pines, la calibración del sensor de suelo y el tiempo de funcionamiento de la bomba. También puedes ajustar los intervalos de medición, búsqueda de solicitudes y la pausa entre riegos automáticos."
+    "adjustmentNote": "Para bocetos de bricolaje antiguos, verifique el Wi-Fi, los pines, la calibración del sensor y la sincronización compilada antes de cargarlos. El firmware universal se proporciona a través de BLE con seguridad 1 y prueba de posesión; Las configuraciones de tiempo de ejecución admitidas se sincronizan desde Configuración del dispositivo. Ninguna de las dos opciones elimina la necesidad de probar el hardware y la seguridad del agua."
   },
   "endpoints": {
     "title": "Direcciones de la API",
@@ -34,7 +37,7 @@
       "direction": "Dispositivo → servidor",
       "desc": [
         "Tu dispositivo envía las medidas de sus sensores a esta dirección.",
-        "El servidor comprueba estas credenciales:",
+        "Los dispositivos heredados se autentican con el secreto de la cuenta y la clave del dispositivo. Los dispositivos universales emparejados utilizan una credencial con ámbito de dispositivo. Nunca coloque las credenciales de cuenta o de inicio de sesión en una etiqueta QR de fábrica.",
         "Los valores se guardan para el dispositivo correspondiente. Puedes enviar temperatura, humedad del aire, luz y humedad del suelo, o solo parte de esas medidas."
       ],
       "authItems": [

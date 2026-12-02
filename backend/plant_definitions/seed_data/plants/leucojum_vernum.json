@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 밝기"
+          "ko": "중간 밝기",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "排水性良好",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬운"
+          "ko": "쉬운",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "10-20°C",
           "zh": "10-20°C",
           "ja": "10-20°C",
-          "ko": "10-20°C"
+          "ko": "10-20°C",
+          "id": "10-20°C",
+          "ru": "10-20°C",
+          "tr": "10-20°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرोक्ष वॉटरिंग से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶尔害虫",
           "ja": "たまに害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "봄 눈송이",
       "description": "Leucojum vernum, 봄 눈송이로 알려진 이 식물은 봄 초기에 피는 섬세한 종 모양의 흰 꽃을 가진 다년생 식물입니다. 잘 배수되는 토양과 적당한 빛에서 잘 자랍니다."
+    },
+    "id": {
+      "common_name": "Kepingan Salju Musim Semi",
+      "description": "Leucojum vernum, dikenal sebagai Spring Snowflake, adalah tanaman tahunan dengan bunga putih halus berbentuk lonceng yang mekar di awal musim semi. Ini tumbuh subur di tanah yang dikeringkan dengan baik dan sinar matahari sedang."
+    },
+    "ru": {
+      "common_name": "Весенняя снежинка",
+      "description": "Leucojum vernum, известный как Весенняя снежинка, представляет собой многолетнее растение с нежными колоколообразными белыми цветами, которые цветут ранней весной. Он хорошо себя чувствует на хорошо дренированной почве и умеренном солнечном свете."
+    },
+    "tr": {
+      "common_name": "Bahar Kar Tanesi",
+      "description": "Bahar Kar Tanesi olarak bilinen Leucojum vernum, ilkbaharın başlarında açan narin, çan şeklindeki beyaz çiçekleri olan çok yıllık bir bitkidir. İyi drenajlı toprakta ve orta derecede güneş ışığında gelişir."
     }
   },
   "sources": {

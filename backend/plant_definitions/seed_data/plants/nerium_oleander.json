@@ -42,7 +42,10 @@
           "hi": "पूर्ण सूर्य",
           "zh": "全日照",
           "ja": "直射日光",
-          "ko": "직사광선"
+          "ko": "직사광선",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好",
           "ja": "排水性良好",
-          "ko": "배수성 좋은"
+          "ko": "배수성 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适度",
           "ja": "中程度",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "20-30°C",
           "zh": "20-30°C",
           "ja": "20-30°C",
-          "ko": "20-30°C"
+          "ko": "20-30°C",
+          "id": "20-30°C",
+          "ru": "20-30°C",
+          "tr": "20-30°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "निम्न",
           "zh": "低",
           "ja": "低",
-          "ko": "낮은"
+          "ko": "낮은",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज़",
           "zh": "快速",
           "ja": "速い",
-          "ko": "빠른"
+          "ko": "빠른",
+          "id": "Cepat",
+          "ru": "Быстро",
+          "tr": "Hızlı"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवसरिक कीट",
           "zh": "偶尔出现害虫",
           "ja": "たまに害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "올레안더",
       "description": "올레안더는 독성이 강한 빠르게 자라는 관목으로 밝고 향기로운 꽃을 가집니다. 완전한 햇빛과 잘 배수되는 토양이 필요합니다."
+    },
+    "id": {
+      "common_name": "Oleander",
+      "description": "Oleander adalah semak beracun yang tumbuh cepat dengan bunga cerah dan harum. Tanaman ini tumbuh subur di bawah sinar matahari penuh dan membutuhkan tanah yang memiliki drainase yang baik."
+    },
+    "ru": {
+      "common_name": "Олеандр",
+      "description": "Олеандр – ядовитый, быстрорастущий кустарник с яркими ароматными цветками. Он хорошо растет на солнце и нуждается в хорошо дренируемой почве."
+    },
+    "tr": {
+      "common_name": "Zakkum",
+      "description": "Zakkum, parlak, hoş kokulu çiçeklere sahip, zehirli, hızlı büyüyen bir çalıdır. Tam güneşte büyür ve iyi drenajlı toprağa ihtiyaç duyar."
     }
   },
   "sources": {

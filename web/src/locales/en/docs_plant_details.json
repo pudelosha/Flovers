@@ -54,10 +54,9 @@
       {
         "heading": "Latest readings",
         "body": [
-          "If the plant is linked to a reading device, the latest sensor readings are displayed directly on this screen.",
-          "Supported readings include air temperature, air humidity, light level, and soil moisture.",
-          "This section shows the most recent values along with the timestamp of the last received reading.",
-          "Tap an individual measurement value or icon to open its history with that metric selected. Tapping the title or background of this tile does not open history."
+          "When a device is linked, Readings shows Latest results, the last reading time, and a table of average, minimum and maximum values for the last 24 hours.",
+          "Tap a reading icon or value to open Readings History for that metric. Where a pump is enabled, Watering shows scheduling controls and the last pump run.",
+          "When no device is linked, the panel explains how to add a device in Readings, request legacy sample code, open charts and use optional pump features. This explanation is not shown for a linked device."
         ]
       },
       {

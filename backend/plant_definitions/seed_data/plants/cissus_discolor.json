@@ -41,7 +41,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अच्छी जल-निकासी मिट्टी",
           "zh": "排水良好土",
           "ja": "水はけの良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "ऊपर सूखे तो पानी दें",
           "zh": "表土干再浇",
           "ja": "表土が乾いたら水やり",
-          "ko": "겉흙 마르면 물"
+          "ko": "겉흙 마르면 물",
+          "id": "Siram saat permukaan media kering",
+          "ru": "Поливать после подсыхания верха грунта",
+          "tr": "Harç yüzeyi kuruyunca sulayın"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "अधिक नमी",
           "zh": "较高湿度",
           "ja": "高めの湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembapan lebih tinggi",
+          "ru": "Повышенная влажность",
+          "tr": "Daha yüksek nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "चढ़ने वाली बेल",
           "zh": "攀援藤本",
           "ja": "つる性",
-          "ko": "덩굴식물"
+          "ko": "덩굴식물",
+          "id": "Tanaman menjuntai atau merambat",
+          "ru": "Лазающее или свисающее растение",
+          "tr": "Sarkan veya sarılıcı bitki"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "गीली मिट्टी से बचें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari tanah yang basah",
+          "ru": "Избегайте сырой почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "माइट्स, मिलीबग",
           "zh": "红蜘蛛、粉蚧",
           "ja": "ハダニ・カイガラムシ",
-          "ko": "응애, 깍지벌레"
+          "ko": "응애, 깍지벌레",
+          "id": "Tungau, kutu putih",
+          "ru": "Клещи, мучнистые червецы",
+          "tr": "Akar, unlu bit"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "렉스 베고니아 덩굴",
       "description": "Cissus discolor는 무늬 잎과 붉은 잎 뒷면이 특징인 덩굴식물입니다. 밝은 간접광에서 키우고 겉흙이 약간 마르면 물을 줍니다. 따뜻하게 관리하고 과습을 피하면 뿌리썩음과 곰팡이 문제를 줄일 수 있습니다."
+    },
+    "id": {
+      "common_name": "Pohon anggur Rex begonia",
+      "description": "Cissus discolor adalah tanaman merambat yang ditanam karena daunnya yang bermotif dan bagian bawah berwarna merah. Berikan cahaya terang dan tidak langsung dan biarkan permukaan tanah agak kering sebelum disiram kembali. Jaga agar tetap hangat dan hindari tanah yang tergenang air untuk mengurangi risiko pembusukan dan jamur."
+    },
+    "ru": {
+      "common_name": "Рекс бегония виноградная",
+      "description": "Cissus discolor — вьющаяся лоза, выращиваемая из-за узорчатых листьев и красной нижней стороны. Обеспечьте яркий непрямой свет и дайте поверхности почвы слегка высохнуть, прежде чем снова поливать. Держите его в тепле и избегайте переувлажнения почвы, чтобы уменьшить риск гниения и плесени."
+    },
+    "tr": {
+      "common_name": "Rex begonya asması",
+      "description": "Cissus discolor, desenli yaprakları ve kırmızı alt kısımlarıyla yetiştirilen tırmanıcı bir asmadır. Parlak, dolaylı ışık sağlayın ve tekrar sulamadan önce toprak yüzeyinin hafifçe kurumasını bekleyin. Çürüme ve küf riskini azaltmak için sıcak tutun ve suya doygun topraktan kaçının."
     }
   },
   "sources": {

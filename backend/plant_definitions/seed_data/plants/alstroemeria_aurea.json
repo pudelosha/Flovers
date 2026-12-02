@@ -42,7 +42,10 @@
           "hi": "तेज़ रोशनी, कुछ धूप",
           "zh": "明亮光, 适度日照",
           "ja": "明るい光, 日なた少し",
-          "ko": "밝은 빛, 약간 햇빛"
+          "ko": "밝은 빛, 약간 햇빛",
+          "id": "Cerah, sedikit sinar matahari",
+          "ru": "Ярко, немного солнца",
+          "tr": "Parlak, biraz güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "उपजाऊ, जलनिकासी",
           "zh": "肥沃, 排水良好",
           "ja": "肥沃で水はけ良い",
-          "ko": "비옥, 배수 좋게"
+          "ko": "비옥, 배수 좋게",
+          "id": "Media subur, drainase baik",
+          "ru": "Питательный дренированный субстрат",
+          "tr": "Besinli, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "हल्की नमी रखें",
           "zh": "保持微湿",
           "ja": "やや湿り気を保つ",
-          "ko": "약간 촉촉하게"
+          "ko": "약간 촉촉하게",
+          "id": "Jaga agar tetap lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "10–25°C",
           "zh": "10–25°C",
           "ja": "10–25°C",
-          "ko": "10–25°C"
+          "ko": "10–25°C",
+          "id": "10–25°C",
+          "ru": "10–25°C",
+          "tr": "10–25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "सामान्य आर्द्रता",
           "zh": "普通湿度",
           "ja": "通常の湿度",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Kelembapan normal",
+          "ru": "Нормальная влажность",
+          "tr": "Normal nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "गुच्छेदार बहुवर्षीय",
           "zh": "丛生多年生",
           "ja": "株立ち多年草",
-          "ko": "군생 다년초"
+          "ko": "군생 다년초",
+          "id": "Menggumpal abadi",
+          "ru": "Комкующийся многолетник",
+          "tr": "Çok yıllık topaklanma"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "जलभराव से बचें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari genangan air",
+          "ru": "Избегайте заболачивания",
+          "tr": "Su basmasını önleyin"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶有虫害",
           "ja": "まれに害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "알스트로메리아",
       "description": "Alstroemeria aurea는 군생하는 다년초로 주황빛 노란 꽃을 피웁니다. 밝은 빛과 약간의 햇빛을 주고 흙은 약간 촉촉하게 유지하되 과습은 피하세요. 수액은 씹을 경우 가벼운 자극을 줄 수 있습니다."
+    },
+    "id": {
+      "common_name": "Bunga bakung Peru",
+      "description": "Alstroemeria aurea adalah tanaman tahunan berbentuk rumpun dengan bunga seperti bunga bakung berwarna oranye-kuning. Berikan cahaya terang dengan sedikit sinar matahari dan jaga agar campuran pot tetap lembab tetapi jangan sampai tergenang air. Getahnya dapat mengiritasi kulit atau mulut sensitif jika dikunyah."
+    },
+    "ru": {
+      "common_name": "Перуанская лилия",
+      "description": "Alstroemeria aurea — многолетнее растение, образующее комки, с оранжево-желтыми цветками, похожими на лилии. Дайте ему яркий свет и немного солнца и держите почвенную смесь слегка влажной, но не переувлажненной. При жевании сок может раздражать чувствительную кожу или ротовую полость."
+    },
+    "tr": {
+      "common_name": "Perulu zambak",
+      "description": "Alstroemeria aurea, turuncu-sarı, zambak benzeri çiçeklere sahip, küme oluşturan çok yıllık bir bitkidir. Biraz güneşle birlikte parlak ışık verin ve saksı karışımını hafif nemli tutun ancak asla suya batırmayın. Özsu çiğnenirse hassas cildi veya ağızları tahriş edebilir."
     }
   },
   "sources": {

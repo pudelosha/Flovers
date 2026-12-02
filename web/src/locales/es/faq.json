@@ -51,7 +51,7 @@
     },
     {
       "q": "¿Se guardan las fotos que envío para identificar plantas?",
-      "a": "No. El servidor las procesa solo para la identificación y no las guarda de forma permanente. Al guardar, la foto se reduce y se sube a un espacio privado del servidor. Solo podéis verla tú y las personas que tengan acceso compartido activo a esta planta."
+      "a": "Las fotografías enviadas únicamente para el reconocimiento de plantas no se guardan como fotografías de su planta o de su diario. Si guarda por separado una foto de una planta o agrega una foto de diario, se cambia su tamaño y se almacena de forma privada en el servidor. Sólo usted y los usuarios con acceso compartido activo a esa planta pueden verla. Los archivos reemplazados y eliminados se limpian; Al eliminar la planta o cuenta también se eliminan sus fotos asociadas a través de ese proceso de limpieza."
     },
     {
       "q": "¿Puedo gestionar varias plantas?",
@@ -87,11 +87,11 @@
     },
     {
       "q": "¿Cada cuánto se actualizan los datos?",
-      "a": "El código generado usa el intervalo del dispositivo, 60 minutos por defecto; el formulario admite de 1 a 1440 minutos enteros. Tras cambiarlo, debes subir el nuevo código. Un programa propio puede enviar datos con más frecuencia, pero siguen almacenándose por horas."
+      "a": "El intervalo de lectura predeterminado es 60 minutos. Los bocetos heredados compilan este intervalo en el código; Las placas universales compatibles lo reciben mediante sincronización de configuración. El riego manual se sondea por separado, una vez por minuto de forma predeterminada. El servidor guarda un registro por hora. Si llegan varias lecturas en la misma hora, actualiza el registro existente en lugar de duplicarlo."
     },
     {
       "q": "¿Qué pasa si mi dispositivo deja de enviar datos?",
-      "a": "La tarjeta de un dispositivo activo pulsa en rojo cuando ha transcurrido el intervalo configurado desde su última lectura. Si nunca ha enviado ninguna, el plazo empieza al crear el dispositivo. Los dispositivos desactivados no generan este aviso. En Añadir/Editar dispositivo → Notificaciones, el propietario puede activar por separado correo y push cuando faltan lecturas. Ambas opciones están desactivadas por defecto y son independientes de los resúmenes diarios y los avisos de humedad o riego. El servidor comprueba cada minuto y envía un aviso por canal para cada interrupción. Una nueva lectura permite avisar de otra interrupción posterior. Las alertas por correo y push por falta de lecturas se envían tras dos intervalos configurados sin lecturas (por ejemplo, tras 120 minutos si el intervalo es de 60 minutos)."
+      "a": "El intervalo de lectura es 1–1440 minutos, por defecto 60. Una advertencia de lectura faltante comienza después del doble de ese intervalo sin una nueva lectura; el mosaico parpadea en rojo y las alertas automáticas o por correo electrónico se envían solo cuando están habilitadas. En Añadir/Editar dispositivo → Notificaciones, el propietario puede activar por separado correo y push cuando faltan lecturas. Ambas opciones están desactivadas por defecto y son independientes de los resúmenes diarios y los avisos de humedad o riego. El servidor comprueba cada minuto y envía un aviso por canal para cada interrupción. Una nueva lectura permite avisar de otra interrupción posterior. Las alertas por correo y push por falta de lecturas se envían tras dos intervalos configurados sin lecturas (por ejemplo, tras 120 minutos si el intervalo es de 60 minutos)."
     },
     {
       "q": "¿Se guardan las lecturas en la nube?",

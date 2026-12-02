@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간광"
+          "ko": "중간광",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "排水良好的土壤",
           "ja": "良好排水土壌",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम जलिंग",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम कठिनाई",
           "zh": "中等难度",
           "ja": "中程度の難易度",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "适中湿度",
           "ja": "中程度の湿度",
-          "ko": "적당한 습도"
+          "ko": "적당한 습도",
+          "id": "Kelembapan sedang",
+          "ru": "Умеренная влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा से मध्यम वृद्धि",
           "zh": "生长缓慢到中等",
           "ja": "遅いから中程度の成長",
-          "ko": "느리거나 보통 성장"
+          "ko": "느리거나 보통 성장",
+          "id": "Pertumbuhan lambat hingga sedang",
+          "ru": "Медленный или умеренный рост",
+          "tr": "Yavaş ve orta düzeyde büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अत्यधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避けてください",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "Hoya obovata",
       "description": "Hoya obovata는 매력적인 두꺼운 둥근 잎을 가진 덩굴 식물입니다. 그것은 중간 정도의 실내 빛과 배수가 좋은 토양에서 잘 자라며 적당한 물주기가 필요합니다."
+    },
+    "id": {
+      "common_name": "Obovate Hoya",
+      "description": "Hoya obovata merupakan tanaman trailing dengan daun bulat yang menarik, berdaging. Tanaman ini tumbuh subur di cahaya dalam ruangan sedang dan tanah dengan drainase baik, sehingga membutuhkan penyiraman secukupnya."
+    },
+    "ru": {
+      "common_name": "Обовате Хойя",
+      "description": "Hoya obovata — висячее растение с привлекательными, мясистыми, круглыми листьями. Он хорошо себя чувствует при умеренном освещении в помещении и хорошо дренированной почве, требующей умеренного полива."
+    },
+    "tr": {
+      "common_name": "Obovat Hoya",
+      "description": "Hoya obovata çekici, etli, yuvarlak yaprakları olan, takip eden bir bitkidir. Orta derecede sulama gerektiren, orta derecede iç mekan ışığı ve iyi drenajlı toprakta büyür."
     }
   },
   "sources": {

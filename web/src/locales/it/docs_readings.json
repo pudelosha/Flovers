@@ -5,11 +5,10 @@
       {
         "heading": "A cosa servono le Misurazioni",
         "body": [
-          "Nella schermata Misurazioni controlli i dispositivi IoT collegati alle tue piante e ne modifichi le impostazioni.",
-          "I dispositivi possono inviare a Flovers temperatura e umidità dell’aria, intensità della luce e umidità del terreno.",
-          "Questa funzione è pensata per chi usa o costruisce i propri dispositivi, per esempio con schede Arduino o ESP, e vuole seguire nel tempo le condizioni in cui crescono le piante.",
-          "Puoi anche collegare una pompa dell’acqua per richiedere un’annaffiatura dall’app o attivare quella automatica in base all’umidità del terreno.",
-          "Durata della pompa (secondi): Scegli da 1 a 300 secondi (predefinito: 20). Questo valore viene inserito nel codice generato per il dispositivo. Dopo una modifica, genera di nuovo il codice e caricalo sulla scheda. Per un’annaffiatura programmata puoi scegliere una durata diversa. Anche l’annaffiatura programmata ha una durata predefinita di 20 secondi. I dispositivi esistenti mantengono i precedenti 30 secondi finché non li modifichi."
+          "Readings gestisce i dispositivi collegati alle piante che possiedi e ne visualizza le misurazioni di temperatura, umidità, luce e umidità del suolo.",
+          "Sono supportati due percorsi del dispositivo: schede fai-da-te legacy che utilizzano il codice Arduino generato e firmware ESP32 universale compatibile fornito tramite Bluetooth e un'etichetta QR di fabbrica.",
+          "L'implementazione universale del firmware non significa che Flovers attualmente fornisca schede assemblate. Il cablaggio dell'hardware, la calibrazione e il test fisico della pompa rimangono responsabilità del costruttore.",
+          "Una pompa è facoltativa. Il tempo di esecuzione automatico è 1–300 secondi, predefinito 20. Una richiesta di irrigazione programmata manualmente ha una propria durata, anch'essa impostata per impostazione predefinita su 20 secondi."
         ]
       },
       {
@@ -44,10 +43,9 @@
       {
         "heading": "Menu del dispositivo",
         "body": [
-          "Ogni riquadro ha un menu con i tre puntini.",
-          "Trovi Cronologia misurazioni, Dettagli pianta, Dettagli dispositivo, Modifica dispositivo ed Elimina dispositivo.",
-          "In Dettagli dispositivo trovi gli identificativi del dispositivo, i sensori attivi, le impostazioni della pompa e la chiave segreta dell’account usata dal dispositivo.",
-          "L’eliminazione rimuove definitivamente il dispositivo e il suo collegamento alla pianta."
+          "Aprire il menu con i punti 3 di un dispositivo per le azioni disponibili, tra cui cronologia, dettagli dell'impianto, configurazione, modifica ed eliminazione.",
+          "La configurazione del dispositivo contiene controlli di accoppiamento e sincronizzazione. La sua sezione Avanzata contiene identità tecniche e dettagli diagnostici; non condividere le credenziali.",
+          "Solo il proprietario può modificare i dispositivi, associare o sostituire l'hardware, revocare l'accesso alla scheda o controllare una pompa. La condivisione di una pianta non garantisce queste autorizzazioni."
         ]
       },
       {
@@ -73,37 +71,36 @@
       {
         "heading": "Collegare un dispositivo a una pianta",
         "body": [
-          "Scegli Collega dispositivo per aggiungere un nuovo dispositivo di misurazione e associarlo a una pianta.",
-          "Durante la configurazione scegli nome, pianta, stato attivo o disattivato, frequenza delle misurazioni e sensori. Puoi impostare gli avvisi di bassa umidità del terreno e le relative notifiche e-mail e push. Se usi una pompa, puoi attivarne il supporto, l’avvio automatico, la soglia di umidità e le notifiche al termine dell’annaffiatura.",
-          "Ogni dispositivo riceve una Device Key. Il tuo account ha anche una Auth Secret Key. Queste credenziali permettono alla scheda di comunicare con il server di Flovers.",
-          "Scegli da 1 a 1440 minuti (valore predefinito: 60). Dopo una modifica, genera il codice aggiornato e caricalo sulla scheda.",
-          "Imposta la pausa tra irrigazioni automatiche nel modulo del dispositivo: 1–32767 minuti, con 60 come valore predefinito. La scheda la riceve a una successiva richiesta e anche il server la controlla. AUTO_PUMP_MIN_INTERVAL_MS è solo un valore locale di ripiego."
+          "Aggiungi o collega un dispositivo logico a un impianto di tua proprietà. Il menu a discesa della pianta mostra insieme il nome e la posizione della pianta; non esiste un campo di posizione separato.",
+          "Scegli i sensori abilitati e se il dispositivo include una pompa dell'acqua. Configurare l'irrigazione automatica in Configurazione dispositivo anziché nel selettore iniziale dell'impianto.",
+          "L'intervallo di lettura è 1–1440 minuti, predefinito 60. Un avviso di lettura mancante inizia dopo il doppio dell'intervallo senza una nuova lettura; il riquadro lampeggia in rosso e gli avvisi tramite e-mail o push vengono inviati solo quando abilitati.",
+          "Gli schizzi generati in precedenza devono essere rigenerati e caricati quando un'impostazione compilata nello schizzo cambia. Le schede universali compatibili ricevono le impostazioni di runtime supportate tramite Salva e sincronizza."
         ]
       },
       {
         "heading": "Come il dispositivo si collega a Flovers",
         "body": [
-          "Il dispositivo si identifica con la Auth Secret Key, la Device Key ed eventualmente il Device ID.",
-          "Per inviare i dati non serve un token di accesso del tuo account. Il server verifica le credenziali del dispositivo.",
-          "In questo modo la scheda può inviare le misurazioni direttamente a Flovers.",
-          "Il codice Arduino o ESP generato contiene gli indirizzi API e le credenziali del dispositivo scelto. Prima di caricarlo sulla scheda, inserisci il nome della tua rete Wi-Fi (SSID) e la password."
+          "Gli schizzi fai-da-te legacy utilizzano la chiave segreta di autenticazione dell'account e la chiave del dispositivo generata, con l'ID del dispositivo dove richiesto.",
+          "Le schede universali utilizzano credenziali della scheda con ambito individuale stabilite durante l'associazione autorizzata dal proprietario. Non inserire mai un token di accesso mobile o un segreto dell'account in un QR di fabbrica.",
+          "La scheda invia letture e controlla la configurazione del backend e le richieste di irrigazione. Deve rimanere connesso per utilizzare queste funzionalità controllate dal backend."
         ]
       },
       {
         "heading": "Configurazione dispositivo",
         "body": [
-          "In Configurazione dispositivo trovi le informazioni tecniche per collegare l’hardware a Flovers.",
-          "Sono disponibili l’endpoint ingest per inviare i dati, l’endpoint feed per recuperare gli ultimi valori, esempi dei dati da inviare e la Auth Secret Key dell’account. Puoi anche generare una nuova Auth Secret Key.",
-          "La nuova Auth Secret Key rende inutilizzabile quella precedente. Devi quindi aggiornare il codice su tutti i dispositivi che usano la vecchia chiave."
+          "La configurazione del dispositivo mostra lo stato di associazione seguito dall'intervallo di lettura. Salva e sincronizza invia le impostazioni desiderate al backend; la scheda applica e riconosce una versione di configurazione.",
+          "Una scheda offline può lasciare la sincronizzazione in sospeso. Un'impostazione salvata non è la prova che l'hardware l'abbia già applicata. Lo stato distingue la configurazione desiderata da quella applicata.",
+          "Il tempo di funzionamento della pompa, il raffreddamento e i controlli di irrigazione automatica rimangono visibili ma disabilitati quando il dispositivo non è dotato di pompa. La soglia dell'umidità del suolo è al di sotto dell'attivazione dell'irrigazione automatica ed è disabilitata mentre l'irrigazione automatica è disattivata.",
+          "Espandi Avanzate per chiave dispositivo, ID hardware, firmware, ultimo contatto, ultima lettura e stato diagnostico. Il codice legacy e gli strumenti segreti dell'account si applicano ai dispositivi fai-da-te legacy.",
+          "Utilizzare Associa dispositivo per una scheda compatibile con etichetta di fabbrica. Modifica Wi-Fi, sostituzione e revoca sono azioni esplicite del proprietario. L'associazione o la sostituzione lascia l'irrigazione automatica disabilitata finché non la abiliti deliberatamente."
         ]
       },
       {
         "heading": "Dettagli dispositivo",
         "body": [
-          "La finestra Dettagli dispositivo mostra le informazioni del dispositivo selezionato.",
-          "Trovi nome, Device Key, Auth Secret Key, pianta associata, sensori attivi e l’indicazione dell’eventuale pompa collegata.",
-          "Da qui puoi inviarti per e-mail il codice Arduino generato per il dispositivo. Lo ricevi nel testo del messaggio e come allegato .ino.",
-          "Il codice tiene conto delle impostazioni del dispositivo: sensori, supporto per la pompa, annaffiatura automatica, Device Key, Device ID e Auth Secret Key."
+          "Per un dispositivo fai-da-te legacy, apri le informazioni sul dispositivo e scegli Codice e-mail per ricevere uno schizzo generato nell'e-mail e come allegato .ino.",
+          "Lo schizzo utilizza il sensore del dispositivo e le impostazioni della pompa. Fornisci i dettagli del tuo Wi-Fi, controlla le assegnazioni dei pin e la calibrazione, quindi compilalo e caricalo per la tua scheda.",
+          "Le schede universali utilizzano invece il firmware compatibile e l'identità di fabbrica; non necessitano di uno schizzo appena inviato via email per le modifiche alle impostazioni di runtime supportate."
         ]
       },
       {
@@ -115,14 +112,14 @@
           "L’annaffiatura manuale non dipende dall’umidità attuale del terreno, dalla soglia automatica o dalla pausa minima prevista per l’annaffiatura automatica.",
           "Viene eseguita su tua richiesta esplicita.",
           "Puoi annullare la richiesta prima che il dispositivo la riceva.",
-          "Per l’irrigazione manuale scegli da 1 a 300 secondi e usa il firmware generato aggiornato. L’irrigazione automatica continua a usare PUMP_RUN_MS nello sketch. Una richiesta manuale non ritirata scade dopo due ore."
+          "Scegli 1–300 secondi per ogni richiesta manuale. Il firmware compatibile utilizza tale durata. L'irrigazione automatica utilizza la durata automatica configurata. Una richiesta manuale non raccolta scade dopo due ore."
         ]
       },
       {
         "heading": "Quando il dispositivo controlla le richieste",
         "body": [
           "Il codice generato gestisce separatamente l’invio delle misurazioni e il controllo delle richieste di annaffiatura manuale.",
-          "Il firmware generato invia letture ogni 60 minuti per impostazione predefinita. Nel modulo del dispositivo puoi scegliere da 1 a 1440 minuti interi, poi generare e caricare il codice aggiornato. Le richieste di irrigazione manuale vengono controllate separatamente, di norma ogni minuto.",
+          "L'intervallo di lettura predefinito è 60 minuti. Gli schizzi legacy compilano questo intervallo nel codice; le schede universali compatibili lo ricevono tramite la sincronizzazione della configurazione. Per impostazione predefinita, l'irrigazione manuale viene interrogata separatamente, una volta al minuto.",
           "Le condizioni per l’irrigazione automatica vengono controllate durante il ciclo di lettura configurato.",
           "Controlla più spesso le richieste manuali in attesa: di norma una volta al minuto.",
           "Così può rispondere più rapidamente alle tue richieste senza inviare misurazioni ogni minuto.",
@@ -140,7 +137,7 @@
           "Per funzionare servono un dispositivo attivo, il supporto per la pompa, il sensore di umidità del terreno e l’avvio automatico attivati, una soglia valida e la conferma del server sulle impostazioni attuali della pompa.",
           "Imposta la pausa tra irrigazioni automatiche nel modulo del dispositivo: 1–32767 minuti, con 60 come valore predefinito. La scheda la riceve a una successiva richiesta e anche il server la controlla. AUTO_PUMP_MIN_INTERVAL_MS è solo un valore locale di ripiego.",
           "L’annaffiatura manuale ha la precedenza. Se viene eseguita durante un ciclo, quella automatica viene saltata per quel ciclo.",
-          "La durata automatica e manuale della pompa è di 20 secondi per impostazione iniziale, con un intervallo di 1–300 secondi. Imposta la durata automatica nel modulo del dispositivo, poi genera e carica il nuovo codice sulla scheda. Quella manuale si sceglie per ogni richiesta."
+          "Le durate automatiche e manuali sono impostate per impostazione predefinita su 20 secondi e consentono 1–300 secondi. Imposta il runtime automatico in Configurazione dispositivo. Il firmware universale supportato lo sincronizza; potrebbe essere necessario rigenerare e caricare gli schizzi legacy."
         ]
       },
       {
@@ -188,7 +185,7 @@
           "Il codice generato è un punto di partenza da adattare alla tua scheda, per esempio ESP32.",
           "Gestisce il collegamento Wi-Fi, la sincronizzazione dell’ora, l’avvio dei sensori, la lettura dei valori e l’invio al server. Controlla anche le richieste manuali e le impostazioni automatiche gestite dal server, aziona la pompa e conferma il completamento.",
           "L’invio delle misurazioni e il controllo delle richieste manuali avvengono separatamente.",
-          "Il firmware generato invia letture ogni 60 minuti per impostazione predefinita. Nel modulo del dispositivo puoi scegliere da 1 a 1440 minuti interi, poi generare e caricare il codice aggiornato. Le richieste di irrigazione manuale vengono controllate separatamente, di norma ogni minuto.",
+          "L'intervallo di lettura predefinito è 60 minuti. Gli schizzi legacy compilano questo intervallo nel codice; le schede universali compatibili lo ricevono tramite la sincronizzazione della configurazione. Per impostazione predefinita, l'irrigazione manuale viene interrogata separatamente, una volta al minuto.",
           "Prima del caricamento controlla Wi-Fi, pin, calibrazione dell’umidità, PUMP_RUN_MS e intervalli di controllo. Configura la pausa automatica online nel modulo del dispositivo."
         ]
       },
@@ -211,7 +208,7 @@
       {
         "heading": "Letture mancanti",
         "body": [
-          "Il riquadro di un dispositivo attivo pulsa in rosso quando dall’ultima lettura è trascorso l’intervallo impostato. Se non è mai arrivata una lettura, il tempo parte dalla creazione del dispositivo. I dispositivi disattivati non generano questo avviso.",
+          "L'intervallo di lettura è 1–1440 minuti, predefinito 60. Un avviso di lettura mancante inizia dopo il doppio dell'intervallo senza una nuova lettura; il riquadro lampeggia in rosso e gli avvisi tramite e-mail o push vengono inviati solo quando abilitati.",
           "In Aggiungi/Modifica dispositivo → Notifiche, il proprietario può attivare separatamente email e push per le letture mancanti. Entrambe le opzioni sono inizialmente disattivate e indipendenti dai riepiloghi giornalieri e dagli avvisi di umidità o irrigazione. Il server controlla ogni minuto e invia un avviso per canale per ogni interruzione. Dopo una nuova lettura, un’ulteriore interruzione può generare un altro avviso. Gli avvisi email e push per letture mancanti vengono inviati solo dopo due intervalli configurati senza letture (ad esempio, dopo 120 minuti con un intervallo di 60 minuti)."
         ]
       }

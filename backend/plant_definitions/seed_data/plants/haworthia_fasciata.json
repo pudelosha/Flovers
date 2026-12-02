@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "排水良好",
-          "ko": "배수 좋음"
+          "ko": "배수 좋음",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "अल्पकालिक पानी देना",
           "zh": "不常浇水",
           "ja": "頻繁に水やりしない",
-          "ko": "불규칙한 물주기"
+          "ko": "불규칙한 물주기",
+          "id": "Jarang",
+          "ru": "Нечасто",
+          "tr": "seyrek"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "देखभाल में आसान",
           "zh": "易于护理",
           "ja": "育てやすい",
-          "ko": "돌보기 쉬운"
+          "ko": "돌보기 쉬운",
+          "id": "Mudah dirawat",
+          "ru": "Легко ухаживать",
+          "tr": "Bakımı kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15-25°C",
           "zh": "15-25°C",
           "ja": "15-25°C",
-          "ko": "15-25°C"
+          "ko": "15-25°C",
+          "id": "15-25°C",
+          "ru": "15-25°C",
+          "tr": "15-25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "निम्न",
           "zh": "低",
           "ja": "低い",
-          "ko": "낮음"
+          "ko": "낮음",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा विकास",
           "zh": "生长缓慢",
           "ja": "成長が遅い",
-          "ko": "성장 느림"
+          "ko": "성장 느림",
+          "id": "Tumbuh lambat",
+          "ru": "Медленно растущий",
+          "tr": "Yavaş büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرो पानी न दें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기 금지"
+          "ko": "과도한 물주기 금지",
+          "id": "Tidak ada penyiraman yang berlebihan",
+          "ru": "Нет чрезмерного полива",
+          "tr": "Aşırı sulama yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि के कीट",
           "zh": "偶尔害虫",
           "ja": "時折の害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "얼룩말 식물",
       "description": "Haworthia fasciata(얼룩말 식물)는 잎을/를 위해 기르는 다육식물입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 다시 물 주기 전에 흙이 충분히 마르게 하세요. 낮은 습도와 약 15-25°C의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Tanaman Zebra",
+      "description": "Haworthia fasciata, biasa disebut Tanaman Zebra, merupakan tanaman sukulen yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang memiliki drainase yang baik dan biarkan campuran pot mengering dengan baik sebelum disiram lagi. Ia lebih menyukai kelembapan dan suhu rendah sekitar 15-25°C. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Зебра Завод",
+      "description": "Haworthia fasciata, обычно называемый растением зебра, представляет собой суккулент, выращиваемый из-за его листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте хорошо дренируемую почвенную смесь и дайте ей хорошо высохнуть, прежде чем снова поливать. Предпочитает низкую влажность и температуру около 15-25°C. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Zebra Fabrikası",
+      "description": "Yaygın olarak Zebra Bitkisi olarak adlandırılan Haworthia fasciata, yaprakları için yetiştirilen etli bir bitkidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. İyi drenajlı bir saksı karışımı kullanın ve tekrar sulamadan önce saksı karışımının iyice kurumasını bekleyin. Düşük nemi ve 15-25°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

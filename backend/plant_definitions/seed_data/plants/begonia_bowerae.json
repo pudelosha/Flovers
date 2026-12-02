@@ -41,7 +41,10 @@
           "hi": "तेज़ अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "समृद्ध, जल-निकासी",
           "zh": "疏松排水好",
           "ja": "水はけの良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media subur, drainase baik",
+          "ru": "Питательный дренированный субстрат",
+          "tr": "Besinli, iyi drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "हल्की नमी रखें",
           "zh": "保持微湿",
           "ja": "やや湿り気",
-          "ko": "약간 촉촉하게"
+          "ko": "약간 촉촉하게",
+          "id": "Jaga agar tetap sedikit lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18–24°C, ठंड नहीं",
           "zh": "18–24°C，怕冷",
           "ja": "18–24°C、寒さNG",
-          "ko": "18–24°C, 냉해 주의"
+          "ko": "18–24°C, 냉해 주의",
+          "id": "18–24°C, tidak dingin",
+          "ru": "18–24°C, без холода",
+          "tr": "18–24°C, soğuk yok"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "अधिक नमी पसंद",
           "zh": "喜高湿度",
           "ja": "高湿度が好み",
-          "ko": "습도 높게"
+          "ko": "습도 높게",
+          "id": "Menyukai kelembapan yang lebih tinggi",
+          "ru": "Любит повышенную влажность",
+          "tr": "Daha yüksek nemi sever"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "सघन, राइजोम वाली",
           "zh": "紧凑匍匐根茎",
           "ja": "コンパクト根茎性",
-          "ko": "콤팩트 근경성"
+          "ko": "콤팩트 근경성",
+          "id": "Kompak, rhizomatous",
+          "ru": "Компактный, корневищный.",
+          "tr": "Kompakt, rizomatöz"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अधिक पानी न दें",
           "zh": "忌积水",
           "ja": "過湿を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari tanah yang basah",
+          "ru": "Избегайте сырой почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "मिलीबग, माइट्स",
           "zh": "粉蚧、螨",
           "ja": "コナカイガラ・ダニ",
-          "ko": "깍지벌레, 응애"
+          "ko": "깍지벌레, 응애",
+          "id": "Kutu putih, tungau",
+          "ru": "Мучнистые червецы, клещи",
+          "tr": "Unlu bit, akar"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "아이래시 베고니아",
       "description": "Begonia bowerae(아이래시 베고니아)는 잎을/를 위해 기르는 베고니아입니다. 밝은 간접광 또는 여과광에 두세요. 비옥하고 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 18–24°C, no cold의 온도를 선호합니다. 젖어 있는 무거운 흙을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Begonia bulu mata",
+      "description": "Begonia bowerae, biasa disebut Eyelash begonia, merupakan tanaman begonia yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang banyak dan memiliki drainase yang baik serta air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 18–24°C, tidak dingin. Hindari tanah yang basah; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Ресничная бегония",
+      "description": "Begonia bowerae, обычно называемая бегонией Ресничной, представляет собой растение бегонии, выращиваемое ради листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте богатую, хорошо дренированную почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Он предпочитает более высокую влажность и температуру около 18–24°C, без холода. Избегайте сырой почвы; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Kirpik begonyası",
+      "description": "Yaygın olarak Kirpik begonyası olarak adlandırılan Begonia bowerae, yaprakları için yetiştirilen bir begonya bitkisidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında zengin, iyi drenajlı bir saksı karışımı ve su kullanın. Daha yüksek nemi ve 18–24°C civarındaki sıcaklıkları tercih eder, soğuk yoktur. Islak topraktan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

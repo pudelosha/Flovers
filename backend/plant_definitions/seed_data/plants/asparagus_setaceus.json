@@ -41,7 +41,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "जलनिकासी वाली मिट्टी",
           "zh": "排水良好基质",
           "ja": "水はけの良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "हल्की नमी रखें",
           "zh": "保持微湿",
           "ja": "やや湿り気を保つ",
-          "ko": "약간 촉촉하게"
+          "ko": "약간 촉촉하게",
+          "id": "Jaga agar tetap lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "13–24°C",
           "zh": "13–24°C",
           "ja": "13–24°C",
-          "ko": "13–24°C"
+          "ko": "13–24°C",
+          "id": "13–24°C",
+          "ru": "13–24°C",
+          "tr": "13–24°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "मध्यम से अधिक",
           "zh": "中等到高湿",
           "ja": "普通〜高湿度",
-          "ko": "보통~높은 습도"
+          "ko": "보통~높은 습도",
+          "id": "Rata-rata hingga lembab",
+          "ru": "От среднего до влажного",
+          "tr": "Ortalama ila nemli"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "तेज़, लटकने वाली",
           "zh": "生长快、蔓生",
           "ja": "生長早い、つる性",
-          "ko": "빠름, 늘어짐"
+          "ko": "빠름, 늘어짐",
+          "id": "Cepat, tertinggal",
+          "ru": "Быстрый, тянущийся",
+          "tr": "Hızlı, takip eden"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "धूप/पानी भराव न हो",
           "zh": "避强光与积水",
           "ja": "直射日光と過湿NG",
-          "ko": "강한 햇빛·과습 피함"
+          "ko": "강한 햇빛·과습 피함",
+          "id": "Tidak terik matahari, tidak basah",
+          "ru": "Ни жаркого солнца, ни сырости",
+          "tr": "Sıcak güneş yok, ıslaklık yok"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "मकड़ी कण, माहू",
           "zh": "红蜘蛛、蚜虫",
           "ja": "ハダニ、アブラムシ",
-          "ko": "응애, 진딧물"
+          "ko": "응애, 진딧물",
+          "id": "Tungau laba-laba, kutu daun",
+          "ru": "Паутинные клещи, тля",
+          "tr": "Örümcek akarı, yaprak biti"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "아스파라거스 펀",
       "description": "Asparagus setaceus(아스파라거스 펀)는 잎줄기을/를 위해 기르는 깃털 같은 잎의 식물입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 13–24°C의 온도를 선호합니다. 젖어 있는 무거운 흙을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "pakis asparagus",
+      "description": "Asparagus setaceus, biasa disebut pakis Asparagus, merupakan tanaman pakis yang ditanam untuk diambil daunnya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang memiliki drainase yang baik dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu ruangan rata-rata sekitar 13–24°C. Hindari terik matahari, jangan basah; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Спаржевый папоротник",
+      "description": "Asparagus setaceus, обычно называемый спаржевым папоротником, представляет собой папоротник, выращиваемый ради листьев. Поместите его в яркий, непрямой или фильтрованный свет. Используйте хорошо дренируемую почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает среднюю комнатную влажность и температуру около 13–24°C. Избегайте жаркого солнца, не сырости; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Kuşkonmaz eğreltiotu",
+      "description": "Yaygın olarak Kuşkonmaz eğreltiotu olarak adlandırılan Asparagus setaceus, yaprakları için yetiştirilen bir eğrelti otudur. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında, iyi drenajlı bir saksı karışımı ve su kullanın. Ortalama oda nemini ve 13–24°C civarındaki sıcaklıkları tercih eder. Sıcak güneşten kaçının, ıslak değil; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

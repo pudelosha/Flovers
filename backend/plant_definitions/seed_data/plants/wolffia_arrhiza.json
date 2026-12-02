@@ -42,7 +42,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "日なた",
-          "ko": "직사광"
+          "ko": "직사광",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "मिट्टी नहीं; जलीय",
           "zh": "无土；水生",
           "ja": "土不要；水生",
-          "ko": "흙 없음; 수생"
+          "ko": "흙 없음; 수생",
+          "id": "Tidak ada tanah; akuatik",
+          "ru": "Нет почвы; водный",
+          "tr": "Toprak yok; suda yaşayan"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "उथला पानी रखें",
           "zh": "保持浅水",
           "ja": "浅水を保つ",
-          "ko": "얕은 물 유지"
+          "ko": "얕은 물 유지",
+          "id": "Simpan di perairan dangkal",
+          "ru": "Держите на мелководье",
+          "tr": "Sığ suda tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "कठिन",
           "zh": "困难",
           "ja": "難しい",
-          "ko": "어려운"
+          "ko": "어려운",
+          "id": "Sulit dirawat",
+          "ru": "Сложный уход",
+          "tr": "Bakımı zor"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "गर्म तापमान",
           "zh": "温暖的温度",
           "ja": "暖かい温度",
-          "ko": "따뜻한 온도"
+          "ko": "따뜻한 온도",
+          "id": "Suhu hangat",
+          "ru": "Теплая температура",
+          "tr": "Sıcak sıcaklık"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "जलीय पौधा",
           "zh": "水生植物",
           "ja": "水生植物",
-          "ko": "수생식물"
+          "ko": "수생식물",
+          "id": "Tanaman air",
+          "ru": "Водное растение",
+          "tr": "Su bitkisi"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा वृद्धि",
           "zh": "生长缓慢",
           "ja": "成長が遅い",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "물 음식",
       "description": "Wolffia arrhiza(물 음식)는 관상 가치을/를 위해 기르는 관상식물입니다. 매우 밝고 약간의 직사광이 드는 곳에 두세요. 배수가 좋은 흙을 사용하고 흙을 살짝 촉촉하게 유지하되 물이 고이지 않게 하세요. 중간 정도의 습도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Tepung air",
+      "description": "Wolffia arrhiza, biasa disebut Watermeal, merupakan tanaman air terapung yang ditanam untuk tanaman hias. Tempatkan di tempat yang sangat terang dengan sedikit sinar matahari langsung. Jangan gunakan tanah; akuatik dan jaga agar campuran pot tetap lembab tanpa membiarkannya tergenang air. Ia lebih menyukai kelembapan tanaman air. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Водяная мука",
+      "description": "Wolffia arrhiza, обычно называемый водяной мукой, представляет собой плавающее водное растение, выращиваемое для декоративного роста. Поместите его на очень яркий свет, под прямые солнечные лучи. Не используйте почву; водные растения и держите почвенную смесь слегка влажной, не оставляя ее переувлажненной. Предпочитает влажность водных растений. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Su unu",
+      "description": "Yaygın olarak Su Unu olarak adlandırılan Wolffia arrhiza, süs amaçlı büyümesi için yetiştirilen yüzen bir su bitkisidir. Doğrudan güneş ışığı alan, çok parlak bir ışığa yerleştirin. Toprak kullanmayın; su ve saksı karışımını suyla dolu bırakmadan hafifçe nemli tutun. Sudaki bitki nemini tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

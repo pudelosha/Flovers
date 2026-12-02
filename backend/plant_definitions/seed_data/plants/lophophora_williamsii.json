@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 조명"
+          "ko": "중간 조명",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好",
           "ja": "排水性の良い",
-          "ko": "배수 잘되는"
+          "ko": "배수 잘되는",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "कम",
           "zh": "低",
           "ja": "低い",
-          "ko": "낮은"
+          "ko": "낮은",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "20-30°C",
           "zh": "20-30°C",
           "ja": "20-30°C",
-          "ko": "20-30°C"
+          "ko": "20-30°C",
+          "id": "20-30°C",
+          "ru": "20-30°C",
+          "tr": "20-30°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम",
           "zh": "低",
           "ja": "低い",
-          "ko": "낮은"
+          "ko": "낮은",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमे बढ़ने वाला",
           "zh": "生长缓慢",
           "ja": "成長が遅い",
-          "ko": "느리게 자라는"
+          "ko": "느리게 자라는",
+          "id": "Tumbuh lambat",
+          "ru": "Медленнорастущий",
+          "tr": "Yavaş büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अत्यधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔出现的害虫",
           "ja": "時々発生する害虫",
-          "ko": "가끔 나타나는 해충"
+          "ko": "가끔 나타나는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "페요테",
       "description": "Lophophora williamsii, 또는 페요테는 정신 활성 특성으로 알려진 작은 가시 없는 선인장입니다. 멕시코와 텍사스가 원산지이며 건조하고 메마른 환경에서 자랍니다."
+    },
+    "id": {
+      "common_name": "Peyote",
+      "description": "Lophophora williamsii, atau Peyote, adalah kaktus kecil tak bertulang yang dikenal karena sifat psikoaktifnya. Tanaman ini berasal dari Meksiko dan Texas dan tumbuh subur di kondisi kering dan gersang."
+    },
+    "ru": {
+      "common_name": "Пейот",
+      "description": "Lophophora williamsii, или Пейот, — небольшой бесхребетный кактус, известный своими психоактивными свойствами. Он произрастает в Мексике и Техасе и растет в сухих, засушливых условиях."
+    },
+    "tr": {
+      "common_name": "Peyote",
+      "description": "Lophophora williamsii veya Peyote, psikoaktif özellikleriyle bilinen küçük, omurgasız bir kaktüstür. Meksika ve Teksas'a özgüdür ve kuru, kurak koşullarda büyür."
     }
   },
   "sources": {

@@ -40,7 +40,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "日なた",
-          "ko": "양지"
+          "ko": "양지",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "अच्छी जल-निकासी",
           "zh": "排水良好",
           "ja": "水はけ良い",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "नम, पर पानी न भरे",
           "zh": "保持微湿",
           "ja": "やや湿り気",
-          "ko": "촉촉하게"
+          "ko": "촉촉하게",
+          "id": "Bahkan kelembapan",
+          "ru": "Даже влага",
+          "tr": "Eşit nem"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "ふつう",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "18–24°C",
           "zh": "18–24°C",
           "ja": "18–24°C",
-          "ko": "18–24°C"
+          "ko": "18–24°C",
+          "id": "18–24°C",
+          "ru": "18–24°C",
+          "tr": "18–24°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "较高湿度",
           "ja": "やや高湿度",
-          "ko": "다소 높은 습도"
+          "ko": "다소 높은 습도",
+          "id": "Kelembapan lebih tinggi",
+          "ru": "Повышенная влажность",
+          "tr": "Daha yüksek nem"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "छोटा पेड़",
           "zh": "小乔木",
           "ja": "小さな樹",
-          "ko": "작은 나무"
+          "ko": "작은 나무",
+          "id": "Pohon kecil",
+          "ru": "Маленькое дерево",
+          "tr": "Küçük ağaç"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी नहीं",
           "zh": "避免积水",
           "ja": "過湿に注意",
-          "ko": "과습 금지"
+          "ko": "과습 금지",
+          "id": "Tidak ada tanah yang basah",
+          "ru": "Никакой сырой почвы",
+          "tr": "Islak toprak yok"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "स्केल, स्पाइडर माइट",
           "zh": "介壳虫/红蜘蛛",
           "ja": "カイガラムシ等",
-          "ko": "깍지벌레, 응애"
+          "ko": "깍지벌레, 응애",
+          "id": "Kutu perisai, tungau laba-laba",
+          "ru": "Щитовки, паутинные клещи",
+          "tr": "Kabuklu bit, örümcek akarı"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "만다린 오렌지",
       "description": "Citrus reticulata(만다린 오렌지)는 수형과 잎을/를 위해 기르는 나무입니다. 매우 밝고 약간의 직사광이 드는 곳에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 18–24°C의 온도를 선호합니다. 젖어 있는 무거운 흙을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "jeruk mandarin",
+      "description": "Citrus reticulata, biasa disebut jeruk Mandarin, merupakan pohon yang ditanam untuk wadah panen. Tempatkan di tempat yang sangat terang dengan sedikit sinar matahari langsung. Gunakan campuran pot yang memiliki drainase yang baik dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 18–24°C. Hindari tanah yang basah; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Мандарин апельсин",
+      "description": "Citrus reticulata, обычно называемый мандарином, — это дерево, выращиваемое для сбора урожая в контейнерах. Поместите его на очень яркий свет, под прямые солнечные лучи. Используйте хорошо дренируемую почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает более высокую влажность и температуру около 18 – 24°C. Избегайте сырой почвы; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "mandalina",
+      "description": "Yaygın olarak Mandalina portakalı olarak adlandırılan Citrus reticulata, konteyner hasadı için yetiştirilen bir ağaçtır. Doğrudan güneş ışığı alan, çok parlak bir ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında, iyi drenajlı bir saksı karışımı ve su kullanın. 18–24°C civarında daha yüksek nem ve sıcaklıkları tercih eder. Islak topraktan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

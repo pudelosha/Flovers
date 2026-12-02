@@ -41,7 +41,10 @@
           "hi": "तेज़ अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अच्छी जल-निकासी",
           "zh": "疏松排水好",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "ऊपर सूखने दें",
           "zh": "表土干再浇",
           "ja": "表土乾いたら水",
-          "ko": "겉흙 마르면 물"
+          "ko": "겉흙 마르면 물",
+          "id": "Siram saat permukaan media kering",
+          "ru": "Поливать после подсыхания верха грунта",
+          "tr": "Harç yüzeyi kuruyunca sulayın"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "नमी पसंद",
           "zh": "喜湿润",
           "ja": "湿度が好き",
-          "ko": "습도 선호"
+          "ko": "습도 선호",
+          "id": "Menyukai kelembapan",
+          "ru": "Любит влажность",
+          "tr": "Nemi sever"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमा–मध्यम",
           "zh": "慢到中等",
           "ja": "遅め〜普通",
-          "ko": "느림~보통"
+          "ko": "느림~보통",
+          "id": "Lambat – sedang",
+          "ru": "Медленный–средний",
+          "tr": "Yavaş-orta"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "ठंडी हवा से बचें",
           "zh": "避免冷风与积水",
           "ja": "寒風と過湿NG",
-          "ko": "찬바람·과습 주의"
+          "ko": "찬바람·과습 주의",
+          "id": "Hindari aliran udara langsung",
+          "ru": "Избегать сквозняков",
+          "tr": "Hava akımından koruyun"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "माइट्स, स्केल",
           "zh": "红蜘蛛、介壳虫",
           "ja": "ハダニ・カイガラムシ",
-          "ko": "응애·깍지벌레"
+          "ko": "응애·깍지벌레",
+          "id": "Tungau, kutu perisai",
+          "ru": "Клещи, щитовки",
+          "tr": "Akar, kabuklu bit"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "가주마루",
       "description": "Ficus microcarpa 는 열대성 무화과류로 실내에서는 작은 나무나 분재로 키웁니다. 밝은 간접광에서 키우고 겉흙이 마르면 물을 줍니다. 따뜻한 온도를 선호하며 습도가 높으면 더 잘 자랍니다."
+    },
+    "id": {
+      "common_name": "beringin Cina",
+      "description": "Ficus microcarpa adalah buah ara tropis yang sering ditanam di dalam ruangan sebagai pohon kecil atau bonsai. Simpan di tempat yang terang dan tidak langsung, serta air saat permukaan campuran mengering. Ia lebih menyukai suhu hangat dan mendapat manfaat dari kelembapan yang lebih tinggi."
+    },
+    "ru": {
+      "common_name": "Китайский баньян",
+      "description": "Ficus microcarpa — тропический инжир, который часто выращивают в помещении как небольшое деревце или бонсай. Держите его при ярком непрямом свете и поливайте, когда поверхность смеси высохнет. Он предпочитает теплые температуры и извлекает выгоду из более высокой влажности."
+    },
+    "tr": {
+      "common_name": "Çin banyanı",
+      "description": "Ficus microcarpa, genellikle iç mekanlarda küçük bir ağaç veya bonsai olarak yetiştirilen tropik bir incirdir. Karışımın yüzeyi kuruyunca parlak, dolaylı ışık ve su altında tutun. Sıcak sıcaklıkları tercih eder ve daha yüksek nemden yararlanır."
     }
   },
   "sources": {

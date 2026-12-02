@@ -42,7 +42,10 @@
           "hi": "पूरी धूप",
           "zh": "充足阳光",
           "ja": "直射日光",
-          "ko": "완전한 햇빛"
+          "ko": "완전한 햇빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मृदा",
           "zh": "排水良好",
           "ja": "良好な排水",
-          "ko": "배수가 잘 되는"
+          "ko": "배수가 잘 되는",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适度",
           "ja": "適度",
-          "ko": "적당히"
+          "ko": "적당히",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15-25°C",
           "zh": "15-25°C",
           "ja": "15-25°C",
-          "ko": "15-25°C"
+          "ko": "15-25°C",
+          "id": "15-25°C",
+          "ru": "15-25°C",
+          "tr": "15-25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Средний",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अत्यधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधारणीय कीट",
           "zh": "偶尔害虫",
           "ja": "時々発生する害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "석류",
       "description": "석류는 지중해 지역 원산의 열매를 맺는 관목입니다. 덥고 햇볕이 잘 드는 곳에서 잘 자라며, 적당한 물주기가 필요합니다."
+    },
+    "id": {
+      "common_name": "buah delima",
+      "description": "Delima adalah semak penghasil buah yang berasal dari wilayah Mediterania. Ini tumbuh subur di iklim panas dengan paparan sinar matahari penuh dan penyiraman sedang."
+    },
+    "ru": {
+      "common_name": "Гранат",
+      "description": "Гранат – плодоносящий кустарник, произрастающий в Средиземноморском регионе. Он хорошо себя чувствует в жарком климате при ярком солнечном свете и умеренном поливе."
+    },
+    "tr": {
+      "common_name": "Nar",
+      "description": "Nar, Akdeniz bölgesine özgü meyve veren bir çalıdır. Tam güneş ışığına maruz kalan ve ılımlı sulama ile sıcak iklimlerde büyür."
     }
   },
   "sources": {

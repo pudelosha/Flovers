@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 조명"
+          "ko": "중간 조명",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "良好排水的土壤",
           "ja": "排水の良い土",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नियमित रूप से पानी दें",
           "zh": "定期浇水",
           "ja": "定期的に水をやる",
-          "ko": "정기적으로 물 주기"
+          "ko": "정기적으로 물 주기",
+          "id": "Siram secara teratur",
+          "ru": "Регулярно поливайте",
+          "tr": "Düzenli olarak su"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेजी से वृद्धि",
           "zh": "快速生长",
           "ja": "速い成長",
-          "ko": "빠른 성장"
+          "ko": "빠른 성장",
+          "id": "Pertumbuhan cepat",
+          "ru": "Быстрый рост",
+          "tr": "Hızlı büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "水のやりすぎに注意",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधिक कीट",
           "zh": "偶尔出现害虫",
           "ja": "たまに害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "수분민트",
       "description": "Mentha aquatica, 수분민트로 알려진 이 식물은 강한 성장력과 향기를 자랑하는 허브입니다. 습기 있는 배수 좋은 토양에서 잘 자라며 요리 및 약용으로 널리 사용됩니다."
+    },
+    "id": {
+      "common_name": "air mint",
+      "description": "Mentha aquatica, dikenal sebagai Water Mint, adalah ramuan kuat dan aromatik. Tanaman ini tumbuh subur di tanah yang lembab dan memiliki drainase yang baik dan umumnya digunakan dalam aplikasi kuliner dan pengobatan."
+    },
+    "ru": {
+      "common_name": "Водяная мята",
+      "description": "Mentha aquatica, известный как Водяная мята, представляет собой мощную и ароматную траву. Он хорошо растет на влажных, хорошо дренированных почвах и широко используется в кулинарии и медицинских целях."
+    },
+    "tr": {
+      "common_name": "Su Nane",
+      "description": "Su Nanesi olarak bilinen Mentha aquatica, güçlü ve aromatik bir bitkidir. Nemli, iyi drenajlı topraklarda gelişir ve mutfak ve tıbbi uygulamalarda yaygın olarak kullanılır."
     }
   },
   "sources": {

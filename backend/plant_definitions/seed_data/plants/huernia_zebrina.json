@@ -41,7 +41,10 @@
           "hi": "अप्रत्यक्ष प्रकाश",
           "zh": "间接光",
           "ja": "間接光",
-          "ko": "간접광"
+          "ko": "간접광",
+          "id": "Cahaya tidak langsung",
+          "ru": "Непрямой свет",
+          "tr": "Dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "良好的排水土壤",
           "ja": "排水性の良い土",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "सावधानी से पानी देना",
           "zh": "适量浇水",
           "ja": "控えめに水を与える",
-          "ko": "적당히 물을 주기"
+          "ko": "적당히 물을 주기",
+          "id": "Air secukupnya",
+          "ru": "Поливайте экономно",
+          "tr": "Az miktarda su"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम कठिनाई",
           "zh": "中等难度",
           "ja": "中程度の難易度",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "20-30°C",
           "zh": "20-30°C",
           "ja": "20-30°C",
-          "ko": "20-30°C"
+          "ko": "20-30°C",
+          "id": "20-30°C",
+          "ru": "20-30°C",
+          "tr": "20-30°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "नमीयता कम",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "저습도"
+          "ko": "저습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीरे बढ़ने वाला",
           "zh": "生长缓慢",
           "ja": "成長が遅い",
-          "ko": "느리게 자라는"
+          "ko": "느리게 자라는",
+          "id": "Tumbuh lambat",
+          "ru": "Медленнорастущий",
+          "tr": "Yavaş büyüyen"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "水やり過多を避ける",
-          "ko": "과도한 물주기를 피하기"
+          "ko": "과도한 물주기를 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "अवधि कीट",
           "zh": "偶尔的害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "라이프세이버 식물",
       "description": "Huernia zebrina, 또는 라이프세이버 식물은 다육질 줄기와 고리 모양의 줄무늬 꽃을 가진 느리게 자라는 다육식물입니다. 밝은 간접광을 좋아하고 물은 적게 필요합니다."
+    },
+    "id": {
+      "common_name": "Tanaman Penyelamat",
+      "description": "Huernia zebrina, juga dikenal sebagai Tanaman Penyelamat, adalah tanaman sukulen yang tumbuh lambat dengan batang berdaging dan bunga bergaris berbentuk cincin. Tanaman ini tumbuh subur dalam cahaya terang dan tidak langsung dan membutuhkan sedikit penyiraman."
+    },
+    "ru": {
+      "common_name": "Спасательный завод",
+      "description": "Huernia zebrina, также известный как Растение-Спасатель, представляет собой медленнорастущий суккулент с мясистыми стеблями и кольцеобразными полосатыми цветками. Он хорошо себя чувствует при ярком, непрямом освещении и требует минимального полива."
+    },
+    "tr": {
+      "common_name": "Cankurtaran Bitki",
+      "description": "Cankurtaran Bitki olarak da bilinen Huernia zebrina, etli sapları ve halka şeklinde, çizgili çiçekleri olan, yavaş büyüyen, etli bir bitkidir. Parlak, dolaylı ışıkta büyür ve minimum sulama gerektirir."
     }
   },
   "sources": {

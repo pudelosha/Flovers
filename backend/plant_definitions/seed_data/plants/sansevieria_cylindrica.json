@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好",
           "ja": "良好な排水",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "कम पानी की आवश्यकता",
           "zh": "低水需求",
           "ja": "水分が少ない",
-          "ko": "적은 물 요구"
+          "ko": "적은 물 요구",
+          "id": "Kebutuhan air rendah",
+          "ru": "Низкая потребность в воде",
+          "tr": "Düşük su ihtiyacı"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "आसान देखभाल",
           "zh": "易于照顾",
           "ja": "簡単なケア",
-          "ko": "쉬운 관리"
+          "ko": "쉬운 관리",
+          "id": "Perawatan mudah",
+          "ru": "Легкий уход",
+          "tr": "Kolay bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम आर्द्रता",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा विकास",
           "zh": "生长缓慢",
           "ja": "成長が遅い",
-          "ko": "성장 느림"
+          "ko": "성장 느림",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "水やり過ぎに注意",
-          "ko": "과습 주의"
+          "ko": "과습 주의",
+          "id": "Tidak ada penyiraman yang berlebihan",
+          "ru": "Нет чрезмерного полива",
+          "tr": "Aşırı sulama yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "샌세베리아 실린드리카",
       "description": "샌세베리아 실린드리카, 일명 뱀 식물은 강한 실내 식물입니다. 낮은 조명과 드문 물 주기를 견딜 수 있어 초보자에게 적합합니다."
+    },
+    "id": {
+      "common_name": "Tanaman Ular",
+      "description": "Sansevieria cylindrica, umumnya dikenal sebagai Tanaman Ular, merupakan tanaman dalam ruangan yang kuat. Tanaman ini tahan terhadap cahaya redup dan penyiraman yang jarang, sehingga ideal untuk pemula."
+    },
+    "ru": {
+      "common_name": "Змеиный завод",
+      "description": "Sansevieria cylindrica, широко известный как Змеиное растение, — выносливое комнатное растение. Он переносит слабое освещение и нечастый полив, что делает его идеальным для новичков."
+    },
+    "tr": {
+      "common_name": "Yılan Bitkisi",
+      "description": "Yaygın olarak Yılan Bitkisi olarak bilinen Sansevieria cylindrica, dayanıklı bir iç mekan bitkisidir. Düşük ışığı ve seyrek sulamayı tolere eder, bu da onu yeni başlayanlar için ideal kılar."
     }
   },
   "sources": {

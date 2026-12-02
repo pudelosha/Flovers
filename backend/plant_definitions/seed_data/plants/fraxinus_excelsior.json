@@ -42,7 +42,10 @@
           "hi": "पूरा सूरज",
           "zh": "全日照",
           "ja": "日なた",
-          "ko": "양지"
+          "ko": "양지",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "नम, जलनिकासी",
           "zh": "湿润排水好",
           "ja": "湿り気と排水",
-          "ko": "촉촉 배수 양호"
+          "ko": "촉촉 배수 양호",
+          "id": "Media lembap, drainase baik",
+          "ru": "Влажный дренированный субстрат",
+          "tr": "Nemli, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मिट्टी नम रखें",
           "zh": "保持均匀湿润",
           "ja": "均一に湿らせる",
-          "ko": "고르게 촉촉"
+          "ko": "고르게 촉촉",
+          "id": "Jaga agar tetap lembab secara merata",
+          "ru": "Держите равномерно влажным",
+          "tr": "Eşit derecede nemli tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "कठिन (पेड़)",
           "zh": "较难（乔木）",
           "ja": "難しい（樹木）",
-          "ko": "어려움(나무)"
+          "ko": "어려움(나무)",
+          "id": "Sulit; berupa pohon",
+          "ru": "Сложный уход за деревом",
+          "tr": "Zor; ağaç formunda"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "ठंडा समशीतोष्ण",
           "zh": "温带偏凉",
           "ja": "冷涼な温帯",
-          "ko": "서늘한 온대"
+          "ko": "서늘한 온대",
+          "id": "Beriklim sejuk",
+          "ru": "Прохладный умеренный",
+          "tr": "Soğuk ılıman"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम नमी",
           "zh": "中等湿度",
           "ja": "平均的な湿度",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Kelembaban rata-rata",
+          "ru": "Средняя влажность",
+          "tr": "Ortalama nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज़, बड़ा पेड़",
           "zh": "生长快、乔木",
           "ja": "成長早い高木",
-          "ko": "빠른 큰 나무"
+          "ko": "빠른 큰 나무",
+          "id": "Pohon yang cepat dan besar",
+          "ru": "Быстрое, большое дерево",
+          "tr": "Hızlı, büyük ağaç"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "सूखने न दें",
           "zh": "避免干旱",
           "ja": "乾燥を避ける",
-          "ko": "건조 피하기"
+          "ko": "건조 피하기",
+          "id": "Hindari kekeringan",
+          "ru": "Избегайте засухи",
+          "tr": "Kuraklıktan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "आमतौर पर कम कीट",
           "zh": "一般少虫害",
           "ja": "害虫は少なめ",
-          "ko": "해충 드묾"
+          "ko": "해충 드묾",
+          "id": "Jarang terserang hama",
+          "ru": "Редко поражается вредителями",
+          "tr": "Zararlılar nadir görülür"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "유럽물푸레나무",
       "description": "Fraxinus excelsior 는 유럽과 서아시아 원산의 큰 낙엽 교목입니다. 양지와 촉촉하지만 배수가 좋은 중성~알칼리성 토양을 선호합니다. 화분에서는 겉흙이 마르기 시작할 때 물을 주고 매우 밝은 곳에 둡니다."
+    },
+    "id": {
+      "common_name": "abu Eropa",
+      "description": "Fraxinus excelsior adalah pohon gugur besar yang berasal dari Eropa dan Asia Barat. Ia lebih menyukai sinar matahari penuh dan tanah lembab, berdrainase baik, netral hingga basa. Dalam wadah, siram saat permukaan mulai mengering dan simpan di tempat yang sangat terang dan bersuhu sejuk."
+    },
+    "ru": {
+      "common_name": "европейский ясень",
+      "description": "Fraxinus excelsior — большое лиственное дерево, произрастающее в Европе и Западной Азии. Предпочитает полное солнце и влажные, хорошо дренированные, нейтральные или щелочные почвы. В контейнере поливайте, когда поверхность начнет высыхать, и храните ее в очень светлом, прохладном месте."
+    },
+    "tr": {
+      "common_name": "Avrupa külü",
+      "description": "Fraxinus excelsior, Avrupa ve Batı Asya'ya özgü, yaprak döken büyük bir ağaçtır. Tam güneşi ve nemli, iyi drenajlı, nötr ve alkali toprakları tercih eder. Bir kapta, yüzeyi kurumaya başlayınca sulayın ve çok aydınlık, serin-ılıman bir yerde saklayın."
     }
   },
   "sources": {

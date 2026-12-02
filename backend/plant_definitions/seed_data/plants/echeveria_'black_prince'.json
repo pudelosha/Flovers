@@ -40,7 +40,10 @@
           "hi": "तेज़ रोशनी",
           "zh": "强光",
           "ja": "明るい光",
-          "ko": "밝은 빛"
+          "ko": "밝은 빛",
+          "id": "Cahaya terang",
+          "ru": "Яркий свет",
+          "tr": "Parlak ışık"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "कैक्टस मिक्स",
           "zh": "仙人掌土",
           "ja": "多肉用土",
-          "ko": "다육이 흙"
+          "ko": "다육이 흙",
+          "id": "Media kaktus dan sukulen",
+          "ru": "Смесь для кактусов и суккулентов",
+          "tr": "Kaktüs ve sukulent harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水やり",
-          "ko": "완전 건조 후 물"
+          "ko": "완전 건조 후 물",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "かんたん",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "10–30°C",
           "zh": "10–30°C",
           "ja": "10–30°C",
-          "ko": "10–30°C"
+          "ko": "10–30°C",
+          "id": "10–30°C",
+          "ru": "10–30°C",
+          "tr": "10–30°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "कम नमी",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमी रोसेट",
           "zh": "缓慢莲座",
           "ja": "ゆっくりロゼット",
-          "ko": "느린 로제트"
+          "ko": "느린 로제트",
+          "id": "Roset lambat",
+          "ru": "Медленная розетка",
+          "tr": "Yavaş rozet"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "सड़न का खतरा",
           "zh": "易腐烂",
           "ja": "腐りやすい",
-          "ko": "부패에 약함"
+          "ko": "부패에 약함",
+          "id": "Rawan membusuk",
+          "ru": "Склонен к гниению",
+          "tr": "Çürümeye eğilimli"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "मिलीबग, माइट",
           "zh": "粉蚧、螨",
           "ja": "カイガラムシ・ダニ",
-          "ko": "깍지벌레, 응애"
+          "ko": "깍지벌레, 응애",
+          "id": "Kutu putih, tungau",
+          "ru": "Мучнистые червецы, клещи",
+          "tr": "Unlu bit, akar"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "블랙 프린스 에케베리아",
       "description": "짙은 색 잎의 로제트형 다육으로 컴팩트한 형태가 특징입니다. 매우 밝은 빛과 배수가 좋은 다육용 흙을 사용하고, 흙이 완전히 마른 뒤에만 물을 주세요. 추위와 서리를 피하세요."
+    },
+    "id": {
+      "common_name": "Echeveria Pangeran Hitam",
+      "description": "Sukulen roset berdaun gelap ditanam karena bentuk dan warnanya yang kompak. Berikan cahaya yang sangat terang dan campuran kaktus yang memiliki drainase yang tajam, dan sirami hanya setelah tanah benar-benar kering. Jaga agar tetap hangat dan lindungi dari embun beku."
+    },
+    "ru": {
+      "common_name": "Эчеверия Черного принца",
+      "description": "Темнолистный розеточный суккулент, выращиваемый из-за компактной формы и цвета. Обеспечьте кактусу очень яркий свет и резко дренирующую смесь, а поливайте только после полного высыхания почвы. Держите его в тепле и защищайте от мороза."
+    },
+    "tr": {
+      "common_name": "Kara Prens echeveria",
+      "description": "Kompakt formu ve rengi nedeniyle yetiştirilen koyu yapraklı rozet etli bir bitkidir. Çok parlak ışık ve keskin bir şekilde drenaj yapan kaktüs karışımı sağlayın ve ancak toprak tamamen kuruduktan sonra su sağlayın. Sıcak tutun ve dondan koruyun."
     }
   },
   "sources": {

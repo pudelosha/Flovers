@@ -6,9 +6,12 @@
   },
   "title": "Sensoren, Gießen und API",
   "lead": [
-    "Hier erfährst du, wie du Sensoren und eine Pumpe mit Flovers verbindest und die API nutzt.",
-    "Dein Gerät kann Messwerte senden, Gießaufträge aus der App abrufen und melden, wenn die Pumpe ihre Arbeit beendet hat.",
-    "Der in der App erzeugte Code passt zu den Einstellungen deines Geräts. Wenn du eine Pumpe verwendest, steuert er auch das Gießen. Ohne Pumpe sendet er nur die Messwerte."
+    "Auf dieser Seite wird dokumentiert, wie IoT-Geräte in Flovers integriert werden.",
+    "Geräte können Umgebungsmesswerte an das Backend senden, über die mobile App prüfen, ob ein manueller Bewässerungsauftrag geplant wurde, und abgeschlossene Pumpenläufe an Flovers zurückmelden.",
+    "Es werden zwei Pfade unterstützt: Legacy-generierte Arduino-Skizzen und kompatible universelle ESP32-Firmware mit BLE-Bereitstellung.",
+    "Beim universellen Pairing werden vom Eigentümer authentifizierte Pairing-Sitzungen und eine werkseitige Hardwareidentität verwendet. Die Konfiguration verfügt über gewünschte und angewendete Versionen, die vom Vorstand bestätigt wurden. In dieser Implementierung gibt es keine SoftAP-Bereitstellung, OTA-Aktualisierung oder Offline-Bewässerungsfunktion.",
+    "Zu den Laufzeiteinstellungen gehören das Leseintervall, die Pumpendauer, der automatische Bewässerungsstatus, der Schwellenwert und die Abklingzeit. Bei einem Offline-Board kann ein Update ausstehen. Durch das Koppeln und Ersetzen wird eine Pumpe nicht automatisch aktiviert.",
+    "Beim Bau eines Geräts müssen Spannung, Verkabelung, Kalibrierung, Relaisverhalten und Schutz vor Wasser überprüft werden. Verlassen Sie sich bei der unbeaufsichtigten Bewässerung nicht auf ein ungetestetes Gerät."
   ],
   "firmwareIntro": {
     "title": "Was das Programm auf deinem Board macht",
@@ -25,7 +28,7 @@
       "meldet den Abschluss des Gießvorgangs"
     ],
     "defaultTiming": "Standardmäßig sendet das Programm einmal pro Stunde Messwerte. Manuelle Gießaufträge prüft es unabhängig davon, standardmäßig einmal pro Minute. So kann die Pumpe auf einen Auftrag aus der App reagieren, ohne auf die nächste Messung zu warten.",
-    "adjustmentNote": "Trage vor dem Aufspielen deine WLAN-Zugangsdaten ein und prüfe die Hardwareeinstellungen: Pins, Kalibrierung des Bodenfeuchtesensors und Laufzeit der Pumpe. Du kannst auch festlegen, wie oft das Board misst, nach Aufträgen fragt und automatisch gießen darf."
+    "adjustmentNote": "Überprüfen Sie bei älteren DIY-Skizzen vor dem Hochladen WLAN, Pins, Sensorkalibrierung und kompiliertes Timing. Die universelle Firmware wird über BLE mit Sicherheit 1 und Besitznachweis bereitgestellt; Unterstützte Laufzeiteinstellungen werden über das Geräte-Setup synchronisiert. Keiner der Wege beseitigt die Notwendigkeit, Hardware und Wassersicherheit zu testen."
   },
   "endpoints": {
     "title": "API-Adressen",
@@ -34,7 +37,7 @@
       "direction": "Gerät → Server",
       "desc": [
         "An diese Adresse sendet dein Gerät die Messwerte seiner Sensoren.",
-        "Der Server prüft die Felder secret und device_key. Du kannst zusätzlich device_id angeben.",
+        "Ältere Geräte authentifizieren sich mit dem Kontogeheimnis und dem Geräteschlüssel. Gekoppelte Universalgeräte verwenden gerätespezifische Anmeldeinformationen. Geben Sie niemals Konto- oder Anmeldedaten in ein werkseitiges QR-Etikett ein.",
         "Die Werte werden dem passenden Gerät zugeordnet. Du kannst Temperatur, Luftfeuchtigkeit, Lichtstärke und Bodenfeuchte senden oder nur einen Teil dieser Messwerte."
       ],
       "authItems": [

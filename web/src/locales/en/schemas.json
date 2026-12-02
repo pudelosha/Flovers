@@ -9,7 +9,10 @@
   "lead": [
     "This page documents how IoT devices integrate with Flovers.",
     "Devices can send environmental readings to the backend, check whether a manual watering job has been scheduled from the mobile app, and report completed pump runs back to Flovers.",
-    "The generated Arduino/ESP firmware can support both readings and watering control in one sketch. If the linked device was configured with a water pump, the generated code includes pump endpoints and pump-control logic. If the device was configured without a pump, the generated firmware can be simplified to send readings only."
+    "Two paths are supported: legacy generated Arduino sketches and compatible universal ESP32 firmware with BLE provisioning.",
+    "Universal pairing uses owner-authenticated pairing sessions and a factory hardware identity. Configuration has desired and applied versions, acknowledged by the board. There is no SoftAP provisioning, OTA update or offline watering feature in this implementation.",
+    "Runtime settings include the reading interval, pump duration, automatic watering state, threshold and cooldown. An offline board can leave an update pending. Pairing and replacement do not automatically enable a pump.",
+    "Building a device requires checking voltage, wiring, calibration, relay behavior and protection against water. Do not rely on an untested device for unattended watering."
   ],
   "firmwareIntro": {
     "title": "What the generated firmware does",
@@ -26,7 +29,7 @@
       "report watering completion back to the backend"
     ],
     "defaultTiming": "By default, readings are sent once per hour. Manual watering jobs are checked more frequently, for example once per minute, so a watering request created from the mobile app can be picked up without waiting for the next hourly reading cycle.",
-    "adjustmentNote": "Some values should be adjusted for your hardware and preferences, especially Wi-Fi credentials, pin numbers, soil moisture calibration, pump runtime, reading interval, manual job polling interval, and automatic watering cooldown."
+    "adjustmentNote": "For legacy DIY sketches, check Wi-Fi, pins, sensor calibration and compiled timing before uploading. Universal firmware is provisioned over BLE with Security 1 and proof of possession; supported runtime settings synchronize from Device Setup. Neither path removes the need to test hardware and water safety."
   },
   "endpoints": {
     "title": "API endpoints",
@@ -35,7 +38,7 @@
       "direction": "Device → backend",
       "desc": [
         "Devices use this endpoint to send sensor readings.",
-        "The backend authenticates the request using:",
+        "Legacy devices authenticate with the account secret and device key. Paired universal devices use a device-scoped credential. Never put account or login credentials in a factory QR label.",
         "The backend stores readings under the matching device. Readings can include temperature, humidity, light, soil moisture, or any subset of enabled metrics."
       ],
       "authItems": [

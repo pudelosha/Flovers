@@ -42,7 +42,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "उपजाऊ, जलनिकासी",
           "zh": "肥沃且排水好",
           "ja": "肥沃で水はけ良い",
-          "ko": "비옥하고 배수 좋게"
+          "ko": "비옥하고 배수 좋게",
+          "id": "Media subur, drainase baik",
+          "ru": "Питательный дренированный субстрат",
+          "tr": "Besinli, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "हल्का नम रखें",
           "zh": "保持微湿",
           "ja": "軽く湿り気を保つ",
-          "ko": "항상 약간 촉촉"
+          "ko": "항상 약간 촉촉",
+          "id": "Jaga agar tetap lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等养护",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम–उच्च",
           "zh": "中等到偏高",
           "ja": "中〜高め",
-          "ko": "중간~높음"
+          "ko": "중간~높음",
+          "id": "Rata-rata – tinggi",
+          "ru": "Средний–высокий",
+          "tr": "Ortalama-yüksek"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेजी से, घना",
           "zh": "生长快、丛生",
           "ja": "早く茂る",
-          "ko": "빠르고 풍성"
+          "ko": "빠르고 풍성",
+          "id": "Cepat, lebat",
+          "ru": "Быстрый, пушистый",
+          "tr": "Hızlı, gür"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "सूखने/धूप से बचें",
           "zh": "避免干透与灼伤",
           "ja": "乾燥と直射を避ける",
-          "ko": "건조·강한햇빛 금지"
+          "ko": "건조·강한햇빛 금지",
+          "id": "Tidak ada kekeringan atau hangus",
+          "ru": "Без пересыхания и ожогов",
+          "tr": "Kuruma veya yanma yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "एफिड्स, माइट्स, मिलीबग",
           "zh": "蚜虫、红蜘蛛、粉蚧",
           "ja": "アブラムシ・ハダニ",
-          "ko": "진딧물·응애·깍지벌레"
+          "ko": "진딧물·응애·깍지벌레",
+          "id": "Kutu daun, tungau, kutu putih",
+          "ru": "Тля, клещи, мучнистые червецы",
+          "tr": "Yaprak biti, akar, unlu bit"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "콜레우스",
       "description": "Coleus scutellarioides(콜레우스)는 잎을/를 위해 기르는 관상식물입니다. 밝은 간접광 또는 여과광에 두세요. 비옥하고 배수가 좋은 흙을 사용하고 흙을 살짝 촉촉하게 유지하되 물이 고이지 않게 하세요. 높은 습도와 약 18–27°C의 온도를 선호합니다. 흙이 완전히 마르지 않게 하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Coleus",
+      "description": "Coleus scutellarioides, biasa disebut Coleus, merupakan tanaman hias yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang kaya dan memiliki drainase yang baik dan jaga agar campuran pot tetap lembab tanpa membiarkannya tergenang air. Ia lebih menyukai kelembapan dan suhu ruangan rata-rata sekitar 18–27°C. Hindari kekeringan atau gosong; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Колеус",
+      "description": "Coleus scutellarioides, обычно называемый колеусом, — декоративное растение, выращиваемое ради листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте богатую, хорошо дренированную почвенную смесь и держите почвенную смесь слегка влажной, не оставляя ее заболоченной. Предпочитает среднюю комнатную влажность и температуру около 18–27°C. Избегайте высыхания или ожогов; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Coleus'un",
+      "description": "Yaygın olarak Coleus olarak adlandırılan Coleus scutellarioides, yaprakları için yetiştirilen bir süs bitkisidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Zengin, iyi drenajlı bir saksı karışımı kullanın ve saksı karışımını suyla dolu bırakmadan hafif nemli tutun. Ortalama oda nemini ve 18–27°C civarındaki sıcaklıkları tercih eder. Kurumaktan veya kavrulmaktan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

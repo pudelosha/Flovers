@@ -41,7 +41,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "समृद्ध, जलनिकासी",
           "zh": "富有机质排水好",
           "ja": "有機質で排水良い",
-          "ko": "유기질, 배수 좋게"
+          "ko": "유기질, 배수 좋게",
+          "id": "Media subur, drainase baik",
+          "ru": "Питательный дренированный субстрат",
+          "tr": "Besinli, iyi drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "मिट्टी नम रखें",
           "zh": "保持均匀湿润",
           "ja": "均一に湿らせる",
-          "ko": "항상 촉촉하게"
+          "ko": "항상 촉촉하게",
+          "id": "Jaga agar tetap lembab secara merata",
+          "ru": "Держите равномерно влажным",
+          "tr": "Eşit derecede nemli tutun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "घर में नाजुक",
           "zh": "室内较挑剔",
           "ja": "室内では繊細",
-          "ko": "실내에선 까다로움"
+          "ko": "실내에선 까다로움",
+          "id": "Sulit dirawat di dalam ruangan",
+          "ru": "Требователен в помещении",
+          "tr": "İç mekânda bakımı zor"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18-24°C उपयुक्त",
           "zh": "18-24°C 适宜",
           "ja": "18-24°Cが適温",
-          "ko": "18-24°C 적정"
+          "ko": "18-24°C 적정",
+          "id": "18-24°C ideal",
+          "ru": "18-24°C идеально",
+          "tr": "18-24°C ideal"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "उच्च नमी",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमी, गुच्छेदार",
           "zh": "生长慢，丛生",
           "ja": "成長ゆっくり株立ち",
-          "ko": "느리게 군생"
+          "ko": "느리게 군생",
+          "id": "Lambat, menggumpal",
+          "ru": "Медленно, сбивчиво",
+          "tr": "Yavaş, topaklanıyor"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "सूखना पसंद नहीं",
           "zh": "怕干燥",
           "ja": "乾燥に弱い",
-          "ko": "건조에 약함"
+          "ko": "건조에 약함",
+          "id": "Benci mengering",
+          "ru": "Ненавидит высыхание",
+          "tr": "Kurumaktan nefret eder"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "स्केल, मिलीबग",
           "zh": "介壳虫、粉蚧",
           "ja": "カイガラムシ等",
-          "ko": "깍지벌레, 깍지진딧물"
+          "ko": "깍지벌레, 깍지진딧물",
+          "id": "Kutu perisai, kutu putih",
+          "ru": "Щитовки, мучнистые червецы",
+          "tr": "Kabuklu bit, unlu bit"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "아디안텀(메이든헤어 고사리)",
       "description": "검은 가는 줄기에 부채 모양의 잎이 달리는 섬세한 고사리입니다. 밝은 간접광, 높은 습도, 그리고 항상 촉촉하지만 배수가 좋은 흙을 선호합니다. 건조와 직사광선을 피하세요."
+    },
+    "id": {
+      "common_name": "Pakis rambut gadis",
+      "description": "Pakis halus dengan selebaran berbentuk kipas pada batang kurus berwarna gelap. Ia lebih menyukai cahaya terang dan tidak langsung, kelembapan tinggi, dan tanah yang tetap lembab secara merata. Hindari pengeringan atau sinar matahari langsung, yang dapat menyebabkan daun cepat rontok."
+    },
+    "ru": {
+      "common_name": "Адиантовый папоротник",
+      "description": "Нежный папоротник с веерообразными листочками на темных проволочных стеблях. Предпочитает яркий, непрямой свет, высокую влажность и почву, которая остается равномерно влажной. Избегайте пересыхания или прямых солнечных лучей, которые могут вызвать быстрое опадение листьев."
+    },
+    "tr": {
+      "common_name": "Kızkılıç eğreltiotu",
+      "description": "Koyu renkli ince gövdeler üzerinde yelpaze şeklinde yaprakçıklara sahip narin bir eğreltiotu. Parlak, dolaylı ışığı, yüksek nemi ve eşit derecede nemli kalan toprağı tercih eder. Hızlı yaprak dökülmesine neden olabilecek kurumaktan veya doğrudan güneş ışığından kaçının."
     }
   },
   "sources": {

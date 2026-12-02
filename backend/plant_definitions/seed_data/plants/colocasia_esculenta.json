@@ -40,7 +40,10 @@
           "hi": "तेज़ अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "उपजाऊ, नम मिट्टी",
           "zh": "肥沃保湿土",
           "ja": "肥沃で湿り気",
-          "ko": "비옥하고 촉촉"
+          "ko": "비옥하고 촉촉",
+          "id": "Media subur, menahan kelembapan",
+          "ru": "Питательный влагоёмкий субстрат",
+          "tr": "Besinli, nem tutan harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "मिट्टी नम रखें",
           "zh": "保持均匀湿润",
           "ja": "均一に湿らせる",
-          "ko": "항상 촉촉하게"
+          "ko": "항상 촉촉하게",
+          "id": "Jaga agar tetap lembab secara merata",
+          "ru": "Держите равномерно влажным",
+          "tr": "Eşit derecede nemli tutun"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "18-30°C",
           "zh": "18-30°C",
           "ja": "18-30°C",
-          "ko": "18-30°C"
+          "ko": "18-30°C",
+          "id": "18-30°C",
+          "ru": "18-30°C",
+          "tr": "18-30°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "उच्च नमी",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "तेज़ वृद्धि",
           "zh": "生长快",
           "ja": "成長が早い",
-          "ko": "성장 빠름"
+          "ko": "성장 빠름",
+          "id": "Penumbuh cepat",
+          "ru": "Быстрый рост",
+          "tr": "Hızlı yetiştirici"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "सूखने न दें",
           "zh": "避免干透",
           "ja": "乾燥させない",
-          "ko": "건조 금지"
+          "ko": "건조 금지",
+          "id": "Hindari kekeringan",
+          "ru": "Избегайте пересыхания",
+          "tr": "Kurumaktan kaçının"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "मकड़ी कण, एफिड",
           "zh": "红蜘蛛、蚜虫",
           "ja": "ハダニ・アブラムシ",
-          "ko": "응애, 진딧물"
+          "ko": "응애, 진딧물",
+          "id": "Tungau laba-laba, kutu daun",
+          "ru": "Паутинные клещи, тля",
+          "tr": "Örümcek akarı, yaprak biti"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "토란 (코끼리귀)",
       "description": "Colocasia esculenta는 큰 하트 모양 잎으로 키우는 열대 천남성과 식물입니다. 실내에서는 밝은 간접광과 항상 촉촉한 흙, 따뜻한 온도를 선호합니다. 칼슘 옥살레이트 때문에 섭취 시 자극/독성이 있습니다."
+    },
+    "id": {
+      "common_name": "Talas (telinga gajah)",
+      "description": "Colocasia esculenta adalah aroid tropis yang ditanam karena daunnya yang besar dan berbentuk hati. Di dalam ruangan, ia lebih menyukai cahaya terang, tidak langsung, dan tanah lembab secara konsisten dalam kondisi hangat. Seluruh bagiannya mengiritasi/beracun jika dimakan karena kalsium oksalat."
+    },
+    "ru": {
+      "common_name": "Таро (Слоновье ухо)",
+      "description": "Colocasia esculenta — тропический ароид, выращиваемый из-за его больших листьев сердцевидной формы. В помещении предпочитает яркий, непрямой свет и постоянно влажную почву в теплых условиях. Все части вызывают раздражение/токсичны при употреблении в пищу из-за оксалата кальция."
+    },
+    "tr": {
+      "common_name": "Taro (Fil kulağı)",
+      "description": "Colocasia esculenta, büyük, kalp şeklindeki yapraklarıyla yetiştirilen tropikal bir aroiddir. İç mekanlarda parlak, dolaylı ışığı ve sıcak koşullarda sürekli nemli toprağı tercih eder. Kalsiyum oksalat nedeniyle yenildiğinde tüm parçalar tahriş edici/toksiktir."
     }
   },
   "sources": {

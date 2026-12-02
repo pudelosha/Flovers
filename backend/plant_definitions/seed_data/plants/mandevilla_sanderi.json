@@ -42,7 +42,10 @@
           "hi": "पूर्ण सूर्य",
           "zh": "完全阳光",
           "ja": "直射日光",
-          "ko": "직사광선"
+          "ko": "직사광선",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "排水良好",
-          "ko": "배수 좋은"
+          "ko": "배수 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नियमित जलिंग",
           "zh": "定期浇水",
           "ja": "定期的な水やり",
-          "ko": "정기적인 급수"
+          "ko": "정기적인 급수",
+          "id": "Penyiraman secara teratur",
+          "ru": "Регулярный полив",
+          "tr": "Düzenli sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "गर्म",
           "zh": "温暖",
           "ja": "暖かい",
-          "ko": "따뜻한"
+          "ko": "따뜻한",
+          "id": "Hangat",
+          "ru": "Теплый",
+          "tr": "Sıcak"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Средний",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज़ी से बढ़ने वाला",
           "zh": "快速生长",
           "ja": "速成",
-          "ko": "빠르게 성장하는"
+          "ko": "빠르게 성장하는",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 급수를 피하세요"
+          "ko": "과도한 급수를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "만데빌라",
       "description": "Mandevilla sanderi는 인기 있는 열대 덩굴 식물입니다. 크고 선명한 분홍색 꽃으로 유명하며, 직사광선에서 자라고 배수가 좋은 토양이 필요합니다."
+    },
+    "id": {
+      "common_name": "Mandevilla",
+      "description": "Mandevilla sanderi adalah tanaman merambat berbunga tropis yang populer. Dikenal dengan bunganya yang besar dan berwarna merah jambu cerah, tanaman ini tumbuh subur di bawah sinar matahari penuh dan membutuhkan tanah yang memiliki drainase yang baik."
+    },
+    "ru": {
+      "common_name": "Мандевилья",
+      "description": "Mandevilla sanderi — популярная тропическая цветущая лиана. Известный своими большими яркими розовыми цветами, он хорошо растет на солнце и требует хорошо дренированной почвы."
+    },
+    "tr": {
+      "common_name": "Mandevilla",
+      "description": "Mandevilla sanderi popüler bir tropikal çiçekli asmadır. Büyük, canlı pembe çiçekleriyle tanınan bu bitki, tam güneşte büyür ve iyi drenajlı toprak gerektirir."
     }
   },
   "sources": {

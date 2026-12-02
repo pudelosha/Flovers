@@ -40,7 +40,10 @@
           "hi": "तेज़ धूप",
           "zh": "强光直射",
           "ja": "明るい直射光",
-          "ko": "밝은 직사광"
+          "ko": "밝은 직사광",
+          "id": "Sinar matahari langsung yang cerah",
+          "ru": "Яркое прямое солнце",
+          "tr": "Parlak doğrudan güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "कैक्टस मिट्टी",
           "zh": "排水佳仙人掌土",
           "ja": "水はけの良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media kaktus berbutir",
+          "ru": "Крупнозернистая смесь для кактусов",
+          "tr": "İri taneli kaktüs harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水やり",
-          "ko": "흙 마른 뒤 물"
+          "ko": "흙 마른 뒤 물",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "养护中等",
           "ja": "管理は中程度",
-          "ko": "관리 보통"
+          "ko": "관리 보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "10°C से ऊपर",
           "zh": "保持>10°C",
           "ja": "10°C以上",
-          "ko": "10°C 이상"
+          "ko": "10°C 이상",
+          "id": "Jaga >10°C",
+          "ru": "Сохранить >10°C",
+          "tr": ">10°C'yi koruyun"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सूखी हवा ठीक",
           "zh": "普通偏干空气",
           "ja": "乾燥気味で可",
-          "ko": "건조한 공기를 견딥니다"
+          "ko": "건조한 공기를 견딥니다",
+          "id": "Udara normal hingga kering",
+          "ru": "Нормальный и сухой воздух",
+          "tr": "Normal ve kuru hava"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "सीधा, वृक्षाकार",
           "zh": "直立树状",
           "ja": "直立し樹形",
-          "ko": "직립 수형"
+          "ko": "직립 수형",
+          "id": "Tegak, seperti pohon",
+          "ru": "Прямостоячий, древовидный",
+          "tr": "Dik, ağaca benzer"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी से सड़न",
           "zh": "易烂根",
           "ja": "過湿で腐りやすい",
-          "ko": "과습 시 썩음"
+          "ko": "과습 시 썩음",
+          "id": "Rawan busuk akar",
+          "ru": "Склонен к корневой гнили",
+          "tr": "Kök çürümesine eğilimli"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶见虫害",
           "ja": "害虫は時々",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "촛대 유포르비아",
       "description": "Euphorbia ingens 는 나무처럼 자라는 다육식물로, 능선이 있는 녹색 줄기가 가지치듯 분지합니다. 강한 빛과 배수가 좋은 다육/선인장용 흙을 주고, 흙이 완전히 마른 뒤 물을 주세요. 흰 유액은 독성이 있으며 피부와 눈에 자극을 줄 수 있습니다."
+    },
+    "id": {
+      "common_name": "Pohon lilin",
+      "description": "Euphorbia ingens adalah sukulen mirip pohon yang ditanam sebagai tanaman pot dengan batang hijau bercabang dan bergerigi. Sediakan sinar matahari yang cerah dan campuran kaktus yang cepat kering, dan biarkan tanah benar-benar kering di antara penyiraman. Getah lateks susu beracun dan dapat mengiritasi kulit dan mata."
+    },
+    "ru": {
+      "common_name": "Канделябровое дерево",
+      "description": "Euphorbia ingens — древовидный суккулент, выращиваемый в горшках, с ребристыми ветвящимися зелеными стеблями. Обеспечьте яркое солнце и быстро дренируемую смесь для кактусов и дайте почве полностью высохнуть между поливами. Млечный сок латекса токсичен и может раздражать кожу и глаза."
+    },
+    "tr": {
+      "common_name": "Şamdan ağacı",
+      "description": "Euphorbia ingens çıkıntılı, dallanan yeşil gövdelere sahip saksı bitkisi olarak yetiştirilen ağaca benzer etli bir bitkidir. Parlak güneş ve hızlı süzülen bir kaktüs karışımı sağlayın ve sulamalar arasında toprağın tamamen kurumasını bekleyin. Sütlü lateks özsuyu zehirlidir ve cildi ve gözleri tahriş edebilir."
     }
   },
   "sources": {

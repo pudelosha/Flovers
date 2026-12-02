@@ -42,7 +42,10 @@
           "hi": "धूप/आंशिक छाया",
           "zh": "阳光/半阴",
           "ja": "日向/半日陰",
-          "ko": "햇빛/반그늘"
+          "ko": "햇빛/반그늘",
+          "id": "Matahari penuh hingga teduh sebagian",
+          "ru": "Солнце или полутень",
+          "tr": "Güneş veya yarı gölge"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "उपजाऊ, ह्यूमसयुक्त",
           "zh": "肥沃、腐殖质",
           "ja": "肥沃で腐植質",
-          "ko": "비옥한 부식질"
+          "ko": "비옥한 부식질",
+          "id": "Media kaya humus, drainase baik",
+          "ru": "Перегнойный дренированный субстрат",
+          "tr": "Humuslu, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मिट्टी नम रखें",
           "zh": "保持均匀湿润",
           "ja": "常に湿り気",
-          "ko": "항상 촉촉하게"
+          "ko": "항상 촉촉하게",
+          "id": "Jaga agar tetap lembab secara merata",
+          "ru": "Держите равномерно влажным",
+          "tr": "Eşit derecede nemli tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "ठंडा: 10–22°C",
           "zh": "偏凉：10–22°C",
           "ja": "涼しい: 10–22°C",
-          "ko": "서늘함: 10–22°C"
+          "ko": "서늘함: 10–22°C",
+          "id": "Dingin: 10–22°C",
+          "ru": "Круто: 10–22°C",
+          "tr": "Harika: 10–22°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "सामान्य–नम",
           "zh": "普通到偏湿",
           "ja": "普通〜やや湿潤",
-          "ko": "보통~약간 습함"
+          "ko": "보통~약간 습함",
+          "id": "Udara normal hingga lembab",
+          "ru": "Нормальный и влажный воздух",
+          "tr": "Normal ila nemli hava"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "गुच्छेदार वृद्धि",
           "zh": "丛生",
           "ja": "株立ち",
-          "ko": "포기형"
+          "ko": "포기형",
+          "id": "Pembentukan gumpalan",
+          "ru": "Комкообразующий",
+          "tr": "Yığın oluşturan"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "सूखने न दें",
           "zh": "避免干旱",
           "ja": "乾燥させない",
-          "ko": "건조 주의"
+          "ko": "건조 주의",
+          "id": "Hindari kekeringan",
+          "ru": "Избегайте пересыхания",
+          "tr": "Kurumaktan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "आमतौर पर कीट-रहित",
           "zh": "通常少虫害",
           "ja": "害虫は少なめ",
-          "ko": "해충 드묾"
+          "ko": "해충 드묾",
+          "id": "Jarang terserang hama",
+          "ru": "Редко поражается вредителями",
+          "tr": "Zararlılar nadir görülür"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "메도스위트",
       "description": "Filipendula ulmaria는 크림빛 흰색의 작은 꽃이 송이로 피는 여러해살이풀입니다. 비옥하고 부식질이 많은 흙을 항상 촉촉하게 유지하며, 햇빛부터 반그늘까지에서 자랍니다. 일반적으로 독성 보고가 없는 편입니다."
+    },
+    "id": {
+      "common_name": "padang rumput manis",
+      "description": "Filipendula ulmaria adalah tanaman herba abadi yang terkenal dengan kumpulan bunga kecil berwarna putih krem. Ia lebih menyukai tanah subur dan kaya humus yang selalu lembab dan tumbuh di bawah sinar matahari hingga teduh parsial. Umumnya dilaporkan tidak beracun."
+    },
+    "ru": {
+      "common_name": "Таволга",
+      "description": "Filipendula ulmaria — травянистое многолетнее растение, известное воздушными соцветиями небольших кремово-белых цветов. Предпочитает плодородную, богатую гумусом почву, постоянно влажную, растет как на солнце, так и в полутени. Обычно сообщается, что он нетоксичен."
+    },
+    "tr": {
+      "common_name": "Çayır tatlısı",
+      "description": "Filipendula ulmaria, küçük kremsi beyaz çiçeklerden oluşan havadar kümelerle bilinen çok yıllık otsu bir bitkidir. Sürekli olarak nemli tutulan verimli, humus bakımından zengin toprağı tercih eder ve güneşte kısmi gölgeye kadar büyür. Genellikle toksik olmadığı bildirilmektedir."
     }
   },
   "sources": {

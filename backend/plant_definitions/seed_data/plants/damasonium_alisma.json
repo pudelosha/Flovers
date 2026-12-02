@@ -40,7 +40,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "日なた",
-          "ko": "직사광"
+          "ko": "직사광",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -81,7 +84,10 @@
           "hi": "उथला पानी रखें",
           "zh": "保持浅水",
           "ja": "浅水を保つ",
-          "ko": "얕은 물 유지"
+          "ko": "얕은 물 유지",
+          "id": "Simpan di perairan dangkal",
+          "ru": "Держите на мелководье",
+          "tr": "Sığ suda tutun"
         }
       }
     },
@@ -100,7 +106,10 @@
           "hi": "विशेष परिस्थितियाँ",
           "zh": "较挑环境",
           "ja": "環境に敏感",
-          "ko": "환경 민감"
+          "ko": "환경 민감",
+          "id": "Tanaman air; perawatan khusus",
+          "ru": "Водное; нужен специальный уход",
+          "tr": "Su bitkisi; özel bakım gerekir"
         }
       }
     },
@@ -119,7 +128,10 @@
           "hi": "समशीतोष्ण",
           "zh": "温带偏凉",
           "ja": "冷涼な温帯",
-          "ko": "서늘한 온대"
+          "ko": "서늘한 온대",
+          "id": "Beriklim sejuk",
+          "ru": "Прохладно-умеренный",
+          "tr": "Soğuk-ılıman"
         }
       }
     },
@@ -138,7 +150,10 @@
           "hi": "जलीय पौधा",
           "zh": "水生植物",
           "ja": "水生植物",
-          "ko": "수생식물"
+          "ko": "수생식물",
+          "id": "Tanaman air",
+          "ru": "Водное растение",
+          "tr": "Su bitkisi"
         }
       }
     },
@@ -179,7 +194,10 @@
           "hi": "वार्षिक, 5–50 सेमी",
           "zh": "一年生 5–50cm",
           "ja": "一年草 5–50cm",
-          "ko": "일년생 5–50cm"
+          "ko": "일년생 5–50cm",
+          "id": "Tahunan, 5–50 cm",
+          "ru": "Однолетний, 5–50 см",
+          "tr": "Yıllık, 5–50 cm"
         }
       }
     },
@@ -198,7 +216,10 @@
           "hi": "सूखने न दें",
           "zh": "避免干涸",
           "ja": "乾燥させない",
-          "ko": "건조 금지"
+          "ko": "건조 금지",
+          "id": "Hindari kekeringan",
+          "ru": "Избегайте пересыхания",
+          "tr": "Kurumaktan kaçının"
         }
       }
     },
@@ -217,7 +238,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶发虫害",
           "ja": "害虫は時々",
-          "ko": "간헐적 해충"
+          "ko": "간헐적 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -270,6 +294,18 @@
     "ko": {
       "common_name": "스타프루트(수생식물)",
       "description": "Damasonium alisma 는 계절성 연못과 진흙 가장자리에 사는 드문 반수생 식물입니다. 매우 밝고 트인 환경과 얕은 담수, 진흙성 기질을 선호합니다. 화분이 마르지 않게 항상 젖게 유지하거나 얕은 물에 두세요."
+    },
+    "id": {
+      "common_name": "Belimbing wuluh (akuatik)",
+      "description": "Damasonium alisma adalah tanaman semi-akuatik langka di kolam musiman dan tepi kolam berlumpur. Ia lebih menyukai kondisi terbuka, sangat cerah, dan air tawar dangkal dibandingkan tanah mineral berlumpur. Jaga agar pot tetap basah atau di air dangkal daripada membiarkan pot mengering."
+    },
+    "ru": {
+      "common_name": "Карамболь (водный)",
+      "description": "Damasonium alisma — редкое полуводное растение сезонных прудов и илистых берегов прудов. Он предпочитает открытые, очень яркие условия и мелководье с пресной водой илистой минеральной почве. Держите его постоянно во влажном состоянии или на мелководье, не позволяя горшку высохнуть."
+    },
+    "tr": {
+      "common_name": "Yıldız meyvesi (su)",
+      "description": "Damasonium alisma, mevsimlik göletlerden ve çamurlu gölet kenarlarından oluşan nadir bir yarı su bitkisidir. Çamurlu mineralli toprak yerine açık, çok parlak koşulları ve sığ tatlı suyu tercih eder. Saksıyı kurumaya bırakmak yerine sürekli ıslak veya sığ suda tutun."
     }
   },
   "sources": {

@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中くらいの光",
-          "ko": "중간 밝기"
+          "ko": "중간 밝기",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好的排水",
           "ja": "排水良好",
-          "ko": "배수 잘 되는"
+          "ko": "배수 잘 되는",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी",
           "zh": "中等浇水",
           "ja": "中程度の水",
-          "ko": "중간 물"
+          "ko": "중간 물",
+          "id": "Air sedang",
+          "ru": "Средняя вода",
+          "tr": "Orta su"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम",
           "zh": "低",
           "ja": "低",
-          "ko": "낮음"
+          "ko": "낮음",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम वृद्धि",
           "zh": "中等生长",
           "ja": "適度な成長",
-          "ko": "중간 성장"
+          "ko": "중간 성장",
+          "id": "Pertumbuhan sedang",
+          "ru": "Умеренный рост",
+          "tr": "Orta büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अत्यधिक पानी न दें",
           "zh": "不要过度浇水",
           "ja": "過度の水やりなし",
-          "ko": "과도한 급수 금지"
+          "ko": "과도한 급수 금지",
+          "id": "Tidak ada penyiraman yang berlebihan",
+          "ru": "Нет чрезмерного полива",
+          "tr": "Aşırı sulama yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधिक कीट",
           "zh": "偶尔出现害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "제라늄",
       "description": "Pelargonium graveolens, 제라늄으로 알려진 이 식물은 향기로운 꽃을 피웁니다. 중간 정도의 빛과 적당한 물주기를 좋아합니다."
+    },
+    "id": {
+      "common_name": "Geranium",
+      "description": "Pelargonium graveolens, yang dikenal dengan nama Geranium, merupakan tanaman berbunga harum. Ini tumbuh subur dalam penyiraman sedang dan sedang."
+    },
+    "ru": {
+      "common_name": "Герань",
+      "description": "Pelargonium graveolens, известный как герань, — ароматное цветущее растение. Хорошо себя чувствует при умеренном освещении и умеренном поливе."
+    },
+    "tr": {
+      "common_name": "Sardunya",
+      "description": "Sardunya olarak bilinen Pelargonium graveolens, hoş kokulu bir çiçekli bitkidir. Orta ışık ve orta sulamada gelişir."
     }
   },
   "sources": {

@@ -42,7 +42,10 @@
           "hi": "तेज़ अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जलनिकासी मिट्टी",
           "zh": "排水良好土",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मिट्टी नम रखें",
           "zh": "保持微湿",
           "ja": "土を常に湿らせる",
-          "ko": "흙을 촉촉하게"
+          "ko": "흙을 촉촉하게",
+          "id": "Jaga agar tetap lembab secara merata",
+          "ru": "Держите равномерно влажным",
+          "tr": "Eşit derecede nemli tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "अधिक आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज़, झाड़ीदार",
           "zh": "生长快，灌木状",
           "ja": "生長早い低木",
-          "ko": "빠르게 자람, 관목"
+          "ko": "빠르게 자람, 관목",
+          "id": "Cepat, lebat",
+          "ru": "Быстрый, кустарниковый",
+          "tr": "Hızlı, çalı"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "ठंड व जलभराव से बचें",
           "zh": "避免低温积水",
           "ja": "低温と過湿を避ける",
-          "ko": "추위·과습 피하기"
+          "ko": "추위·과습 피하기",
+          "id": "Hindari tanah yang dingin & basah",
+          "ru": "Избегайте холодной и сырой почвы",
+          "tr": "Soğuk ve ıslak topraktan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "स्पाइडर माइट्स, मिलीबग",
           "zh": "红蜘蛛、粉蚧",
           "ja": "ハダニ、カイガラムシ",
-          "ko": "응애, 깍지벌레"
+          "ko": "응애, 깍지벌레",
+          "id": "Tungau laba-laba, kutu putih",
+          "ru": "Паутинные клещи, мучнистые червецы",
+          "tr": "Örümcek akarı, unlu bit"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "홍꼬리풀",
       "description": "Acalypha hispida는 붉은 솜털 같은 꽃 이삭이 특징인 열대 관목입니다. 밝은 간접광과 18–27°C 정도의 따뜻한 환경이 필요합니다. 흙을 약간 촉촉하게 유지하도록 주 1회 정도 물을 주고 생장기에는 한 달에 한 번 비료를 주며, 수액은 피부 자극을 일으킬 수 있습니다."
+    },
+    "id": {
+      "common_name": "Pabrik Chenille",
+      "description": "Acalypha hispida adalah semak tropis yang ditanam di dalam ruangan karena bunga berduri merahnya yang berbulu halus. Memberikan cahaya terang, sebagian besar tidak langsung, dan suhu hangat sekitar 18–27°C. Siram setiap minggu agar campuran tetap lembab, dan beri makan setiap bulan di musim tanam; getahnya dapat mengiritasi kulit."
+    },
+    "ru": {
+      "common_name": "Завод синели",
+      "description": "Acalypha hispida — тропический кустарник, выращиваемый в помещении из-за его пушистых красных цветочных шипов. Обеспечьте яркий, преимущественно непрямой свет и теплую температуру около 18–27°C. Поливайте примерно раз в неделю, чтобы смесь оставалась слегка влажной, и подкармливайте ежемесячно в вегетационный период; сок может раздражать кожу."
+    },
+    "tr": {
+      "common_name": "Şönil tesisi",
+      "description": "Acalypha hispida, tüylü kırmızı çiçek sivri uçları nedeniyle iç mekanlarda yetiştirilen tropikal bir çalıdır. 18–27°C civarında parlak, çoğunlukla dolaylı ışık ve sıcak sıcaklıklar sağlayın. Karışımı hafif nemli tutmak için yaklaşık haftada bir sulayın ve büyüme mevsiminde aylık olarak besleyin; özsuyu cildi tahriş edebilir."
     }
   },
   "sources": {

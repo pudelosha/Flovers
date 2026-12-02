@@ -29,15 +29,16 @@
       {
         "heading": "Cartões de fotos e edição",
         "body": [
-          "As fotos usam o mesmo formato compacto com fundo em gradiente, sem pré-visualização. O ícone no círculo à esquerda abre a foto completa. O cartão mostra planta, localização, data de envio, proprietário que adicionou a foto e notas. O menu permite ver, editar ou eliminar a foto e abrir os detalhes da planta. Só o proprietário pode alterar foto, data opcional e notas; as pessoas com acesso podem ver a foto e os detalhes.",
-          "Na pré-visualização, Anterior abre uma fotografia mais antiga da mesma planta e Seguinte uma mais recente, mesmo que ainda não tenha sido carregada na lista do diário. A data e a hora de carregamento aparecem por baixo da imagem. Os botões ficam ocultos quando há apenas uma fotografia; as direções indisponíveis ficam desativadas."
+          "As entradas de fotos usam blocos gradientes compactos sem visualização da imagem. O ícone da imagem abre a foto completa. O bloco mostra a planta, localização, data de upload, a pessoa que a adicionou e qualquer nota. Os proprietários podem editar ou excluir suas fotos; visualizadores compartilhados só podem visualizá-los.",
+          "A Galeria no menu + abre todas as fotos acessíveis do diário, as mais recentes primeiro. O menu suspenso de plantas limita a galeria a uma planta ou mostra todas as plantas quando nenhuma planta é selecionada.",
+          "Abrir uma foto de seu bloco seleciona aquela planta no menu suspenso e abre a foto selecionada. Deslize ou use Anterior para uma foto mais antiga e Próximo para uma mais recente. Apenas a foto muda; a caixa de diálogo permanece aberta. Ele rola para mostrar a imagem completa e exibe a data e hora do upload."
         ]
       },
       {
         "heading": "Ordenação e filtros",
         "body": [
-          "Ordene por data do registro, nome da planta ou localização. Filtre por planta, localização, tipo ou período; escolha Foto para ver só fotos. A data do registro é a de inclusão da foto. A data opcional da foto aparece separadamente.",
-          "Os registos mais antigos são carregados automaticamente à medida que percorre a lista. A ordenação e os filtros aplicam-se a todo o diário, incluindo os registos que ainda não aparecem no ecrã."
+          "Classifique por data de entrada, nome da planta ou localização. O filtro de tipo de tarefa contém tipos de tarefas de cuidados regulares, não Foto. Use a Galeria para navegar pelas fotos e seu seletor de plantas.",
+          "Filtros de planta, local e data e paginação do lado do servidor se aplicam ao diário. As entradas mais antigas são carregadas conforme você rola; a data de upload de uma foto é diferente da data opcional da foto."
         ]
       },
       {

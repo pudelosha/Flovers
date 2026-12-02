@@ -42,7 +42,10 @@
           "hi": "पूरा सूर्य",
           "zh": "完全阳光",
           "ja": "直射日光",
-          "ko": "강한 햇볕"
+          "ko": "강한 햇볕",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "排水性の良い土",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "適度",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "10-25°C",
           "zh": "10-25°C",
           "ja": "10-25°C",
-          "ko": "10-25°C"
+          "ko": "10-25°C",
+          "id": "10-25°C",
+          "ru": "10-25°C",
+          "tr": "10-25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "निम्न से मध्यम",
           "zh": "低到中等",
           "ja": "低〜中",
-          "ko": "낮음에서 중간"
+          "ko": "낮음에서 중간",
+          "id": "Rendah hingga sedang",
+          "ru": "От низкого до среднего",
+          "tr": "Düşük ila orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "ऊर्ध्वाधर",
           "zh": "直立",
           "ja": "直立",
-          "ko": "직립"
+          "ko": "직립",
+          "id": "Tegak",
+          "ru": "Вертикальный",
+          "tr": "Dik"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "水やり過多を避ける",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि-आधारित कीट",
           "zh": "偶尔害虫",
           "ja": "時折害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "블레이징 스타",
       "description": "Liatris spicata, 일반적으로 블레이징 스타로 알려진 이 식물은 긴 보라색 꽃이 달린 다년생 식물입니다. 북미 원산지로, 강한 햇볕과 배수가 좋은 토양에서 잘 자랍니다."
+    },
+    "id": {
+      "common_name": "Bintang Berkobar",
+      "description": "Liatris spicata, biasa dikenal dengan Blazing Star, merupakan tanaman tahunan dengan bunga ungu berduri tinggi. Tanaman ini berasal dari Amerika Utara dan tumbuh subur di bawah sinar matahari penuh dan tanah yang memiliki drainase yang baik."
+    },
+    "ru": {
+      "common_name": "Пылающая звезда",
+      "description": "Liatris spicata, широко известный как Пылающая звезда, представляет собой многолетнее растение с высокими шипами фиолетовых цветов. Он родом из Северной Америки и хорошо растет на солнце и хорошо дренированной почве."
+    },
+    "tr": {
+      "common_name": "Parlayan Yıldız",
+      "description": "Yaygın olarak Parlayan Yıldız olarak bilinen Liatris spicata, mor çiçeklerden oluşan uzun sivri uçlara sahip çok yıllık bir bitkidir. Kuzey Amerika'ya özgüdür ve tam güneşte ve iyi drenajlı toprakta büyür."
     }
   },
   "sources": {

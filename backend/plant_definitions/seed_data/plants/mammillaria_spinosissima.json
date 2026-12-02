@@ -41,7 +41,10 @@
           "hi": "पूरे सूरज में",
           "zh": "全日照",
           "ja": "直射日光",
-          "ko": "직사광선"
+          "ko": "직사광선",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好的排水",
           "ja": "排水性良好",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "न्यूनतम",
           "zh": "最小",
           "ja": "最小",
-          "ko": "최소"
+          "ko": "최소",
+          "id": "Minimal",
+          "ru": "Минимальный",
+          "tr": "Asgari"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18-26°C",
           "zh": "18-26°C",
           "ja": "18-26°C",
-          "ko": "18-26°C"
+          "ko": "18-26°C",
+          "id": "18-26°C",
+          "ru": "18-26°C",
+          "tr": "18-26°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "निम्न",
           "zh": "低",
           "ja": "低",
-          "ko": "낮음"
+          "ko": "낮음",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमा",
           "zh": "缓慢",
           "ja": "遅い",
-          "ko": "느림"
+          "ko": "느림",
+          "id": "Lambat",
+          "ru": "Медленно",
+          "tr": "Yavaş"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अفرूक्त जल देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過度な水やりを避けてください",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔的害虫",
           "ja": "時折害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "가시엄마",
       "description": "Mammillaria spinosissima는 작은 가시가 있는 선인장으로, 구형과 선명한 분홍-빨간 꽃이 특징입니다. 물을 적게 필요로 하는 실내 환경에 적합한 내구성이 있는 식물입니다."
+    },
+    "id": {
+      "common_name": "Mama berduri",
+      "description": "Mammillaria spinosissima adalah kaktus kecil berduri yang terkenal dengan bentuknya yang bulat dan bunganya yang berwarna merah muda cerah. Ini adalah tanaman yang kuat, cocok untuk lingkungan dalam ruangan dengan sedikit penyiraman."
+    },
+    "ru": {
+      "common_name": "Колючая мама",
+      "description": "Mammillaria spinosissima — небольшой колючий кактус, известный своей сферической формой и яркими розовато-красными цветами. Это выносливое растение, подходящее для комнатных условий с минимальным поливом."
+    },
+    "tr": {
+      "common_name": "Dikenli Anne",
+      "description": "Mammillaria spinosissima, küresel şekli ve canlı pembemsi kırmızı çiçekleriyle bilinen küçük, dikenli bir kaktüstür. Minimum sulama gerektiren iç ortamlara uygun, dayanıklı bir bitkidir."
     }
   },
   "sources": {

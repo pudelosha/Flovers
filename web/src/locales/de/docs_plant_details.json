@@ -54,10 +54,9 @@
       {
         "heading": "Aktuelle Messwerte",
         "body": [
-          "Wenn deiner Pflanze ein Messgerät zugeordnet ist, werden die neuesten Sensormesswerte direkt hier angezeigt.",
-          "Unterstützt werden Lufttemperatur, Luftfeuchtigkeit, Lichtstärke und Bodenfeuchte.",
-          "Du siehst die zuletzt empfangenen Werte und den Zeitpunkt der letzten Messung.",
-          "Tippe auf einen einzelnen Messwert oder sein Symbol, um dessen Verlauf zu öffnen. Titel und Hintergrund der Kachel öffnen keinen Verlauf."
+          "Wenn ein Gerät verknüpft ist, zeigt „Messwerte“ die neuesten Ergebnisse, den Zeitpunkt der letzten Messung und eine Tabelle mit Durchschnitts-, Mindest- und Höchstwerten für die letzten 24 Stunden an.",
+          "Tippen Sie auf ein Messwertsymbol oder einen Wert, um den Messwertverlauf für diese Metrik zu öffnen. Wenn eine Pumpe aktiviert ist, zeigt Bewässerung die Planungssteuerung und den letzten Pumpenlauf an.",
+          "Wenn kein Gerät verknüpft ist, erklärt das Panel, wie man ein Gerät in Readings hinzufügt, alten Beispielcode anfordert, Diagramme öffnet und optionale Pumpenfunktionen verwendet. Diese Erklärung wird für ein verknüpftes Gerät nicht angezeigt."
         ]
       },
       {

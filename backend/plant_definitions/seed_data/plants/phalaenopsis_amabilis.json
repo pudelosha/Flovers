@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간광"
+          "ko": "중간광",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "ऑर्किड मिश्रण",
           "zh": "兰花混合土",
           "ja": "ラン科用土",
-          "ko": "난초용 혼합토"
+          "ko": "난초용 혼합토",
+          "id": "Campuran anggrek",
+          "ru": "Орхидея микс",
+          "tr": "Orkide karışımı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适量",
           "ja": "適度",
-          "ko": "적당한"
+          "ko": "적당한",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-29°C",
           "zh": "18-29°C",
           "ja": "18-29°C",
-          "ko": "18-29°C"
+          "ko": "18-29°C",
+          "id": "18-29°C",
+          "ru": "18-29°C",
+          "tr": "18-29°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च",
           "zh": "高",
           "ja": "高",
-          "ko": "높음"
+          "ko": "높음",
+          "id": "Tinggi",
+          "ru": "Высокий",
+          "tr": "Yüksek"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अत्यधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवसरवादी कीट",
           "zh": "偶尔害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "나방 난초",
       "description": "Phalaenopsis amabilis(나방 난초)는 잎을/를 위해 기르는 난초입니다. 밝은 간접광 또는 여과광에 두세요. 난초용 배합토을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 18-29°C의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Anggrek Ngengat",
+      "description": "Phalaenopsis amabilis, biasa disebut Anggrek Ngengat, merupakan anggrek yang ditanam untuk diambil bunga atau dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran anggrek dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 18-29°C. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Мотылек Орхидея",
+      "description": "Phalaenopsis amabilis, обычно называемая мотыльковой орхидеей, — это орхидея, выращиваемая ради цветов или листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте смесь для орхидей и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает более высокую влажность и температуру около 18-29°C. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Güve Orkide",
+      "description": "Genellikle Güve Orkidesi olarak adlandırılan Phalaenopsis amabilis, çiçekleri veya yaprakları için yetiştirilen bir orkidedir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında orkide karışımı ve su kullanın. Daha yüksek nemi ve 18-29°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

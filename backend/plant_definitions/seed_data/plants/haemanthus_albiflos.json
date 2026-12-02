@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好",
           "ja": "排水性の良い土",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नियमित पानी",
           "zh": "定期浇水",
           "ja": "定期的な水やり",
-          "ko": "정기적인 물주기"
+          "ko": "정기적인 물주기",
+          "id": "Penyiraman secara teratur",
+          "ru": "Регулярный полив",
+          "tr": "Düzenli sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "适度湿度",
           "ja": "適度な湿度",
-          "ko": "적당한 습도"
+          "ko": "적당한 습도",
+          "id": "Kelembapan sedang",
+          "ru": "Умеренная влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमी वृद्धि",
           "zh": "生长缓慢",
           "ja": "遅い成長",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Tumbuh lambat",
+          "ru": "Медленнорастущий",
+          "tr": "Yavaş büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرत जलसे बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवसरिक कीट",
           "zh": "偶尔的害虫",
           "ja": "時折の害虫",
-          "ko": "가끔 있는 해충"
+          "ko": "가끔 있는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "백색혈화백합",
       "description": "Haemanthus albiflos는 느리게 자라는 식물로 흰 꽃을 가지고 있습니다. 배수가 좋은 토양과 정기적인 물주기가 필요합니다."
+    },
+    "id": {
+      "common_name": "Lily Darah berbunga putih",
+      "description": "Haemanthus albiflos adalah tanaman yang tumbuh lambat dan ringan dengan bunga putih mencolok. Tanaman ini tumbuh subur di tanah yang memiliki drainase baik dan membutuhkan penyiraman secara teratur tetapi tidak menyukai penyiraman yang berlebihan."
+    },
+    "ru": {
+      "common_name": "Белоцветковая кровавая лилия",
+      "description": "Haemanthus albiflos — медленнорастущее растение средней освещенности с яркими белыми цветками. Он хорошо растет на хорошо дренированной почве и требует регулярного полива, но не любит чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Beyaz çiçekli Kan Zambak",
+      "description": "Haemanthus albiflos, çarpıcı beyaz çiçekleri olan, yavaş büyüyen, orta hafiflikte bir bitkidir. İyi drenajlı toprakta büyür ve düzenli sulama gerektirir ancak aşırı sulamayı sevmez."
     }
   },
   "sources": {

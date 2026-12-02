@@ -40,7 +40,10 @@
           "hi": "तेज़ रोशनी/धूप",
           "zh": "明亮光照/阳光",
           "ja": "明るい光/日光",
-          "ko": "밝은 빛/햇빛"
+          "ko": "밝은 빛/햇빛",
+          "id": "Cahaya terang/matahari",
+          "ru": "Яркий свет/солнце",
+          "tr": "Parlak ışık/güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "कैक्टस मिट्टी, जलनिकास",
           "zh": "仙人掌土，排水好",
           "ja": "多肉用土・水はけ",
-          "ko": "다육용 흙, 배수"
+          "ko": "다육용 흙, 배수",
+          "id": "Media kaktus berbutir",
+          "ru": "Крупнозернистая смесь для кактусов",
+          "tr": "İri taneli kaktüs harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "सूखने पर कम पानी",
           "zh": "干透再少浇",
           "ja": "乾いてから控えめ",
-          "ko": "마른 뒤 소량 물"
+          "ko": "마른 뒤 소량 물",
+          "id": "Biarkan media kering; siram sedikit",
+          "ru": "Давать просохнуть; скудный полив",
+          "tr": "Harç kurusun; az sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "10–30°C",
           "zh": "10–30°C",
           "ja": "10–30°C",
-          "ko": "10–30°C"
+          "ko": "10–30°C",
+          "id": "10–30°C",
+          "ru": "10–30°C",
+          "tr": "10–30°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सूखी हवा ठीक",
           "zh": "干燥空气可",
           "ja": "乾燥に強い",
-          "ko": "건조한 공기를 견딥니다"
+          "ko": "건조한 공기를 견딥니다",
+          "id": "Menoleransi udara kering",
+          "ru": "Переносит сухой воздух",
+          "tr": "Kuru havayı tolere eder"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमी, रोसेट गुच्छे",
           "zh": "生长慢，莲座",
           "ja": "成長遅いロゼット",
-          "ko": "느린 로제트 군생"
+          "ko": "느린 로제트 군생",
+          "id": "Gumpalan roset yang lambat",
+          "ru": "Медленные комочки розетки",
+          "tr": "Yavaş rozet kümeleri"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी से सड़न",
           "zh": "避免积水烂根",
           "ja": "過湿・腐れ注意",
-          "ko": "과습·부패 주의"
+          "ko": "과습·부패 주의",
+          "id": "Hindari penyiraman yang berlebihan/busuk",
+          "ru": "Избегайте чрезмерного полива/гниения",
+          "tr": "Aşırı sulamayı/çürümeyi önleyin"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "मिलीबग, स्केल",
           "zh": "粉蚧、介壳虫",
           "ja": "カイガラムシ類",
-          "ko": "깍지벌레, 깍지"
+          "ko": "깍지벌레, 깍지",
+          "id": "Kutu putih, kutu perisai",
+          "ru": "Мучнистые червецы, щитовки",
+          "tr": "Unlu bit, kabuklu bit"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "타이거 알로에",
       "description": "줄무늬 잎이 로제트를 이루는 작고 느리게 자라는 다육식물입니다. 밝은 빛과 배수가 좋은 다육/선인장용 흙에서 키우고, 흙이 완전히 마른 뒤에만 물을 주세요. 따뜻하게 유지하고 서리를 피하며, 섭취 시 반려동물에 불편을 줄 수 있습니다."
+    },
+    "id": {
+      "common_name": "lidah buaya harimau",
+      "description": "Tanaman sukulen yang kompak dan tumbuh lambat dengan daun berpita yang membentuk mawar. Tumbuh dalam cahaya terang dan campuran kaktus-sukulen yang berpasir, sirami hanya setelah tanah mengering. Tetap hangat dan lindungi dari embun beku; konsumsi dapat mengganggu hewan peliharaan."
+    },
+    "ru": {
+      "common_name": "Тигровое алоэ",
+      "description": "Компактный, медленнорастущий суккулент с полосатыми листьями, образующими розетки. Выращивайте при ярком свете и в песчаной кактусово-суккулентной смеси, полив только после высыхания почвы. Сохранять тепло и защищать от мороза; проглатывание может расстроить домашних животных."
+    },
+    "tr": {
+      "common_name": "Kaplan aloe",
+      "description": "Rozet oluşturan şeritli yaprakları olan, kompakt, yavaş büyüyen etli bir bitkidir. Parlak ışıkta ve kumlu kaktüs-sukulent karışımında büyütün, ancak toprak kuruduktan sonra sulayın. Sıcak tutun ve dondan koruyun; yutulması evcil hayvanları rahatsız edebilir."
     }
   },
   "sources": {

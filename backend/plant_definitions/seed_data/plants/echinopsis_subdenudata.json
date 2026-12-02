@@ -40,7 +40,10 @@
           "hi": "तेज़ रोशनी, धूप",
           "zh": "强光，可晒太阳",
           "ja": "明るく日光も可",
-          "ko": "밝은 빛, 약간 직사"
+          "ko": "밝은 빛, 약간 직사",
+          "id": "Cahaya terang, sedikit sinar matahari",
+          "ru": "Яркий свет, немного солнца",
+          "tr": "Parlak ışık, biraz güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "तेज़ निकास वाली मिट्टी",
           "zh": "颗粒多、排水快",
           "ja": "水はけ良い用土",
-          "ko": "배수 좋은 마사토"
+          "ko": "배수 좋은 마사토",
+          "id": "Media berbutir, drainase baik",
+          "ru": "Крупнозернистый дренированный грунт",
+          "tr": "İri taneli, iyi drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "पानी दें, फिर सूखने दें",
           "zh": "浇透后完全干再浇",
           "ja": "乾いてからたっぷり",
-          "ko": "흠뻑 후 완전 건조"
+          "ko": "흠뻑 후 완전 건조",
+          "id": "Rendam, lalu biarkan media kering",
+          "ru": "Замачивать, затем давать просохнуть",
+          "tr": "Suya daldırıp kurumaya bırakın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "10–30°C, पाला नहीं",
           "zh": "10–30°C，怕霜冻",
           "ja": "10–30℃ 霜に弱い",
-          "ko": "10–30°C, 서리 금지"
+          "ko": "10–30°C, 서리 금지",
+          "id": "10–30°C, tanpa embun beku",
+          "ru": "10–30°C, без инея",
+          "tr": "10–30°C, donma yok"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सामान्य घर की नमी",
           "zh": "普通室内湿度",
           "ja": "普通の室内湿度",
-          "ko": "보통 실내 습도"
+          "ko": "보통 실내 습도",
+          "id": "Rata-rata di dalam ruangan",
+          "ru": "Средний в помещении",
+          "tr": "Ortalama iç mekan"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमी, गुच्छेदार",
           "zh": "生长慢，会群生",
           "ja": "成長遅い、群生",
-          "ko": "느리게 자람, 군생"
+          "ko": "느리게 자람, 군생",
+          "id": "Kaktus yang lambat dan menggumpal",
+          "ru": "Медленный, комкующийся кактус.",
+          "tr": "Yavaş, topaklaşan kaktüs"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "गीली मिट्टी से बचें",
           "zh": "避免积水烂根",
           "ja": "過湿は根腐れ",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari tanah basah",
+          "ru": "Избегайте влажной почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "मिलीबग संभव",
           "zh": "可能有粉蚧",
           "ja": "カイガラムシ注意",
-          "ko": "깍지벌레 가능"
+          "ko": "깍지벌레 가능",
+          "id": "Mungkin: kutu putih",
+          "ru": "Возможны: мучнистые червецы",
+          "tr": "Görülebilir: unlu bit"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "이스터 릴리 선인장",
       "description": "남아메리카 원산의 작은 구형 선인장으로, 밤에 피는 큰 흰 꽃으로 알려져 있습니다. 강한 빛과 배수가 좋은 선인장용 흙이 필요합니다. 흙이 완전히 마른 뒤에만 물을 주고 겨울에는 더 줄이세요."
+    },
+    "id": {
+      "common_name": "Kaktus bunga lili Paskah",
+      "description": "Kaktus Amerika Selatan berbentuk bulat yang terkenal dengan bunga besar berwarna putih yang mekar di malam hari. Berikan cahaya yang sangat terang dan campuran kaktus yang cepat kering. Siram hanya setelah tanah benar-benar kering, dan kurangi lebih lanjut di musim dingin."
+    },
+    "ru": {
+      "common_name": "Пасхальная лилия кактус",
+      "description": "Небольшой шаровидный южноамериканский кактус, известный своими большими белыми цветками, распускающимися по ночам. Обеспечьте очень яркий свет и быстроосушаемую смесь для кактусов. Поливайте только после полного высыхания почвы, а зимой сокращайте количество поливов."
+    },
+    "tr": {
+      "common_name": "Paskalya zambak kaktüs",
+      "description": "Büyük beyaz, gece açan çiçekleriyle tanınan küçük, küresel bir Güney Amerika kaktüsü. Çok parlak ışık ve hızlı boşalan bir kaktüs karışımı sağlayın. Sadece toprak tamamen kuruduktan sonra sulayın ve kışın daha da azaltın."
     }
   },
   "sources": {

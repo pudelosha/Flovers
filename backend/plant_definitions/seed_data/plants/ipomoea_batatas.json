@@ -42,7 +42,10 @@
           "hi": "मध्यम प्रकाश",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "よく排水されている",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नियमित पानी",
           "zh": "定期浇水",
           "ja": "定期的な水やり",
-          "ko": "정기적인 급수"
+          "ko": "정기적인 급수",
+          "id": "Penyiraman secara teratur",
+          "ru": "Регулярный полив",
+          "tr": "Düzenli sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-26°C",
           "zh": "18-26°C",
           "ja": "18-26°C",
-          "ko": "18-26°C"
+          "ko": "18-26°C",
+          "id": "18-26°C",
+          "ru": "18-26°C",
+          "tr": "18-26°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "中等湿度",
           "ja": "中程度の湿度",
-          "ko": "중간 습도"
+          "ko": "중간 습도",
+          "id": "Kelembaban sedang",
+          "ru": "Средняя влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "शक्तिशाली वृद्धि",
           "zh": "旺盛生长",
           "ja": "旺盛な成長",
-          "ko": "강한 성장"
+          "ko": "강한 성장",
+          "id": "Pertumbuhan yang kuat",
+          "ru": "Энергичный рост",
+          "tr": "Güçlü büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अत्यधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "水のやりすぎに注意",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि पests",
           "zh": "偶尔害虫",
           "ja": "たまに害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "고구마",
       "description": "고구마는 주로 식용 뿌리를 위해 재배되는 덩굴 식물입니다. 따뜻한 기후에서 잘 자라며 실내에서 재배하기도 비교적 쉽습니다."
+    },
+    "id": {
+      "common_name": "Ubi Jalar",
+      "description": "Ubi jalar merupakan tanaman merambat yang biasa ditanam untuk diambil umbinya yang dapat dimakan. Mereka tumbuh subur di iklim hangat dan relatif mudah tumbuh di dalam ruangan."
+    },
+    "ru": {
+      "common_name": "сладкий картофель",
+      "description": "Сладкий картофель — это растение, похожее на виноградную лозу, которое обычно выращивают ради съедобных клубней. Они хорошо себя чувствуют в теплом климате, и их относительно легко выращивать в помещении."
+    },
+    "tr": {
+      "common_name": "tatlı patates",
+      "description": "Tatlı patatesler, yenilebilir yumruları için yaygın olarak yetiştirilen asma benzeri bitkilerdir. Sıcak iklimlerde gelişirler ve iç mekanlarda büyümeleri nispeten kolaydır."
     }
   },
   "sources": {

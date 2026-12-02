@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 조명"
+          "ko": "중간 조명",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "排水良好的土壤",
           "ja": "排水性の良い土",
-          "ko": "배수가 좋은 토양"
+          "ko": "배수가 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी देना",
           "zh": "适量浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等护理",
           "ja": "中程度のケア",
-          "ko": "중간 난이도 관리"
+          "ko": "중간 난이도 관리",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–24°C",
           "zh": "18–24°C",
           "ja": "18–24°C",
-          "ko": "18–24°C"
+          "ko": "18–24°C",
+          "id": "18–24°C",
+          "ru": "18–24°C",
+          "tr": "18–24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "औसत आर्द्रता",
           "zh": "平均湿度",
           "ja": "平均湿度",
-          "ko": "평균 습도"
+          "ko": "평균 습도",
+          "id": "Kelembaban rata-rata",
+          "ru": "Средняя влажность",
+          "tr": "Ortalama nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "उत्तेजक वृद्धि",
           "zh": "茁壮成长",
           "ja": "力強い成長",
-          "ko": "왕성한 성장"
+          "ko": "왕성한 성장",
+          "id": "Pertumbuhan yang kuat",
+          "ru": "Энергичный рост",
+          "tr": "Güçlü büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अत्यधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過度な水やりを避ける",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "별 자스민",
       "description": "별 자스민은 향기로운 흰 꽃을 가진 상록 덩굴 식물입니다. 중간 정도의 빛과 배수가 좋은 토양을 선호합니다."
+    },
+    "id": {
+      "common_name": "Bintang Melati",
+      "description": "Star Jasmine adalah tanaman merambat yang selalu hijau dengan bunga putih yang harum. Ia lebih menyukai sinar matahari sedang dan tanah yang dikeringkan dengan baik."
+    },
+    "ru": {
+      "common_name": "Звезда Жасмин",
+      "description": "Звездчатый жасмин – вечнозеленая вьющаяся лиана с ароматными белыми цветками. Предпочитает умеренный солнечный свет и хорошо дренированную почву."
+    },
+    "tr": {
+      "common_name": "Yıldız Yasemin",
+      "description": "Yıldız Yasemin, kokulu beyaz çiçekleri olan, yaprak dökmeyen bir tırmanma asmasıdır. Orta derecede güneş ışığını ve iyi drenajlı toprağı tercih eder."
     }
   },
   "sources": {

@@ -20,8 +20,9 @@
       {
         "heading": "Choisir la mesure",
         "body": [
-          "Des graphiques sont disponibles pour la température de l’air, l’humidité de l’air, la luminosité et l’humidité du sol, selon les capteurs de l’appareil.",
-          "Choisis la mesure avec les boutons « Temp », « Hum », « Lumière » et « Sol » sous le graphique."
+          "Des graphiques sont disponibles pour les paramètres suivants : température de l'air, humidité de l'air, niveau de luminosité et humidité du sol (selon ce que fournit l'appareil).",
+          "Vous sélectionnez le paramètre à l'aide des boutons situés sous le tableau (Temp, Hum, Light, Moist).",
+          "Choisissez la moyenne, le minimum ou le maximum dans le menu graphique. L'étiquette de la petite unité inclut l'agrégation sélectionnée, par exemple avg %, min °C ou max lx, traduite dans votre langue. La modification de la période ou de l'agrégation actualise les données du graphique sans remplacer la vignette entière."
         ]
       },
       {

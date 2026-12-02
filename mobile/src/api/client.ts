@@ -8,6 +8,7 @@
 // not from AsyncStorage on every request.
 
 import { API_BASE_NORM } from "../config";
+import i18next from "i18next";
 
 type HttpMethod = "GET" | "HEAD" | "POST" | "PUT" | "PATCH" | "DELETE";
 
@@ -230,7 +231,9 @@ async function requestInternal<T>(
     }
   };
   assertCurrentSession();
-  const headers: Record<string, string> = {};
+  const headers: Record<string, string> = {
+    'Accept-Language': i18next.resolvedLanguage || i18next.language || 'en',
+  };
   const url = `${API_BASE_NORM}${path}`;
   const requestToken = inMemoryToken;
 

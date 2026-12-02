@@ -42,7 +42,10 @@
           "hi": "तेज़ अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好",
           "ja": "水はけ良い",
-          "ko": "배수 잘됨"
+          "ko": "배수 잘됨",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "हल्की नमी",
           "zh": "保持微湿",
           "ja": "やや湿り気",
-          "ko": "약간 촉촉"
+          "ko": "약간 촉촉",
+          "id": "Sedikit lembab",
+          "ru": "Слегка влажный",
+          "tr": "Hafif nemli"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–24°C",
           "zh": "18–24°C",
           "ja": "18–24°C",
-          "ko": "18–24°C"
+          "ko": "18–24°C",
+          "id": "18–24°C",
+          "ru": "18–24°C",
+          "tr": "18–24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "अधिक आर्द्रता",
           "zh": "较高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "सीधा, तेज़",
           "zh": "直立，生长快",
           "ja": "直立・早い",
-          "ko": "직립, 빠름"
+          "ko": "직립, 빠름",
+          "id": "Tegak, cepat",
+          "ru": "Вертикально, быстро",
+          "tr": "Dik, hızlı"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "ठंडी हवा से बचें",
           "zh": "避免冷风",
           "ja": "冷たい風NG",
-          "ko": "찬바람 피하기"
+          "ko": "찬바람 피하기",
+          "id": "Hindari aliran udara dingin",
+          "ru": "Избегать холодных сквозняков",
+          "tr": "Soğuk hava akımından koruyun"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "माइट्स, मिलीबग",
           "zh": "红蜘蛛，粉蚧",
           "ja": "ハダニ、カイガラム",
-          "ko": "응애, 깍지벌레"
+          "ko": "응애, 깍지벌레",
+          "id": "Tungau, kutu putih",
+          "ru": "Клещи, мучнистые червецы",
+          "tr": "Akar, unlu bit"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "디펜바키아",
       "description": "큰 무늬 잎이 특징인 열대 천남성과 식물입니다. 밝은 간접광에서 키우고 겉흙이 마르기 시작하면 물을 줍니다. 따뜻함과 습도를 유지하며, 수액은 섭취 시 독성이 있습니다."
+    },
+    "id": {
+      "common_name": "Tongkat bodoh",
+      "description": "Aroid tropis ditanam untuk menghasilkan daun besar dan beraneka ragam. Berikan cahaya terang dan tidak langsung serta air saat lapisan atas tanah mulai mengering. Jaga agar tetap hangat dan lembab, dan perhatikan getahnya beracun jika tertelan."
+    },
+    "ru": {
+      "common_name": "Тупая трость",
+      "description": "Тропический ароид, выращиваемый ради больших пестрых листьев. Дайте яркий непрямой свет и поливайте, когда верхний слой почвы начнет высыхать. Храните в тепле и влажности и помните, что сок токсичен при проглатывании."
+    },
+    "tr": {
+      "common_name": "Aptal baston",
+      "description": "Büyük, alacalı yapraklar için yetiştirilen tropikal bir aroid. Toprağın üst tabakası kurumaya başladığında parlak, dolaylı ışık ve su verin. Sıcak ve nemli tutun ve yutulduğunda özsuyunun zehirli olduğunu unutmayın."
     }
   },
   "sources": {

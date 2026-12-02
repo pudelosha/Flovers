@@ -42,7 +42,10 @@
           "hi": "तेज़ अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好",
           "ja": "水はけ良い",
-          "ko": "배수 좋은 토양"
+          "ko": "배수 좋은 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "हल्की नमी रखें",
           "zh": "保持微湿",
           "ja": "軽く湿らす",
-          "ko": "약간 촉촉"
+          "ko": "약간 촉촉",
+          "id": "Jaga agar tetap lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等难度",
           "ja": "中程度",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–24°C",
           "zh": "18–24°C",
           "ja": "18–24°C",
-          "ko": "18–24°C"
+          "ko": "18–24°C",
+          "id": "18–24°C",
+          "ru": "18–24°C",
+          "tr": "18–24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "नमी पसंद",
           "zh": "喜湿度",
           "ja": "湿度を好む",
-          "ko": "습도 선호"
+          "ko": "습도 선호",
+          "id": "Lebih menyukai kelembapan",
+          "ru": "Предпочитает влажность",
+          "tr": "Nemi tercih eder"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "सघन वृद्धि",
           "zh": "紧凑生长",
           "ja": "コンパクト成長",
-          "ko": "컴팩트 성장"
+          "ko": "컴팩트 성장",
+          "id": "Dedaunan kompak",
+          "ru": "Компактная листва",
+          "tr": "Kompakt bitki örtüsü"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "पत्ते गीले न रखें",
           "zh": "避免叶片积水",
           "ja": "葉を濡らさない",
-          "ko": "잎 젖음 주의"
+          "ko": "잎 젖음 주의",
+          "id": "Hindari daun basah",
+          "ru": "Избегайте мокрых листьев",
+          "tr": "Islak yapraklardan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶发害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "아이언 크로스 베고니아",
       "description": "Begonia masoniana(아이언 크로스 베고니아)는 잎을/를 위해 기르는 베고니아입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 18–24°C의 온도를 선호합니다. 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Begonia Salib Besi",
+      "description": "Begonia masoniana, biasa disebut Iron Cross Begonia, merupakan tanaman begonia yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan tanah dan air yang memiliki drainase baik ketika lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 18–24°C. Hindari daun basah; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Бегония Железного Креста",
+      "description": "Begonia masoniana, обычно называемая Бегонией Железного Креста, — это растение бегонии, выращиваемое ради его листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте хорошо дренированную почву и поливайте, когда верхний слой почвенной смеси начнет высыхать. Предпочитает более высокую влажность и температуру около 18 – 24°C. Избегайте влажных листьев; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Demir Haç Begonya",
+      "description": "Yaygın olarak Demir Haç Begonia olarak adlandırılan Begonia masoniana, yaprakları için yetiştirilen bir begonya bitkisidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında iyi drenajlı toprak ve su kullanın. 18–24°C civarında daha yüksek nem ve sıcaklıkları tercih eder. Islak yapraklardan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

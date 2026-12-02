@@ -40,7 +40,10 @@
           "hi": "तेज रोशनी",
           "zh": "明亮光照",
           "ja": "明るい光",
-          "ko": "밝은 빛"
+          "ko": "밝은 빛",
+          "id": "Cahaya terang",
+          "ru": "Яркий свет",
+          "tr": "Parlak ışık"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "जल-निकासी मिट्टी",
           "zh": "排水良好土",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media yang cepat mengalirkan air",
+          "ru": "Быстро просыхающий субстрат",
+          "tr": "Hızlı drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "मिट्टी सूखने दें",
           "zh": "干透再浇",
           "ja": "乾いてから水",
-          "ko": "마른 뒤 물"
+          "ko": "마른 뒤 물",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "かんたん",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "10–24°C",
           "zh": "10–24°C",
           "ja": "10–24°C",
-          "ko": "10–24°C"
+          "ko": "10–24°C",
+          "id": "10–24°C",
+          "ru": "10–24°C",
+          "tr": "10–24°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "कम से सामान्य",
           "zh": "低到正常",
           "ja": "低め〜普通",
-          "ko": "낮음~보통"
+          "ko": "낮음~보통",
+          "id": "Rendah ke normal",
+          "ru": "От низкого до нормального",
+          "tr": "Düşükten normale"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमी, शाखित",
           "zh": "生长慢，分枝",
           "ja": "遅い・分枝",
-          "ko": "느림, 분지"
+          "ko": "느림, 분지",
+          "id": "Lambat, bercabang",
+          "ru": "Медленный, ветвящийся",
+          "tr": "Yavaş, dallanma"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी=सड़न",
           "zh": "易因积水腐烂",
           "ja": "過湿で腐りやすい",
-          "ko": "과습 시 부패"
+          "ko": "과습 시 부패",
+          "id": "Rawan membusuk",
+          "ru": "Склонен к гниению",
+          "tr": "Çürümeye eğilimli"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "मिलीबग, एफिड",
           "zh": "粉蚧、蚜虫",
           "ja": "カイガラムシ等",
-          "ko": "깍지벌레 등"
+          "ko": "깍지벌레 등",
+          "id": "Kutu putih, kutu daun",
+          "ru": "Мучнистые червецы, тля",
+          "tr": "Unlu bit, yaprak biti"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "워치 체인",
       "description": "Crassula muscosa 는 남아프리카 원산의 작은 분지형 다육식물로, 비늘 같은 잎이 촘촘히 겹칩니다. 매우 밝은 빛과 배수가 좋은 다육/선인장 배양토가 필요합니다. 흙이 완전히 마른 뒤 물을 주고, 생장기에는 한 달에 한 번 비료를 줍니다."
+    },
+    "id": {
+      "common_name": "Pabrik rantai arloji",
+      "description": "Crassula muscosa adalah sukulen kecil bercabang dari Afrika bagian selatan dengan daun yang rapat dan bersisik. Tumbuhkan dalam cahaya yang sangat terang dan campuran kaktus/sukulen yang cepat kering. Siram hanya setelah campuran pot mengering, dan beri makan setiap bulan selama musim tanam utama."
+    },
+    "ru": {
+      "common_name": "Завод часовых цепей",
+      "description": "Crassula muscosa — небольшой ветвящийся суккулент из южной Африки с плотно прилегающими чешуйчатыми листьями. Выращивайте его при очень ярком освещении и в быстроосушающей смеси кактусов и суккулентов. Поливайте только после того, как почвенная смесь высохнет, и подкармливайте ежемесячно в течение основного вегетационного периода."
+    },
+    "tr": {
+      "common_name": "Saat zinciri tesisi",
+      "description": "Crassula muscosa, Güney Afrika'ya özgü, sıkı paketlenmiş, pul benzeri yaprakları olan küçük, dallanan bir sukulenttir. Çok parlak ışıkta ve hızlı süzülen kaktüs/sukulent karışımında büyütün. Sadece saksı karışımı kuruduktan sonra sulayın ve ana büyüme mevsimi boyunca aylık olarak besleyin."
     }
   },
   "sources": {

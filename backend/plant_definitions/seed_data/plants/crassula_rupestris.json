@@ -41,7 +41,10 @@
           "hi": "तेज रोशनी, कुछ धूप",
           "zh": "强光，部分直射",
           "ja": "明るい光 少し日光",
-          "ko": "밝은 빛, 약간의 햇빛"
+          "ko": "밝은 빛, 약간의 햇빛",
+          "id": "Cahaya terang, sedikit sinar matahari",
+          "ru": "Яркий свет, немного солнца",
+          "tr": "Parlak ışık, biraz güneş"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अच्छी जल-निकासी",
           "zh": "排水良好土",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media yang cepat mengalirkan air",
+          "ru": "Быстро просыхающий субстрат",
+          "tr": "Hızlı drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "पानी दें, फिर सुखाएँ",
           "zh": "浇透后完全干",
           "ja": "たっぷり後に乾かす",
-          "ko": "흠뻑 후 완전 건조"
+          "ko": "흠뻑 후 완전 건조",
+          "id": "Rendam, lalu biarkan media kering",
+          "ru": "Замачивать, затем давать просохнуть",
+          "tr": "Suya daldırıp kurumaya bırakın"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "10–30°C",
           "zh": "10–30°C",
           "ja": "10–30°C",
-          "ko": "10–30°C"
+          "ko": "10–30°C",
+          "id": "10–30°C",
+          "ru": "10–30°C",
+          "tr": "10–30°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "कम से सामान्य",
           "zh": "低到正常",
           "ja": "低め〜普通",
-          "ko": "낮음~보통"
+          "ko": "낮음~보통",
+          "id": "Rendah ke normal",
+          "ru": "От низкого до нормального",
+          "tr": "Düşükten normale"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमी, सघन",
           "zh": "生长慢，紧凑",
           "ja": "成長遅め・コンパクト",
-          "ko": "느리게, 콤팩트"
+          "ko": "느리게, 콤팩트",
+          "id": "Lambat, kompak",
+          "ru": "Медленный, компактный.",
+          "tr": "Yavaş, kompakt"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अधिक पानी से सड़न",
           "zh": "积水易烂根",
           "ja": "過湿で腐りやすい",
-          "ko": "과습 시 부패"
+          "ko": "과습 시 부패",
+          "id": "Rawan membusuk jika basah",
+          "ru": "Склонен к гниению при намокании",
+          "tr": "Islaksa çürümeye eğilimli"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "मिलीबग, एफिड",
           "zh": "粉蚧、蚜虫",
           "ja": "コナカイガラムシ等",
-          "ko": "깍지벌레, 진딧물"
+          "ko": "깍지벌레, 진딧물",
+          "id": "Kutu putih, kutu daun",
+          "ru": "Мучнистые червецы, тля",
+          "tr": "Unlu bit, yaprak biti"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "버튼 넥클리스",
       "description": "남부 아프리카 원산의 콤팩트한 다육으로, 잎이 줄기에 층층이 달립니다. 밝은 빛과 배수 좋은 다육용 흙이 필요합니다. 흙이 완전히 마른 뒤에만 물을 주고 생장기에는 약하게 비료를 줍니다."
+    },
+    "id": {
+      "common_name": "Tombol pada string",
+      "description": "Sukulen Afrika Selatan yang kompak dengan daun bertumpuk pada batang tegak hingga menjuntai. Berikan cahaya terang dan campuran kaktus yang cepat kering. Siram hanya setelah campuran pot benar-benar kering, dan beri makan sedikit selama pertumbuhan aktif."
+    },
+    "ru": {
+      "common_name": "Пуговицы на веревочке",
+      "description": "Компактный южноафриканский суккулент со сложенными листьями на прямостоячих или свисающих стеблях. Дайте яркий свет и быстроосушаемую смесь кактусов. Поливайте только после того, как почвенная смесь полностью высохнет, и слегка подкармливайте во время активного роста."
+    },
+    "tr": {
+      "common_name": "Bir dizedeki düğmeler",
+      "description": "Dik duran gövdelere kadar yığılmış yaprakları olan kompakt bir Güney Afrika sukkulentidir. Parlak ışık ve hızlı süzülen bir kaktüs karışımı verin. Sadece saksı karışımı tamamen kuruduktan sonra sulayın ve aktif büyüme sırasında hafifçe besleyin."
     }
   },
   "sources": {

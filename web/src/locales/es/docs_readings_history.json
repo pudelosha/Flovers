@@ -20,8 +20,9 @@
       {
         "heading": "Elegir la medida",
         "body": [
-          "Hay gráficos de temperatura del aire, humedad del aire, luz y humedad del suelo, según los sensores del dispositivo.",
-          "Elige la medida con los botones «Temp», «Humedad», «Luz» y «Suelo» situados debajo del gráfico."
+          "Hay gráficos disponibles para los siguientes parámetros: temperatura del aire, humedad del aire, nivel de luz y humedad del suelo (según lo que proporcione el dispositivo).",
+          "Seleccione el parámetro usando los botones debajo del gráfico (Temp, Hum, Light, Moist).",
+          "Elija promedio, mínimo o máximo en el menú del gráfico. La etiqueta de unidad pequeña incluye la agregación seleccionada, por ejemplo avg %, min °C o max lx, traducida a su idioma. Al cambiar el período o la agregación se actualizan los datos del gráfico sin reemplazar todo el mosaico."
         ]
       },
       {

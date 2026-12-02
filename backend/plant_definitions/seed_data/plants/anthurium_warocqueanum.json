@@ -42,7 +42,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "हवादार मिश्रण",
           "zh": "疏松透气基质",
           "ja": "通気性の良い用土",
-          "ko": "통기성 좋은 배지"
+          "ko": "통기성 좋은 배지",
+          "id": "Media aroid gembur, drainase baik",
+          "ru": "Рыхлая дренажная смесь для ароидных",
+          "tr": "Havadar, drenajlı aroid harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "हल्की नमी रखें",
           "zh": "保持微湿",
           "ja": "やや湿り気を保つ",
-          "ko": "약간 촉촉하게"
+          "ko": "약간 촉촉하게",
+          "id": "Jaga agar tetap lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "कठिन",
           "zh": "较难",
           "ja": "難しい",
-          "ko": "어려움"
+          "ko": "어려움",
+          "id": "Sulit dirawat",
+          "ru": "Сложный уход",
+          "tr": "Bakımı zor"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमी–मध्यम",
           "zh": "慢到中等",
           "ja": "遅め〜普通",
-          "ko": "느림~보통"
+          "ko": "느림~보통",
+          "id": "Lambat hingga sedang",
+          "ru": "От медленного до умеренного",
+          "tr": "Yavaştan orta seviyeye"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से सड़न",
           "zh": "易烂根",
           "ja": "過湿で根腐れ",
-          "ko": "과습 시 뿌리썩음"
+          "ko": "과습 시 뿌리썩음",
+          "id": "Rawan busuk akar",
+          "ru": "Склонен к корневой гнили",
+          "tr": "Kök çürümesine eğilimli"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "मिलीबग, माइट्स",
           "zh": "粉蚧、红蜘蛛",
           "ja": "カイガラムシ、ダニ",
-          "ko": "깍지벌레, 응애"
+          "ko": "깍지벌레, 응애",
+          "id": "Kutu putih, tungau",
+          "ru": "Мучнистые червецы, клещи",
+          "tr": "Unlu bit, akar"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "퀸 안스리움",
       "description": "Anthurium warocqueanum 은 벨벳 질감의 길고 어두운 잎이 특징인 천남성과 식물입니다. 밝은 간접광, 따뜻한 온도, 높은 습도를 요구합니다. 겉흙이 약간 마르면 물을 주고 과습을 피하세요; 섭취 시 유독합니다."
+    },
+    "id": {
+      "common_name": "Ratu anthurium",
+      "description": "Anthurium warocqueanum adalah aroid berdaun beludru yang ditanam terutama karena dedaunannya yang panjang dan gelap. Berikan cahaya terang tidak langsung, suhu hangat, dan kelembapan tinggi. Siram saat lapisan atas mulai mengering dan hindari tanah tergenang air; tanaman itu beracun jika dimakan."
+    },
+    "ru": {
+      "common_name": "Королева антуриума",
+      "description": "Anthurium warocqueanum — ароид с бархатистыми листьями, выращиваемый в основном из-за его длинной темной листвы. Обеспечьте яркий непрямой свет, теплую температуру и высокую влажность. Поливайте, когда верхний слой начнет подсыхать и избегайте переувлажнения почвы; растение токсично при употреблении в пищу."
+    },
+    "tr": {
+      "common_name": "Kraliçe antoryum",
+      "description": "Anthurium warocqueanum, esas olarak uzun, koyu yaprakları nedeniyle yetiştirilen kadife yapraklı bir aroiddir. Parlak dolaylı ışık, sıcak sıcaklıklar ve yüksek nem sağlayın. Üst katman kurumaya başladığında sulayın ve suyla tıkalı topraktan kaçının; bitki yenildiğinde zehirlidir."
     }
   },
   "sources": {

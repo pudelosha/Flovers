@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 조명"
+          "ko": "중간 조명",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "排水良好",
           "ja": "良好な排水",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नियमित रूप से पानी देना",
           "zh": "定期浇水",
           "ja": "定期的に水やり",
-          "ko": "정기적으로 물주기"
+          "ko": "정기적으로 물주기",
+          "id": "Siram secara teratur",
+          "ru": "Регулярно поливайте",
+          "tr": "Düzenli olarak su"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等护理",
           "ja": "中程度の手入れ",
-          "ko": "중간 난이도 관리"
+          "ko": "중간 난이도 관리",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "ठंडा से गर्म",
           "zh": "凉爽至温暖",
           "ja": "涼しいから暖かい",
-          "ko": "차가운에서 따뜻한"
+          "ko": "차가운에서 따뜻한",
+          "id": "Dinginkan hingga hangat",
+          "ru": "От прохладного до теплого",
+          "tr": "Isınmak için serin"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "适度湿度",
           "ja": "適度な湿度",
-          "ko": "적당한 습도"
+          "ko": "적당한 습도",
+          "id": "Kelembapan sedang",
+          "ru": "Умеренная влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेजी से वृद्धि",
           "zh": "生长迅速",
           "ja": "急速に成長",
-          "ko": "빠른 성장"
+          "ko": "빠른 성장",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyor"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過水を避ける",
-          "ko": "과도한 물주기 피하기"
+          "ko": "과도한 물주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "मामुली कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "시금치",
       "description": "시금치는 높은 영양가로 알려진 잎채소입니다. 시원한 온도에서 따뜻한 온도에서 자라며 정기적인 물주기가 필요합니다."
+    },
+    "id": {
+      "common_name": "Bayam",
+      "description": "Bayam merupakan tanaman berdaun hijau yang terkenal dengan nilai gizinya yang tinggi. Tanaman ini tumbuh subur pada suhu dingin hingga hangat dan membutuhkan penyiraman secara teratur."
+    },
+    "ru": {
+      "common_name": "Шпинат",
+      "description": "Шпинат — листовое зеленое растение, известное своей высокой питательной ценностью. Он хорошо себя чувствует при прохладных и теплых температурах и требует регулярного полива."
+    },
+    "tr": {
+      "common_name": "Ispanak",
+      "description": "Ispanak, yüksek besin değeriyle bilinen yeşil yapraklı bir bitkidir. Soğuk ve sıcak sıcaklıklarda gelişir ve düzenli sulama gerektirir."
     }
   },
   "sources": {

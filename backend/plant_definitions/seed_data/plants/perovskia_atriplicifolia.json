@@ -42,7 +42,10 @@
           "hi": "पूरा सूरज",
           "zh": "完全阳光",
           "ja": "完全な太陽",
-          "ko": "완전한 햇빛"
+          "ko": "완전한 햇빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "良好な排水",
-          "ko": "잘 배수된"
+          "ko": "잘 배수된",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "適度",
-          "ko": "적당한"
+          "ko": "적당한",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "गर्म",
           "zh": "温暖",
           "ja": "暖かい",
-          "ko": "따뜻한"
+          "ko": "따뜻한",
+          "id": "Hangat",
+          "ru": "Теплый",
+          "tr": "Sıcak"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम",
           "zh": "低",
           "ja": "低い",
-          "ko": "낮은"
+          "ko": "낮은",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम ऊंचाई",
           "zh": "中等高度",
           "ja": "中くらいの高さ",
-          "ko": "중간 높이"
+          "ko": "중간 높이",
+          "id": "Tinggi sedang",
+          "ru": "Средний рост",
+          "tr": "Orta boy"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 급수를 피하다"
+          "ko": "과도한 급수를 피하다",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "러시아 세이지",
       "description": "Perovskia atriplicifolia, 러시아 세이지로 알려진 이 식물은 완전한 햇빛과 배수가 좋은 토양에서 자라는 다년생 식물입니다. 가뭄에 강하고 수분을 제공하는 곤충을 유인합니다."
+    },
+    "id": {
+      "common_name": "Sage Rusia",
+      "description": "Perovskia atriplicifolia, yang dikenal sebagai Sage Rusia, adalah tanaman berkayu abadi yang tumbuh subur di bawah sinar matahari penuh dan tanah dengan drainase yang baik. Ini toleran terhadap kekeringan dan menarik penyerbuk."
+    },
+    "ru": {
+      "common_name": "Русский Мудрец",
+      "description": "Perovskia atriplicifolia, известный как русский шалфей, представляет собой древесное многолетнее растение, которое хорошо растет на солнце и в хорошо дренируемой почве. Он устойчив к засухе и привлекает опылителей."
+    },
+    "tr": {
+      "common_name": "Rus Adaçayı",
+      "description": "Rus Adaçayı olarak bilinen Perovskia atriplicifolia, tam güneşte ve iyi drenajlı toprakta yetişen çok yıllık odunsu bir bitkidir. Kuraklığa dayanıklıdır ve tozlaştırıcıları çeker."
     }
   },
   "sources": {

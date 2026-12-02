@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好的排水性",
           "ja": "よく排水する土",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "नियमित पानी देना",
           "zh": "定期浇水",
           "ja": "定期的な水やり",
-          "ko": "정기적인 물주기"
+          "ko": "정기적인 물주기",
+          "id": "Penyiraman secara teratur",
+          "ru": "Регулярный полив",
+          "tr": "Düzenli sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-30°C",
           "zh": "18-30°C",
           "ja": "18-30°C",
-          "ko": "18-30°C"
+          "ko": "18-30°C",
+          "id": "18-30°C",
+          "ru": "18-30°C",
+          "tr": "18-30°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "中等湿度",
           "ja": "適度な湿度",
-          "ko": "적당한 습도"
+          "ko": "적당한 습도",
+          "id": "Kelembapan sedang",
+          "ru": "Умеренная влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम वृद्धि दर",
           "zh": "中等生长速度",
           "ja": "中等の成長速度",
-          "ko": "중간 성장 속도"
+          "ko": "중간 성장 속도",
+          "id": "Tingkat pertumbuhan moderat",
+          "ru": "Умеренные темпы роста",
+          "tr": "Orta büyüme oranı"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "水のやりすぎに注意",
-          "ko": "과도한 물 주기 피하기"
+          "ko": "과도한 물 주기 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "अवधि पर कीट",
           "zh": "偶尔害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "블랙 페퍼",
       "description": "Piper nigrum, 일반적으로 블랙 페퍼로 알려진 이 식물은 향신료로 사용되는 열매를 위해 재배되는 열대 식물입니다. 중간 정도의 빛과 정기적인 물주기를 선호하며, 애완동물에게 독성이 있습니다."
+    },
+    "id": {
+      "common_name": "Lada Hitam",
+      "description": "Piper nigrum, umumnya dikenal sebagai lada hitam, merupakan tanaman tropis yang ditanam untuk diambil buahnya, yang digunakan sebagai bumbu. Ia lebih menyukai penyiraman yang ringan dan teratur, dan beracun bagi hewan peliharaan."
+    },
+    "ru": {
+      "common_name": "Черный перец",
+      "description": "Piper nigrum, широко известный как черный перец, представляет собой тропическое растение, выращиваемое из-за плодов, которые используются в качестве пряности. Предпочитает умеренный свет и регулярный полив, токсичен для домашних животных."
+    },
+    "tr": {
+      "common_name": "Karabiber",
+      "description": "Yaygın olarak karabiber olarak bilinen Piper nigrum, meyvesi için yetiştirilen ve baharat olarak kullanılan tropik bir bitkidir. Orta derecede ışığı ve düzenli sulamayı tercih eder ve evcil hayvanlar için zehirlidir."
     }
   },
   "sources": {

@@ -41,7 +41,10 @@
           "hi": "धूप/आंशिक छाया",
           "zh": "全日照/半阴",
           "ja": "日向/半日陰",
-          "ko": "양지/반그늘"
+          "ko": "양지/반그늘",
+          "id": "Matahari penuh hingga teduh sebagian",
+          "ru": "Солнце или полутень",
+          "tr": "Güneş veya yarı gölge"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "नम, जल-निकासी",
           "zh": "湿润且排水好",
           "ja": "適湿で排水良好",
-          "ko": "촉촉, 배수 좋게"
+          "ko": "촉촉, 배수 좋게",
+          "id": "Media lembap, drainase baik",
+          "ru": "Влажный дренированный субстрат",
+          "tr": "Nemli, iyi drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "समान नमी",
           "zh": "保持均匀湿润",
           "ja": "乾かしすぎない",
-          "ko": "고르게 촉촉"
+          "ko": "고르게 촉촉",
+          "id": "Bahkan kelembapan",
+          "ru": "Даже влага",
+          "tr": "Eşit nem"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "10–20°C",
           "zh": "10–20°C",
           "ja": "10–20°C",
-          "ko": "10–20°C"
+          "ko": "10–20°C",
+          "id": "10–20°C",
+          "ru": "10–20°C",
+          "tr": "10–20°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "सामान्य नमी",
           "zh": "一般湿度",
           "ja": "普通の湿度",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Kelembaban rata-rata",
+          "ru": "Средняя влажность",
+          "tr": "Ortalama nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "गुच्छेदार बहुवर्षीय",
           "zh": "丛生多年生",
           "ja": "多年草（株立ち）",
-          "ko": "포기형 여러해살이"
+          "ko": "포기형 여러해살이",
+          "id": "Menggumpal abadi",
+          "ru": "Комкующийся многолетник",
+          "tr": "Çok yıllık topaklanma"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "पानी भराव नहीं",
           "zh": "避免积水",
           "ja": "過湿にしない",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari genangan air",
+          "ru": "Избегайте заболачивания",
+          "tr": "Su basmasını önleyin"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "एफिड, लीफ माइनर",
           "zh": "蚜虫, 潜叶虫",
           "ja": "アブラムシ等",
-          "ko": "진딧물, 굴파리"
+          "ko": "진딧물, 굴파리",
+          "id": "Kutu daun, hama pengorok daun",
+          "ru": "Тля, листовые минёры",
+          "tr": "Yaprak biti, yaprak galeri zararlıları"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "서양매발톱꽃",
       "description": "Aquilegia vulgaris(서양매발톱꽃)는 관상 가치을/를 위해 기르는 관상식물입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 10–20°C의 온도를 선호합니다. 젖어 있는 무거운 흙을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Burung merpati biasa",
+      "description": "Aquilegia vulgaris, biasa disebut Common columbine, merupakan tanaman tahunan yang ditanam untuk pertumbuhan hias. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang lembab dan memiliki drainase yang baik serta air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu ruangan rata-rata sekitar 10–20°C. Hindari genangan air; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Колумбина обыкновенная",
+      "description": "Aquilegia vulgaris, обычно называемый водосборником обыкновенным, представляет собой многолетнее растение, выращиваемое для декоративного роста. Поместите его в яркий, непрямой или фильтрованный свет. Используйте влажную, хорошо дренированную почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает среднюю комнатную влажность и температуру около 10–20°C. Избегайте заболачивания; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Ortak kumru",
+      "description": "Yaygın olarak Columbine olarak adlandırılan Aquilegia vulgaris, süs bitkisi olarak yetiştirilen çok yıllık bir bitkidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında nemli, iyi drenajlı bir saksı karışımı ve su kullanın. Ortalama oda nemini ve 10–20°C civarındaki sıcaklıkları tercih eder. Su basmasını önleyin; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

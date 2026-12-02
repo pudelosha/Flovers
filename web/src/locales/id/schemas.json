@@ -8,8 +8,11 @@
   "retrySafety": "Setel support_task_retry ke true hanya jika firmware Anda menyimpan ID tugas dan hasil sebelum menjalankan pompa dan dapat melaporkan tugas berulang tanpa menyiram dua kali. Contoh yang dihasilkan mencakup perlindungan ini. Membuat ulang dan mem-reflash perangkat yang ada untuk memungkinkan percobaan ulang yang aman; firmware lama mempertahankan pengiriman tugas satu kali.",
   "lead": [
     "Halaman ini mendokumentasikan bagaimana perangkat IoT berintegrasi dengan Flovers.",
-    "Perangkat dapat mengirimkan pembacaan sensor lingkungan ke backend, memeriksa apakah pekerjaan penyiraman manual telah dijadwalkan dari aplikasi seluler, dan melaporkan pengoperasian pompa yang telah selesai kembali ke Flovers.",
-    "Firmware Arduino/ESP yang dihasilkan dapat mendukung pembacaan sensor dan kontrol penyiraman dalam satu sketsa. Jika perangkat tertaut dikonfigurasikan dengan pompa air, kode yang dihasilkan mencakup titik akhir pompa dan logika kontrol pompa. Jika perangkat dikonfigurasikan tanpa pompa, firmware yang dihasilkan dapat disederhanakan untuk mengirimkan pembacaan sensor saja."
+    "Perangkat dapat mengirimkan pembacaan lingkungan ke backend, memeriksa apakah pekerjaan penyiraman manual telah dijadwalkan dari aplikasi seluler, dan melaporkan pengoperasian pompa yang telah selesai kembali ke Flovers.",
+    "Dua jalur didukung: sketsa Arduino yang dihasilkan secara lama dan firmware ESP32 universal yang kompatibel dengan penyediaan BLE.",
+    "Pemasangan universal menggunakan sesi pemasangan yang diautentikasi pemilik dan identitas perangkat keras pabrik. Konfigurasi memiliki versi yang diinginkan dan diterapkan, yang diakui oleh dewan. Tidak ada penyediaan SoftAP, pembaruan OTA atau fitur penyiraman offline dalam implementasi ini.",
+    "Pengaturan runtime mencakup interval pembacaan, durasi pompa, status penyiraman otomatis, ambang batas, dan cooldown. Papan offline dapat membiarkan pembaruan tertunda. Pemasangan dan penggantian tidak mengaktifkan pompa secara otomatis.",
+    "Membangun perangkat memerlukan pemeriksaan voltase, perkabelan, kalibrasi, perilaku relai, dan perlindungan terhadap air. Jangan mengandalkan perangkat yang belum teruji untuk menyiram tanpa pengawasan."
   ],
   "firmwareIntro": {
     "title": "Apa yang dilakukan firmware yang dihasilkan",
@@ -26,7 +29,7 @@
       "laporkan penyelesaian penyiraman kembali ke backend"
     ],
     "defaultTiming": "Secara default, pembacaan sensor dikirim satu kali per jam. Pekerjaan penyiraman manual diperiksa lebih sering, misalnya sekali per menit, sehingga permintaan penyiraman yang dibuat dari aplikasi seluler dapat diambil tanpa menunggu siklus pembacaan setiap jam berikutnya.",
-    "adjustmentNote": "Beberapa nilai harus disesuaikan dengan perangkat keras dan preferensi Anda, terutama kredensial Wi-Fi, nomor pin, kalibrasi kelembaban tanah, waktu kerja pompa, interval pembacaan, interval polling pekerjaan manual, dan cooldown penyiraman otomatis."
+    "adjustmentNote": "Untuk sketsa DIY lawas, periksa Wi-Fi, pin, kalibrasi sensor, dan kompilasi waktu sebelum mengunggah. Firmware universal disediakan melalui BLE dengan Keamanan 1 dan bukti kepemilikan; pengaturan waktu proses yang didukung disinkronkan dari Pengaturan Perangkat. Tidak ada jalur yang menghilangkan kebutuhan untuk menguji perangkat keras dan keamanan air."
   },
   "endpoints": {
     "title": "Titik akhir API",
@@ -35,7 +38,7 @@
       "direction": "Perangkat → backend",
       "desc": [
         "Perangkat menggunakan titik akhir ini untuk mengirimkan pembacaan sensor.",
-        "Backend mengautentikasi permintaan menggunakan:",
+        "Perangkat lama diautentikasi dengan rahasia akun dan kunci perangkat. Perangkat universal yang dipasangkan menggunakan kredensial cakupan perangkat. Jangan pernah memasukkan kredensial akun atau login ke dalam label QR pabrik.",
         "Backend menyimpan pembacaan sensor di bawah perangkat yang cocok. pembacaan sensor dapat mencakup suhu, kelembapan, cahaya, kelembapan tanah, atau subkumpulan metrik apa pun yang diaktifkan."
       ],
       "authItems": [
@@ -75,9 +78,9 @@
   "ingest": {
     "title": "Dokumentasi penyerapan POST",
     "desc": "Kirim satu sampel bacaan sebagai JSON. Backend mengautentikasi perangkat dan menyimpan metrik yang disediakan.",
-    "payloadShape": "Payload shape",
-    "examplePayload": "Example payload",
-    "powershellExample": "PowerShell example"
+    "payloadShape": "Struktur payload",
+    "examplePayload": "Contoh payload",
+    "powershellExample": "Contoh PowerShell"
   },
   "pumpNextTask": {
     "title": "Dokumentasi tugas POST pompa berikutnya",
@@ -93,11 +96,11 @@
       "pengaturan pompa otomatis saat ini",
       "apakah backend menganggap pompa dan sensor kelembapan diaktifkan"
     ],
-    "payloadShape": "Payload shape",
-    "examplePayload": "Example payload",
+    "payloadShape": "Struktur payload",
+    "examplePayload": "Contoh payload",
     "responseNoTask": "Contoh respons tanpa pekerjaan penyiraman manual",
     "responseWithTask": "Contoh respon dengan pekerjaan penyiraman manual",
-    "powershellExample": "PowerShell example"
+    "powershellExample": "Contoh PowerShell"
   },
   "pumpComplete": {
     "title": "Dokumentasi lengkap pompa POST",
@@ -108,23 +111,23 @@
     ],
     "manualPayload": "Muatan penyelesaian penyiraman manual",
     "automaticPayload": "Muatan penyelesaian penyiraman otomatis",
-    "failedPayload": "Failed pump run payload",
-    "powershellExample": "PowerShell example"
+    "failedPayload": "Payload kegagalan pompa",
+    "powershellExample": "Contoh PowerShell"
   },
   "feed": {
-    "title": "GET feed documentation",
+    "title": "Dokumentasi feed GET",
     "desc": [
       "Titik akhir umpan mengembalikan pembacaan terbaru untuk suatu perangkat.",
       "Ini dapat digunakan untuk diagnostik atau integrasi sederhana yang hanya perlu membaca nilai terbaru yang disimpan."
     ],
-    "exampleRequest": "Example request",
-    "exampleResponse": "Example response"
+    "exampleRequest": "Contoh permintaan",
+    "exampleResponse": "Contoh respons"
   },
   "generatedFirmware": {
     "title": "Firmware Arduino / ESP32 dihasilkan",
     "desc": [
       "Aplikasi ini dapat menghasilkan firmware untuk perangkat yang dipilih.",
-      "The generated firmware includes the correct API endpoints, auth secret, device key, device ID, enabled sensors, and pump settings for that device.",
+      "Firmware yang dihasilkan mencakup titik akhir API yang benar, rahasia autentikasi, kunci perangkat, ID perangkat, sensor yang diaktifkan, dan pengaturan pompa untuk perangkat tersebut.",
       "Setel supports_manual_duration ke true hanya jika firmware membaca duration_seconds untuk penyiraman manual. Contoh hasil generasi mendukungnya. Penyiraman otomatis tetap menggunakan PUMP_RUN_MS dari sketch.",
       "Kode yang dibuat mengirim pembacaan setiap 60 menit secara bawaan. Atur 1–1440 menit penuh di formulir perangkat, lalu buat dan unggah kode terbaru. Permintaan penyiraman manual diperiksa secara terpisah, setiap satu menit secara bawaan."
     ],
@@ -206,10 +209,10 @@
     "items": [
       "Sensor cahaya BH1750 / GY-302 melalui I2C",
       "Sensor suhu dan kelembaban BME280 melalui I2C",
-      "capacitive soil moisture sensor on an analog pin",
+      "sensor kelembaban tanah kapasitif pada pin analog",
       "relay atau driver pompa terhubung ke pin output digital"
     ],
-    "verify": "Verify all wiring before powering the pump.",
+    "verify": "Verifikasi semua kabel sebelum menyalakan pompa.",
     "relayNote": "Beberapa modul relai aktif LOW, sementara yang lain aktif HIGH. The generated example uses:",
     "relayReverse": "Jika relai Anda bekerja secara terbalik, Anda mungkin perlu menukar nilai HIGH dan LOW.",
     "relayCodeLabel": "Contoh keluaran pompa"
@@ -219,32 +222,32 @@
     "desc": [
       "Sensor kelembaban tanah harus dikalibrasi untuk mendapatkan hasil yang andal.",
       "Kode yang dihasilkan menggunakan:",
-      "These values are examples only.",
+      "Nilai-nilai ini hanyalah contoh saja.",
       "Ukur nilai sensor Anda di tanah atau udara kering, lalu ukur lagi di tanah basah atau air, dan perbarui konstanta tersebut."
     ],
-    "codeLabel": "Default calibration values"
+    "codeLabel": "Nilai kalibrasi bawaan"
   },
   "safety": {
     "title": "Catatan keselamatan",
     "desc": [
-      "The generated firmware is a starting point. Before leaving a pump unattended:",
+      "Firmware yang dihasilkan adalah titik awal. Sebelum meninggalkan pompa tanpa pengawasan:",
       "Flovers menyimpan pembacaan sensor dan kejadian penyiraman, namun pengkabelan perangkat, kalibrasi, perilaku pompa, dan pemasangan fisik tetap menjadi tanggung jawab pengguna."
     ],
     "items": [
       "uji pompa secara manual",
       "konfirmasikan logika relai",
-      "verify that the pump turns off correctly",
+      "pastikan pompa mati dengan benar",
       "gunakan waktu kerja pompa yang aman",
-      "confirm that soil moisture values are realistic",
-      "protect electronics from water",
+      "memastikan bahwa nilai kelembaban tanah adalah realistis",
+      "melindungi barang elektronik dari air",
       "gunakan catu daya dan isolasi yang sesuai untuk pompa"
     ]
   },
   "wiring": {
     "title": "Diagram pengkabelan",
-    "desc": "Below is a sample device wiring schema. Click the image to open it in full screen.",
-    "ariaPrimary": "Sample device wiring schema",
-    "placeholderTitlePrimary": "Sample device wiring schema",
+    "desc": "Di bawah ini adalah contoh skema pengkabelan perangkat. Klik gambar untuk membukanya dalam layar penuh.",
+    "ariaPrimary": "Contoh skema pengkabelan perangkat",
+    "placeholderTitlePrimary": "Contoh skema pengkabelan perangkat",
     "placeholderSubPrimary": "Klik gambar untuk menampilkannya dalam layar penuh."
   },
   "claimSafety": "Sebelum penyiraman otomatis, mintalah izin dengan POST /pembacaan sensor/pompa-auto-klaim/, termasuk rahasia, kunci_perangkat, dan kelembapan dari pengukuran saat ini; device_id adalah opsional. Jalankan pompa hanya setelah dijalankan: benar, dan gunakan task_id yang dikembalikan saat melaporkan penyelesaian. Firmware yang dihasilkan menangani proses ini."

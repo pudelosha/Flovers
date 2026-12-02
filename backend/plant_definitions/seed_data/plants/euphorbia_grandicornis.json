@@ -40,7 +40,10 @@
           "hi": "तेज़ धूप",
           "zh": "明亮直射光",
           "ja": "明るい直射光",
-          "ko": "밝은 직사광"
+          "ko": "밝은 직사광",
+          "id": "Sinar matahari langsung yang cerah",
+          "ru": "Яркое прямое солнце",
+          "tr": "Parlak doğrudan güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "कैक्टस मिक्स",
           "zh": "仙人掌颗粒土",
           "ja": "サボテン用土",
-          "ko": "다육이 배수토"
+          "ko": "다육이 배수토",
+          "id": "Media kaktus berbutir",
+          "ru": "Крупнозернистая смесь для кактусов",
+          "tr": "İri taneli kaktüs harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "सूखने पर पानी",
           "zh": "干透再浇",
           "ja": "乾いてから水やり",
-          "ko": "완전 건조 후 물"
+          "ko": "완전 건조 후 물",
+          "id": "Biarkan media kering; siram sedikit",
+          "ru": "Давать просохнуть; скудный полив",
+          "tr": "Harç kurusun; az sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "ふつう",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "न्यूनतम 10°C",
           "zh": "最低10°C",
           "ja": "最低10°C",
-          "ko": "최저 10°C"
+          "ko": "최저 10°C",
+          "id": "Minimal 10°C",
+          "ru": "Мин. 10°C",
+          "tr": "Min 10°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "कम नमी ठीक",
           "zh": "低湿度可",
           "ja": "低湿度で可",
-          "ko": "낮은 습도를 견딥니다"
+          "ko": "낮은 습도를 견딥니다",
+          "id": "Menoleransi kelembaban rendah",
+          "ru": "Переносит низкую влажность",
+          "tr": "Düşük nemi tolere eder"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "सीधा, धीमा",
           "zh": "直立缓慢生长",
           "ja": "直立でゆっくり",
-          "ko": "직립, 느린 성장"
+          "ko": "직립, 느린 성장",
+          "id": "Tegak, lambat",
+          "ru": "Прямой, медленный",
+          "tr": "Dik, yavaş"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "सड़न का खतरा",
           "zh": "易烂根",
           "ja": "腐れやすい",
-          "ko": "과습 시 부패"
+          "ko": "과습 시 부패",
+          "id": "Rawan membusuk",
+          "ru": "Склонен к гниению",
+          "tr": "Çürümeye eğilimli"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "मिलीबग/स्केल",
           "zh": "粉蚧、介壳虫",
           "ja": "カイガラムシ類",
-          "ko": "깍지벌레, 솜깍지"
+          "ko": "깍지벌레, 솜깍지",
+          "id": "Kutu putih, kutu perisai",
+          "ru": "Мучнистые червецы, щитовки",
+          "tr": "Unlu bit, kabuklu bit"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "소뿔 대극",
       "description": "남아프리카 원산의 가시가 많은 선인장형 유포르비아 다육식물입니다. 매우 밝은 빛에서 키우고 흙이 완전히 마른 뒤에만 물을 주세요. 흰 유액은 자극적이고 독성이 있어 주의가 필요합니다."
+    },
+    "id": {
+      "common_name": "Euphorbia tanduk sapi",
+      "description": "Euphorbia sukulen berduri seperti kaktus dari Afrika bagian selatan. Simpan dalam cahaya yang sangat terang dan biarkan campuran pot mengering sepenuhnya di antara penyiraman. Getah lateks susu bersifat iritasi dan beracun, jadi tangani dengan hati-hati."
+    },
+    "ru": {
+      "common_name": "Молочай из коровьего рога",
+      "description": "Колючий, похожий на кактус суккулентный молочай из Южной Африки. Держите его при очень ярком освещении и дайте почвенной смеси полностью высохнуть между поливами. Млечный сок латекса раздражает и токсичен, поэтому обращайтесь с ним осторожно."
+    },
+    "tr": {
+      "common_name": "İnek boynuzu sütleğen",
+      "description": "Güney Afrika'dan dikenli, kaktüs benzeri etli bir Euphorbia. Çok parlak ışıkta tutun ve saksı karışımının sulamalar arasında tamamen kurumasını bekleyin. Sütlü lateks özsuyu tahriş edici ve zehirlidir, bu nedenle dikkatli kullanın."
     }
   },
   "sources": {

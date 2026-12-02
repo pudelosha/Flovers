@@ -29,15 +29,16 @@
       {
         "heading": "Schede delle foto e modifiche",
         "body": [
-          "Le foto usano lo stesso formato compatto con sfondo sfumato, senza anteprima. L’icona nel cerchio a sinistra apre la foto completa. La tessera mostra pianta, posizione, data di caricamento, proprietario che l’ha aggiunta ed eventuali note. Il menu permette di visualizzare, modificare o eliminare la foto e aprire i dettagli della pianta. Solo il proprietario può cambiare foto, data facoltativa e note; gli utenti con accesso possono visualizzare foto e dettagli.",
-          "Nell’anteprima, Precedente apre una foto più vecchia della stessa pianta e Successiva una più recente, anche se non è ancora stata caricata nell’elenco del diario. Sotto l’immagine trovi la data e l’ora di caricamento. Se c’è una sola foto, i pulsanti non compaiono; le direzioni non disponibili sono disattivate."
+          "Le foto utilizzano riquadri sfumati compatti senza anteprima dell'immagine. L'icona dell'immagine apre la foto completa. Il riquadro mostra la pianta, l'ubicazione, la data di caricamento, la persona che l'ha aggiunta ed eventuali note. I proprietari possono modificare o eliminare le proprie foto; i visualizzatori condivisi possono solo visualizzarli.",
+          "La Galleria nel menu + apre tutte le foto del diario accessibili, iniziando dalla più recente. Il menu a discesa delle piante limita la galleria a una pianta o mostra tutte le piante quando nessuna pianta è selezionata.",
+          "L'apertura di una foto dal relativo riquadro seleziona la pianta nel menu a discesa e apre la foto selezionata. Scorri o utilizza Precedente per una foto più vecchia e Successivo per una più recente. Cambia solo la foto; la finestra di dialogo rimane aperta. Scorre per mostrare l'immagine completa e visualizza la data e l'ora di caricamento."
         ]
       },
       {
         "heading": "Ordinamento e filtri",
         "body": [
-          "Ordina per data della voce, nome della pianta o posizione. Filtra per pianta, posizione, tipo o intervallo di date; scegli Foto per mostrare solo le foto. La data della voce è quella di aggiunta, mentre la data facoltativa della foto è indicata separatamente.",
-          "Le voci meno recenti si caricano automaticamente mentre scorri. Ordinamento e filtri si applicano all’intero diario, anche alle voci non ancora visibili sullo schermo."
+          "Ordina per data di inserimento, nome dell'impianto o ubicazione. Il filtro del tipo di attività contiene tipi di attività di assistenza regolari, non Foto. Utilizza la Galleria per sfogliare le foto e il selettore delle piante.",
+          "Al diario si applicano i filtri relativi a pianta, ubicazione e data e l'impaginazione lato server. Le voci più vecchie vengono caricate mentre scorri; la data di caricamento di una foto è diversa dalla data della foto opzionale."
         ]
       },
       {

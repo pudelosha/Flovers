@@ -5,9 +5,9 @@
       {
         "heading": "Tarayıcı ne işe yarar?",
         "body": [
-          "Tarayıcı ekranı, ev bitkileriniz için daha önce oluşturulmuş Flovers QR kodlarını taramanızı sağlar.",
-          "Tipik bir iş akışı, QR kodunu yazdırıp bunu ev bitkisi saksısına eklemektir; böylece doğru ev bitkisini daha sonra uygulamada hızlı bir şekilde açabilirsiniz.",
-          "QR tarama, kolaylık ve hızlı gezinme için tasarlanmıştır; manuel aramaya gerek yoktur."
+          "Tarayıcı hem fabrika QR kodlarını hem de fabrika cihazı QR kodlarını tanır. Tesis kodları açık Tesis detayları; cihaz kodları yalnızca sahibin cihaz eşleştirmesini başlatır.",
+          "Bir tesis kodunu yazdırın ve hızlı erişim için tencereye ekleyin. QR kodu tesise erişim sağlamaz veya hesap izinlerini değiştirmez.",
+          "Cihaz Kurulumu'nda Cihazı Eşleştir'i seçtiğinizde aynı tarayıcı ve talimatlar kullanılır."
         ]
       },
       {
@@ -21,25 +21,25 @@
       {
         "heading": "Flovers QR kodu neler içerir?",
         "body": [
-          "Flovers QR kodu sayısal veritabanı kimliği yerine bitkiye ait benzersiz, kapalı bir referans içerir.",
-          "Kod doğru şekilde taranıp tanındıktan sonra uygulama, ilgili ev bitkisine yönlendirme gerçekleştirir.",
-          "QR kodu tek başına erişim izni vermez. Bitkisinin sahibi olarak oturum açmanız veya etkin paylaşım erişiminizin olması gerekir. Sahipler kodu oluşturur ve dışa aktarır; alıcılar bitkisini açmak için aynı kodu tarayabilir."
+          "Bir tesis QR'si, sayısal veritabanı kimliğini değil, opak bir tesis referansını içerir. Tesisi açmak için tesisin sahibi olmanız veya aktif paylaşım erişiminizin olması gerekir.",
+          "Fabrika cihazı QR'si, güvenli Bluetooth provizyonu için kullanılan donanım kimliğini ve mülkiyet kanıtı bilgilerini içerir. Etiketi gizli tutun; bir fabrika kodu değildir.",
+          "Bir tahtayı yalnızca sahibi eşleştirebilir. Bir cihaz kodunun taranması, sulamayı etkinleştirmez veya başarılı bir bağlantıyı onaylamaz."
         ]
       },
       {
         "heading": "Başarılı bir taramadan sonra ne olur?",
         "body": [
-          "Tarayıcı ekranında başarılı bir taramanın ardından uygulama sizi ev bitkisi Ayrıntılarına yönlendirir.",
-          "Ev bitkisi Ayrıntıları'nda ev bitkisinin bilgilerini, atanan görevleri ve en son sensör okumalarını (eğer bir cihaz bağlıysa) görüntüleyebilirsiniz.",
-          "Bu, Tarayıcıyı belirli bir ev bitkisiyle ilgili her şeye hızlı bir giriş noktası haline getirir."
+          "Hesabınızın erişimi varsa, tanınmış bir tesis kodu Tesis ayrıntılarını açar.",
+          "Tanınan bir cihaz kodu, sahip olunan bir mantıksal cihaz için eşleştirmeyi açar. Kartı açın, istenen Bluetooth izinlerini verin ve 2.4 GHz Wi-Fi ağ ayrıntılarını sağlayın.",
+          "Eşleştirme yalnızca arka uç pano kimliğini, en son kimliği doğrulanmış kişiyi ve uygulanan yapılandırmayı doğruladıktan sonra onaylanır. Bluetooth veya Wi-Fi bağlantısı tek başına onay anlamına gelmez."
         ]
       },
       {
         "heading": "Bir ev bitkisi için QR kodunun ön izlemesi nerede yapılır?",
         "body": [
-          "Bir ev bitkisinin QR kodunu ev bitkileri listesinden, ev bitkisinin bağlam menüsünü (açılır menü) açıp QR kod seçeneğini seçerek önizleyebilirsiniz.",
-          "Bitki ayrıntıları → ⋯ → QR Kodu.",
-          "Her iki görünüm de seçilen ev bitkisi için aynı QR koduna hızlı erişim sağlar."
+          "Bitkiler → bitki kartı menüsü → QR kodunu göster.",
+          "Bitki ayrıntıları → ⋯ → QR Code.",
+          "Bu eylemler aynı tesis kodunu gösterir. Fabrika cihaz etiketleri ayrıdır ve tesis QR iletişim kutusundan oluşturulmaz."
         ]
       },
       {

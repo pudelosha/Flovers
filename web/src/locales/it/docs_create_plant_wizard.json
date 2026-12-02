@@ -13,10 +13,9 @@
       {
         "heading": "Passaggio 01 — Scegli la scheda della specie (facoltativo)",
         "body": [
-          "Usa il campo di ricerca per trovare la scheda della specie nel catalogo di Flovers.",
-          "Sotto il campo trovi un elenco delle piante da interno più comuni, per sceglierle più velocemente.",
-          "Puoi anche usare il riconoscimento delle piante: tocca il pulsante di scansione, scatta una foto o sceglila dalla galleria. Il sistema ti proporrà i 3 risultati più probabili.",
-          "Se scegli uno dei risultati, la relativa scheda della specie verrà collegata alla pianta che stai aggiungendo."
+          "Il primo riquadro contiene un pulsante Scansiona una pianta a larghezza intera e un campo di ricerca a larghezza intera. Il riconoscimento offre fino a tre definizioni di candidati da una foto.",
+          "Le piante più popolari vengono visualizzate di seguito in una griglia di immagini a due colonne. Toccando una pianta popolare la si seleziona e si aprono i dettagli della definizione nel passaggio 2.",
+          "Selezionando un risultato della ricerca si seleziona la definizione ma si rimane sul passo 1; premere Avanti per continuare. Il collegamento di una definizione è facoltativo."
         ]
       },
       {
@@ -29,19 +28,21 @@
       {
         "heading": "Passaggio 03 — Scegli la posizione (obbligatorio)",
         "body": [
-          "Scegli la posizione in cui tieni la pianta, ad esempio Cucina, Soggiorno o Balcone.",
-          "Puoi anche aggiungere una nuova posizione direttamente da qui.",
-          "Al momento devi scegliere una posizione per poter continuare."
+          "Scegli il luogo in cui è conservata la pianta (ad esempio, cucina, soggiorno, balcone).",
+          "Puoi anche aggiungere una nuova posizione direttamente da questo passaggio.",
+          "Al momento la selezione di una Località è obbligatoria per procedere.",
+          "Il modulo della posizione utilizza lo stesso selettore Interno, Esterno e Altro della schermata Posizioni. Puoi creare una posizione qui senza uscire dalla procedura guidata."
         ]
       },
       {
         "heading": "Passaggio 04 — Esposizione (misurazioni facoltative)",
         "body": [
-          "Indica l'esposizione della pianta: orientamento, intensità della luce e distanza dalla finestra.",
-          "Puoi rilevare l'orientamento con la bussola del telefono, se hai concesso all'app l'autorizzazione necessaria.",
-          "La misurazione automatica della luce è disponibile solo sui dispositivi Android supportati. Su iOS scegli il livello di luce manualmente. Anche la direzione richiede sensori compatibili.",
-          "Saltando questo passaggio restano i valori predefiniti: luce intensa indiretta, est e 20 cm. Lasciarli invariati non modifica da solo gli intervalli di cura.",
-          "La procedura guidata e Modifica pianta usano abbreviazioni locali dei punti cardinali per mantenere le etichette su una riga. Nei dettagli della pianta restano i nomi completi."
+          "Questo passaggio ti aiuta a catturare il contesto di esposizione della pianta: direzione, livello di luce e distanza dalla finestra.",
+          "La direzione può essere misurata utilizzando la bussola del telefono se vengono concesse le autorizzazioni bussola.",
+          "La misurazione automatica della luce è disponibile solo sui dispositivi Android supportati. Su iOS, seleziona manualmente il livello di luce. Le letture della bussola dipendono anche dall'hardware compatibile.",
+          "Saltare questo passaggio mantiene le impostazioni predefinite: luce indiretta brillante, Est e 20 cm. Lasciare inalterate queste impostazioni predefinite non riequilibra di per sé gli intervalli di cura.",
+          "La procedura guidata e Modifica pianta utilizzano etichette bussola brevi e localizzate in modo che i pulsanti di direzione si adattino su un'unica riga. I nomi completi delle direzioni rimangono disponibili nei dettagli dell'impianto.",
+          "La direzione utilizza un selettore segmentato localizzato. Misura luce e direzione apre una misurazione di cinque secondi con un conto alla rovescia e una barra di avanzamento. Tieni il telefono piatto, punta il bordo superiore verso la finestra, premi Misura, quindi Applica il risultato; le selezioni manuali rimangono disponibili."
         ]
       },
       {
@@ -55,7 +56,7 @@
         "heading": "Passaggio 06 — Attività automatiche (facoltativo, con scheda della specie)",
         "body": [
           "Se hai collegato una scheda della specie, Flovers può creare automaticamente promemoria e attività in base alle indicazioni di cura della scheda.",
-          "Seleziona la casella principale per attivare la creazione automatica, poi scegli le attività da includere, ad esempio annaffiatura, nebulizzazione, concimazione, rinvaso e cura generale.",
+          "Abilita la creazione automatica delle attività, quindi scegli i tipi di attività consigliati supportati: irrigazione, nebulizzazione, concimazione, potatura, cura e rinvaso. I tipi e gli intervalli consigliati provengono dalla definizione selezionata; non tutte le piante hanno bisogno di ogni tipo.",
           "Gli intervalli suggeriti si basano sulla scheda della specie e possono tenere conto dell'esposizione, del vaso e del substrato, se hai inserito questi dati.",
           "Puoi saltare questo passaggio e creare i promemoria a mano in seguito."
         ]

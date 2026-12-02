@@ -40,7 +40,10 @@
           "hi": "पूरा सूरज",
           "zh": "全日照",
           "ja": "直射日光",
-          "ko": "강한 햇빛"
+          "ko": "강한 햇빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "रेतीली, जलनिकास",
           "zh": "砂质排水土",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media kaktus berbutir",
+          "ru": "Крупнозернистая смесь для кактусов",
+          "tr": "İri taneli kaktüs harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "कम पानी दें",
           "zh": "少量浇水",
           "ja": "控えめに水やり",
-          "ko": "물을 조금만"
+          "ko": "물을 조금만",
+          "id": "Air secukupnya",
+          "ru": "Поливайте экономно",
+          "tr": "Az miktarda su"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "कठिन, धीमी",
           "zh": "难养，生长慢",
           "ja": "難しい・成長遅い",
-          "ko": "키우기 어려움"
+          "ko": "키우기 어려움",
+          "id": "Sulit; tumbuh lambat",
+          "ru": "Сложный; медленный рост",
+          "tr": "Zor; yavaş büyür"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "गर्म; सर्दी सूखी",
           "zh": "温暖，冬季干燥",
           "ja": "暖かく冬は乾燥",
-          "ko": "따뜻, 겨울 건조"
+          "ko": "따뜻, 겨울 건조",
+          "id": "Hari-hari hangat, sejuk kering",
+          "ru": "Теплые дни, прохладно и сухо",
+          "tr": "Sıcak günler, serin ve kuru"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "कम नमी",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "बहुत धीमी वृद्धि",
           "zh": "生长极慢",
           "ja": "成長が非常に遅い",
-          "ko": "성장이 매우 느림"
+          "ko": "성장이 매우 느림",
+          "id": "Pertumbuhan sangat lambat",
+          "ru": "Очень медленный рост",
+          "tr": "Çok yavaş büyüme"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "ज्यादा पानी से सड़न",
           "zh": "积水易腐烂",
           "ja": "過湿で腐りやすい",
-          "ko": "과습 시 부패"
+          "ko": "과습 시 부패",
+          "id": "Membusuk dari tanah basah",
+          "ru": "Гниль от влажной почвы",
+          "tr": "Islak topraktan çürüme"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶发虫害",
           "ja": "害虫は時々",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "리빙 록 선인장",
       "description": "Ariocarpus fissuratus는 텍사스와 멕시코 북부의 건조 지역 원산인 매우 느리게 자라는 선인장입니다. 강한 빛과 배수가 뛰어난 선인장용 흙이 필요하며, 흙이 완전히 마른 뒤에만 물을 줍니다. 겨울에는 서늘하고 건조하게 유지하면 부패 위험을 줄일 수 있습니다."
+    },
+    "id": {
+      "common_name": "Kaktus batu hidup",
+      "description": "Ariocarpus fissuratus adalah kaktus yang tumbuh sangat lambat dari daerah kering di Texas dan Meksiko utara. Simpan di tempat yang terang dan campuran kaktus yang sangat bebas pengeringan, siram hanya setelah media benar-benar kering. Ia membutuhkan istirahat musim dingin yang sejuk dan kering untuk mengurangi risiko pembusukan."
+    },
+    "ru": {
+      "common_name": "Живой каменный кактус",
+      "description": "Ariocarpus fissuratus — очень медленнорастущий кактус из засушливых регионов Техаса и северной Мексики. Держите его при ярком освещении и в очень хорошо дренируемой смеси кактусов, поливайте только после того, как субстрат полностью высохнет. Ему необходим прохладный и сухой зимний отдых, чтобы снизить риск гниения."
+    },
+    "tr": {
+      "common_name": "Yaşayan kaya kaktüs",
+      "description": "Ariocarpus fissuratus, Teksas'ın ve kuzey Meksika'nın kurak bölgelerinde yetişen çok yavaş büyüyen bir kaktüstür. Güçlü ışıkta ve son derece serbest drenajlı bir kaktüs karışımında tutun, yalnızca alt tabaka tamamen kuruduktan sonra sulayın. Çürüme riskini azaltmak için serin ve kuru bir kış dinlenmesine ihtiyacı vardır."
     }
   },
   "sources": {

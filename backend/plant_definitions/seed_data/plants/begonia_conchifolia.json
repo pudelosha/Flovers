@@ -42,7 +42,10 @@
           "hi": "तेज परोक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "जल-निकासी मिश्रण",
           "zh": "排水良好基质",
           "ja": "排水のよい用土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "ऊपर सूखे तो पानी",
           "zh": "表土干再浇水",
           "ja": "表土が乾いたら水",
-          "ko": "겉흙 마르면 물"
+          "ko": "겉흙 마르면 물",
+          "id": "Siram saat permukaan media kering",
+          "ru": "Поливать после подсыхания верха грунта",
+          "tr": "Harç yüzeyi kuruyunca sulayın"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "养护中等",
           "ja": "管理ふつう",
-          "ko": "관리 보통"
+          "ko": "관리 보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "中等湿度",
           "ja": "適度な湿度",
-          "ko": "적당한 습도"
+          "ko": "적당한 습도",
+          "id": "Kelembapan sedang",
+          "ru": "Умеренная влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "सघन वृद्धि",
           "zh": "株形紧凑",
           "ja": "コンパクトに育つ",
-          "ko": "컴팩트한 생장"
+          "ko": "컴팩트한 생장",
+          "id": "Dedaunan kompak",
+          "ru": "Компактная листва",
+          "tr": "Kompakt bitki örtüsü"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "गीला रहे तो सड़न",
           "zh": "积水易烂根",
           "ja": "過湿で根腐れ",
-          "ko": "과습시 뿌리썩음"
+          "ko": "과습시 뿌리썩음",
+          "id": "Busuk akar jika basah",
+          "ru": "Корневая гниль, если сырая",
+          "tr": "Islaksa kök çürüklüğü"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "माइट्स, मिलीबग",
           "zh": "红蜘蛛, 粉蚧",
           "ja": "ハダニ, コナカイガラ",
-          "ko": "응애, 깍지벌레"
+          "ko": "응애, 깍지벌레",
+          "id": "Tungau, kutu putih",
+          "ru": "Клещи, мучнистые червецы",
+          "tr": "Akar, unlu bit"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "셸 베고니아",
       "description": "Begonia conchifolia(셸 베고니아)는 잎을/를 위해 기르는 베고니아입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 18-24°C의 온도를 선호합니다. 젖어 있는 무거운 흙을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Begonia cangkang",
+      "description": "Begonia conchifolia, biasa disebut Shell begonia, merupakan tanaman begonia yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang memiliki drainase yang baik dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu sedang sekitar 18-24°C. Hindari kondisi basah untuk mengurangi risiko pembusukan; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Бегония скорлупчатая",
+      "description": "Begonia conchifolia, обычно называемая бегонией Шелл, представляет собой растение бегонии, выращиваемое ради листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте хорошо дренируемую почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает умеренную влажность и температуру около 18-24°C. Избегайте сырых условий, чтобы снизить риск гниения; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Kabuk begonyası",
+      "description": "Yaygın olarak Shell begonyası olarak adlandırılan Begonia conchifolia, yaprakları için yetiştirilen bir begonya bitkisidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında, iyi drenajlı bir saksı karışımı ve su kullanın. Orta düzeyde nemi ve 18-24°C civarındaki sıcaklıkları tercih eder. Çürüme riskini azaltmak için ıslak koşullardan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

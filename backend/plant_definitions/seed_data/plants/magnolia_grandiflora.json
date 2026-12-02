@@ -42,7 +42,10 @@
           "hi": "पूर्ण सूर्य",
           "zh": "完全阳光",
           "ja": "直射日光",
-          "ko": "직사광선"
+          "ko": "직사광선",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "खारी, अच्छी जल निकासी",
           "zh": "酸性，良好的排水",
           "ja": "酸性で水はけ良好",
-          "ko": "산성, 배수 좋은"
+          "ko": "산성, 배수 좋은",
+          "id": "Media asam, drainase baik",
+          "ru": "Кислый дренированный субстрат",
+          "tr": "Asidik, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम, सूखने दें",
           "zh": "适度，允许干燥",
           "ja": "適度に、水切れを許可",
-          "ko": "적당히, 건조하게 두세요"
+          "ko": "적당히, 건조하게 두세요",
+          "id": "Sedang, biarkan mengering",
+          "ru": "Умеренный, дать высохнуть",
+          "tr": "Orta, kurumaya bırakın"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "15-30°C",
           "zh": "15-30°C",
           "ja": "15-30°C",
-          "ko": "15-30°C"
+          "ko": "15-30°C",
+          "id": "15-30°C",
+          "ru": "15-30°C",
+          "tr": "15-30°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "適度",
-          "ko": "적당히"
+          "ko": "적당히",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज़ी से बढ़ने वाला",
           "zh": "快速生长",
           "ja": "速成",
-          "ko": "빠르게 자라는"
+          "ko": "빠르게 자라는",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفر अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "水やり過多を避けてください",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶尔害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "남부 목련",
       "description": "Magnolia grandiflora(남부 목련)는 향기 나는 잎이나 씨앗을/를 위해 기르는 나무입니다. 매우 밝고 약간의 직사광이 드는 곳에 두세요. 약산성이고 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 중간 정도의 습도와 약 15-30°C의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Magnolia Selatan",
+      "description": "Magnolia grandiflora, biasa disebut Magnolia Selatan, adalah pohon yang ditanam untuk diambil daun atau bijinya yang beraroma harum. Tempatkan di tempat yang sangat terang dengan sedikit sinar matahari langsung. Gunakan campuran pot yang bersifat asam dan memiliki drainase yang baik serta air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan sedang dan suhu sekitar 15-30°C. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Южная Магнолия",
+      "description": "Magnolia grandiflora, обычно называемая Южной магнолией, — это дерево, выращиваемое ради ароматных листьев или семян. Поместите его на очень яркий свет, под прямые солнечные лучи. Используйте кислую, хорошо дренируемую почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает умеренную влажность и температуру около 15-30°C. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Güney Manolya",
+      "description": "Genellikle Güney Manolya olarak adlandırılan Magnolia grandiflora, aromatik yapraklar veya tohumlar için yetiştirilen bir ağaçtır. Doğrudan güneş ışığı alan, çok parlak bir ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında asidik, iyi drenajlı bir saksı karışımı ve su kullanın. Orta düzeyde nemi ve 15-30°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

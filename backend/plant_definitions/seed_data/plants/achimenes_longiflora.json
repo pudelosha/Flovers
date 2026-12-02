@@ -42,7 +42,10 @@
           "hi": "तेज़ परोक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "हल्की, जलनिकासी",
           "zh": "疏松排水好",
           "ja": "軽く水はけ良い",
-          "ko": "가볍고 배수성"
+          "ko": "가볍고 배수성",
+          "id": "Media gembur, drainase baik",
+          "ru": "Рыхлый дренированный субстрат",
+          "tr": "Havadar, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "हल्की नमी रखें",
           "zh": "保持微湿",
           "ja": "やや湿り気",
-          "ko": "약간 촉촉하게"
+          "ko": "약간 촉촉하게",
+          "id": "Jaga agar tetap sedikit lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–26°C",
           "zh": "18–26°C",
           "ja": "18–26°C",
-          "ko": "18–26°C"
+          "ko": "18–26°C",
+          "id": "18–26°C",
+          "ru": "18–26°C",
+          "tr": "18–26°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "अधिक आर्द्रता",
           "zh": "较高湿度",
           "ja": "高めの湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembapan lebih tinggi",
+          "ru": "Повышенная влажность",
+          "tr": "Daha yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मौसमी, राइजोम",
           "zh": "季节性根茎",
           "ja": "季節性の根茎",
-          "ko": "계절성 뿌리줄기"
+          "ko": "계절성 뿌리줄기",
+          "id": "Musiman, rimpang",
+          "ru": "Сезонные, корневища",
+          "tr": "Mevsimsel, rizomlar"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "जलभराव न करें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari tanah yang basah",
+          "ru": "Избегайте сырой почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶发虫害",
           "ja": "害虫は時々",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "아키메네스",
       "description": "Achimenes longiflora(아키메네스)는 꽃을/를 위해 기르는 근경성 꽃식물입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 18–26°C의 온도를 선호합니다. 젖어 있는 무거운 흙을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Bunga ajaib",
+      "description": "Achimenes longiflora biasa disebut Bunga Ajaib merupakan tanaman berbunga rhizomatous yang ditanam untuk diambil bunganya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang ringan dan memiliki drainase yang baik serta air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 18–26°C. Hindari tanah yang basah; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Волшебный цветок",
+      "description": "Achimenes longiflora, обычно называемый Волшебным цветком, представляет собой корневищное цветущее растение, выращиваемое ради цветов. Поместите его в яркий, непрямой или фильтрованный свет. Используйте легкую, хорошо дренированную почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает более высокую влажность и температуру около 18 – 26°C. Избегайте сырой почвы; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Sihirli çiçek",
+      "description": "Yaygın olarak Sihirli çiçek olarak adlandırılan Achimenes longiflora, çiçekleri için yetiştirilen rizomatöz çiçekli bir bitkidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında hafif, iyi drenajlı bir saksı karışımı ve su kullanın. Daha yüksek nemi ve 18–26°C civarındaki sıcaklıkları tercih eder. Islak topraktan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

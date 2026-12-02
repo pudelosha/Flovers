@@ -42,7 +42,10 @@
           "hi": "अप्रत्यक्ष प्रकाश",
           "zh": "间接光",
           "ja": "間接光",
-          "ko": "간접광"
+          "ko": "간접광",
+          "id": "Cahaya tidak langsung",
+          "ru": "Непрямой свет",
+          "tr": "Dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好的排水",
           "ja": "良好な排水",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम पानी देना",
           "zh": "适度浇水",
           "ja": "適度な水やり",
-          "ko": "적당한 물주기"
+          "ko": "적당한 물주기",
+          "id": "Penyiraman sedang",
+          "ru": "Умеренный полив",
+          "tr": "Orta derecede sulama"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेजी से वृद्धि",
           "zh": "快速生长",
           "ja": "速い成長",
-          "ko": "빠른 성장"
+          "ko": "빠른 성장",
+          "id": "Pertumbuhan cepat",
+          "ru": "Быстрый рост",
+          "tr": "Hızlı büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "水やり過多を避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔出现害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "보스턴 고사리",
       "description": "Nephrolepis exaltata, 보스턴 고사리로 알려진 이 식물은 풍성한 깃털 모양의 잎을 가진 인기 있는 실내 식물입니다. 높은 습도와 적당한 간접 광에서 잘 자랍니다."
+    },
+    "id": {
+      "common_name": "Pakis Boston",
+      "description": "Nephrolepis exaltata, umumnya dikenal sebagai Boston Fern, adalah pakis dalam ruangan yang populer dengan daun yang subur dan berbulu. Ia tumbuh subur dalam kelembapan tinggi dan cahaya tidak langsung sedang."
+    },
+    "ru": {
+      "common_name": "Бостон Ферн",
+      "description": "Nephrolepis exaltata, широко известный как Бостонский папоротник, — популярный комнатный папоротник с пышными перистыми листьями. Он хорошо себя чувствует при высокой влажности и умеренном непрямом освещении."
+    },
+    "tr": {
+      "common_name": "Boston Eğreltiotu",
+      "description": "Genellikle Boston Fern olarak bilinen Nephrolepis exaltata, gür, tüylü yaprakları olan popüler bir iç mekan eğreltiotudur. Yüksek nem ve orta derecede dolaylı ışıkta gelişir."
     }
   },
   "sources": {

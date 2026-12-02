@@ -40,7 +40,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "अच्छी जलनिकासी मिट्टी",
           "zh": "排水良好基质",
           "ja": "水はけの良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media yang cepat mengalirkan air",
+          "ru": "Быстро просыхающий субстрат",
+          "tr": "Hızlı drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "मिट्टी सूखने दें",
           "zh": "干透再浇",
           "ja": "乾いてから水やり",
-          "ko": "흙 마른 뒤 물"
+          "ko": "흙 마른 뒤 물",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान देखभाल",
           "zh": "容易养护",
           "ja": "育てやすい",
-          "ko": "키우기 쉬움"
+          "ko": "키우기 쉬움",
+          "id": "Mudah di dalam ruangan",
+          "ru": "Легко в помещении",
+          "tr": "İç mekanlarda kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सामान्य नमी",
           "zh": "一般室内湿度",
           "ja": "普通の室内湿度",
-          "ko": "보통 실내 습도"
+          "ko": "보통 실내 습도",
+          "id": "Rata-rata kelembaban rumah",
+          "ru": "Средняя влажность дома",
+          "tr": "Ortalama ev nemi"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "लटकने वाली बेल",
           "zh": "蔓生下垂",
           "ja": "つる性で下垂",
-          "ko": "늘어지는 덩굴"
+          "ko": "늘어지는 덩굴",
+          "id": "Tanaman menjuntai atau merambat",
+          "ru": "Лазающее или свисающее растение",
+          "tr": "Sarkan veya sarılıcı bitki"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी से सड़न",
           "zh": "积水易烂根",
           "ja": "過湿で腐りやすい",
-          "ko": "과습시 썩음"
+          "ko": "과습시 썩음",
+          "id": "Membusuk jika terlalu banyak air",
+          "ru": "Гниль при чрезмерном поливе",
+          "tr": "Aşırı sulanırsa çürür"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "कभी-कभी मिलीबग",
           "zh": "偶见粉蚧",
           "ja": "時々コナカイガラムシ",
-          "ko": "가끔 깍지벌레"
+          "ko": "가끔 깍지벌레",
+          "id": "Kadang: kutu putih",
+          "ru": "Иногда: мучнистые червецы",
+          "tr": "Bazen: unlu bit"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "패러슈트 플랜트",
       "description": "늘어지는 덩굴형 다육식물로, 초록-흰색의 패러슈트 모양 꽃이 특징입니다. 밝은 간접광과 배수 좋은 흙이 필요합니다. 흙이 마른 뒤 물을 주고 겨울에는 물을 더 줄이세요."
+    },
+    "id": {
+      "common_name": "Pabrik parasut",
+      "description": "Tanaman pemanjat yang segar dan segar dengan bunga khas seperti parasut berwarna hijau dan putih. Tumbuhkan dalam cahaya terang dan terfilter serta campuran yang cepat kering. Siram hanya setelah campuran pot mengering dan kurangi penyiraman lebih lanjut di musim dingin."
+    },
+    "ru": {
+      "common_name": "Парашютный завод",
+      "description": "Висячая сочная вьющаяся лиана с характерными зелено-белыми цветами, похожими на парашют. Выращивайте его при ярком, фильтрованном свете и быстро истощающейся смеси. Поливайте только после того, как почвенная смесь высохнет, а зимой сократите полив."
+    },
+    "tr": {
+      "common_name": "Paraşüt tesisi",
+      "description": "Kendine özgü yeşil-beyaz paraşüt benzeri çiçeklere sahip, takip eden, lezzetli bir tırmanıcı. Parlak, filtrelenmiş ışıkta ve hızlı boşalan bir karışımda büyütün. Sadece saksı karışımı kuruduktan sonra sulayın ve kışın sulamayı daha da azaltın."
     }
   },
   "sources": {

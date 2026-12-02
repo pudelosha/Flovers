@@ -42,7 +42,10 @@
           "hi": "पूरा सूरज",
           "zh": "完全阳光",
           "ja": "完全な太陽",
-          "ko": "완전한 햇빛"
+          "ko": "완전한 햇빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी वाली मिट्टी",
           "zh": "良好排水土壤",
           "ja": "よく排水された土壌",
-          "ko": "잘 배수되는 토양"
+          "ko": "잘 배수되는 토양",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适度",
           "ja": "中程度",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–24°C",
           "zh": "18–24°C",
           "ja": "18–24°C",
-          "ko": "18–24°C"
+          "ko": "18–24°C",
+          "id": "18–24°C",
+          "ru": "18–24°C",
+          "tr": "18–24°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम से मध्यम",
           "zh": "低至中等",
           "ja": "低から中程度",
-          "ko": "낮은에서 중간"
+          "ko": "낮은에서 중간",
+          "id": "Rendah hingga sedang",
+          "ru": "От низкого до среднего",
+          "tr": "Düşük ila orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा से मध्यम",
           "zh": "慢到中等",
           "ja": "遅いから中くらい",
-          "ko": "느림에서 중간"
+          "ko": "느림에서 중간",
+          "id": "Lambat hingga sedang",
+          "ru": "От медленного до среднего",
+          "tr": "Yavaş ila orta"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرदी से पानी देने से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔的害虫",
           "ja": "時々の害虫",
-          "ko": "가끔 발생하는 해충"
+          "ko": "가끔 발생하는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "커리 식물",
       "description": "Helichrysum italicum(커리 식물)는 향기 나는 잎이나 씨앗을/를 위해 기르는 요리용 허브입니다. 매우 밝고 약간의 직사광이 드는 곳에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 낮은 습도와 약 18–24°C의 온도를 선호합니다. 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "Pabrik Kari",
+      "description": "Helichrysum italicum, biasa disebut Tanaman Kari, merupakan ramuan yang ditanam untuk diambil daun atau bijinya yang beraroma harum. Tempatkan di tempat yang sangat terang dengan sedikit sinar matahari langsung. Gunakan tanah dan air yang dikeringkan dengan baik ketika lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan rendah hingga sedang dan suhu sekitar 18–24°C. Hindari menyiram secara berlebihan."
+    },
+    "ru": {
+      "common_name": "Карри Завод",
+      "description": "Helichrysum italicum, обычно называемый растением карри, представляет собой траву, выращиваемую ради ароматных листьев или семян. Поместите его на очень яркий свет, под прямые солнечные лучи. Используйте хорошо дренированную почву и поливайте, когда верхний слой почвенной смеси начнет высыхать. Предпочитает влажность от низкой до средней и температуру около 18 – 24°C. Избегайте чрезмерного полива."
+    },
+    "tr": {
+      "common_name": "Köri Bitkisi",
+      "description": "Yaygın olarak Köri Bitkisi olarak adlandırılan Helichrysum italicum, aromatik yapraklar veya tohumlar için yetiştirilen bir bitkidir. Doğrudan güneş ışığı alan, çok parlak bir ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında iyi drenajlı toprak ve su kullanın. Düşük ila orta nem ve 18–24°C civarındaki sıcaklıkları tercih eder. Aşırı sulamadan kaçının."
     }
   },
   "sources": {

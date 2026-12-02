@@ -40,7 +40,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "日なた",
-          "ko": "직사광"
+          "ko": "직사광",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "जलनिकास वाली",
           "zh": "排水良好",
           "ja": "水はけ良い",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "ऊपर सूखे तो दें",
           "zh": "表土干再浇",
           "ja": "表土乾いたら水",
-          "ko": "겉흙 마르면 물"
+          "ko": "겉흙 마르면 물",
+          "id": "Siram saat permukaan media kering",
+          "ru": "Поливать после подсыхания верха грунта",
+          "tr": "Harç yüzeyi kuruyunca sulayın"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等养护",
           "ja": "手入れ普通",
-          "ko": "관리 보통"
+          "ko": "관리 보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "पाला सहन नहीं",
           "zh": "不耐霜冻",
           "ja": "霜に弱い",
-          "ko": "서리 약함"
+          "ko": "서리 약함",
+          "id": "Frost lembut",
+          "ru": "Морозный тендер",
+          "tr": "Don ihalesi"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सामान्य नमी",
           "zh": "一般湿度",
           "ja": "普通の湿度",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Kelembaban rata-rata",
+          "ru": "Средняя влажность",
+          "tr": "Ortalama nem"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "सुगंधित झाड़ी",
           "zh": "芳香灌木",
           "ja": "香りの低木",
-          "ko": "향기 관목"
+          "ko": "향기 관목",
+          "id": "Semak herba berkayu",
+          "ru": "Древеснотравный кустарник",
+          "tr": "Woody bitki çalı"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी नहीं",
           "zh": "忌积水",
           "ja": "過湿に注意",
-          "ko": "과습 주의"
+          "ko": "과습 주의",
+          "id": "Tidak ada genangan air",
+          "ru": "Нет заболачивания",
+          "tr": "Su basması yok"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "एफिड व स्पाइडर माइट",
           "zh": "蚜虫与红蜘蛛",
           "ja": "アブラムシ・ハダニ",
-          "ko": "진딧물·응애"
+          "ko": "진딧물·응애",
+          "id": "Kutu daun, tungau, kutu kebul",
+          "ru": "Тля, клещи, белокрылки",
+          "tr": "Yaprak biti, akar, beyazsinek"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "레몬버베나",
       "description": "Aloysia citrodora 는 잎에서 강한 레몬 향이 나는 향기 관목으로 차나 요리에 사용됩니다. 햇빛이 잘 드는 곳과 배수 좋은 흙을 주고, 겉흙이 마르면 물을 줍니다. 서리에 약해 추운 계절에는 실내로 들여 물 주기를 줄이는 편이 안전합니다."
+    },
+    "id": {
+      "common_name": "lemon verbena",
+      "description": "Aloysia citrodora adalah semak harum yang ditanam untuk daun beraroma lemon yang digunakan dalam teh dan masakan. Berikan sinar matahari penuh dan tanah yang dikeringkan dengan baik, sirami saat permukaan mengering. Ini sangat lembut dan sering melewati musim dingin di dalam ruangan dengan penyiraman yang berkurang."
+    },
+    "ru": {
+      "common_name": "Лимонная вербена",
+      "description": "Aloysia citrodora — ароматный кустарник, выращиваемый из листьев с ароматом лимона, используемых в чае и кулинарии. Обеспечьте ему полное солнце и хорошо дренированную почву, поливайте, когда поверхность высохнет. Он морозоустойчив и часто зимует в помещении с ограниченным поливом."
+    },
+    "tr": {
+      "common_name": "Limon mine çiçeği",
+      "description": "Aloysia citrodora, çaylarda ve yemeklerde kullanılan limon kokulu yaprakları için yetiştirilen hoş kokulu bir çalıdır. Tam güneş ve iyi drenajlı toprak verin, yüzey kuruduğunda sulayın. Donmaya karşı hassastır ve genellikle iç mekanlarda azaltılmış sulama ile kışlanır."
     }
   },
   "sources": {

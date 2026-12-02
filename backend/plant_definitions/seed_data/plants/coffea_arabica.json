@@ -40,7 +40,10 @@
           "hi": "तेज़ अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "अम्लीय, जलनिकासी",
           "zh": "微酸、排水好",
           "ja": "弱酸性・水はけ",
-          "ko": "약산성, 배수"
+          "ko": "약산성, 배수",
+          "id": "Media asam, drainase baik",
+          "ru": "Кислый дренированный субстрат",
+          "tr": "Asidik, iyi drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "हल्की नमी रखें",
           "zh": "保持微湿",
           "ja": "やや湿り気",
-          "ko": "약간 촉촉"
+          "ko": "약간 촉촉",
+          "id": "Jaga agar tetap sedikit lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "养护中等",
           "ja": "中程度",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "16–24°C",
           "zh": "16–24°C",
           "ja": "16–24°C",
-          "ko": "16–24°C"
+          "ko": "16–24°C",
+          "id": "16–24°C",
+          "ru": "16–24°C",
+          "tr": "16–24°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "अधिक नमी पसंद",
           "zh": "喜较高湿度",
           "ja": "高湿度が好き",
-          "ko": "높은 습도 선호"
+          "ko": "높은 습도 선호",
+          "id": "Menyukai kelembapan yang lebih tinggi",
+          "ru": "Любит повышенную влажность",
+          "tr": "Daha yüksek nemi sever"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "धीमी से मध्यम",
           "zh": "生长慢到中等",
           "ja": "ゆっくり〜普通",
-          "ko": "느림~보통"
+          "ko": "느림~보통",
+          "id": "Lambat hingga sedang",
+          "ru": "От медленного до умеренного",
+          "tr": "Yavaştan orta seviyeye"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "कड़ी धूप से बचें",
           "zh": "避免烈日直晒",
           "ja": "直射の強光NG",
-          "ko": "강한 직사광 피함"
+          "ko": "강한 직사광 피함",
+          "id": "Hindari terik sinar matahari langsung",
+          "ru": "Избегайте жаркого прямого солнца",
+          "tr": "Sıcak doğrudan güneş ışığından kaçının"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "स्पाइडर माइट्स संभव",
           "zh": "可能有红蜘蛛",
           "ja": "ハダニ注意",
-          "ko": "거미진드기 가능"
+          "ko": "거미진드기 가능",
+          "id": "Mungkin: tungau laba-laba",
+          "ru": "Возможны: паутинные клещи",
+          "tr": "Görülebilir: örümcek akarı"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "아라비카 커피나무",
       "description": "Coffea arabica(아라비카 커피나무)는 향기 나는 잎이나 씨앗을/를 위해 기르는 관상식물입니다. 밝은 간접광 또는 여과광에 두세요. 약산성이고 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 16–24°C의 온도를 선호합니다. 강한 직사광선을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Tanaman kopi",
+      "description": "Coffea arabica biasa disebut Tanaman Kopi merupakan tanaman hias yang ditanam untuk diambil daun atau bijinya yang beraroma harum. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang bersifat asam dan memiliki drainase yang baik serta air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 16–24°C. Hindari sinar matahari langsung yang terik; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Кофейный завод",
+      "description": "Coffea arabica, обычно называемый кофейным растением, представляет собой декоративное растение, выращиваемое ради ароматных листьев или семян. Поместите его в яркий, непрямой или фильтрованный свет. Используйте кислую, хорошо дренированную почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Он предпочитает более высокую влажность и температуру около 16–24°C. Избегайте жаркого прямого солнца; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Kahve bitkisi",
+      "description": "Yaygın olarak Kahve bitkisi olarak adlandırılan Coffea arabica, aromatik yapraklar veya tohumlar için yetiştirilen bir süs bitkisidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında asidik, iyi drenajlı bir saksı karışımı ve su kullanın. Daha yüksek nem ve 16–24°C civarındaki sıcaklıkları tercih eder. Sıcak doğrudan güneş ışığından kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

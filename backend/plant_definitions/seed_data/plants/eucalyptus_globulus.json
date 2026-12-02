@@ -42,7 +42,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "日なた",
-          "ko": "직사광"
+          "ko": "직사광",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल-निकासी",
           "zh": "排水良好土",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "हल्की नमी रखें",
           "zh": "保持微湿",
           "ja": "軽く湿らせる",
-          "ko": "약간 촉촉"
+          "ko": "약간 촉촉",
+          "id": "Jaga agar tetap lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "10–25°C",
           "zh": "10–25°C",
           "ja": "10–25°C",
-          "ko": "10–25°C"
+          "ko": "10–25°C",
+          "id": "10–25°C",
+          "ru": "10–25°C",
+          "tr": "10–25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "सामान्य नमी",
           "zh": "普通湿度",
           "ja": "標準の湿度",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Kelembaban rata-rata",
+          "ru": "Средняя влажность",
+          "tr": "Ortalama nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज़ बढ़ता",
           "zh": "生长快",
           "ja": "成長が早い",
-          "ko": "성장 빠름"
+          "ko": "성장 빠름",
+          "id": "Pohon yang tumbuh cepat",
+          "ru": "Быстрорастущее дерево",
+          "tr": "Hızlı büyüyen ağaç"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "जलभराव से बचें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari genangan air",
+          "ru": "Избегайте заболачивания",
+          "tr": "Su basmasını önleyin"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶发虫害",
           "ja": "害虫は時々",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "블루검 유칼립투스",
       "description": "Eucalyptus globulus는 향이 있는 상록수로 어린 잎을 보기 위해 키우기도 합니다. 매우 밝은 빛, 가능하면 직사광을 주고 배수가 잘되는 흙을 약간 촉촉하게 유지하되 과습은 피하세요. 섭취 시 반려동물에 유독합니다."
+    },
+    "id": {
+      "common_name": "kayu putih karet biru",
+      "description": "Eucalyptus globulus adalah pohon cemara aromatik yang sering ditanam untuk diambil dedaunannya yang masih muda. Berikan cahaya yang sangat terang, sebaiknya di bawah sinar matahari langsung dan jaga agar campuran pot tetap lembab tetapi jangan sampai tergenang air. Ini beracun bagi hewan peliharaan jika tertelan karena minyak esensialnya."
+    },
+    "ru": {
+      "common_name": "Голубая камедь эвкалипта",
+      "description": "Eucalyptus globulus — ароматное вечнозеленое дерево, которое часто выращивают ради молодой листвы. Обеспечьте ему очень яркое освещение, желательно прямое солнце, и держите почвенную смесь слегка влажной, но ни в коем случае не переувлажненной. Он токсичен для домашних животных при проглатывании из-за содержащихся в нем эфирных масел."
+    },
+    "tr": {
+      "common_name": "Mavi sakız okaliptüs",
+      "description": "Eucalyptus globulus, genellikle genç yaprakları için yetiştirilen, aromatik, yaprak dökmeyen bir ağaçtır. Çok parlak, tercihen doğrudan güneş verin ve saksı karışımını hafif nemli tutun, ancak asla suya batırmayın. İçerdiği uçucu yağlar nedeniyle yutulması halinde evcil hayvanlar için toksiktir."
     }
   },
   "sources": {

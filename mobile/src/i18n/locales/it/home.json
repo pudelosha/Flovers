@@ -138,7 +138,9 @@
     "groups": {
       "tasks": "{{count}} attività",
       "noUpcomingTitle": "Nessuna attività in arrivo",
-      "noUpcomingBody": "Nessuna attività corrisponde alla selezione attuale. Scegli un’altra opzione nella barra in alto o modifica i filtri."
+      "noUpcomingBody": "Nessuna attività corrisponde alla selezione attuale. Scegli un’altra opzione nella barra in alto o modifica i filtri.",
+      "tasks_one": "{{count}} attività",
+      "tasks_other": "{{count}} attività"
     }
   },
   "inbox": {

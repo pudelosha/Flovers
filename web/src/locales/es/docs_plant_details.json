@@ -54,10 +54,9 @@
       {
         "heading": "Las últimas lecturas",
         "body": [
-          "Si la planta tiene un dispositivo de medición asociado, sus últimas lecturas aparecen aquí.",
-          "Se admiten temperatura del aire, humedad del aire, intensidad de luz y humedad del suelo.",
-          "La sección muestra los últimos valores y la fecha y hora de la última lectura recibida.",
-          "Toca el valor o el icono de una medición para abrir su historial. Tocar el título o el fondo de esta tarjeta no abre los gráficos."
+          "Cuando un dispositivo está vinculado, Lecturas muestra los últimos resultados, la hora de la última lectura y una tabla de valores promedio, mínimo y máximo de las últimas horas 24.",
+          "Toque un ícono o valor de lectura para abrir el Historial de lecturas para esa métrica. Cuando una bomba está habilitada, Riego muestra los controles de programación y el último funcionamiento de la bomba.",
+          "Cuando no hay ningún dispositivo vinculado, el panel explica cómo agregar un dispositivo en Lecturas, solicitar un código de muestra heredado, abrir gráficos y usar funciones opcionales de la bomba. Esta explicación no se muestra para un dispositivo vinculado."
         ]
       },
       {

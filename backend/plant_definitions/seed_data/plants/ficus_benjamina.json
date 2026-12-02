@@ -41,7 +41,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अच्छी जल-निकासी मिट्टी",
           "zh": "排水良好基质",
           "ja": "水はけの良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "ऊपर सूखने दें",
           "zh": "表土干后再浇",
           "ja": "表土が乾いたら",
-          "ko": "겉흙 마르면 물"
+          "ko": "겉흙 마르면 물",
+          "id": "Siram saat permukaan media kering",
+          "ru": "Поливать после подсыхания верха грунта",
+          "tr": "Harç yüzeyi kuruyunca sulayın"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18–24°C",
           "zh": "18–24°C",
           "ja": "18–24°C",
-          "ko": "18–24°C"
+          "ko": "18–24°C",
+          "id": "18–24°C",
+          "ru": "18–24°C",
+          "tr": "18–24°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "मध्यम–उच्च",
           "zh": "中等至较高",
           "ja": "普通〜高め",
-          "ko": "보통~높음"
+          "ko": "보통~높음",
+          "id": "Rata-rata – tinggi",
+          "ru": "Средний–высокий",
+          "tr": "Ortalama-yüksek"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "पेड़/झाड़ी",
           "zh": "木本灌木",
           "ja": "木本（樹木）",
-          "ko": "목본(나무)"
+          "ko": "목본(나무)",
+          "id": "Pohon/semak",
+          "ru": "Дерево/кустарник",
+          "tr": "Ağaç/çalı"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "झोंके/स्थान बदलना नहीं",
           "zh": "怕冷风与搬动",
           "ja": "寒風・移動に弱い",
-          "ko": "찬바람/이동 주의"
+          "ko": "찬바람/이동 주의",
+          "id": "Hindari angin dan sering dipindah",
+          "ru": "Без сквозняков и частой перестановки",
+          "tr": "Hava akımı ve yer değişiminden koruyun"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "स्केल/स्पाइडर माइट्स",
           "zh": "介壳虫与红蜘蛛",
           "ja": "カイガラムシ/ハダニ",
-          "ko": "깍지벌레/응애"
+          "ko": "깍지벌레/응애",
+          "id": "Kutu perisai, tungau laba-laba",
+          "ru": "Щитовки, паутинные клещи",
+          "tr": "Kabuklu bit, örümcek akarı"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "벤자민고무나무",
       "description": "Ficus benjamina(벤자민고무나무)는 잎을/를 위해 기르는 목질성 관엽식물입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 18–24°C의 온도를 선호합니다. 찬바람을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "Gambar menangis",
+      "description": "Ficus benjamina, biasa disebut Weeping fig, merupakan tanaman dedaunan berkayu yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang memiliki drainase yang baik dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu ruangan rata-rata sekitar 18–24°C. Hindari angin/gerakan; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Плакучий инжир",
+      "description": "Ficus benjamina, обычно называемый плакучим инжиром, представляет собой древесно-лиственное растение, выращиваемое ради его листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте хорошо дренируемую почвенную смесь и поливайте ее, когда верхний слой почвенной смеси начнет высыхать. Предпочитает среднюю комнатную влажность и температуру около 18–24°C. Избегайте сквозняков/переездов; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Ağlayan incir",
+      "description": "Yaygın olarak Ağlayan incir olarak adlandırılan Ficus benjamina, yaprakları için yetiştirilen odunsu yapraklı bir bitkidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında, iyi drenajlı bir saksı karışımı ve su kullanın. Ortalama oda nemini ve 18–24°C civarındaki sıcaklıkları tercih eder. Taslaklardan/hareketlerden kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

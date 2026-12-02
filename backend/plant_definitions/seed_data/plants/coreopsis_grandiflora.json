@@ -40,7 +40,10 @@
           "hi": "पूरा सूरज",
           "zh": "全日照",
           "ja": "日向",
-          "ko": "양지"
+          "ko": "양지",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "अच्छी जल निकास",
           "zh": "排水良好",
           "ja": "水はけ良好",
-          "ko": "배수 양호"
+          "ko": "배수 양호",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "適度",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "15–25°C",
           "zh": "15–25°C",
           "ja": "15–25°C",
-          "ko": "15–25°C"
+          "ko": "15–25°C",
+          "id": "15–25°C",
+          "ru": "15–25°C",
+          "tr": "15–25°C"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सामान्य",
           "zh": "一般",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Rata-rata",
+          "ru": "Средний",
+          "tr": "Ortalama"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "झाड़ीदार",
           "zh": "丛生",
           "ja": "株立ち",
-          "ko": "포기형"
+          "ko": "포기형",
+          "id": "Gumpalan tegak",
+          "ru": "Вертикальный комок",
+          "tr": "Dik yığın"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "अधिक पानी नहीं",
           "zh": "避免积水",
           "ja": "過湿不可",
-          "ko": "과습 금물"
+          "ko": "과습 금물",
+          "id": "Tidak ada penyiraman yang berlebihan",
+          "ru": "Нет чрезмерного полива",
+          "tr": "Aşırı sulama yok"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "एफिड्स",
           "zh": "蚜虫",
           "ja": "アブラムシ",
-          "ko": "진딧물"
+          "ko": "진딧물",
+          "id": "Kutu daun",
+          "ru": "Тля",
+          "tr": "Yaprak biti"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "큰금계국",
       "description": "Coreopsis grandiflora는 햇빛을 좋아하는 다년생 식물입니다. 배수가 좋은 토양과 보통의 물주기가 필요합니다. 화분에서는 밝은 곳에 두는 것이 좋습니다."
+    },
+    "id": {
+      "common_name": "Biji kutu berbunga besar",
+      "description": "Coreopsis grandiflora adalah tanaman abadi yang menyukai sinar matahari yang terkenal dengan bunganya yang berwarna kuning cerah seperti bunga aster. Ia lebih menyukai tanah yang memiliki drainase baik dan penyiraman sedang. Di dalam wadah, sebaiknya disimpan di tempat yang terang dan cerah."
+    },
+    "ru": {
+      "common_name": "Клещница крупноцветковая",
+      "description": "Coreopsis grandiflora — солнцелюбивый многолетник, известный своими ярко-желтыми цветками, похожими на ромашки. Предпочитает хорошо дренированную почву и умеренный полив. В контейнерах его следует хранить в светлом, солнечном месте."
+    },
+    "tr": {
+      "common_name": "Büyük çiçekli Tickseed",
+      "description": "Coreopsis grandiflora, parlak sarı papatya benzeri çiçekleriyle tanınan, güneşi seven çok yıllık bir bitkidir. İyi drenajlı toprağı ve orta derecede sulamayı tercih eder. Kaplarda aydınlık, güneş alan bir yerde muhafaza edilmelidir."
     }
   },
   "sources": {

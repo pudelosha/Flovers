@@ -41,7 +41,10 @@
           "hi": "तेज़ अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "हवादार एरॉइड मिश्रण",
           "zh": "疏松天南星基质",
           "ja": "通気の良い用土",
-          "ko": "통기성 좋은 배합토"
+          "ko": "통기성 좋은 배합토",
+          "id": "Media aroid gembur, drainase baik",
+          "ru": "Рыхлая дренажная смесь для ароидных",
+          "tr": "Havadar, drenajlı aroid harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "नम, पर जलभराव नहीं",
           "zh": "保持微湿不积水",
           "ja": "湿り気、過湿NG",
-          "ko": "촉촉하게, 과습 금지"
+          "ko": "촉촉하게, 과습 금지",
+          "id": "Lembab, tidak basah",
+          "ru": "Влажный, не сырой",
+          "tr": "Nemli, ıslak değil"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等难度",
           "ja": "中程度",
-          "ko": "중간 난이도"
+          "ko": "중간 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "16–30°C",
           "zh": "16–30°C",
           "ja": "16–30°C",
-          "ko": "16–30°C"
+          "ko": "16–30°C",
+          "id": "16–30°C",
+          "ru": "16–30°C",
+          "tr": "16–30°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "उच्च नमी",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमा–मध्यम",
           "zh": "缓慢至中等",
           "ja": "遅め〜中程度",
-          "ko": "느림~보통"
+          "ko": "느림~보통",
+          "id": "Lambat–sedang",
+          "ru": "Медленный–умеренный",
+          "tr": "Yavaş-orta"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "जलभराव से बचें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 주의"
+          "ko": "과습 주의",
+          "id": "Hindari tanah yang basah",
+          "ru": "Избегайте сырой почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "स्पाइडर माइट्स, मिलीबग्स",
           "zh": "红蜘蛛、粉蚧",
           "ja": "ハダニ、コナカイガラ",
-          "ko": "응애, 깍지벌레"
+          "ko": "응애, 깍지벌레",
+          "id": "Tungau laba-laba, kutu putih",
+          "ru": "Паутинные клещи, мучнистые червецы",
+          "tr": "Örümcek akarı, unlu bit"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "알로카시아 스칼프룸",
       "description": "Alocasia scalprum은 좁고 질감 있는 잎이 특징인 소형 아로이드입니다. 밝은 간접광과 통기성 좋은 배합토에서 잘 자랍니다. 겉흙이 살짝 마르면 물을 주고, 따뜻함과 높은 습도를 유지하세요."
+    },
+    "id": {
+      "common_name": "Alokasia tombak Samar",
+      "description": "Alocasia scalprum adalah aroid kompak dengan daun bertekstur sempit. Simpan di tempat yang terang, cahaya tidak langsung, dan campuran aroid yang lapang. Siram saat lapisan atas sedikit mengering, dan jaga agar tetap hangat dengan kelembapan yang lebih tinggi."
+    },
+    "ru": {
+      "common_name": "Самарская алоказия ланцетовидная",
+      "description": "Alocasia scalprum — компактный ароид с узкими текстурированными листьями. Держите его в ярком, непрямом свете и воздушной ароидной смеси. Поливайте, когда верхний слой слегка подсохнет, и держите в тепле с повышенной влажностью."
+    },
+    "tr": {
+      "common_name": "Samar mızrağı alocasia",
+      "description": "Alocasia scalprum dar, dokulu yaprakları olan kompakt bir aroiddir. Parlak, dolaylı ışıkta ve havadar bir aroid karışımında tutun. Üst katman hafifçe kuruduğunda sulayın ve daha yüksek nemle sıcak tutun."
     }
   },
   "sources": {

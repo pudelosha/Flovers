@@ -5,11 +5,10 @@
       {
         "heading": "Tujuan dari layar ini",
         "body": [
-          "Layar pembacaan sensor memungkinkan Anda melihat dan mengelola perangkat IoT yang terhubung ke tanaman hias Anda.",
-          "Setiap perangkat dapat mengirimkan pengukuran lingkungan seperti suhu udara, kelembapan udara, tingkat cahaya, dan kelembapan tanah ke Flovers.",
-          "Fitur ini dirancang untuk pengguna yang membuat atau menggunakan perangkat mereka sendiri, misalnya papan berbasis Arduino atau ESP, dan ingin memantau kondisi tanaman hias dari waktu ke waktu.",
-          "Perangkat juga dapat dikonfigurasi dengan pompa air untuk penyiraman terjadwal secara manual dan penyiraman otomatis berbasis kelembaban tanah.",
-          "Durasi pompa (detik): Pilih 1–300 detik (default 20). Nilai ini dimasukkan ke kode perangkat yang dibuat. Setelah mengubahnya, buat ulang kode dan unggah ke papan. Penyiraman terjadwal dapat menggunakan durasi yang berbeda. Penyiraman terjadwal juga menggunakan default 20 detik. Perangkat yang sudah ada tetap menggunakan pengaturan sebelumnya, yaitu 30 detik, hingga Anda mengubahnya."
+          "Pembacaan mengelola perangkat yang terhubung dengan tanaman yang Anda miliki dan menampilkan pengukuran suhu, kelembapan, cahaya, dan kelembapan tanah.",
+          "Dua jalur perangkat didukung: papan DIY lawas menggunakan kode Arduino yang dihasilkan, dan firmware ESP32 universal yang kompatibel yang disediakan melalui Bluetooth dan label QR pabrik.",
+          "Penerapan firmware universal tidak berarti Flovers saat ini memasok papan rakitan. Pengkabelan perangkat keras, kalibrasi, dan pengujian fisik pompa tetap menjadi tanggung jawab pembangun.",
+          "Pompa adalah opsional. Waktu pengoperasian otomatisnya adalah 1–300 detik, default 20. Permintaan penyiraman yang dijadwalkan secara manual memiliki durasinya sendiri, juga defaultnya adalah 20 detik."
         ]
       },
       {
@@ -44,10 +43,9 @@
       {
         "heading": "Tindakan perangkat",
         "body": [
-          "Setiap ubin perangkat menyertakan menu 3 titik dengan tindakan tambahan.",
-          "Opsi yang tersedia mencakup riwayat pembacaan sensor, detail tanaman hias, detail perangkat, Edit perangkat, dan Hapus perangkat.",
-          "Tindakan Detail perangkat membuka modal dengan informasi pengaturan untuk perangkat yang dipilih, termasuk pengidentifikasi yang dihasilkan, sensor yang diaktifkan, konfigurasi pompa, dan rahasia akun yang digunakan oleh perangkat.",
-          "Menghapus perangkat secara permanen akan menghapus perangkat tersebut dan hubungannya dengan tanaman hias."
+          "Buka menu 3-dot perangkat untuk mengetahui tindakan yang tersedia, termasuk riwayat, detail pabrik, penyiapan, pengeditan, dan penghapusan.",
+          "Pengaturan Perangkat berisi kontrol pemasangan dan sinkronisasi. Bagian Lanjutannya menyimpan identitas teknis dan rincian diagnostik; jangan berbagi kredensial.",
+          "Hanya pemilik yang dapat mengedit perangkat, memasangkan atau mengganti perangkat keras, mencabut akses papan, atau mengontrol pompa. Berbagi tanaman tidak memberikan izin ini."
         ]
       },
       {
@@ -73,37 +71,36 @@
       {
         "heading": "Menghubungkan perangkat",
         "body": [
-          "Perangkat tautan digunakan untuk menyiapkan perangkat membaca baru dan mengaitkannya dengan tanaman hias.",
-          "Selama pengaturan, Anda dapat mengonfigurasi nama perangkat, tanaman hias yang ditautkan, status diaktifkan atau dinonaktifkan, interval pembacaan, sensor yang diaktifkan, peringatan kelembaban tanah rendah, pemberitahuan email dan push untuk kelembaban tanah rendah, dukungan pompa air, peluncuran pompa otomatis, ambang batas kelembaban tanah penyiraman otomatis, dan pemberitahuan email dan push setelah penyiraman selesai.",
-          "Setiap perangkat menerima Kunci Perangkat yang dihasilkan. Akun pengguna juga memiliki Kunci Rahasia Auth. Bersama-sama, kredensial ini memungkinkan perangkat fisik berkomunikasi dengan backend.",
-          "Pilih 1–1440 menit (bawaan 60). Setelah mengubah interval, buat kode terbaru dan unggah ke papan.",
-          "Atur jeda penyiraman otomatis di formulir perangkat: 1–32767 menit, bawaan 60. Papan menerima nilainya pada pemeriksaan berikutnya, dan server juga menerapkannya. AUTO_PUMP_MIN_INTERVAL_MS hanya nilai cadangan lokal."
+          "Tambahkan atau tautkan perangkat logis ke pabrik yang Anda miliki. Dropdown tanaman menunjukkan nama tanaman dan lokasinya secara bersamaan; tidak ada bidang lokasi terpisah.",
+          "Pilih sensor yang diaktifkan dan apakah perangkat dilengkapi pompa air. Konfigurasikan penyiraman otomatis di Pengaturan Perangkat, bukan di pemilih tanaman awal.",
+          "Interval pembacaan adalah 1–1440 menit, default 60. Peringatan pembacaan yang hilang dimulai setelah dua kali interval tersebut tanpa pembacaan baru; ubin berkedip merah, dan email atau peringatan push dikirim hanya jika diaktifkan.",
+          "Sketsa lama yang dihasilkan harus dibuat ulang dan diunggah ketika pengaturan yang dikompilasi ke dalam sketsa berubah. Papan universal yang kompatibel menerima pengaturan runtime yang didukung melalui Simpan & sinkronisasi."
         ]
       },
       {
         "heading": "Otentikasi perangkat dan aliran data",
         "body": [
-          "Perangkat diautentikasi menggunakan Kunci Rahasia Auth, Kunci Perangkat, dan ID Perangkat opsional.",
-          "Token login pengguna tidak diperlukan untuk titik akhir penyerapan perangkat. Otorisasi ditangani melalui kredensial perangkat.",
-          "Hal ini memungkinkan integrasi IoT sederhana di mana board dapat mengirim data langsung ke Flovers.",
-          "Kode Arduino atau ESP yang dihasilkan berisi titik akhir dan kredensial yang diperlukan untuk perangkat yang dipilih. Sebelum mengunggah kode, pengguna harus mengisi SSID WiFi dan kata sandinya sendiri."
+          "Sketsa DIY lawas menggunakan Kunci Rahasia Auth akun dan Kunci Perangkat yang dihasilkan, dengan ID perangkat jika diperlukan.",
+          "Papan universal menggunakan kredensial papan dengan cakupan individual yang ditetapkan selama pemasangan yang disetujui pemilik. Jangan pernah memasukkan token login seluler atau rahasia akun ke dalam QR pabrik.",
+          "Dewan mengirimkan bacaan dan memeriksa konfigurasi backend dan permintaan penyiraman. Itu harus tetap terhubung untuk menggunakan fitur-fitur yang dikontrol backend ini."
         ]
       },
       {
         "heading": "Penyiapan perangkat",
         "body": [
-          "Opsi Pengaturan perangkat memberikan informasi teknis untuk mengonfigurasi perangkat keras.",
-          "Ini mencakup titik akhir penyerapan untuk mengirimkan pembacaan sensor, titik akhir umpan untuk mengambil pembacaan sensor terbaru, contoh muatan, Kunci Rahasia Auth akun, dan opsi untuk memutar Kunci Rahasia Auth.",
-          "Memutar Kunci Rahasia Auth akan membatalkan rahasia lama, sehingga kode perangkat apa pun yang ada yang menggunakan rahasia sebelumnya harus diperbarui."
+          "Pengaturan Perangkat menunjukkan status pemasangan diikuti dengan interval pembacaan. Simpan & sinkronisasi mengirimkan pengaturan yang diinginkan ke backend; dewan menerapkan dan mengakui versi konfigurasi.",
+          "Papan offline dapat membiarkan sinkronisasi tertunda. Pengaturan yang disimpan bukan merupakan bukti bahwa perangkat keras telah menerapkannya. Status membedakan konfigurasi yang diinginkan dan diterapkan.",
+          "Waktu pengoperasian pompa, waktu pendinginan, dan kontrol penyiraman otomatis tetap terlihat tetapi dinonaktifkan saat perangkat tidak memiliki pompa. Ambang batas kelembaban tanah berada di bawah tombol penyiraman otomatis dan dinonaktifkan saat penyiraman otomatis dimatikan.",
+          "Perluas Lanjutan untuk Kunci Perangkat, ID perangkat keras, firmware, kontak terakhir, pembacaan terakhir, dan status diagnostik. Kode lama dan alat rahasia akun berlaku untuk perangkat DIY lama.",
+          "Gunakan Pasangkan perangkat untuk papan berlabel pabrik yang kompatibel. Mengubah Wi-Fi, penggantian, dan pencabutan adalah tindakan eksplisit pemilik. Memasangkan atau mengganti akan menonaktifkan penyiraman otomatis hingga Anda sengaja mengaktifkannya."
         ]
       },
       {
         "heading": "Detail perangkat",
         "body": [
-          "Modal Detail perangkat menampilkan informasi untuk perangkat tertentu.",
-          "Ini mencakup nama perangkat, Kunci Perangkat, Kunci Rahasia Auth, tanaman hias yang tertaut, sensor yang diaktifkan, dan apakah pompa air tertaut.",
-          "Modal ini juga memungkinkan pengguna mengirim kode Arduino yang dihasilkan melalui email untuk perangkat yang dipilih. Email tersebut menyertakan kode yang dihasilkan di badan email dan sebagai lampiran .ino.",
-          "Kode yang dihasilkan didasarkan pada konfigurasi perangkat yang dipilih, termasuk sensor yang diaktifkan, dukungan pompa, pengaturan penyiraman otomatis, Kunci Perangkat, ID Perangkat, dan Kunci Rahasia Auth."
+          "Untuk perangkat DIY lawas, buka informasi perangkatnya dan pilih Kode email untuk menerima sketsa yang dihasilkan di email dan sebagai lampiran .ino.",
+          "Sketsa tersebut menggunakan sensor perangkat dan pengaturan pompa. Berikan detail Wi-Fi Anda, periksa penetapan pin dan kalibrasi, lalu kompilasi dan unggah ke papan Anda.",
+          "Papan universal menggunakan firmware yang kompatibel dan identitas pabriknya; mereka tidak memerlukan sketsa yang baru dikirim melalui email untuk mendukung perubahan pengaturan runtime."
         ]
       },
       {
@@ -115,14 +112,14 @@
           "Penyiraman terjadwal secara manual mengabaikan nilai kelembaban tanah saat ini, ambang batas penyiraman otomatis, dan cooldown penyiraman otomatis.",
           "Ini berarti penyiraman manual diperlakukan sebagai permintaan pengguna yang eksplisit.",
           "Permintaan penyiraman manual terjadwal juga dapat ditarik kembali sebelum perangkat mengambilnya.",
-          "Pilih durasi manual 1–300 detik dan gunakan firmware hasil generasi terbaru. Penyiraman otomatis tetap memakai PUMP_RUN_MS dalam sketch. Permintaan manual yang tidak diambil kedaluwarsa setelah dua jam."
+          "Pilih 1–300 detik untuk setiap permintaan manual. Firmware yang kompatibel menggunakan durasi tersebut. Penyiraman otomatis menggunakan durasi otomatis yang dikonfigurasi. Permintaan manual yang tidak dikumpulkan akan kedaluwarsa setelah dua jam."
         ]
       },
       {
         "heading": "Waktu tugas penyiraman manual",
         "body": [
           "Kode perangkat yang dihasilkan menggunakan waktu terpisah untuk pembacaan sensor dan pemeriksaan penyiraman manual.",
-          "Kode yang dibuat mengirim pembacaan setiap 60 menit secara bawaan. Atur 1–1440 menit penuh di formulir perangkat, lalu buat dan unggah kode terbaru. Permintaan penyiraman manual diperiksa secara terpisah, setiap satu menit secara bawaan.",
+          "Interval pembacaan default adalah 60 menit. Sketsa lama mengkompilasi interval ini ke dalam kode; papan universal yang kompatibel menerimanya melalui sinkronisasi konfigurasi. Penyiraman manual dilakukan secara terpisah, secara default satu kali per menit.",
           "Kondisi penyiraman otomatis diperiksa dalam siklus pembacaan yang telah diatur.",
           "Tugas penyiraman manual yang tertunda diperiksa lebih sering, secara default satu kali per menit.",
           "Hal ini memungkinkan permintaan penyiraman manual diambil lebih cepat tanpa mengirimkan pembacaan sensor setiap menit.",
@@ -140,7 +137,7 @@
           "Penyiraman otomatis bergantung pada dukungan pompa air yang diaktifkan, sensor kelembaban tanah yang diaktifkan, peluncuran pompa otomatis yang diaktifkan, ambang batas kelembaban tanah yang valid, perangkat yang aktif, dan konfirmasi backend dari pengaturan pompa saat ini.",
           "Atur jeda penyiraman otomatis di formulir perangkat: 1–32767 menit, bawaan 60. Papan menerima nilainya pada pemeriksaan berikutnya, dan server juga menerapkannya. AUTO_PUMP_MIN_INTERVAL_MS hanya nilai cadangan lokal.",
           "Penyiraman manual memiliki prioritas dibandingkan penyiraman otomatis dalam siklus yang sama. Jika penyiraman manual dilakukan, penyiraman otomatis dilewati untuk siklus tersebut.",
-          "Durasi pompa otomatis dan manual awalnya 20 detik, dengan rentang 1–300 detik. Atur durasi otomatis di formulir perangkat, lalu buat dan unggah kode baru ke papan. Durasi manual dipilih untuk setiap permintaan penyiraman."
+          "Durasi otomatis dan manual ditetapkan secara default ke 20 detik dan memungkinkan 1–300 detik. Atur waktu proses otomatis di Pengaturan Perangkat. Firmware universal yang didukung menyinkronkannya; sketsa warisan mungkin perlu dibuat ulang dan diunggah."
         ]
       },
       {
@@ -188,7 +185,7 @@
           "Kode yang dihasilkan dimaksudkan sebagai titik awal yang siap diedit untuk papan bergaya ESP32.",
           "Ini mencakup logika untuk koneksi WiFi, sinkronisasi waktu, inisialisasi sensor, membaca sensor yang diaktifkan, mengirimkan pembacaan sensor ke backend, memeriksa tugas penyiraman manual, memeriksa pengaturan penyiraman otomatis yang dikontrol backend, menjalankan pompa bila diperlukan, dan melaporkan penyelesaian pompa.",
           "Kode yang dihasilkan memisahkan unggahan bacaan dan pemeriksaan tugas penyiraman manual.",
-          "Kode yang dibuat mengirim pembacaan setiap 60 menit secara bawaan. Atur 1–1440 menit penuh di formulir perangkat, lalu buat dan unggah kode terbaru. Permintaan penyiraman manual diperiksa secara terpisah, setiap satu menit secara bawaan.",
+          "Interval pembacaan default adalah 60 menit. Sketsa lama mengkompilasi interval ini ke dalam kode; papan universal yang kompatibel menerimanya melalui sinkronisasi konfigurasi. Penyiraman manual dilakukan secara terpisah, secara default satu kali per menit.",
           "Sebelum mengunggah, periksa Wi-Fi, pin, kalibrasi kelembapan, PUMP_RUN_MS, dan interval pemeriksaan. Atur jeda otomatis daring di formulir perangkat."
         ]
       },
@@ -211,7 +208,7 @@
       {
         "heading": "Pembacaan tidak masuk",
         "body": [
-          "Kartu perangkat aktif berdenyut merah setelah satu interval terlewati sejak pembacaan terakhir. Jika perangkat belum pernah mengirim pembacaan, waktunya dihitung sejak perangkat dibuat. Perangkat yang dinonaktifkan tidak memicu peringatan ini.",
+          "Interval pembacaan adalah 1–1440 menit, default 60. Peringatan pembacaan yang hilang dimulai setelah dua kali interval tersebut tanpa pembacaan baru; ubin berkedip merah, dan email atau peringatan push dikirim hanya jika diaktifkan.",
           "Di Tambah/Edit perangkat → Notifikasi, pemilik dapat mengaktifkan email dan push untuk pembacaan yang tidak masuk secara terpisah. Keduanya nonaktif secara bawaan dan terpisah dari ringkasan harian serta peringatan kelembapan atau penyiraman. Server memeriksa setiap menit dan mengirim satu peringatan per saluran untuk setiap gangguan. Setelah pembacaan baru masuk, gangguan berikutnya dapat memicu peringatan lagi. Peringatan email dan push untuk pembacaan yang tidak diterima dikirim setelah dua kali interval pembacaan yang ditetapkan (misalnya, setelah 120 menit jika intervalnya 60 menit)."
         ]
       }

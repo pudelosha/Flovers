@@ -42,7 +42,10 @@
           "hi": "कम रोशनी",
           "zh": "低光",
           "ja": "低光",
-          "ko": "낮은 빛"
+          "ko": "낮은 빛",
+          "id": "Cahaya redup",
+          "ru": "Слабое освещение",
+          "tr": "Az ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好排水",
           "ja": "排水良好",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "सूखा होने पर पानी देना",
           "zh": "干时浇水",
           "ja": "乾いたら水をやる",
-          "ko": "마르면 물주기"
+          "ko": "마르면 물주기",
+          "id": "Siram setelah media kering",
+          "ru": "Поливать после просыхания грунта",
+          "tr": "Harç kuruyunca sulayın"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "कठिन",
           "zh": "困难",
           "ja": "難しい",
-          "ko": "어려운"
+          "ko": "어려운",
+          "id": "Sulit dirawat",
+          "ru": "Сложный уход",
+          "tr": "Bakımı zor"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "ठंडा",
           "zh": "凉爽",
           "ja": "涼しい",
-          "ko": "서늘한"
+          "ko": "서늘한",
+          "id": "Keren",
+          "ru": "Круто",
+          "tr": "Harika"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम नमी",
           "zh": "低湿度",
           "ja": "低湿度",
-          "ko": "낮은 습도"
+          "ko": "낮은 습도",
+          "id": "Kelembaban rendah",
+          "ru": "Низкая влажность",
+          "tr": "Düşük nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमा",
           "zh": "慢",
           "ja": "遅い",
-          "ko": "느린"
+          "ko": "느린",
+          "id": "Lambat",
+          "ru": "Медленно",
+          "tr": "Yavaş"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰な水やりを避けてください",
-          "ko": "과도한 물주기를 피하세요"
+          "ko": "과도한 물주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔的害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "페루 오로야",
       "description": "Oroya peruviana는 페루 안데스 산맥 원산지의 느리게 자라는 독성이 있는 식물입니다. 서늘하고 낮은 빛의 조건을 요구하며, 관리하기 어려운 것으로 알려져 있습니다."
+    },
+    "id": {
+      "common_name": "Oroya Peru",
+      "description": "Oroya peruviana adalah tanaman beracun yang tumbuh lambat dan berasal dari Andes Peru. Tanaman ini membutuhkan kondisi sejuk, minim cahaya, dan dikenal sulit dalam perawatannya."
+    },
+    "ru": {
+      "common_name": "Перуанская Ороя",
+      "description": "Oroya peruviana — медленнорастущее ядовитое растение, произрастающее в Перуанских Андах. Он требует прохладных условий при слабом освещении и известен своей сложностью в уходе."
+    },
+    "tr": {
+      "common_name": "Perulu Oroya",
+      "description": "Oroya peruviana, Peru And Dağları'na özgü, yavaş büyüyen, zehirli bir bitkidir. Serin, az ışıklı ortamlar gerektirir ve bakımının zorluğuyla bilinir."
     }
   },
   "sources": {

@@ -42,7 +42,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好的排水",
           "ja": "良好な排水",
-          "ko": "배수 좋은"
+          "ko": "배수 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "उच्च पानी की आवश्यकता",
           "zh": "高水需求",
           "ja": "高い水分要求",
-          "ko": "높은 수분 요구"
+          "ko": "높은 수분 요구",
+          "id": "Kebutuhan air yang tinggi",
+          "ru": "Высокая потребность в воде",
+          "tr": "Yüksek su ihtiyaçları"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等护理",
           "ja": "中程度のケア",
-          "ko": "중간 난이도 관리"
+          "ko": "중간 난이도 관리",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "10-25°C",
           "zh": "10-25°C",
           "ja": "10-25°C",
-          "ko": "10-25°C"
+          "ko": "10-25°C",
+          "id": "10-25°C",
+          "ru": "10-25°C",
+          "tr": "10-25°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम आर्द्रता",
           "zh": "适中湿度",
           "ja": "中程度の湿度",
-          "ko": "중간 습도"
+          "ko": "중간 습도",
+          "id": "Kelembapan sedang",
+          "ru": "Умеренная влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज वृद्धि",
           "zh": "快速生长",
           "ja": "速い成長",
-          "ko": "빠른 성장"
+          "ko": "빠른 성장",
+          "id": "Pertumbuhan cepat",
+          "ru": "Быстрый рост",
+          "tr": "Hızlı büyüme"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अفرोवरवाटरिंग से बचें",
           "zh": "避免过度浇水",
           "ja": "過度の水やりを避ける",
-          "ko": "과도한 물주기를 피하십시오"
+          "ko": "과도한 물주기를 피하십시오",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶尔有害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "버드나무",
       "description": "버드나무는 빠르게 자라는 나무로 긴 우아한 가지들이 아래로 처집니다. 물 근처에서 잘 자라며 꽤 크게 자랄 수 있습니다."
+    },
+    "id": {
+      "common_name": "Willow Menangis",
+      "description": "Weeping Willow adalah pohon yang tumbuh cepat dengan cabang-cabang panjang dan anggun yang menjuntai ke bawah. Ia tumbuh subur di dekat air dan dapat tumbuh cukup besar."
+    },
+    "ru": {
+      "common_name": "Плакучая ива",
+      "description": "Плакучая ива – быстрорастущее дерево с длинными изящными ветвями, свисающими вниз. Он растет вблизи воды и может вырасти довольно большим."
+    },
+    "tr": {
+      "common_name": "Salkım Söğüt",
+      "description": "Salkım Söğüt, aşağı doğru uzanan uzun, zarif dalları olan, hızla büyüyen bir ağaçtır. Suya yakın yerlerde gelişir ve oldukça büyüyebilir."
     }
   },
   "sources": {

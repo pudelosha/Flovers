@@ -40,7 +40,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "日なた",
-          "ko": "강한 햇빛"
+          "ko": "강한 햇빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -59,7 +62,10 @@
           "hi": "अच्छी जल-निकासी",
           "zh": "排水良好砂质",
           "ja": "水はけ良い砂質",
-          "ko": "배수 좋은 모래"
+          "ko": "배수 좋은 모래",
+          "id": "Media berpasir, drainase baik",
+          "ru": "Песчаный дренированный субстрат",
+          "tr": "Kumlu, iyi drenajlı harç"
         }
       }
     },
@@ -78,7 +84,10 @@
           "hi": "कम पानी",
           "zh": "少量浇水",
           "ja": "控えめに水やり",
-          "ko": "적게 물주기"
+          "ko": "적게 물주기",
+          "id": "Air secukupnya",
+          "ru": "Поливайте экономно",
+          "tr": "Az miktarda su"
         }
       }
     },
@@ -97,7 +106,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -116,7 +128,10 @@
           "hi": "10–24°C हल्का",
           "zh": "10–24°C温和",
           "ja": "10–24°C 温和",
-          "ko": "10–24°C 온화"
+          "ko": "10–24°C 온화",
+          "id": "10–24°C ringan",
+          "ru": "10–24°C умеренный",
+          "tr": "10–24°C hafif"
         }
       }
     },
@@ -135,7 +150,10 @@
           "hi": "सामान्य नमी",
           "zh": "普通湿度",
           "ja": "普通の湿度",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Kamar biasa",
+          "ru": "Обычная комната",
+          "tr": "Normal oda"
         }
       }
     },
@@ -176,7 +194,10 @@
           "hi": "वार्षिक, स्वयं बीज",
           "zh": "一年生, 易自播",
           "ja": "一年草・こぼれ種",
-          "ko": "한해살이, 자가파종"
+          "ko": "한해살이, 자가파종",
+          "id": "Tahunan, penyemaian sendiri",
+          "ru": "Однолетний, самосев",
+          "tr": "Yıllık, kendi kendine tohumlanan"
         }
       }
     },
@@ -195,7 +216,10 @@
           "hi": "जलभराव न करें",
           "zh": "避免积水",
           "ja": "過湿にしない",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari genangan air",
+          "ru": "Избегайте заболачивания",
+          "tr": "Su basmasını önleyin"
         }
       }
     },
@@ -214,7 +238,10 @@
           "hi": "कभी-कभी एफिड",
           "zh": "偶有蚜虫",
           "ja": "ときどきアブラムシ",
-          "ko": "가끔 진딧물"
+          "ko": "가끔 진딧물",
+          "id": "Kadang: kutu daun",
+          "ru": "Иногда: тля",
+          "tr": "Bazen: yaprak biti"
         }
       }
     }
@@ -267,6 +294,18 @@
     "ko": {
       "common_name": "캘리포니아양귀비",
       "description": "햇빛을 좋아하는 개화식물로 보통 씨앗으로 키웁니다. 매우 밝은 빛과 배수가 좋은 흙이 필요합니다. 자리 잡은 뒤에는 물을 적게 주고 과습을 피하세요."
+    },
+    "id": {
+      "common_name": "opium Kalifornia",
+      "description": "Tanaman berbunga yang menyukai sinar matahari sering kali ditanam dari biji di pot atau taman. Simpan di tempat yang cahayanya sangat terang dan gunakan tanah yang cepat kering. Siram secukupnya setelah terbentuk dan hindari kondisi basah."
+    },
+    "ru": {
+      "common_name": "Калифорнийский мак",
+      "description": "Солнцелюбивое цветущее растение, которое часто выращивают из семян в горшках или садах. Держите его при очень ярком освещении и используйте быстро дренируемую почву. Поливайте умеренно после укоренения и избегайте сырости."
+    },
+    "tr": {
+      "common_name": "Kaliforniya haşhaş",
+      "description": "Genellikle saksı veya bahçelerdeki tohumlardan yetiştirilen, güneşi seven çiçekli bir bitki. Çok parlak ışıkta tutun ve hızlı boşalan toprak kullanın. Kuruluştan sonra idareli sulayın ve ıslak koşullardan kaçının."
     }
   },
   "sources": {

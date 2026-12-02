@@ -41,7 +41,10 @@
           "hi": "तेज धूप",
           "zh": "强光照",
           "ja": "明るい日光",
-          "ko": "강한 햇빛"
+          "ko": "강한 햇빛",
+          "id": "Matahari cerah",
+          "ru": "Яркое солнце",
+          "tr": "Parlak güneş"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अच्छी जल-निकासी",
           "zh": "排水良好",
           "ja": "水はけ良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berbutir, drainase baik",
+          "ru": "Крупнозернистый дренированный грунт",
+          "tr": "İri taneli, iyi drenajlı harç"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "कम पानी",
           "zh": "少量浇水",
           "ja": "控えめに水やり",
-          "ko": "물 주기 적게"
+          "ko": "물 주기 적게",
+          "id": "Air secukupnya",
+          "ru": "Поливайте экономно",
+          "tr": "Az miktarda su"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18–24°C, पाला नहीं",
           "zh": "18–24°C，防霜冻",
           "ja": "18–24°C 霜NG",
-          "ko": "18–24°C, 무서리"
+          "ko": "18–24°C, 무서리",
+          "id": "18–24°C, tanpa embun beku",
+          "ru": "18–24°C, без инея",
+          "tr": "18–24°C, donma yok"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "कम नमी ठीक",
           "zh": "低湿度可",
           "ja": "低湿度に耐えます",
-          "ko": "낮은 습도를 견딥니다"
+          "ko": "낮은 습도를 견딥니다",
+          "id": "Menoleransi kelembaban rendah",
+          "ru": "Переносит низкую влажность",
+          "tr": "Düşük nemi tolere eder"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "धीमा, गुच्छेदार",
           "zh": "生长慢，丛生",
           "ja": "ゆっくり群生",
-          "ko": "느리게 군생"
+          "ko": "느리게 군생",
+          "id": "Lambat, menggumpal",
+          "ru": "Медленно, сбивчиво",
+          "tr": "Yavaş, topaklanıyor"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अधिक पानी न दें",
           "zh": "避免浇水过多",
           "ja": "水のやり過ぎNG",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "मिलीबग संभव",
           "zh": "可能有粉蚧",
           "ja": "カイガラムシ注意",
-          "ko": "깍지벌레 가능"
+          "ko": "깍지벌레 가능",
+          "id": "Mungkin: kutu putih",
+          "ru": "Возможны: мучнистые червецы",
+          "tr": "Görülebilir: unlu bit"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "이스터 릴리 선인장",
       "description": "Echinopsis oxygona는 군생하며 큰 꽃이(종종 밤에) 피는 선인장입니다. 강한 빛과 배수가 좋은 흙이 필요합니다. 흙이 완전히 마른 뒤에만 물을 주고 겨울에는 물 주기를 크게 줄이세요."
+    },
+    "id": {
+      "common_name": "Kaktus bunga lili Paskah",
+      "description": "Echinopsis oxygona adalah kaktus penggumpal yang terkenal dengan bunganya yang besar dan sering mekar di malam hari. Tumbuhkan dalam cahaya yang sangat terang dengan campuran yang berpasir dan cepat kering. Siram hanya setelah campuran pot mengering, dan kurangi penyiraman secara drastis di musim dingin."
+    },
+    "ru": {
+      "common_name": "Пасхальная лилия кактус",
+      "description": "Echinopsis oxygona — комковый кактус, известный своими большими цветками, часто раскрывающимися ночью. Выращивайте его при очень ярком освещении, используя песчаную, быстро дренируемую смесь. Поливайте только после того, как почвенная смесь высохнет, а зимой сильно сократите полив."
+    },
+    "tr": {
+      "common_name": "Paskalya zambak kaktüs",
+      "description": "Echinopsis oxygona, büyük, genellikle gece açan çiçekleriyle tanınan, kümelenen bir kaktüstür. Cesur, hızlı akan bir karışımla çok parlak ışıkta büyütün. Sadece saksı karışımı kuruduktan sonra sulayın ve kışın sulamayı büyük ölçüde azaltın."
     }
   },
   "sources": {

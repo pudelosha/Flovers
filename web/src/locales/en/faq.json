@@ -51,7 +51,7 @@
     },
     {
       "q": "Are photos I upload for plant recognition stored?",
-      "a": "No. Photos are processed by the backend solely for recognition purposes and are not stored permanently. When you save, your photo is resized and uploaded to private server storage. Only you and people with active sharing access to this plant can view it."
+      "a": "Photos submitted only for plant recognition are not saved as your plant or journal photos. If you separately save a plant photo or add a journal photo, it is resized and stored privately on the server. Only you and users with active sharing access to that plant can view it. Replaced and deleted files are cleaned up; deleting the plant or account also removes its associated photos through that cleanup process."
     },
     {
       "q": "Can I track multiple plants at the same time?",
@@ -87,11 +87,11 @@
     },
     {
       "q": "How often is sensor data updated?",
-      "a": "Generated firmware uses the device interval, 60 minutes by default; the form accepts 1–1440 whole minutes. Upload regenerated code after a change. Custom firmware may send more often, but readings are still stored in hourly buckets."
+      "a": "The default reading interval is 60 minutes. Legacy sketches compile this interval into the code; compatible universal boards receive it through configuration synchronization. Manual watering is polled separately, once per minute by default. The backend stores readings in hourly buckets. If the device sends multiple readings for the same hour, the existing hourly record is updated rather than duplicated."
     },
     {
       "q": "What happens if my sensor device goes offline?",
-      "a": "An active device tile pulses red once one configured reading interval has elapsed since its last reading. For a device that has never sent a reading, the interval starts when the device is created. Disabled devices do not trigger this warning. In Add/Edit device → Notifications, the owner can enable missing-reading email and push alerts separately. Both start off and are independent of daily summaries, soil moisture and watering alerts. The server checks once per minute and sends one alert per channel for an outage; a new reading allows a later outage to trigger another alert. Missing-reading email and push alerts are sent only after two configured reading intervals have elapsed without a reading (for example, 120 minutes for a 60-minute interval)."
+      "a": "The reading interval is 1–1440 minutes, default 60. A missing-reading warning starts after twice that interval without a new reading; the tile pulses red, and email or push alerts are sent only when enabled. In Add/Edit device → Notifications, the owner can enable missing-reading email and push alerts separately. Both start off and are independent of daily summaries, soil moisture and watering alerts. The server checks once per minute and sends one alert per channel for an outage; a new reading allows a later outage to trigger another alert. Missing-reading email and push alerts are sent only after two configured reading intervals have elapsed without a reading (for example, 120 minutes for a 60-minute interval)."
     },
     {
       "q": "Is sensor data stored in the cloud?",

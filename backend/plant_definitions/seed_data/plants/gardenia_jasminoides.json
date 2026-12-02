@@ -41,7 +41,10 @@
           "hi": "मध्यम रोशनी",
           "zh": "中等光照",
           "ja": "中程度の光",
-          "ko": "중간 빛"
+          "ko": "중간 빛",
+          "id": "Cahaya sedang",
+          "ru": "Умеренное освещение",
+          "tr": "Orta ışık"
         }
       }
     },
@@ -82,7 +85,10 @@
           "hi": "मध्यम पानी देना",
           "zh": "中等浇水",
           "ja": "中程度の水やり",
-          "ko": "중간 급수"
+          "ko": "중간 급수",
+          "id": "Penyiraman sedang",
+          "ru": "Средний полив",
+          "tr": "Orta sulama"
         }
       }
     },
@@ -101,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -120,7 +129,10 @@
           "hi": "18-24°C",
           "zh": "18-24°C",
           "ja": "18-24°C",
-          "ko": "18-24°C"
+          "ko": "18-24°C",
+          "id": "18-24°C",
+          "ru": "18-24°C",
+          "tr": "18-24°C"
         }
       }
     },
@@ -139,7 +151,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -180,7 +195,10 @@
           "hi": "धीमा विकास",
           "zh": "生长缓慢",
           "ja": "成長が遅い",
-          "ko": "느린 성장"
+          "ko": "느린 성장",
+          "id": "Pertumbuhan lambat",
+          "ru": "Медленный рост",
+          "tr": "Yavaş büyüme"
         }
       }
     },
@@ -199,7 +217,10 @@
           "hi": "सड़न के प्रति संवेदनशील",
           "zh": "易腐烂",
           "ja": "腐りやすい",
-          "ko": "썩기 쉬움"
+          "ko": "썩기 쉬움",
+          "id": "Rawan membusuk",
+          "ru": "Склонен к гниению",
+          "tr": "Çürümeye eğilimli"
         }
       }
     },
@@ -218,7 +239,10 @@
           "hi": "मौसम आधारित कीट",
           "zh": "偶尔出现害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -271,6 +295,18 @@
     "ko": {
       "common_name": "가드니아",
       "description": "Gardenia jasminoides(가드니아)는 향기 나는 잎이나 씨앗을/를 위해 기르는 관상식물입니다. 밝은 간접광 또는 여과광에 두세요. 약산성이고 배수가 좋은 흙을 사용하고 겉흙이 마르기 시작하면 물을 주세요. 높은 습도와 약 18-24°C의 온도를 선호합니다. 썩음 위험을 줄이려면 물 고임을 피하세요; 식물을 씹는 반려동물에게서 멀리 두세요."
+    },
+    "id": {
+      "common_name": "kacapiring",
+      "description": "Gardenia jasminoides biasa disebut Gardenia merupakan tanaman hias yang ditanam untuk diambil daun atau bijinya yang beraroma harum. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan tanah asam dan air saat lapisan atas campuran pot mulai mengering. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 18-24°C. Hindari kondisi basah untuk mengurangi risiko pembusukan; jauhkan dari hewan peliharaan yang mengunyah tanaman."
+    },
+    "ru": {
+      "common_name": "Гардения",
+      "description": "Gardenia jasminoides, обычно называемая Гарденией, представляет собой декоративное растение, выращиваемое ради ароматных листьев или семян. Поместите его в яркий, непрямой или фильтрованный свет. Используйте кислую почву и воду, когда верхний слой почвенной смеси начнет высыхать. Предпочитает более высокую влажность и температуру около 18-24°C. Избегайте сырых условий, чтобы снизить риск гниения; держите его подальше от домашних животных, которые жуют растения."
+    },
+    "tr": {
+      "common_name": "Gardenya",
+      "description": "Yaygın olarak Gardenya olarak adlandırılan Gardenia jasminoides, aromatik yapraklar veya tohumlar için yetiştirilen bir süs bitkisidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Saksı karışımının üst tabakası kurumaya başladığında asidik toprak ve su kullanın. Daha yüksek nemi ve 18-24°C civarındaki sıcaklıkları tercih eder. Çürüme riskini azaltmak için ıslak koşullardan kaçının; bitkileri çiğneyen evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

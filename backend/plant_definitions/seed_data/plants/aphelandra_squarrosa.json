@@ -42,7 +42,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "समृद्ध, जल-निकासी",
           "zh": "肥沃且排水好",
           "ja": "肥沃で水はけ良い",
-          "ko": "비옥·배수 좋게"
+          "ko": "비옥·배수 좋게",
+          "id": "Media gambut, drainase baik",
+          "ru": "Торфяной дренированный субстрат",
+          "tr": "Torf ağırlıklı, drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "लगातार नम",
           "zh": "均匀湿润",
           "ja": "乾かさない",
-          "ko": "항상 촉촉하게"
+          "ko": "항상 촉촉하게",
+          "id": "Lembab secara merata",
+          "ru": "Равномерно влажный",
+          "tr": "Eşit derecede nemli"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "कठिन",
           "zh": "较难",
           "ja": "難しい",
-          "ko": "어려움"
+          "ko": "어려움",
+          "id": "Sulit dirawat",
+          "ru": "Сложный уход",
+          "tr": "Bakımı zor"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमी, सघन",
           "zh": "生长慢，紧凑",
           "ja": "成長遅い・密",
-          "ko": "느리게, 콤팩트"
+          "ko": "느리게, 콤팩트",
+          "id": "Lambat, kompak",
+          "ru": "Медленный, компактный.",
+          "tr": "Yavaş, kompakt"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "सूखने न दें",
           "zh": "别干透",
           "ja": "乾燥はNG",
-          "ko": "마르면 스트레스"
+          "ko": "마르면 스트레스",
+          "id": "Hindari tanah kering",
+          "ru": "Избегайте сухой почвы",
+          "tr": "Kuru topraktan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "मिलीबग, स्केल",
           "zh": "粉蚧、介壳虫",
           "ja": "コナカイガラムシ",
-          "ko": "깍지벌레"
+          "ko": "깍지벌레",
+          "id": "Kutu putih, kutu perisai",
+          "ru": "Мучнистые червецы, щитовки",
+          "tr": "Unlu bit, kabuklu bit"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "제브라 플랜트",
       "description": "Aphelandra squarrosa(제브라 플랜트)는 잎을/를 위해 기르는 관상식물입니다. 밝은 간접광 또는 여과광에 두세요. 배수가 좋은 흙을 사용하고 흙을 살짝 촉촉하게 유지하되 물이 고이지 않게 하세요. 높은 습도와 약 18–27°C의 온도를 선호합니다. 흙이 완전히 마르지 않게 하세요."
+    },
+    "id": {
+      "common_name": "Tanaman zebra",
+      "description": "Aphelandra squarrosa biasa disebut tanaman Zebra merupakan tanaman hias yang ditanam untuk diambil dedaunannya. Tempatkan di tempat yang terang, tidak langsung, atau tersaring. Gunakan campuran pot yang bergambut dan tiriskan dan jaga agar campuran pot tetap lembab tanpa membiarkannya tergenang air. Ia lebih menyukai kelembapan dan suhu yang lebih tinggi sekitar 18–27°C. Hindari tanah kering."
+    },
+    "ru": {
+      "common_name": "Зебра завод",
+      "description": "Aphelandra squarrosa, обычно называемое растением зебры, представляет собой декоративное растение, выращиваемое из-за его листвы. Поместите его в яркий, непрямой или фильтрованный свет. Используйте торфяную, дренирующую почвенную смесь и держите почвенную смесь слегка влажной, не оставляя ее заболоченной. Предпочитает более высокую влажность и температуру около 18 – 27°C. Избегайте сухой почвы."
+    },
+    "tr": {
+      "common_name": "Zebra bitkisi",
+      "description": "Yaygın olarak Zebra bitkisi olarak adlandırılan Aphelandra squarrosa, yaprakları için yetiştirilen bir süs bitkisidir. Parlak, dolaylı veya filtrelenmiş ışığa yerleştirin. Turbalı, drenajlı bir saksı karışımı kullanın ve saksı karışımını suyla dolu bırakmadan hafifçe nemli tutun. Daha yüksek nemi ve 18–27°C civarındaki sıcaklıkları tercih eder. Kuru topraktan kaçının."
     }
   },
   "sources": {

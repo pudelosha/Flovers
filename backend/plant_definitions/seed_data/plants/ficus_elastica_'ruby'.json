@@ -41,7 +41,10 @@
           "hi": "तेज़ अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "अच्छी जल निकासी मिट्टी",
           "zh": "排水良好基质",
           "ja": "水はけの良い土",
-          "ko": "배수 좋은 흙"
+          "ko": "배수 좋은 흙",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "ऊपर सूखने दें",
           "zh": "表土干后再浇",
           "ja": "表土が乾いてから",
-          "ko": "겉흙 마르면 물"
+          "ko": "겉흙 마르면 물",
+          "id": "Siram saat permukaan media kering",
+          "ru": "Поливать после подсыхания верха грунта",
+          "tr": "Harç yüzeyi kuruyunca sulayın"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "普通",
-          "ko": "보통"
+          "ko": "보통",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "मध्यम से अधिक",
           "zh": "中等到较高",
           "ja": "普通〜高め",
-          "ko": "보통~높음"
+          "ko": "보통~높음",
+          "id": "Rata-rata hingga lembab",
+          "ru": "От среднего до влажного",
+          "tr": "Ortalama ila nemli"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "मध्यम वृद्धि",
           "zh": "中等生长",
           "ja": "生長は普通",
-          "ko": "중간 성장"
+          "ko": "중간 성장",
+          "id": "Pertumbuhan sedang",
+          "ru": "Средний рост",
+          "tr": "Orta büyüme"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "अधिक पानी न दें",
           "zh": "避免浇水过多",
           "ja": "過湿を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "माइट्स, स्केल",
           "zh": "红蜘蛛、介壳虫",
           "ja": "ハダニ、カイガラムシ",
-          "ko": "응애, 깍지벌레"
+          "ko": "응애, 깍지벌레",
+          "id": "Tungau laba-laba, kutu perisai",
+          "ru": "Паутинные клещи, щитовки",
+          "tr": "Örümcek akarı, kabuklu bit"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "고무나무 '루비'",
       "description": "분홍과 크림 무늬가 있는 Ficus elastica 품종으로 밝은 간접광에서 잘 자랍니다. 겉흙이 마르면 물을 주고 18–27°C 정도로 따뜻하게 유지하며 찬바람을 피하세요. 유백색 수액은 자극성이 있어 피부에 닿거나 반려동물이 씹으면 문제가 될 수 있습니다."
+    },
+    "id": {
+      "common_name": "Pabrik karet rubi",
+      "description": "Pohon karet beraneka ragam dengan warna merah jambu dan krem ​​yang paling tahan terhadap cahaya terang dan tidak langsung. Siram saat lapisan atas tanah mengering, dan jaga agar tetap hangat (idealnya sekitar 18–27°C) jauh dari angin dingin. Getah susu dapat mengiritasi kulit dan berbahaya jika hewan peliharaan mengunyah daunnya."
+    },
+    "ru": {
+      "common_name": "Рубиновый каучуковый завод",
+      "description": "Пестрое каучуковое дерево розовых и кремовых тонов, которое лучше всего сохраняется при ярком непрямом свете. Поливайте, когда верхний слой почвы высохнет, и держите его в тепле (в идеале около 18–27°C) вдали от холодных сквозняков. Млечный сок может раздражать кожу и вреден, если домашние животные жуют листья."
+    },
+    "tr": {
+      "common_name": "Yakut kauçuk fabrikası",
+      "description": "Parlak, dolaylı ışıkta en iyi sonucu veren, pembe ve krem tonlarına sahip alacalı bir kauçuk ağacı. Toprağın üst tabakası kuruduğunda sulayın ve onu sıcak (ideal olarak 18–27°C civarı) soğuk hava akımlarından uzak tutun. Sütlü özsu cildi tahriş edebilir ve evcil hayvanların yaprakları çiğnemesi durumunda zararlıdır."
     }
   },
   "sources": {

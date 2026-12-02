@@ -6,9 +6,12 @@
   },
   "title": "Czujniki, podlewanie i API",
   "lead": [
-    "Tutaj znajdziesz opis API oraz wskazówki, jak połączyć czujniki i pompę z Flovers.",
-    "Urządzenie może wysyłać pomiary, odbierać polecenia podlewania z aplikacji mobilnej i potwierdzać, że pompa zakończyła pracę.",
-    "Program wygenerowany w aplikacji jest dopasowany do wybranego urządzenia. Jeśli korzystasz z pompy, obsługuje także podlewanie. Bez pompy wysyła same odczyty."
+    "Ta strona dokumentuje integrację urządzeń IoT z Flovers.",
+    "Urządzenia mogą wysyłać odczyty środowiskowe do backendu, sprawdzać, czy w aplikacji mobilnej zaplanowano zadanie ręcznego nawadniania i raportować zakończone prace pompy z powrotem do Flovers.",
+    "Obsługiwane są dwie ścieżki: starsze szkice Arduino i kompatybilne uniwersalne oprogramowanie układowe ESP32 z obsługą BLE.",
+    "Parowanie uniwersalne wykorzystuje sesje parowania uwierzytelniane przez właściciela i fabryczną tożsamość sprzętu. Konfiguracja ma wersje pożądane i stosowane, zatwierdzone przez zarząd. W tej implementacji nie ma udostępniania SoftAP, aktualizacji OTA ani funkcji nawadniania w trybie offline.",
+    "Ustawienia czasu pracy obejmują interwał odczytu, czas trwania pompy, stan automatycznego nawadniania, próg i czas schładzania. Tablica offline może pozostawić aktualizację w oczekiwaniu. Parowanie i wymiana nie powodują automatycznego włączenia pompy.",
+    "Zbudowanie urządzenia wymaga sprawdzenia napięcia, okablowania, kalibracji, zachowania przekaźników i zabezpieczenia przed wodą. Nie należy polegać na nieprzetestowanym urządzeniu w przypadku nawadniania bez nadzoru."
   ],
   "firmwareIntro": {
     "title": "Jak działa program na płytce",
@@ -25,7 +28,7 @@
       "potwierdza zakończenie podlewania"
     ],
     "defaultTiming": "Domyślnie program wysyła odczyty raz na godzinę. Polecenia ręcznego podlewania sprawdza osobno, domyślnie co minutę. Dzięki temu pompa może zareagować na polecenie z aplikacji bez czekania na kolejny pomiar.",
-    "adjustmentNote": "Przed wgraniem kodu uzupełnij dane Wi-Fi i sprawdź ustawienia sprzętu: piny, kalibrację czujnika gleby oraz czas pracy pompy. Możesz też dostosować odstępy między pomiarami, sprawdzaniem poleceń i kolejnymi automatycznymi podlewaniami."
+    "adjustmentNote": "W przypadku starszych szkiców DIY przed przesłaniem sprawdź Wi-Fi, piny, kalibrację czujnika i skompilowany czas. Uniwersalne oprogramowanie sprzętowe jest dostarczane przez BLE z zabezpieczeniem 1 i dowodem posiadania; obsługiwane ustawienia środowiska wykonawczego synchronizują się z poziomu konfiguracji urządzenia. Żadna ze ścieżek nie eliminuje konieczności testowania sprzętu i bezpieczeństwa wody."
   },
   "endpoints": {
     "title": "Adresy API",
@@ -34,7 +37,7 @@
       "direction": "Urządzenie → serwer",
       "desc": [
         "Pod ten adres urządzenie wysyła odczyty z czujników.",
-        "Serwer sprawdza pola secret i device_key. Możesz też podać device_id.",
+        "Starsze urządzenia uwierzytelniają się przy użyciu tajnego konta i klucza urządzenia. Sparowane urządzenia uniwersalne korzystają z poświadczeń ograniczonych do urządzenia. Nigdy nie umieszczaj danych logowania ani danych logowania na fabrycznej etykiecie QR.",
         "Pomiary zapisują się przy odpowiednim urządzeniu. Możesz przesłać temperaturę, wilgotność powietrza, natężenie światła i wilgotność gleby albo tylko część tych wartości."
       ],
       "authItems": [

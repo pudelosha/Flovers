@@ -42,7 +42,10 @@
           "hi": "पूरी धूप",
           "zh": "全日照",
           "ja": "完全な日光",
-          "ko": "완전한 햇빛"
+          "ko": "완전한 햇빛",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी नाली वाली",
           "zh": "排水良好",
           "ja": "排水性良好",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "適度",
-          "ko": "적당히"
+          "ko": "적당히",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "20-30°C",
           "zh": "20-30°C",
           "ja": "20-30°C",
-          "ko": "20-30°C"
+          "ko": "20-30°C",
+          "id": "20-30°C",
+          "ru": "20-30°C",
+          "tr": "20-30°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "कम",
           "zh": "低",
           "ja": "低",
-          "ko": "낮음"
+          "ko": "낮음",
+          "id": "Rendah",
+          "ru": "Низкий",
+          "tr": "Düşük"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中程度",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अत्यधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "過剰水やりを避ける",
-          "ko": "과도한 물 주기 피하기"
+          "ko": "과도한 물 주기 피하기",
+          "id": "Tidak ada penyiraman yang berlebihan",
+          "ru": "Нет чрезмерного полива",
+          "tr": "Aşırı sulama yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔的害虫",
           "ja": "時折の害虫",
-          "ko": "가끔 있는 해충"
+          "ko": "가끔 있는 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "가자니아",
       "description": "Gazania rigens는 남아프리카 원산지로, 햇볕을 좋아하고 가뭄에 강한 식물입니다. 화려한 데이지처럼 생긴 꽃을 피우며 배수가 좋은 토양에서 자랍니다."
+    },
+    "id": {
+      "common_name": "Gazania",
+      "description": "Gazania rigens adalah tanaman asli Afrika Selatan yang menyukai sinar matahari dan tahan kekeringan. Ini menghasilkan bunga yang cerah seperti bunga aster dan tumbuh subur di tanah yang memiliki drainase yang baik."
+    },
+    "ru": {
+      "common_name": "Газания",
+      "description": "Gazania rigens — солнцелюбивое, засухоустойчивое растение родом из Южной Африки. Он дает яркие цветы, похожие на ромашки, и хорошо растет в хорошо дренированной почве."
+    },
+    "tr": {
+      "common_name": "Gazaniye",
+      "description": "Gazania rigens, Güney Afrika'ya özgü, güneşi seven, kuraklığa dayanıklı bir bitkidir. Canlı, papatya benzeri çiçekler üretir ve iyi drenajlı toprakta büyür."
     }
   },
   "sources": {

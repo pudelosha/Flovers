@@ -41,7 +41,10 @@
           "hi": "तेज़ अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -60,7 +63,10 @@
           "hi": "हवादार एरॉइड मिक्स",
           "zh": "疏松排水基质",
           "ja": "通気のよい用土",
-          "ko": "배수 좋은 배합토"
+          "ko": "배수 좋은 배합토",
+          "id": "Media aroid gembur, drainase baik",
+          "ru": "Рыхлая дренажная смесь для ароидных",
+          "tr": "Havadar, drenajlı aroid harcı"
         }
       }
     },
@@ -79,7 +85,10 @@
           "hi": "हल्की नमी रखें",
           "zh": "保持微湿",
           "ja": "やや湿り気を維持",
-          "ko": "약간 촉촉하게"
+          "ko": "약간 촉촉하게",
+          "id": "Jaga agar tetap lembab",
+          "ru": "Держите слегка влажным",
+          "tr": "Hafif nemli tutun"
         }
       }
     },
@@ -98,7 +107,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "养护中等",
           "ja": "管理は普通",
-          "ko": "관리 난이도 중간"
+          "ko": "관리 난이도 중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -117,7 +129,10 @@
           "hi": "16–30°C",
           "zh": "16–30°C",
           "ja": "16–30°C",
-          "ko": "16–30°C"
+          "ko": "16–30°C",
+          "id": "16–30°C",
+          "ru": "16–30°C",
+          "tr": "16–30°C"
         }
       }
     },
@@ -136,7 +151,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -177,7 +195,10 @@
           "hi": "सीधा, गुच्छेदार",
           "zh": "直立丛生",
           "ja": "直立して株立ち",
-          "ko": "직립, 군생"
+          "ko": "직립, 군생",
+          "id": "Penggumpal tegak",
+          "ru": "Вертикальный комбайн",
+          "tr": "Dik topaklayıcı"
         }
       }
     },
@@ -196,7 +217,10 @@
           "hi": "ज्यादा पानी से बचें",
           "zh": "避免积水",
           "ja": "過湿を避ける",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Hindari tanah yang basah",
+          "ru": "Избегайте сырой почвы",
+          "tr": "Islak topraktan kaçının"
         }
       }
     },
@@ -215,7 +239,10 @@
           "hi": "स्पाइडर माइट्स",
           "zh": "红蜘蛛",
           "ja": "ハダニ",
-          "ko": "응애"
+          "ko": "응애",
+          "id": "Tungau laba-laba",
+          "ru": "Паутинные клещи",
+          "tr": "Örümcek akarı"
         }
       }
     }
@@ -268,6 +295,18 @@
     "ko": {
       "common_name": "알로카시아 브란시폴리아",
       "description": "Alocasia brancifolia는 잎이 깊게 갈라지는 열대 아로이드 식물입니다. 밝은 간접광에서 키우고 흙 윗부분이 마르기 시작하면 물을 주되, 과습과 고인 물은 피하세요. 따뜻한 온도와 높은 습도를 선호하며, 섭취 시 유독하므로 반려동물과 분리해 주세요."
+    },
+    "id": {
+      "common_name": "alocasia Brancifolia",
+      "description": "Alocasia brancifolia adalah aroid tropis dengan daun yang dipotong sangat dalam. Simpan di tempat yang terang dan tidak langsung, serta air saat lapisan atas mulai mengering, tanpa membiarkannya tergenang air. Sediakan suhu hangat dan kelembapan lebih tinggi, dan jauhkan dari jangkauan hewan peliharaan karena beracun jika tertelan."
+    },
+    "ru": {
+      "common_name": "Бранцифолия алоказия",
+      "description": "Alocasia brancifolia — тропический ароид с эффектными, глубоко рассеченными листьями. Держите его при ярком непрямом свете и поливайте, когда верхний слой начнет высыхать, не оставляя его заболоченным. Обеспечьте теплую температуру и повышенную влажность и держите его подальше от домашних животных, поскольку он токсичен при проглатывании."
+    },
+    "tr": {
+      "common_name": "Brancifolia alocasia",
+      "description": "Alocasia brancifolia dramatik, derin kesilmiş yaprakları olan tropikal bir aroiddir. Üst katman kurumaya başladığında, suyla dolu bırakmadan parlak, dolaylı ışık ve su altında tutun. Sıcak sıcaklıklar ve daha yüksek nem sağlayın ve yutulması halinde toksik olacağından evcil hayvanlardan uzak tutun."
     }
   },
   "sources": {

@@ -42,7 +42,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "हल्की, जल-निकासी",
           "zh": "疏松排水好",
           "ja": "通気・排水良い",
-          "ko": "통기·배수 좋게"
+          "ko": "통기·배수 좋게",
+          "id": "Media gembur, drainase baik",
+          "ru": "Рыхлый дренированный субстрат",
+          "tr": "Havadar, iyi drenajlı harç"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "ऊपर हल्का सूखने दें",
           "zh": "表土微干再浇",
           "ja": "表土が少し乾いたら",
-          "ko": "윗흙 약간 마르면"
+          "ko": "윗흙 약간 마르면",
+          "id": "Biarkan permukaan agak kering",
+          "ru": "Давать верху грунта слегка подсохнуть",
+          "tr": "Harç yüzeyi hafifçe kurusun"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम देखभाल",
           "zh": "中等难度",
           "ja": "管理は普通",
-          "ko": "보통 난이도"
+          "ko": "보통 난이도",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "18–27°C",
           "zh": "18–27°C",
           "ja": "18–27°C",
-          "ko": "18–27°C"
+          "ko": "18–27°C",
+          "id": "18–27°C",
+          "ru": "18–27°C",
+          "tr": "18–27°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "उच्च आर्द्रता",
           "zh": "高湿度",
           "ja": "高い湿度",
-          "ko": "높은 습도"
+          "ko": "높은 습도",
+          "id": "Kelembaban tinggi",
+          "ru": "Высокая влажность",
+          "tr": "Yüksek nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "धीमी से मध्यम",
           "zh": "慢到中等",
           "ja": "遅い〜中程度",
-          "ko": "느림~보통"
+          "ko": "느림~보통",
+          "id": "Lambat hingga sedang",
+          "ru": "От медленного до умеренного",
+          "tr": "Yavaştan orta seviyeye"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "ज्यादा पानी नहीं",
           "zh": "避免积水",
           "ja": "過湿にしない",
-          "ko": "과습 피하기"
+          "ko": "과습 피하기",
+          "id": "Tidak ada tanah yang basah",
+          "ru": "Никакой сырой почвы",
+          "tr": "Islak toprak yok"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "मिलीबग, माइट्स",
           "zh": "粉蚧、螨虫",
           "ja": "コナカイガラムシ",
-          "ko": "깍지벌레, 응애"
+          "ko": "깍지벌레, 응애",
+          "id": "Kutu putih, tungau",
+          "ru": "Мучнистые червецы, клещи",
+          "tr": "Unlu bit, akar"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "안스리움(슈체리아눔)",
       "description": "Anthurium scherzerianum 은 열대 천남성과로, 말린 꽃이삭과 오래가는 불염포가 특징입니다. 밝은 간접광에서 키우고 겉흙이 약간 마르면 물을 주세요. 따뜻한 온도와 높은 습도가 생장과 개화에 도움이 됩니다."
+    },
+    "id": {
+      "common_name": "Bunga Flamingo",
+      "description": "Anthurium scherzerianum adalah aroid tropis dengan spadix keriting dan spathe yang tahan lama. Simpan di tempat yang terang dan tidak langsung, serta air saat permukaan campuran sedikit mengering. Suhu hangat dan kelembapan yang lebih tinggi mendukung pertumbuhan dan pembungaan yang stabil."
+    },
+    "ru": {
+      "common_name": "Цветок фламинго",
+      "description": "Anthurium scherzerianum — тропический ароид с вьющимися початками и длинными побегами. Держите смесь при ярком непрямом свете и поливайте, когда поверхность смеси слегка подсохнет. Теплая температура и повышенная влажность способствуют устойчивому росту и цветению."
+    },
+    "tr": {
+      "common_name": "Flamingo çiçeği",
+      "description": "Anthurium scherzerianum, kıvırcık spadix'i ve uzun ömürlü spatları olan tropikal bir aroiddir. Karışımın yüzeyi hafifçe kuruduğunda parlak, dolaylı ışık ve su altında tutun. Sıcak sıcaklıklar ve yüksek nem, istikrarlı büyümeyi ve çiçeklenmeyi destekler."
     }
   },
   "sources": {

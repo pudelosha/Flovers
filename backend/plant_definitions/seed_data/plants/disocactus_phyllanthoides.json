@@ -42,7 +42,10 @@
           "hi": "तेज अप्रत्यक्ष रोशनी",
           "zh": "明亮散射光",
           "ja": "明るい間接光",
-          "ko": "밝은 간접광"
+          "ko": "밝은 간접광",
+          "id": "Cahaya terang tidak langsung",
+          "ru": "Яркий рассеянный свет",
+          "tr": "Parlak dolaylı ışık"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "हवादार, जलनिकासी",
           "zh": "疏松排水基质",
           "ja": "通気性の良い土",
-          "ko": "통기성 좋은 흙"
+          "ko": "통기성 좋은 흙",
+          "id": "Campuran epifit yang lapang",
+          "ru": "Воздушная эпифитная смесь",
+          "tr": "Havadar epifit karışımı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "कुछ सूखने पर पानी",
           "zh": "半干再浇水",
           "ja": "少し乾いてから",
-          "ko": "부분 건조 후 물"
+          "ko": "부분 건조 후 물",
+          "id": "Biarkan media mengering sebagian",
+          "ru": "Поливать после частичного просыхания",
+          "tr": "Harç kısmen kuruyunca sulayın"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "आसान",
           "zh": "容易",
           "ja": "簡単",
-          "ko": "쉬움"
+          "ko": "쉬움",
+          "id": "Mudah",
+          "ru": "Легко",
+          "tr": "Kolay"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "16–27°C",
           "zh": "16–27°C",
           "ja": "16–27°C",
-          "ko": "16–27°C"
+          "ko": "16–27°C",
+          "id": "16–27°C",
+          "ru": "16–27°C",
+          "tr": "16–27°C"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम नमी",
           "zh": "中等湿度",
           "ja": "適度な湿度",
-          "ko": "보통 습도"
+          "ko": "보통 습도",
+          "id": "Kelembapan sedang",
+          "ru": "Умеренная влажность",
+          "tr": "Orta nem"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "लटकता एपिफाइट",
           "zh": "下垂型附生",
           "ja": "垂れ下がる着生",
-          "ko": "늘어지는 착생"
+          "ko": "늘어지는 착생",
+          "id": "Epifit tertinggal",
+          "ru": "Висячий эпифит",
+          "tr": "Sondaki epifit"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से सड़न",
           "zh": "易腐烂",
           "ja": "過湿で腐りやすい",
-          "ko": "과습 시 부패"
+          "ko": "과습 시 부패",
+          "id": "Rawan membusuk",
+          "ru": "Склонен к гниению",
+          "tr": "Çürümeye eğilimli"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभार कीट",
           "zh": "偶见虫害",
           "ja": "害虫は時々",
-          "ko": "해충 가끔"
+          "ko": "해충 가끔",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "저먼 엠프레스 선인장",
       "description": "납작한 줄기가 늘어지는 착생 선인장으로, 깔때기 모양의 큰 꽃을 피웁니다. 밝은 간접광과 배수가 좋은 배합토가 필요합니다. 생장기에는 물을 더 주고 겨울에는 약간 촉촉하게만 유지하세요."
+    },
+    "id": {
+      "common_name": "Kaktus permaisuri Jerman",
+      "description": "Kaktus epifit dengan batang pipih dan menjulur serta bunga berbentuk corong yang mencolok. Simpan di tempat yang terang dan terfilter dengan campuran yang sangat bebas pengeringan. Siram lebih banyak saat pertumbuhan aktif dan jaga agar tetap lembab di musim dingin."
+    },
+    "ru": {
+      "common_name": "Кактус немецкой императрицы",
+      "description": "Эпифитный кактус с приплюснутыми, висячими стеблями и эффектными воронкообразными цветками. Храните при ярком, фильтрованном свете, используя легко дренируемую смесь. Поливайте больше во время активного роста и зимой поддерживайте слегка влажным."
+    },
+    "tr": {
+      "common_name": "Alman imparatoriçesi kaktüs",
+      "description": "Düzleştirilmiş, takip eden sapları ve gösterişli huni şeklindeki çiçekleri olan epifitik bir kaktüs. Serbestçe akan bir karışımla parlak, filtrelenmiş ışıkta tutun. Aktif büyümede daha fazla sulayın ve kışın sadece hafif nemli tutun."
     }
   },
   "sources": {

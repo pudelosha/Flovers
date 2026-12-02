@@ -42,7 +42,10 @@
           "hi": "पूर्ण सूर्य",
           "zh": "全日照",
           "ja": "日光を好む",
-          "ko": "햇볕을 좋아함"
+          "ko": "햇볕을 좋아함",
+          "id": "Sinar matahari penuh",
+          "ru": "Полное солнце",
+          "tr": "Tam güneş"
         }
       }
     },
@@ -61,7 +64,10 @@
           "hi": "अच्छी जल निकासी",
           "zh": "良好的排水",
           "ja": "排水良好",
-          "ko": "배수가 좋은"
+          "ko": "배수가 좋은",
+          "id": "Media berdrainase baik",
+          "ru": "Хорошо дренированный субстрат",
+          "tr": "İyi drenajlı yetiştirme harcı"
         }
       }
     },
@@ -80,7 +86,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "中程度",
-          "ko": "적당히"
+          "ko": "적당히",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -99,7 +108,10 @@
           "hi": "मध्यम",
           "zh": "中等",
           "ja": "中級",
-          "ko": "중간"
+          "ko": "중간",
+          "id": "Perawatan tingkat sedang",
+          "ru": "Уход средней сложности",
+          "tr": "Orta zorlukta bakım"
         }
       }
     },
@@ -118,7 +130,10 @@
           "hi": "गर्म",
           "zh": "温暖",
           "ja": "暖かい",
-          "ko": "따뜻함"
+          "ko": "따뜻함",
+          "id": "Hangat",
+          "ru": "Теплый",
+          "tr": "Sıcak"
         }
       }
     },
@@ -137,7 +152,10 @@
           "hi": "मध्यम",
           "zh": "适中",
           "ja": "中程度",
-          "ko": "적당히"
+          "ko": "적당히",
+          "id": "Sedang",
+          "ru": "Умеренный",
+          "tr": "Orta"
         }
       }
     },
@@ -178,7 +196,10 @@
           "hi": "तेज़ी से बढ़ने वाला",
           "zh": "生长迅速",
           "ja": "速成",
-          "ko": "빠르게 성장하는"
+          "ko": "빠르게 성장하는",
+          "id": "Tumbuh cepat",
+          "ru": "Быстрорастущий",
+          "tr": "Hızlı büyüyen"
         }
       }
     },
@@ -197,7 +218,10 @@
           "hi": "अधिक पानी से बचें",
           "zh": "避免过度浇水",
           "ja": "水をやりすぎない",
-          "ko": "과도한 물 주기를 피하세요"
+          "ko": "과도한 물 주기를 피하세요",
+          "id": "Hindari menyiram secara berlebihan",
+          "ru": "Избегайте чрезмерного полива",
+          "tr": "Aşırı sulamadan kaçının"
         }
       }
     },
@@ -216,7 +240,10 @@
           "hi": "कभी-कभी कीट",
           "zh": "偶尔害虫",
           "ja": "時々害虫",
-          "ko": "가끔 해충"
+          "ko": "가끔 해충",
+          "id": "Kadang terserang hama",
+          "ru": "Иногда встречаются вредители",
+          "tr": "Bazen zararlı görülebilir"
         }
       }
     }
@@ -269,6 +296,18 @@
     "ko": {
       "common_name": "망고",
       "description": "Mangifera indica, 또는 망고는 큰 달콤한 과일로 유명한 열대 과일 나무입니다. 따뜻하고 햇볕이 잘 드는 환경에서 잘 자라며 정기적인 물주기가 필요하지만 과도한 물주기에 민감합니다."
+    },
+    "id": {
+      "common_name": "mangga",
+      "description": "Mangifera indica, atau Mangga, adalah pohon buah tropis yang terkenal dengan buahnya yang besar dan manis. Tanaman ini tumbuh subur di lingkungan yang hangat dan cerah dan membutuhkan penyiraman secara teratur tetapi sensitif terhadap penyiraman yang berlebihan."
+    },
+    "ru": {
+      "common_name": "Манго",
+      "description": "Mangifera indica, или Манго, — тропическое фруктовое дерево, известное своими большими сладкими плодами. Он хорошо растет в теплых и солнечных местах и ​​требует регулярного полива, но чувствителен к чрезмерному поливу."
+    },
+    "tr": {
+      "common_name": "mango",
+      "description": "Mangifera indica veya Mango, büyük, tatlı meyveleriyle bilinen tropik bir meyve ağacıdır. Sıcak, güneşli ortamlarda gelişir ve düzenli sulama gerektirir ancak aşırı suya karşı hassastır."
     }
   },
   "sources": {
