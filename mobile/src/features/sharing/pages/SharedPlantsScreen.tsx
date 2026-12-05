@@ -26,6 +26,7 @@ import {
 import MaterialCommunityIcons from '../../../shared/theme/Icon';
 import { useTranslation } from 'react-i18next';
 import FAB from '../../../shared/ui/FAB';
+import { appModalStyles } from '../../../shared/ui/AppModalFrame';
 import AppModalHost from '../../../shared/ui/AppModalHost';
 import { usePlantPhotoPreload } from '../../../shared/hooks/usePlantPhotoPreload';
 import type { FabAction } from '../../../shared/ui/FAB';
@@ -682,7 +683,7 @@ export default function SharedPlantsScreen() {
                   plant: removing?.plant.name ?? '',
                 })}
           </Text>
-          <View style={pr.promptButtonsRow}>
+          <View style={[pr.promptButtonsRow, appModalStyles.actionRow]}>
             <Pressable
               style={[pr.promptBtn, styles.confirmButton]}
               accessibilityRole="button"
@@ -862,7 +863,7 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(255,107,107,0.10)',
   },
   confirmButton: {
-    flex: 1,
+    ...appModalStyles.actionButton,
     minHeight: 44,
     alignItems: 'center',
     justifyContent: 'center',

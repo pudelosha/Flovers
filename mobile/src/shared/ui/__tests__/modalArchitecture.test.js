@@ -17,6 +17,18 @@ it("routes every active application modal through the shared frame", () => {
     const source = fs.readFileSync(file, "utf8");
     expect({ file, sharedFrame: /<(AppModalFrame|ContactModalFrame)\b/.test(source) }).toEqual({ file, sharedFrame: true });
     expect(source).not.toMatch(/<ModalCloseButton\b/);
+    expect(source).not.toMatch(/\bcloseButtonRight\s*=/);
     expect(source).not.toMatch(/(?:maxHeight|height):\s*["']86%["']/);
+  }
+});
+
+it("keeps shared X positioning for page-level, language and nested confirmation dialogs too", () => {
+  const files = sources(path.join(process.cwd(), "src"));
+  const dialogs = files.filter(file => /<(AppModalFrame|ContactModalFrame)\b/.test(fs.readFileSync(file, "utf8")));
+  expect(dialogs.length).toBeGreaterThan(0);
+  for (const file of dialogs) {
+    const source = fs.readFileSync(file, "utf8");
+    if (path.basename(file) === "AppModalFrame.tsx") continue;
+    expect({ file, customX: /<ModalCloseButton\b|\bcloseButtonRight\s*=/.test(source) }).toEqual({ file, customX: false });
   }
 });

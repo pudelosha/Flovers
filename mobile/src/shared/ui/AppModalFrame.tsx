@@ -19,7 +19,7 @@ import ModalCloseButton from './ModalCloseButton';
 import { DARK_MODAL_BACKGROUND, useModalNavigationBackdrop } from './modalNavigationBackdrop';
 import { prompts as pr } from '../../features/profile/styles/profile.styles';
 
-/** Shared full-area dialog with the standard title, close button and control insets. */
+/** Shared dialog: center content that fits, otherwise grow naturally and scroll from the top. */
 export default function AppModalFrame({
   visible,
   title,
@@ -28,11 +28,10 @@ export default function AppModalFrame({
   sharingLayout = false,
   scrollEnabled = true,
   fullScreen = true,
-  centerContent = false,
+  centerContent = true,
   scrollable = true,
   reserveBottomBar = true,
   closeLabel,
-  closeButtonRight,
   loading = false,
   loadingTestID = 'app-modal-loading',
 }: {
@@ -45,7 +44,6 @@ export default function AppModalFrame({
   scrollable?: boolean;
   reserveBottomBar?: boolean;
   closeLabel?: string;
-  closeButtonRight?: number;
   loading?: boolean;
   loadingTestID?: string;
   fullScreen?: boolean;
@@ -135,10 +133,8 @@ export default function AppModalFrame({
                   keyboardDismissMode="on-drag"
                   showsVerticalScrollIndicator={false}
                   contentContainerStyle={[
-                    s.content,
-                    sharingLayout && s.sharingContent,
-                    fullScreen && s.fullContent,
-                    centerContent && s.centeredContent,
+                    appModalStyles.scrollContent,
+                    !centerContent && appModalStyles.topContent,
                   ]}
                 >
                   {!!title && <Text style={pr.promptTitle}>{title}</Text>}
@@ -154,7 +150,7 @@ export default function AppModalFrame({
                 accessibilityLabel={
                   closeLabel ?? t('sharing.common.close', { defaultValue: 'Close' })
                 }
-                style={{ top: 8, right: closeButtonRight ?? (fullScreen ? 32 : 8) }}
+                style={{ top: 8, right: fullScreen ? 32 : 8 }}
               />
             </View>
           </View>
@@ -170,9 +166,7 @@ const s = StyleSheet.create({
   sharingWrap: { justifyContent: 'flex-end' },
   // Retain the centered frame's 7% top gap, extending its bottom to the tab bar.
   sharingInner: { height: '93%', maxHeight: '93%' },
-  content: { flexGrow: 1, justifyContent: 'center', paddingTop: 44, paddingBottom: 20 },
   squareBottom: { borderBottomLeftRadius: 0, borderBottomRightRadius: 0 },
-  sharingContent: { justifyContent: 'flex-start', paddingBottom: 20 },
   fullWrap: { paddingHorizontal: 0 },
   fullInner: {
     width: '100%',
@@ -194,13 +188,38 @@ const s = StyleSheet.create({
     paddingHorizontal: 24,
     position: 'relative',
   },
-  fullContent: { justifyContent: 'flex-start', paddingBottom: 20 },
-  centeredContent: { justifyContent: 'center', paddingTop: 44, paddingBottom: 44 },
 });
 
-/** Shared scrolling geometry for forms with specialized scroll/camera content. */
+/**
+ * Grow to fill a short viewport without shrinking tall content to its height.
+ * Centering uses only spare space: overflowing forms retain a reachable first
+ * control at scroll offset zero, including after keyboard/dropdown resizing.
+ * Do not use flex: 1 or a fixed height on a scroll content container.
+ */
 export const appModalStyles = StyleSheet.create({
   scroll: { flex: 1 },
-  scrollContent: { flexGrow: 1, paddingTop: 44, paddingBottom: 20 },
+  scrollContent: {
+    flexGrow: 1,
+    flexShrink: 0,
+    justifyContent: 'center',
+    paddingTop: 44,
+    paddingBottom: 44,
+  },
+  // Kept for forms already opting into this behavior explicitly.
   centeredContent: { justifyContent: 'center', paddingTop: 44, paddingBottom: 44 },
+  // Camera/photo workspaces keep their visual controls anchored while scrolling.
+  topContent: { justifyContent: 'flex-start', paddingBottom: 20 },
+  actionRow: {
+    flexDirection: 'row',
+    justifyContent: 'flex-end',
+    flexWrap: 'wrap',
+    gap: 10,
+  },
+  actionButton: {
+    flexGrow: 0,
+    flexShrink: 1,
+    minWidth: 0,
+    maxWidth: '100%',
+    paddingHorizontal: 16,
+  },
 });
