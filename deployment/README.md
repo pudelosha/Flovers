@@ -87,6 +87,18 @@ reference](https://github.com/adamchainz/django-cors-headers#configuration).
 Before a separately approved release, check allowed and unlisted preflight
 origins and the public contact form against the configured website origin.
 
+If the running release lacks proxy trust, the owner can supply
+`trusted_proxy_cidrs` when dispatching a LIGHT backend release. First verify the
+actual proxy socket peer, private backend binding and proxy topology. The input
+accepts only canonical, exact `/32` or `/128` peers (at most eight); hostnames,
+broad networks, whitespace, duplicate peers and shell syntax are refused before
+SSH and validated again on the host. An empty input preserves the existing
+configuration. The selected value is applied consistently to web, worker and
+Beat in the candidate's persistent release override, inside the normal protected
+environment and exact-main CI gates. Existing running configuration is still
+validated first; previous configuration/images are recorded for recovery. No
+live environment file is edited in preparation and FULL behavior is unchanged.
+
 ## Owner-approved production deployment
 
 Backend and website publication now require explicit owner dispatch on `main`, an exact revision/confirmation, successful component CI, and a protected environment review. Merging or pushing does not start production deployment. The workflows fail closed until separately approved environment protection and host prerequisites exist.

@@ -284,10 +284,16 @@ def light_stop(compose, execute, apps, roles):
 
 
 def perform_light_deploy(commit_sha,app_dir,base,execute,configuration,backend,apps,safety,expected_image):
-    from light_runtime import runtime_services, validate_running_configuration
+    from light_runtime import runtime_services, validate_running_configuration, trusted_proxy_environment
     if not expected_image:
         raise ValueError("LIGHT requires the approved immutable build digest")
     runtime,roles=runtime_services(configuration,backend,apps,{name:expected_image for name in apps})
+    # Apply only to the candidate overlay, after reviewing the exact socket peer.
+    # Current Compose/configuration and the rollback snapshot stay unchanged.
+    proxy_environment=trusted_proxy_environment(os.environ.get("DEPLOY_TRUSTED_PROXY_CIDRS", ""))
+    if proxy_environment:
+        for service in runtime.values():
+            service["environment"]=dict(proxy_environment)
     private_media_configuration(configuration,apps,app_dir)  # Validate shared persistent storage; do not replace it.
     if "--wait-timeout" not in execute(["docker","compose","up","--help"],capture=True).stdout:
         raise ValueError("Docker Compose --wait support required")

@@ -3,9 +3,27 @@ import hashlib
 import json
 import re
 import shlex
+from ipaddress import ip_network
 
 
 READ_ONLY_OPTIONS = "-c default_transaction_read_only=on -c statement_timeout=30000 -c lock_timeout=3000"
+
+
+def trusted_proxy_environment(value):
+    """Owner-selected exact proxy peers only; never infer or trust whole networks."""
+    if not value:
+        return {}
+    if not re.fullmatch(r"[0-9a-fA-F:./,]{1,512}", value):
+        raise ValueError("Trusted proxy overrides accept only literal IP/CIDR characters")
+    canonical = []
+    for item in value.split(","):
+        network = ip_network(item, strict=True)
+        if network.prefixlen != network.max_prefixlen or str(network) != item:
+            raise ValueError("Trusted proxy overrides require explicit canonical /32 or /128 peers")
+        canonical.append(str(network))
+    if len(canonical) > 8 or len(set(canonical)) != len(canonical):
+        raise ValueError("Trusted proxy override must contain one to eight distinct exact peers")
+    return {"TRUSTED_PROXY_CIDRS": ",".join(canonical)}
 
 # PGOPTIONS is supplied before Python/Django starts, including AppConfig.ready().
 # No call to migrate, MigrationExecutor.migrate(), signals or schema_editor occurs.
@@ -105,6 +123,11 @@ def runtime_services(configuration, backend, apps, images=None):
             role = command[3]
         roles[name] = role
         result[name] = {"entrypoint": [], "command": command}
+        # This whitelisted setting may live in the previous release overlay;
+        # carry it forward when that overlay is replaced on a later release.
+        existing_proxy=spec.get("environment", {}).get("TRUSTED_PROXY_CIDRS")
+        if existing_proxy is not None:
+            result[name]["environment"]={"TRUSTED_PROXY_CIDRS":str(existing_proxy)}
         if images is not None:
             result[name]["image"] = images[name]
     if sorted(roles.values()) != ["beat", "web", "worker"]:
