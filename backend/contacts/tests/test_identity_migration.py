@@ -11,6 +11,7 @@ def test_existing_accounts_receive_distinct_ids_without_changing_credentials():
     before = [("accounts", "0002_email_case_insensitive_identity")]
     after = [("accounts", "0003_user_flovers_id")]
     executor = MigrationExecutor(connection)
+    final = executor.loader.graph.leaf_nodes()
     executor.migrate(before)
     try:
         OldUser = executor.loader.project_state(before).apps.get_model("accounts", "User")
@@ -30,4 +31,7 @@ def test_existing_accounts_receive_distinct_ids_without_changing_credentials():
         third = User.objects.create_user(email="new-account@example.test")
         assert len({migrated.flovers_id, other.flovers_id, third.flovers_id}) == 3
     finally:
-        MigrationExecutor(connection).migrate(after)
+        # Later additive account migrations must be restored too. Leaving the
+        # shared test database at 0003 makes the next rehearsal mix directions.
+        MigrationExecutor(connection).migrate(final)
+    assert MigrationExecutor(connection).migration_plan(final) == []

@@ -118,7 +118,8 @@
     "title": "GET feed documentation",
     "desc": [
       "The feed endpoint returns the latest reading for a device.",
-      "It can be used for diagnostics or simple integrations that only need to read the latest stored values."
+      "It can be used for diagnostics or simple integrations that only need to read the latest stored values.",
+      "Legacy POST requests send credentials in the HTTPS JSON body. Legacy GET requests use X-Flovers-Account-Secret and X-Flovers-Device-Key headers. Never put account secrets or device tokens in URL query parameters. Paired boards use X-Flovers-Device-Token."
     ],
     "exampleRequest": "Example request",
     "exampleResponse": "Example response"

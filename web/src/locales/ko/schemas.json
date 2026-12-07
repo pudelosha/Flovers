@@ -117,7 +117,8 @@
     "title": "GET feed 사용법",
     "desc": [
       "기기의 최신 측정값을 반환합니다.",
-      "진단이나 최신 저장값만 필요한 간단한 연동에 사용할 수 있습니다."
+      "진단이나 최신 저장값만 필요한 간단한 연동에 사용할 수 있습니다.",
+      "기존 POST 요청은 HTTPS를 통해 JSON 본문에 인증 정보를 보냅니다. 기존 GET 요청은 X-Flovers-Account-Secret 및 X-Flovers-Device-Key 헤더를 사용합니다. 계정 비밀 키나 기기 토큰을 URL 쿼리 매개변수에 넣지 마세요. 페어링된 보드는 X-Flovers-Device-Token을 사용합니다."
     ],
     "exampleRequest": "요청 예시",
     "exampleResponse": "응답 예시"

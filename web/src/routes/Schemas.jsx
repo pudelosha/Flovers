@@ -456,7 +456,7 @@ Invoke-RestMethod \`
   );
 
   const feedRequestExample = useMemo(
-    () => `${FEED_ENDPOINT}?device_key=YOUR_DEVICE_KEY&secret=YOUR_SECRET`,
+    () => `curl '${FEED_ENDPOINT}' -H 'X-Flovers-Account-Secret: YOUR_SECRET' -H 'X-Flovers-Device-Key: YOUR_DEVICE_KEY'`,
     []
   );
 

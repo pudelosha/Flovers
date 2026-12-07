@@ -117,7 +117,8 @@
     "title": "获取读数：GET feed",
     "desc": [
       "feed 接口返回设备最新保存的读数。",
-      "可以用于排查问题，或让其他系统读取当前数值。"
+      "可以用于排查问题，或让其他系统读取当前数值。",
+      "旧版 POST 请求通过 HTTPS 在 JSON 请求体中发送凭据。旧版 GET 请求使用 X-Flovers-Account-Secret 和 X-Flovers-Device-Key 请求头。切勿将账户密钥或设备令牌放入 URL 查询参数。已配对的开发板使用 X-Flovers-Device-Token。"
     ],
     "exampleRequest": "示例请求",
     "exampleResponse": "示例响应"

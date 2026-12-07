@@ -118,7 +118,8 @@
     "title": "Dokumentasi feed GET",
     "desc": [
       "Titik akhir umpan mengembalikan pembacaan terbaru untuk suatu perangkat.",
-      "Ini dapat digunakan untuk diagnostik atau integrasi sederhana yang hanya perlu membaca nilai terbaru yang disimpan."
+      "Ini dapat digunakan untuk diagnostik atau integrasi sederhana yang hanya perlu membaca nilai terbaru yang disimpan.",
+      "Permintaan POST lama mengirim kredensial dalam isi JSON melalui HTTPS. Permintaan GET lama memakai header X-Flovers-Account-Secret dan X-Flovers-Device-Key. Jangan pernah menaruh rahasia akun atau token perangkat dalam parameter URL. Papan yang sudah dipasangkan memakai X-Flovers-Device-Token."
     ],
     "exampleRequest": "Contoh permintaan",
     "exampleResponse": "Contoh respons"

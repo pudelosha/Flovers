@@ -117,7 +117,8 @@
     "title": "Recuperare le misurazioni: GET feed",
     "desc": [
       "L'indirizzo feed restituisce le ultime misurazioni salvate per il dispositivo.",
-      "Puoi usarlo per la diagnostica o in un'integrazione che deve soltanto recuperare i valori più recenti."
+      "Puoi usarlo per la diagnostica o in un'integrazione che deve soltanto recuperare i valori più recenti.",
+      "Le richieste POST legacy inviano le credenziali nel corpo JSON tramite HTTPS. Le richieste GET legacy usano gli header X-Flovers-Account-Secret e X-Flovers-Device-Key. Non inserire mai segreti dell’account o token del dispositivo nei parametri URL. Le schede abbinate usano X-Flovers-Device-Token."
     ],
     "exampleRequest": "Esempio di richiesta",
     "exampleResponse": "Esempio di risposta"

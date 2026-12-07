@@ -117,7 +117,8 @@
     "title": "GET feedの使い方",
     "desc": [
       "デバイスの最新の測定値を返します。",
-      "動作確認や、最新の保存値だけを必要とする連携に使えます。"
+      "動作確認や、最新の保存値だけを必要とする連携に使えます。",
+      "従来の POST リクエストは HTTPS 経由で JSON 本文に認証情報を入れて送信します。従来の GET リクエストでは X-Flovers-Account-Secret と X-Flovers-Device-Key ヘッダーを使用します。アカウントのシークレットやデバイストークンを URL のクエリパラメーターに入れないでください。ペアリング済みボードは X-Flovers-Device-Token を使用します。"
     ],
     "exampleRequest": "リクエスト例",
     "exampleResponse": "応答例"
