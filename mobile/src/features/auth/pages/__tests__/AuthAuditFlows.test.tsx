@@ -8,12 +8,28 @@ import { ApiError } from "../../../../api/client";
 
 let mockLanguage = "pl-PL";
 const mockLogin = jest.fn();
-jest.mock("../../../../app/providers/useAuth", () => ({ useAuth: () => ({ login: mockLogin, register: jest.fn() }) }));
+const mockRegister = jest.fn();
+jest.mock("../../../../app/providers/useAuth", () => ({ useAuth: () => ({ login: mockLogin, register: mockRegister }) }));
 jest.mock("../../../../app/providers/LanguageProvider", () => ({ useLanguage: () => ({ currentLanguage: mockLanguage }) }));
 jest.mock("../../../../shared/ui/TopSnackbar", () => (props: any) => props.visible
   ? require("react").createElement(require("react-native").Text, { testID: "auth-message" }, props.message) : null);
 
-beforeEach(() => { mockLogin.mockReset(); mockLanguage = "pl-PL"; });
+beforeEach(() => { mockLogin.mockReset(); mockRegister.mockReset(); mockLanguage = "pl-PL"; });
+
+it("shows the provider's password-policy explanation and keeps registration open", async () => {
+  mockRegister.mockRejectedValue(new ApiError(400, { message: 'Registration failed.', errors: { password: ['Choose a less common password.'] } }));
+  const navigation = { navigate: jest.fn(), replace: jest.fn() };
+  const view = render(<RegisterScreen navigation={navigation} />);
+  const fields = view.UNSAFE_getAllByType(TextInput);
+  fireEvent.changeText(fields[0], 'new@example.test');
+  fireEvent.changeText(fields[1], 'password123');
+  fireEvent.changeText(fields[2], 'password123');
+  fireEvent.press(view.getAllByRole('checkbox')[0]);
+  await act(async () => { fireEvent.press(view.getByText('register.signUpButton')); });
+  expect(mockRegister).toHaveBeenCalled();
+  expect(view.getByTestId('auth-message').props.children).toBe('Choose a less common password.');
+  expect(navigation.replace).not.toHaveBeenCalled();
+});
 
 it("shows specific activation guidance only for the server's inactive-account code", async () => {
   const view = render(<LoginScreen navigation={{ navigate: jest.fn() }} />);

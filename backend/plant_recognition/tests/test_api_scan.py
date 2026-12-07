@@ -175,4 +175,5 @@ def test_scan_returns_500_when_inference_fails(mock_predict):
     )
 
     assert response.status_code == 500
-    assert "Internal error during plant recognition" in response.json()["detail"]
+    assert response.json()["detail"] == "Plant recognition failed. Please try again."
+    assert "model unavailable" not in str(response.json())

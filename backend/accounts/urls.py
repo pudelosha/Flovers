@@ -4,9 +4,10 @@ from .views import (
     ResendActivationView, ForgotPasswordView, ResetPasswordView,
     ChangePasswordView, ChangeEmailView,
     DeleteAccountView,
+    ConfirmEmailChangeView,
 )
 from rest_framework_simplejwt.views import TokenRefreshView
-from .views_open import open_activate, open_reset_password
+from .views_open import open_activate, open_reset_password, open_change_email
 
 urlpatterns = [
     path("register/", RegisterView.as_view(), name="register"),
@@ -18,10 +19,12 @@ urlpatterns = [
 
     path("change-password/", ChangePasswordView.as_view(), name="change-password"),
     path("change-email/",    ChangeEmailView.as_view(), name="change-email"),
+    path("change-email/confirm/", ConfirmEmailChangeView.as_view(), name="confirm-email-change"),
     path("account/", DeleteAccountView.as_view(), name="delete-account"),
 
     path("open/activate/", open_activate, name="open-activate"),
     path("open/reset-password/", open_reset_password, name="open-reset-password"),
+    path("open/change-email/", open_change_email, name="open-change-email"),
 
     path("token/refresh/", TokenRefreshView.as_view(), name="token-refresh"),
 ]

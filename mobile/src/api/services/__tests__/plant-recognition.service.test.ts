@@ -46,7 +46,7 @@ describe("plant-recognition.service", () => {
       "/plant-recognition/scan/",
       "POST",
       expect.any(FormData),
-      { auth: false }
+      { auth: false, timeoutMs: 25000 }
     );
   });
 

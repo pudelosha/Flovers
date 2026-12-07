@@ -69,7 +69,7 @@ def test_register_rejects_short_password(client):
 
 
 @pytest.mark.django_db
-def test_register_rejects_duplicate_email_case_insensitive(client):
+def test_register_hides_duplicate_email_case_insensitive(client):
     User.objects.create_user(
         email="test@example.com",
         password="strong-password-123",
@@ -86,14 +86,14 @@ def test_register_rejects_duplicate_email_case_insensitive(client):
 
     data = response.json()
 
-    assert response.status_code == 400
-    assert data["status"] == "error"
-    assert "email" in data["errors"]
+    assert response.status_code == 201
+    assert data == {"status": "success", "message": "If this email can be registered, account instructions will be sent.", "data": {}}
+    assert User.objects.filter(email__iexact="test@example.com").count() == 1
 
 
 @pytest.mark.django_db
 @patch("accounts.views.send_activation_email_task.delay")
-def test_register_returns_500_if_activation_email_task_fails(mock_delay, client):
+def test_register_keeps_generic_response_if_activation_email_task_fails(mock_delay, client):
     mock_delay.side_effect = Exception("Celery unavailable")
 
     response = client.post(
@@ -107,7 +107,7 @@ def test_register_returns_500_if_activation_email_task_fails(mock_delay, client)
 
     data = response.json()
 
-    assert response.status_code == 500
-    assert data["status"] == "error"
-    assert data["message"] == "Could not send activation email at the moment."
+    assert response.status_code == 201
+    assert data == {"status": "success", "message": "If this email can be registered, account instructions will be sent.", "data": {}}
+    mock_delay.assert_called_once()
     assert User.objects.filter(email="test@example.com").exists()

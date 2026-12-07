@@ -142,15 +142,12 @@ export async function changeMyPassword(
   );
 }
 
-/** ---- Change email ----
- * NOTE: Backend endpoints /auth/change-email/ do not exist yet.
- * This will 404 until we implement them in `accounts`.
- */
+/** Request a verified email change. The login address stays unchanged until confirmed. */
 export async function changeMyEmail(
   payload: { new_email: string; password: string },
   opts: { auth?: boolean } = { auth: true }
-): Promise<{ status: string; message: string; data: { email?: string } }> {
-  return await request<{ status: string; message: string; data: { email?: string } }>(
+): Promise<{ status: string; message: string; data: { email?: string; confirmation_required?: boolean } }> {
+  return await request<{ status: string; message: string; data: { email?: string; confirmation_required?: boolean } }>(
     "/auth/change-email/",
     "POST",
     payload,

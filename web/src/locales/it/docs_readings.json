@@ -82,7 +82,8 @@
         "body": [
           "Gli schizzi fai-da-te legacy utilizzano la chiave segreta di autenticazione dell'account e la chiave del dispositivo generata, con l'ID del dispositivo dove richiesto.",
           "Le schede universali utilizzano credenziali della scheda con ambito individuale stabilite durante l'associazione autorizzata dal proprietario. Non inserire mai un token di accesso mobile o un segreto dell'account in un QR di fabbrica.",
-          "La scheda invia letture e controlla la configurazione del backend e le richieste di irrigazione. Deve rimanere connesso per utilizzare queste funzionalità controllate dal backend."
+          "La scheda invia letture e controlla la configurazione del backend e le richieste di irrigazione. Deve rimanere connesso per utilizzare queste funzionalità controllate dal backend.",
+          "Le richieste POST legacy inviano le credenziali nel corpo JSON tramite HTTPS. Le richieste GET legacy usano gli header X-Flovers-Account-Secret e X-Flovers-Device-Key. Non inserire mai segreti dell’account o token del dispositivo nei parametri URL. Le schede abbinate usano X-Flovers-Device-Token."
         ]
       },
       {

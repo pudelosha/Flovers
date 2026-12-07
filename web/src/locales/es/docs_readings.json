@@ -82,7 +82,8 @@
         "body": [
           "Los bocetos de bricolaje heredados utilizan la clave secreta de autenticación de la cuenta y la clave de dispositivo generada, con el ID del dispositivo cuando sea necesario.",
           "Las placas universales utilizan credenciales de placa de ámbito individual establecidas durante el emparejamiento autorizado por el propietario. Nunca coloques un token de inicio de sesión móvil o un secreto de cuenta en un QR de fábrica.",
-          "La placa envía lecturas y verifica la configuración del backend y las solicitudes de riego. Debe permanecer conectado para utilizar estas funciones controladas por el backend."
+          "La placa envía lecturas y verifica la configuración del backend y las solicitudes de riego. Debe permanecer conectado para utilizar estas funciones controladas por el backend.",
+          "Las solicitudes POST heredadas envían las credenciales en el cuerpo JSON mediante HTTPS. Las solicitudes GET heredadas usan las cabeceras X-Flovers-Account-Secret y X-Flovers-Device-Key. Nunca incluyas secretos de la cuenta ni tokens del dispositivo en los parámetros URL. Las placas vinculadas usan X-Flovers-Device-Token."
         ]
       },
       {

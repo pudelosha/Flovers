@@ -147,5 +147,15 @@
   "range must be one of: day, week, month": "सीमा इनमें से एक होनी चाहिए: दिन, सप्ताह, महीना",
   "stat must be one of: avg, max, min": "स्टेट इनमें से एक होनी चाहिए: औसत, अधिकतम, न्यूनतम",
   "timezone must be a non-empty string.": "टाइमज़ोन एक गैर-रिक्त स्ट्रिंग होना चाहिए।",
-  "token must be a non-empty string.": "टोकन एक गैर-रिक्त स्ट्रिंग होना चाहिए।"
+  "token must be a non-empty string.": "टोकन एक गैर-रिक्त स्ट्रिंग होना चाहिए।",
+  "Recognition photos must be no larger than 5 MB.": "पहचान के लिए फोटो का आकार 5 MB से अधिक नहीं होना चाहिए।",
+  "Image dimensions exceed the recognition limit.": "फोटो के आयाम पहचान की सीमा से अधिक हैं।",
+  "Use a single JPEG, PNG or WebP image.": "एक JPEG, PNG या WebP फोटो चुनें।",
+  "Upload exactly one image file.": "केवल एक फोटो फ़ाइल अपलोड करें।",
+  "Too many recognition requests. Please try again later.": "पहचान के बहुत अधिक अनुरोध हैं। थोड़ी देर बाद फिर कोशिश करें।",
+  "Plant recognition is busy. Please try again shortly.": "पौधे की पहचान की सेवा व्यस्त है। थोड़ी देर में फिर कोशिश करें।",
+  "Plant recognition took too long. Please try again.": "पौधे की पहचान में बहुत समय लगा। फिर कोशिश करें।",
+  "Plant recognition is temporarily unavailable. Please try again later.": "पौधे की पहचान अभी उपलब्ध नहीं है। थोड़ी देर बाद फिर कोशिश करें।",
+  "Plant recognition failed. Please try again.": "पौधे की पहचान नहीं हो सकी। फिर कोशिश करें।",
+  "Send legacy credentials in X-Flovers-Account-Secret and X-Flovers-Device-Key.": "पुराने क्रेडेंशियल X-Flovers-Account-Secret और X-Flovers-Device-Key हेडर में भेजें।"
 }

@@ -214,6 +214,8 @@ def test_legacy_auth_remains_supported_but_no_downgrade_on_invalid_token(setup):
         assert APIClient().post(reverse("ingest"), {**payload, "device_token": token}, format="json").status_code == 403
     bound = complete(setup)
     assert APIClient().post(reverse("ingest"), payload, format="json").status_code == 403
+    assert APIClient().get(reverse("feed"), HTTP_X_FLOVERS_ACCOUNT_SECRET="legacy-synthetic-secret",
+                           HTTP_X_FLOVERS_DEVICE_KEY=device.device_key).status_code == 403
     assert hardware(bound.data["device_token"]).post(reverse("ingest"), {"metrics": {"moisture": 50}}, format="json").status_code == 202
 
 
@@ -224,6 +226,25 @@ def test_device_token_cannot_address_another_logical_device(setup):
         assert response.status_code == 403
     assert hardware(token).get(reverse("feed"), {"device_token": token}).status_code == 400
     assert hardware(token).get(reverse("feed")).status_code == 200
+
+
+@pytest.mark.parametrize("parameter", ["secret", "device_token"])
+def test_query_credentials_are_rejected_even_with_a_valid_paired_token(setup, parameter):
+    from urllib.parse import urlencode
+    token = complete(setup).data["device_token"]
+    physical = setup[3]
+    physical.refresh_from_db()
+    seen = physical.last_seen_at
+    client = hardware(token)
+    for route in ("feed", "ingest", "pump-next-task", "pump-complete", "pump-auto-claim",
+                  "iot-configuration", "iot-configuration-ack"):
+        url = reverse(route) + "?" + urlencode({parameter: token})
+        response = client.get(url) if route == "feed" else client.post(url, {}, format="json")
+        assert response.status_code == 400
+        assert token not in str(response.data)
+    physical.refresh_from_db()
+    assert physical.last_seen_at == seen
+    assert not PumpTask.objects.filter(device=setup[2]).exists()
 
 
 def test_config_versions_acknowledgement_and_rejection(setup):

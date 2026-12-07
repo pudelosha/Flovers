@@ -29,6 +29,64 @@ For either topology, expose only the intended proxy's HTTP/HTTPS ports publicly.
 
 The backend discards forwarded IP and TLS headers from untrusted socket peers. With no `TRUSTED_PROXY_CIDRS`, requests are safe from forwarded-header quota spoofing, but proxied callers share the proxy's quota and HTTPS recognition is unavailable. Through a trusted peer, the backend walks `X-Forwarded-For` from the right and stops at the first untrusted address. Every trusted proxy must overwrite or correctly append verified identity headers and prevent clients from bypassing it. Do not set `TRUSTED_PROXY_CIDRS=0.0.0.0/0` or `::/0`.
 
+## HTTPS headers and browser cookies
+
+With `APP_ENV=production`, Django marks both CSRF and session cookies `Secure`
+and adds `Strict-Transport-Security: max-age=31536000` to HTTPS responses,
+including admin pages, error responses and CORS preflights. TLS recognition must
+come from an actual HTTPS connection or the exact trusted proxy peer described
+above; forwarded headers from an untrusted client cannot enable it. Browser
+admin login and email-change confirmation therefore require HTTPS in production.
+The existing reverse proxy remains responsible for HTTP-to-HTTPS redirects.
+
+`SECURE_HSTS_SECONDS` can select a shorter initial rollout, for example `3600`,
+before raising it to the one-year default. Browsers cache HSTS for the advertised
+duration: keep this API hostname's TLS certificate valid, including during
+recovery. Explicit `0` disables HSTS and must not be carried into the final
+production configuration. `includeSubDomains` and `preload` are intentionally
+disabled; this change does not opt other hosts into HSTS or submit a preload
+request. `APP_ENV=development` and `APP_ENV=test` default to no HSTS and non-Secure
+cookies for local HTTP; `DEBUG=True` alone does not weaken production cookies.
+
+After a separately approved release, inspect HTTPS responses for HSTS and the
+admin login page's `Set-Cookie` attributes without submitting credentials. Also
+confirm the existing HTTP redirect, successful HTTPS admin login and CORS
+preflight behavior. Proxy-generated responses and directly served static/media
+files do not pass through Django; any HSTS policy for those must be applied at
+the TLS proxy as a separately reviewed configuration change. See [Django's HTTPS
+deployment guidance](https://docs.djangoproject.com/en/6.0/howto/deployment/checklist/#https).
+
+## Browser CORS allowlist
+
+Production browser responses permit exactly `https://flovers.app` and
+`https://www.flovers.app` by default. `CORS_ALLOWED_ORIGINS` can replace that list
+with comma-separated, exact HTTPS origins. Scheme, hostname and port matter;
+paths, trailing slashes, URL credentials, wildcards, regular expressions and
+`null`/`file://` origins are not accepted. An explicitly empty list denies all
+cross-origin browser access. The old allow-every-origin setting is disabled,
+including when `DEBUG=True`; setting an environment variable named
+`CORS_ALLOW_ALL_ORIGINS` does not reopen it.
+
+`APP_ENV=development` and `APP_ENV=test` default only to localhost and 127.0.0.1
+on Vite's ports 5173 and 4173. Set an explicit development allowlist for a different
+local port or LAN browser origin. Local origins are not included in production.
+The legacy `https://pudelosha.github.io` origin is not trusted by default; add it
+only if deliberately serving the website there, noting that CORS trusts the
+whole origin and cannot restrict it to a `/Flovers/` repository path.
+
+Cross-origin cookie credentials remain disabled. This policy does not add
+`CSRF_TRUSTED_ORIGINS` or change the independent admin/CSRF checks. Native mobile
+and ESP clients without an Origin header continue to use their existing JWT or
+device authentication. CORS is a browser response-sharing policy, not an API
+authentication mechanism or a replacement for request throttling: denied origins
+receive no Access-Control-Allow-Origin header, rather than necessarily an HTTP
+403. The public website's contact and account-deletion request form remains
+supported from the approved origins. See the [django-cors-headers configuration
+reference](https://github.com/adamchainz/django-cors-headers#configuration).
+
+Before a separately approved release, check allowed and unlisted preflight
+origins and the public contact form against the configured website origin.
+
 ## Owner-approved production deployment
 
 Backend and website publication now require explicit owner dispatch on `main`, an exact revision/confirmation, successful component CI, and a protected environment review. Merging or pushing does not start production deployment. The workflows fail closed until separately approved environment protection and host prerequisites exist.

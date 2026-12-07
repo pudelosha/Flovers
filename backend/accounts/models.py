@@ -26,3 +26,22 @@ class User(AbstractUser):
 
     def __str__(self):
         return self.email
+
+
+class AccountRateLimit(models.Model):
+    """Shared, atomic security budgets; identifiers are HMACs, never raw emails/IPs."""
+
+    key = models.CharField(max_length=64, primary_key=True)
+    window_started_at = models.DateTimeField()
+    count = models.PositiveIntegerField(default=0)
+
+
+class PendingEmailChange(models.Model):
+    id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
+    user = models.OneToOneField(User, on_delete=models.CASCADE, related_name="pending_email_change")
+    new_email = models.EmailField()
+    current_email = models.EmailField()
+    password_fingerprint = models.CharField(max_length=64)
+    nonce = models.UUIDField(default=uuid.uuid4, editable=False)
+    created_at = models.DateTimeField()
+    expires_at = models.DateTimeField()

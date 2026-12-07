@@ -244,10 +244,10 @@ describe("readings.service", () => {
       { auth: false }
     );
     expect(mockedRequest).toHaveBeenLastCalledWith(
-      "/readings/feed/?secret=SECRET&device_key=DEVICE1&device_id=9&from=2026-05-01T00%3A00%3A00Z&to=2026-05-13T00%3A00%3A00Z&limit=50",
+      "/readings/feed/?device_id=9&from=2026-05-01T00%3A00%3A00Z&to=2026-05-13T00%3A00%3A00Z&limit=50",
       "GET",
       undefined,
-      { auth: false }
+      { auth: false, legacyDeviceAuth: { secret: "SECRET", deviceKey: "DEVICE1" } }
     );
 
     await fetchReadingsHistory(

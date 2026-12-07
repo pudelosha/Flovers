@@ -16,7 +16,8 @@
         "body": [
           "The Account section displays basic account information such as the registered email address and account creation date.",
           "From this section, the user can change the email address (confirmation with the current password is required), change the current password, log out, or permanently delete the account.",
-          "Confirm account deletion with your current password. This permanently removes your account and its plants, reminders, tasks, readings and devices."
+          "Confirm account deletion with your current password. This permanently removes your account and its plants, reminders, tasks, readings and devices.",
+          "Changing your email requires your current password and confirmation through a link sent to the new address. The link expires after 24 hours. Until you confirm, your current email remains your login address. New passwords must have at least eight characters and cannot be common, entirely numeric or too similar to your account details. Account emails have a 60-second cooldown and shared limits of five per hour and ten per day for each recipient."
         ]
       },
       {

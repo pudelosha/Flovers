@@ -23,7 +23,7 @@ def test_change_email_requires_authentication():
 
 
 @pytest.mark.django_db
-def test_change_email_success():
+def test_change_email_requests_confirmation_without_replacing_identity():
     user = User.objects.create_user(
         email="old@example.com",
         password="strong-password-123",
@@ -47,9 +47,11 @@ def test_change_email_success():
 
     assert response.status_code == 200
     assert data["status"] == "success"
-    assert data["message"] == "Email updated successfully."
-    assert data["data"]["email"] == "new@example.com"
-    assert user.email == "new@example.com"
+    assert "confirm" in data["message"].lower()
+    assert data["data"] == {"email": "old@example.com", "confirmation_required": True}
+    assert user.email == "old@example.com"
+    from accounts.models import PendingEmailChange
+    assert PendingEmailChange.objects.get(user=user).new_email == "new@example.com"
 
 
 @pytest.mark.django_db

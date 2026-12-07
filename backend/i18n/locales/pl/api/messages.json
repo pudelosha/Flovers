@@ -147,5 +147,15 @@
   "range must be one of: day, week, month": "zakres musi należeć do: dzień, tydzień, miesiąc",
   "stat must be one of: avg, max, min": "stat musi być jedną z następujących wartości: avg, max, min",
   "timezone must be a non-empty string.": "strefa czasowa musi być niepustym ciągiem znaków.",
-  "token must be a non-empty string.": "token musi być niepustym ciągiem znaków."
+  "token must be a non-empty string.": "token musi być niepustym ciągiem znaków.",
+  "Recognition photos must be no larger than 5 MB.": "Zdjęcie do rozpoznania nie może być większe niż 5 MB.",
+  "Image dimensions exceed the recognition limit.": "Wymiary zdjęcia przekraczają limit rozpoznawania.",
+  "Use a single JPEG, PNG or WebP image.": "Wybierz pojedyncze zdjęcie JPEG, PNG lub WebP.",
+  "Upload exactly one image file.": "Prześlij dokładnie jeden plik ze zdjęciem.",
+  "Too many recognition requests. Please try again later.": "Zbyt wiele prób rozpoznania. Spróbuj ponownie później.",
+  "Plant recognition is busy. Please try again shortly.": "Rozpoznawanie roślin jest zajęte. Spróbuj ponownie za chwilę.",
+  "Plant recognition took too long. Please try again.": "Rozpoznawanie trwało zbyt długo. Spróbuj ponownie.",
+  "Plant recognition is temporarily unavailable. Please try again later.": "Rozpoznawanie roślin jest chwilowo niedostępne. Spróbuj ponownie później.",
+  "Plant recognition failed. Please try again.": "Nie udało się rozpoznać rośliny. Spróbuj ponownie.",
+  "Send legacy credentials in X-Flovers-Account-Secret and X-Flovers-Device-Key.": "Dla starszych urządzeń wyślij dane w nagłówkach X-Flovers-Account-Secret i X-Flovers-Device-Key."
 }

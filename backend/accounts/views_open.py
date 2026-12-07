@@ -1,7 +1,14 @@
 from django.http import HttpResponse
-from urllib.parse import urlencode
+from django.shortcuts import render
+from django.views.decorators.csrf import csrf_protect
+from django.views.decorators.http import require_http_methods
+
+from core.i18n import load_email_scope
+from core.languages import request_language
 
 from .utils import build_mobile_deeplink
+from .email_changes import confirm_email_change, InvalidEmailChange
+from .security import AccountIPThrottle
 
 _HTML = """<!doctype html>
 <html lang="en">
@@ -86,3 +93,31 @@ def open_reset_password(request):
         return _bad_link_response()
     deeplink = build_mobile_deeplink("reset-password", {"uid": uid, "token": token})
     return _html_response(deeplink)
+
+
+@require_http_methods(["GET", "POST"])
+@csrf_protect
+def open_change_email(request):
+    """GET is a preview only: mail scanners must never change a login identity."""
+    lang = request_language(request)
+    strings = load_email_scope("accounts.email_change", lang=lang)
+    token = request.POST.get("token", "") if request.method == "POST" else request.GET.get("token", "")
+    status, outcome = 200, "preview"
+    if not token or len(token) > 1024:
+        status, outcome = 400, "invalid"
+    elif request.method == "POST":
+        if not AccountIPThrottle().allow_request(request, None):
+            status, outcome = 429, "invalid"
+        else:
+            try:
+                confirm_email_change(token)
+                outcome = "confirmed"
+            except InvalidEmailChange:
+                status, outcome = 400, "invalid"
+    response = render(request, "accounts/email_change.html", {
+        "copy": strings, "lang": lang, "rtl": lang == "ar",
+        "outcome": outcome, "token": token if outcome == "preview" else "",
+    }, status=status)
+    response["Cache-Control"] = "no-store"
+    response["Referrer-Policy"] = "no-referrer"
+    return response

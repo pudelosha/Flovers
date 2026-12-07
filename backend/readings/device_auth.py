@@ -25,6 +25,10 @@ def device_request_atomic(view):
 
 
 def resolve_device(request):
+    # Reject even blank/repeated URL credentials and even when valid body/header
+    # credentials also exist. URLs can be retained by proxy/access logs/history.
+    if {"secret", "device_token"}.intersection(request.query_params):
+        raise ValidationError({"detail": "Send device credentials in the header, not query parameters."})
     cached = getattr(request, "_authenticated_reading_device", None)
     if cached is not None:
         return cached
@@ -36,8 +40,6 @@ def resolve_device(request):
     header = request.headers.get("X-Flovers-Device-Token")
     if header is not None or "device_token" in data:
         from .provisioning import authenticate_token
-        if request.method == "GET" and "device_token" in data:
-            raise ValidationError("Send device credentials in the header, not query parameters.")
         if header is None:
             raise PermissionDenied("Send device credentials in X-Flovers-Device-Token.")
         token = header if header is not None else data.get("device_token")
@@ -49,8 +51,20 @@ def resolve_device(request):
             raise PermissionDenied("Credential does not belong to this device.")
         request._authenticated_reading_device = device
         return device
-    secret = data.get("secret")
-    key = data.get("device_key")
+    header_secret = request.headers.get("X-Flovers-Account-Secret")
+    header_key = request.headers.get("X-Flovers-Device-Key")
+    if header_secret is not None or header_key is not None:
+        # An explicit but invalid/incomplete header must never fall back to a
+        # valid JSON credential. Matching duplicates are accepted for migration.
+        secret, key = header_secret, header_key
+        if (("secret" in data and secret != data["secret"]) or
+                ("device_key" in data and key != data["device_key"])):
+            raise PermissionDenied("Conflicting device credentials.")
+    elif request.method == "GET":
+        raise ValidationError({"detail": "Send legacy credentials in X-Flovers-Account-Secret and X-Flovers-Device-Key."})
+    else:
+        # Existing generated firmware uses JSON POST bodies over HTTPS.
+        secret, key = data.get("secret"), data.get("device_key")
     if not secret or not key:
         raise ValidationError({"detail": "device_key and secret are required"})
     if not isinstance(secret, str) or not isinstance(key, str) or len(secret) > 64 or len(key) > 16:

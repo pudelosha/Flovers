@@ -4,7 +4,8 @@ import logging
 
 from django.conf import settings
 from django.contrib.auth import get_user_model
-from django.db import IntegrityError, transaction
+from django.core.exceptions import ValidationError as DjangoValidationError
+from django.db import transaction
 from django.db.models.deletion import ProtectedError, RestrictedError
 from django.utils.encoding import force_str
 from django.utils.http import urlsafe_base64_decode
@@ -26,13 +27,22 @@ from .serializers import (
     ChangePasswordSerializer,
     ChangeEmailSerializer,
     DeleteAccountSerializer,
+    validate_account_password,
 )
-from .tasks import send_activation_email_task, send_password_reset_email_task
+from .tasks import send_activation_email_task, send_password_reset_email_task, send_email_change_task
 from .tokens import activation_token, reset_password_token
+from .security import AccountIPThrottle, LoginIdentityThrottle, reserve_account_email
+from .email_changes import start_email_change, confirm_email_change, InvalidEmailChange, EmailChangeThrottled
+from core.i18n import t
+from core.languages import request_language
 
 User = get_user_model()
 
 logger = logging.getLogger(__name__)
+
+REGISTRATION_MESSAGE = "If this email can be registered, account instructions will be sent."
+ACTIVATION_MESSAGE = "If the account exists and is not activated, an email has been sent."
+RECOVERY_MESSAGE = "If an account exists for this email, a reset link has been sent."
 
 
 def ok(message: str, data: dict | None = None, code=status.HTTP_200_OK):
@@ -62,19 +72,25 @@ def _request_lang(request) -> str:
 
 class RegisterView(APIView):
     permission_classes = [AllowAny]
+    throttle_classes = [AccountIPThrottle]
 
     def post(self, request):
         # inject lang into serializer data (so it can persist ProfileSettings.language)
         data = dict(request.data or {})
         data["lang"] = data.get("lang") or _request_lang(request)
 
-        ser = RegisterSerializer(data=data)
+        ser = RegisterSerializer(data=data, context={"request": request, "language": data["lang"]})
         if not ser.is_valid():
             return fail("Registration failed.", ser.errors)
 
+        if not reserve_account_email(ser.validated_data["email"]):
+            return ok(REGISTRATION_MESSAGE, code=status.HTTP_201_CREATED)
         try:
             user = ser.save()
         except ValidationError as exc:
+            if isinstance(exc.detail, dict) and set(exc.detail) == {"email"} and all(
+                    error.code == "unique" for error in exc.detail["email"]):
+                return ok(REGISTRATION_MESSAGE, code=status.HTTP_201_CREATED)
             return fail("Registration failed.", exc.detail)
         lang = _request_lang(request)
 
@@ -82,16 +98,13 @@ class RegisterView(APIView):
             send_activation_email_task.delay(user.id, lang=lang)
         except Exception:
             logger.exception("Failed to enqueue activation email for user_id=%s", user.id)
-            return fail("Could not send activation email at the moment.", code=status.HTTP_500_INTERNAL_SERVER_ERROR)
-
-        return ok(
-            "Account created. Please check your email to activate your account.",
-            code=status.HTTP_201_CREATED,
-        )
+        # A broker failure must not become an account-existence oracle either.
+        return ok(REGISTRATION_MESSAGE, code=status.HTTP_201_CREATED)
 
 
 class LoginView(APIView):
     permission_classes = [AllowAny]
+    throttle_classes = [AccountIPThrottle, LoginIdentityThrottle]
 
     def post(self, request):
         ser = LoginSerializer(data=request.data, context={"request": request})
@@ -134,19 +147,19 @@ class ActivateAccountView(APIView):
         except Exception:
             return fail("Activation link is invalid or expired.", code=status.HTTP_400_BAD_REQUEST)
 
-        if user.is_active:
-            return ok("Account already activated.")
-
         if activation_token.check_token(user, token):
+            if user.is_active:
+                return ok("Account already activated.")
             user.is_active = True
             user.save(update_fields=["is_active"])
             return ok("Account activated successfully.")
 
-        return fail("Activation token is invalid or expired.", code=status.HTTP_400_BAD_REQUEST)
+        return fail("Activation link is invalid or expired.", code=status.HTTP_400_BAD_REQUEST)
 
 
 class ResendActivationView(APIView):
     permission_classes = [AllowAny]
+    throttle_classes = [AccountIPThrottle]
 
     def post(self, request):
         ser = EmailOnlySerializer(data=request.data)
@@ -155,26 +168,27 @@ class ResendActivationView(APIView):
 
         email = ser.validated_data["email"].strip().lower()
         lang = _request_lang(request)
+        if not reserve_account_email(email):
+            return ok(ACTIVATION_MESSAGE)
 
         try:
             user = User.objects.get(email__iexact=email)
         except (User.DoesNotExist, User.MultipleObjectsReturned):
-            return ok("If the account exists and is not activated, an email has been sent.")
+            return ok(ACTIVATION_MESSAGE)
 
         if user.is_active:
-            return ok("Account is already activated.")
+            return ok(ACTIVATION_MESSAGE)
 
         try:
             send_activation_email_task.delay(user.id, lang=lang)
         except Exception:
             logger.exception("Failed to enqueue activation email resend for user_id=%s", user.id)
-            return fail("Could not send activation email at the moment.", code=status.HTTP_500_INTERNAL_SERVER_ERROR)
-
-        return ok("Activation email resent.")
+        return ok(ACTIVATION_MESSAGE)
 
 
 class ForgotPasswordView(APIView):
     permission_classes = [AllowAny]
+    throttle_classes = [AccountIPThrottle]
 
     def post(self, request):
         ser = ForgotPasswordSerializer(data=request.data)
@@ -183,29 +197,30 @@ class ForgotPasswordView(APIView):
 
         lang = _request_lang(request)
         email = ser.validated_data["email"].strip().lower()
+        if not reserve_account_email(email):
+            return ok(RECOVERY_MESSAGE)
 
         try:
             user = User.objects.get(email__iexact=email)
         except (User.DoesNotExist, User.MultipleObjectsReturned):
-            return ok("If an account exists for this email, a reset link has been sent.")
+            return ok(RECOVERY_MESSAGE)
 
         if not user.is_active:
-            return ok("If an account exists for this email, a reset link has been sent.")
+            return ok(RECOVERY_MESSAGE)
 
         try:
             send_password_reset_email_task.delay(user.id, lang=lang)
         except Exception:
             logger.exception("Failed to enqueue password reset email for user_id=%s", user.id)
-            return fail("Could not send reset email at the moment.", code=status.HTTP_500_INTERNAL_SERVER_ERROR)
-
-        return ok("If an account exists for this email, a reset link has been sent.")
+        return ok(RECOVERY_MESSAGE)
 
 
 class ResetPasswordView(APIView):
     permission_classes = [AllowAny]
+    throttle_classes = [AccountIPThrottle]
 
     def post(self, request):
-        ser = ResetPasswordSerializer(data=request.data)
+        ser = ResetPasswordSerializer(data=request.data, context={"request": request})
         if not ser.is_valid():
             return fail("Password reset failed.", ser.errors)
 
@@ -217,10 +232,15 @@ class ResetPasswordView(APIView):
             uid = force_str(urlsafe_base64_decode(uidb64))
             user = User.objects.get(pk=uid)
         except Exception:
-            return fail("Reset link is invalid.", code=status.HTTP_400_BAD_REQUEST)
+            return fail("Reset token is invalid or expired.", code=status.HTTP_400_BAD_REQUEST)
 
         if not reset_password_token.check_token(user, token):
             return fail("Reset token is invalid or expired.", code=status.HTTP_400_BAD_REQUEST)
+
+        try:
+            validate_account_password(new_password, user=user, context={"request": request})
+        except DjangoValidationError as exc:
+            return fail("Password reset failed.", {"new_password": exc.messages})
 
         user.set_password(new_password)
         user.save(update_fields=["password"])
@@ -245,6 +265,7 @@ class ChangePasswordView(APIView):
 
 class ChangeEmailView(APIView):
     permission_classes = [IsAuthenticated]
+    throttle_classes = [AccountIPThrottle]
 
     def post(self, request):
         ser = ChangeEmailSerializer(data=request.data, context={"request": request})
@@ -252,17 +273,41 @@ class ChangeEmailView(APIView):
             msg = ser.errors.get("message", ["Email change failed."])[0]
             return fail(msg, errors=ser.errors)
 
-        user = request.user
         new_email = ser.validated_data["new_email"]
-        user.email = new_email
         try:
-            with transaction.atomic():
-                user.save(update_fields=["email"])
-        except IntegrityError:
-            if User.objects.filter(email__iexact=new_email).exclude(pk=user.pk).exists():
-                return fail("This email is already in use.", {"new_email": ["This email is already in use."]})
-            raise
-        return ok("Email updated successfully.", {"email": user.email})
+            change = start_email_change(request.user.pk, new_email, ser.validated_data["password"])
+        except EmailChangeThrottled:
+            response = fail(t("accounts.email_change.retry", lang=request_language(request)), code=status.HTTP_429_TOO_MANY_REQUESTS)
+            response["Retry-After"] = "60"
+            return response
+        except (InvalidEmailChange, User.DoesNotExist):
+            return fail("Email change could not be requested. Check the address and your password.")
+        try:
+            send_email_change_task.delay(str(change.pk), str(change.nonce), lang=request_language(request))
+        except Exception:
+            # This endpoint is authenticated and the current identity is unchanged.
+            logger.exception("Failed to enqueue email change for user_id=%s", request.user.pk)
+            return fail("Could not send confirmation email at the moment.", code=status.HTTP_503_SERVICE_UNAVAILABLE)
+        current_email = User.objects.values_list("email", flat=True).get(pk=request.user.pk)
+        return ok(t("accounts.email_change.requested", lang=request_language(request)), {
+            "email": current_email, "confirmation_required": True,
+        })
+
+
+class ConfirmEmailChangeView(APIView):
+    permission_classes = [AllowAny]
+    authentication_classes = []
+    throttle_classes = [AccountIPThrottle]
+
+    def post(self, request):
+        token = request.data.get("token") if isinstance(request.data, dict) else None
+        if not isinstance(token, str) or len(token) > 1024:
+            return fail("Email confirmation link is invalid or expired.")
+        try:
+            confirm_email_change(token)
+        except InvalidEmailChange:
+            return fail("Email confirmation link is invalid or expired.")
+        return ok(t("accounts.email_change.confirmed", lang=request_language(request)))
 
 
 class AccountDeletionThrottle(UserRateThrottle):

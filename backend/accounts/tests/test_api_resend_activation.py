@@ -28,7 +28,7 @@ def test_resend_activation_sends_email_for_inactive_user(mock_delay, client):
 
     assert response.status_code == 200
     assert data["status"] == "success"
-    assert data["message"] == "Activation email resent."
+    assert data["message"] == "If the account exists and is not activated, an email has been sent."
     mock_delay.assert_called_once_with(user.id, lang="pl")
 
 
@@ -72,7 +72,7 @@ def test_resend_activation_returns_success_for_active_user_without_sending(mock_
 
     assert response.status_code == 200
     assert data["status"] == "success"
-    assert data["message"] == "Account is already activated."
+    assert data["message"] == "If the account exists and is not activated, an email has been sent."
     mock_delay.assert_not_called()
 
 
@@ -95,7 +95,7 @@ def test_resend_activation_rejects_invalid_email(client):
 
 @pytest.mark.django_db
 @patch("accounts.views.send_activation_email_task.delay")
-def test_resend_activation_returns_500_if_task_fails(mock_delay, client):
+def test_resend_activation_keeps_generic_response_if_task_fails(mock_delay, client):
     User.objects.create_user(
         email="test@example.com",
         password="strong-password-123",
@@ -113,6 +113,6 @@ def test_resend_activation_returns_500_if_task_fails(mock_delay, client):
 
     data = response.json()
 
-    assert response.status_code == 500
-    assert data["status"] == "error"
-    assert data["message"] == "Could not send activation email at the moment."
+    assert response.status_code == 200
+    assert data == {"status": "success", "message": "If the account exists and is not activated, an email has been sent.", "data": {}}
+    mock_delay.assert_called_once()

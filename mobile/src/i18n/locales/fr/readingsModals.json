@@ -20,10 +20,10 @@
       "sampleCodeHint": "{{deviceDetails}} → {{advanced}} → {{emailCode}}",
       "httpEndpoints": "Points de terminaison HTTP",
       "addReadingPost": "Ajouter une lecture (POST)",
-      "readReadingsGetPost": "Lire les lectures (GET/POST)",
+      "readReadingsGetPost": "Lire les mesures (GET)",
       "samplePayloads": "Exemples de charges utiles",
       "addReadingBody": "Corps de l’ajout de lecture",
-      "readRequestBody": "Corps de la requête de lecture",
+      "readRequestBody": "Requête de lecture (en-têtes et filtres)",
       "currentAuthSecret": "Secret d’authentification actuel",
       "showAuthSecret": "Afficher le secret d’authentification",
       "hideAuthSecret": "Masquer le secret d’authentification",
@@ -34,7 +34,7 @@
       "rotateConfirmText": "La génération d’un nouveau secret invalidera l’actuel. Mettez ensuite à jour la configuration de votre appareil.",
       "rotate": "Renouveler",
       "overview": "Ajoutez un appareil à votre plante, puis ouvrez sa configuration depuis le menu de sa fiche pour régler mesures et pompe. En mode DIY, recevez le code Arduino/ESP par e-mail, ajoutez vos données Wi-Fi et téléversez-le par USB. Le micrologiciel universel compatible utilisera une association QR et BLE.",
-      "authenticationInfo": "Les anciens appareils DIY partagent un secret de compte. Le renouveler invalide leur accès à tous. Les appareils associés utilisent des identifiants individuels qui ne sont jamais affichés ici."
+      "authenticationInfo": "Les anciens appareils DIY partagent un secret de compte. Le renouveler invalide leur accès à tous. Les appareils associés utilisent des identifiants individuels qui ne sont jamais affichés ici.\n\nLes anciennes requêtes POST transmettent les identifiants dans le corps JSON via HTTPS. Les anciennes requêtes GET utilisent les en-têtes X-Flovers-Account-Secret et X-Flovers-Device-Key. Ne placez jamais les secrets du compte ni les jetons d’appareil dans les paramètres URL. Les cartes associées utilisent X-Flovers-Device-Token."
     },
     "deviceDetails": {
       "title": "Configuration de l’appareil",

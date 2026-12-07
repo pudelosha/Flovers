@@ -80,7 +80,9 @@ def test_feed_is_open_and_returns_latest_reading():
 
     response = APIClient().get(
         reverse("feed"),
-        data={"secret": secret.secret, "device_key": device.device_key},
+        data={"from": older.isoformat(), "to": newer.isoformat()},
+        HTTP_X_FLOVERS_ACCOUNT_SECRET=secret.secret,
+        HTTP_X_FLOVERS_DEVICE_KEY=device.device_key,
     )
 
     data = response.json()
@@ -96,7 +98,8 @@ def test_feed_rejects_invalid_secret():
 
     response = APIClient().get(
         reverse("feed"),
-        data={"secret": "wrong", "device_key": device.device_key},
+        HTTP_X_FLOVERS_ACCOUNT_SECRET="wrong",
+        HTTP_X_FLOVERS_DEVICE_KEY=device.device_key,
     )
 
     assert response.status_code == 403

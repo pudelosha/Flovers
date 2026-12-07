@@ -99,7 +99,7 @@ def test_forgot_password_rejects_invalid_email(client):
 
 @pytest.mark.django_db
 @patch("accounts.views.send_password_reset_email_task.delay")
-def test_forgot_password_returns_500_if_task_fails(mock_delay, client):
+def test_forgot_password_keeps_generic_response_if_task_fails(mock_delay, client):
     User.objects.create_user(
         email="test@example.com",
         password="old-password-123",
@@ -117,9 +117,9 @@ def test_forgot_password_returns_500_if_task_fails(mock_delay, client):
 
     data = response.json()
 
-    assert response.status_code == 500
-    assert data["status"] == "error"
-    assert data["message"] == "Could not send reset email at the moment."
+    assert response.status_code == 200
+    assert data == {"status": "success", "message": "If an account exists for this email, a reset link has been sent.", "data": {}}
+    mock_delay.assert_called_once()
 
 
 @pytest.mark.django_db
@@ -167,7 +167,7 @@ def test_reset_password_fails_with_invalid_uid(client):
 
     assert response.status_code == 400
     assert data["status"] == "error"
-    assert data["message"] == "Reset link is invalid."
+    assert data["message"] == "Reset token is invalid or expired."
 
 
 @pytest.mark.django_db

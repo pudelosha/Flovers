@@ -4,16 +4,19 @@ from typing import Any
 import logging
 
 from django.conf import settings
-from PIL import Image, UnidentifiedImageError
 from rest_framework.views import APIView
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
 from rest_framework import status
+from rest_framework.parsers import MultiPartParser
 from .utils import normalize_plant_key
 from plant_definitions.utils import map_plant_definitions_by_keys
 
-from .inference import predict_topk
+from .runner import predict_topk
 from .serializers import PlantRecognitionResultSerializer
+from .errors import RecognitionError
+from .throttles import RecognitionThrottle
+from .uploads import RecognitionUploadHandler, check_body_length
 
 logger = logging.getLogger(__name__)
 
@@ -83,8 +86,15 @@ class PlantRecognitionView(APIView):
     """
 
     permission_classes = [IsAuthenticated]
+    parser_classes = [MultiPartParser]
+    throttle_classes = [RecognitionThrottle]
+
+    def initialize_request(self, request, *args, **kwargs):
+        request.upload_handlers.insert(0, RecognitionUploadHandler(request))
+        return super().initialize_request(request, *args, **kwargs)
 
     def post(self, request, *args: Any, **kwargs: Any):
+        check_body_length(request)
         file = request.FILES.get("image")
         if file is None:
             return Response(
@@ -92,13 +102,10 @@ class PlantRecognitionView(APIView):
                 status=status.HTTP_400_BAD_REQUEST,
             )
 
-        try:
-            image = Image.open(file)
-        except UnidentifiedImageError:
-            return Response(
-                {"detail": "Uploaded file is not a valid image."},
-                status=status.HTTP_400_BAD_REQUEST,
-            )
+        if len(request.FILES) != 1 or len(request.FILES.getlist("image")) != 1:
+            raise RecognitionError("invalid_upload")
+        if file.size > settings.RECOGNITION_MAX_UPLOAD_BYTES:
+            raise RecognitionError("upload_too_large")
 
         try:
             topk_raw = request.data.get("topk", "3")
@@ -107,13 +114,12 @@ class PlantRecognitionView(APIView):
             topk = 3
 
         try:
-            predictions = predict_topk(image, topk=topk)
-        except Exception as e:
+            predictions = predict_topk(file, topk=topk)
+        except RecognitionError:
+            raise
+        except Exception as exc:
             logger.exception("Plant recognition failed")
-            return Response(
-                {"detail": f"Internal error during plant recognition: {e}"},
-                status=status.HTTP_500_INTERNAL_SERVER_ERROR,
-            )
+            raise RecognitionError("recognition_failed") from exc
 
         predictions = sorted(
             predictions,

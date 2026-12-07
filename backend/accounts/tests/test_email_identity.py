@@ -38,11 +38,12 @@ def test_two_validated_signups_cannot_create_case_variant_accounts():
     assert User.objects.filter(email__iexact="concurrent@example.com").count() == 1
 
 
-def test_registration_view_returns_400_when_uniqueness_race_is_reported():
-    with patch.object(RegisterSerializer, "save", side_effect=ValidationError({"email": ["Email is already taken."]})):
+def test_registration_view_preserves_generic_response_when_uniqueness_race_is_reported():
+    with patch.object(RegisterSerializer, "save", side_effect=ValidationError({"email": ["Email is already taken."]}, code="unique")):
         response = APIClient().post(reverse("register"), {"email": "new@example.com", "password": "safe-password-123"}, format="json")
-    assert response.status_code == 400
-    assert "email" in response.json()["errors"]
+    assert response.status_code == 201
+    assert response.json()["message"] == "If this email can be registered, account instructions will be sent."
+    assert "errors" not in response.json()
 
 
 def test_email_change_race_returns_400_and_preserves_previous_identity():

@@ -147,5 +147,15 @@
   "range must be one of: day, week, month": "rentang harus berupa salah satu dari: hari, minggu, bulan",
   "stat must be one of: avg, max, min": "stat harus berupa salah satu dari: rata-rata, maks, min",
   "timezone must be a non-empty string.": "zona waktu harus berupa string yang tidak kosong.",
-  "token must be a non-empty string.": "token harus berupa string yang tidak kosong."
+  "token must be a non-empty string.": "token harus berupa string yang tidak kosong.",
+  "Recognition photos must be no larger than 5 MB.": "Foto untuk pengenalan tidak boleh lebih dari 5 MB.",
+  "Image dimensions exceed the recognition limit.": "Dimensi foto melebihi batas pengenalan.",
+  "Use a single JPEG, PNG or WebP image.": "Pilih satu gambar JPEG, PNG, atau WebP.",
+  "Upload exactly one image file.": "Unggah satu file gambar saja.",
+  "Too many recognition requests. Please try again later.": "Terlalu banyak permintaan pengenalan. Coba lagi nanti.",
+  "Plant recognition is busy. Please try again shortly.": "Pengenalan tanaman sedang sibuk. Coba lagi sebentar.",
+  "Plant recognition took too long. Please try again.": "Pengenalan tanaman terlalu lama. Silakan coba lagi.",
+  "Plant recognition is temporarily unavailable. Please try again later.": "Pengenalan tanaman sementara tidak tersedia. Coba lagi nanti.",
+  "Plant recognition failed. Please try again.": "Tanaman tidak berhasil dikenali. Silakan coba lagi.",
+  "Send legacy credentials in X-Flovers-Account-Secret and X-Flovers-Device-Key.": "Kirim kredensial lama melalui X-Flovers-Account-Secret dan X-Flovers-Device-Key."
 }

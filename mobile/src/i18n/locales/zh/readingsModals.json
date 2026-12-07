@@ -20,10 +20,10 @@
       "sampleCodeHint": "{{deviceDetails}} → {{advanced}} → {{emailCode}}",
       "httpEndpoints": "HTTP 端点",
       "addReadingPost": "添加读数 (POST)",
-      "readReadingsGetPost": "读取读数 (GET/POST)",
+      "readReadingsGetPost": "获取读数（GET）",
       "samplePayloads": "示例有效载荷",
       "addReadingBody": "添加读数正文",
-      "readRequestBody": "读取请求正文",
+      "readRequestBody": "读取请求（请求头和筛选条件）",
       "currentAuthSecret": "当前认证密钥",
       "showAuthSecret": "显示认证密钥",
       "hideAuthSecret": "隐藏认证密钥",
@@ -34,7 +34,7 @@
       "rotateConfirmText": "生成新密钥将使当前密钥失效。请随后更新您的设备配置。",
       "rotate": "轮换",
       "overview": "为植物添加设备，然后从卡片菜单打开设备设置，配置读数和水泵。DIY 用户可通过电子邮件获取 Arduino/ESP 代码，填写 Wi-Fi 信息后通过 USB 上传。兼容的通用固件将使用 QR 和 BLE 配对。",
-      "authenticationInfo": "旧版 DIY 设备共用账户密钥。更换密钥会使这些设备的访问凭据全部失效。已配对设备使用独立凭据，且不会在此显示。"
+      "authenticationInfo": "旧版 DIY 设备共用账户密钥。更换密钥会使这些设备的访问凭据全部失效。已配对设备使用独立凭据，且不会在此显示。\n\n旧版 POST 请求通过 HTTPS 在 JSON 请求体中发送凭据。旧版 GET 请求使用 X-Flovers-Account-Secret 和 X-Flovers-Device-Key 请求头。切勿将账户密钥或设备令牌放入 URL 查询参数。已配对的开发板使用 X-Flovers-Device-Token。"
     },
     "deviceDetails": {
       "title": "设备设置",

@@ -2,6 +2,10 @@
   "format": 1,
   "allowed_skips": [],
   "required_passed": [
+    "plant_recognition.tests.test_resource_limits::test_real_worker_accepts_valid_photo_and_returns_bounded_results",
+    "plant_recognition.tests.test_resource_concurrency::test_parallel_requests_cannot_start_a_second_recognition_worker",
+    "accounts.tests.test_security_concurrency::test_concurrent_requests_cannot_send_multiple_account_emails",
+    "accounts.tests.test_security_concurrency::test_confirmation_is_consumed_once_under_parallel_requests",
     "contacts.tests.test_concurrency::test_reversed_initial_invitations_create_exactly_one_pair",
     "contacts.tests.test_concurrency::test_simultaneous_acceptance_is_idempotent",
     "contacts.tests.test_concurrency::test_simultaneous_private_alias_updates_preserve_both_names",

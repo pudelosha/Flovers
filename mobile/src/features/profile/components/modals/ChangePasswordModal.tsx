@@ -4,6 +4,7 @@ import { View, Text, TextInput, Pressable, ScrollView } from "../../../../shared
 
 import { useTranslation } from 'react-i18next';
 import { changeMyPassword } from '../../../../api/services/profile.service';
+import { fieldError } from '../../../../api/fieldError';
 import { prompts as pr } from '../../styles/profile.styles';
 
 type Props = {
@@ -60,7 +61,7 @@ export default function ChangePasswordModal({ visible, onClose, showToast }: Pro
       showToast(
         unauthorized
           ? t('profile.toasts.unauthorizedLoginAgain')
-          : t('profileModals.toasts.couldNotChangePassword'),
+          : fieldError(e, 'new_password') || t('profileModals.toasts.couldNotChangePassword'),
         'error',
       );
     } finally {

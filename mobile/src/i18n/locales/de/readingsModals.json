@@ -20,10 +20,10 @@
       "sampleCodeHint": "{{deviceDetails}} → {{advanced}} → {{emailCode}}",
       "httpEndpoints": "HTTP-Endpunkte",
       "addReadingPost": "Messwert hinzufügen (POST)",
-      "readReadingsGetPost": "Messwerte lesen (GET/POST)",
+      "readReadingsGetPost": "Messwerte lesen (GET)",
       "samplePayloads": "Beispiel-Payloads",
       "addReadingBody": "Textkörper zum Hinzufügen eines Messwerts",
-      "readRequestBody": "Textkörper der Leseanfrage",
+      "readRequestBody": "Leseanfrage (Header und Filter)",
       "currentAuthSecret": "Aktuelles Auth-Geheimnis",
       "showAuthSecret": "Auth-Geheimnis anzeigen",
       "hideAuthSecret": "Auth-Geheimnis ausblenden",
@@ -34,7 +34,7 @@
       "rotateConfirmText": "Das Generieren eines neuen Geheimnisses macht das aktuelle ungültig. Aktualisieren Sie anschließend Ihre Gerätekonfiguration.",
       "rotate": "Rotieren",
       "overview": "Fügen Sie ein Gerät zur Pflanze hinzu und öffnen Sie dessen Einrichtung im Kachelmenü. Dort stellen Sie Messungen und Pumpe ein. Im DIY-Modus erhalten Sie Arduino/ESP-Code per E-Mail, ergänzen die WLAN-Daten und spielen ihn per USB auf. Kompatible Universal-Firmware wird QR- und BLE-Kopplung verwenden.",
-      "authenticationInfo": "Ältere DIY-Geräte teilen einen Kontoschlüssel. Ein neuer Schlüssel macht den Zugriff aller dieser Geräte ungültig. Gekoppelte Geräte verwenden individuelle Zugangsdaten, die hier nicht angezeigt werden."
+      "authenticationInfo": "Ältere DIY-Geräte teilen einen Kontoschlüssel. Ein neuer Schlüssel macht den Zugriff aller dieser Geräte ungültig. Gekoppelte Geräte verwenden individuelle Zugangsdaten, die hier nicht angezeigt werden.\n\nÄltere POST-Anfragen übertragen Zugangsdaten im JSON-Inhalt über HTTPS. Ältere GET-Anfragen verwenden die Header X-Flovers-Account-Secret und X-Flovers-Device-Key. Kontogeheimnisse und Gerätetoken dürfen niemals in URL-Abfrageparametern stehen. Gekoppelte Boards verwenden X-Flovers-Device-Token."
     },
     "deviceDetails": {
       "title": "Gerät einrichten",

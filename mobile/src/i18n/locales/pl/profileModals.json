@@ -55,7 +55,9 @@
       "requestTimedOut": "Przekroczono limit czasu. Spróbuj ponownie.",
       "incorrectPassword": "Obecne hasło jest nieprawidłowe.",
       "couldNotDeleteAccount": "Nie udało się usunąć konta. Spróbuj ponownie.",
-      "deleteAccountBlocked": "Nie można teraz usunąć konta. Skontaktuj się z pomocą."
+      "deleteAccountBlocked": "Nie można teraz usunąć konta. Skontaktuj się z pomocą.",
+      "emailConfirmationSent": "Potwierdź zmianę linkiem wysłanym na nowy adres. Do tego czasu loguj się dotychczasowym adresem.",
+      "emailConfirmationRateLimited": "Zaczekaj chwilę, zanim ponownie poprosisz o e-mail z potwierdzeniem."
     }
   }
 }

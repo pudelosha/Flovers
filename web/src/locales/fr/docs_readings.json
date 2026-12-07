@@ -82,7 +82,8 @@
         "body": [
           "Les croquis de bricolage hérités utilisent la clé secrète d'authentification du compte et la clé de périphérique générée, avec l'ID de périphérique si nécessaire.",
           "Les cartes universelles utilisent des informations d'identification de carte à portée individuelle établies lors du couplage autorisé par le propriétaire. Ne mettez jamais un jeton de connexion mobile ou un secret de compte dans un QR d'usine.",
-          "La carte envoie des lectures et vérifie la configuration du backend et les demandes d'arrosage. Il doit rester connecté pour utiliser ces fonctionnalités contrôlées par le backend."
+          "La carte envoie des lectures et vérifie la configuration du backend et les demandes d'arrosage. Il doit rester connecté pour utiliser ces fonctionnalités contrôlées par le backend.",
+          "Les anciennes requêtes POST transmettent les identifiants dans le corps JSON via HTTPS. Les anciennes requêtes GET utilisent les en-têtes X-Flovers-Account-Secret et X-Flovers-Device-Key. Ne placez jamais les secrets du compte ni les jetons d’appareil dans les paramètres URL. Les cartes associées utilisent X-Flovers-Device-Token."
         ]
       },
       {

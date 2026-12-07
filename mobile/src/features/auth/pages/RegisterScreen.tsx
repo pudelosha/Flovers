@@ -11,6 +11,7 @@ import {
 import { Text, TextInput, Button, Checkbox, TouchableRipple } from "react-native-paper";
 import { useAuth } from "../../../app/providers/useAuth";
 import { ApiError } from "../../../api/client";
+import { fieldError } from "../../../api/fieldError";
 import TopSnackbar from "../../../shared/ui/TopSnackbar";
 import { useTranslation } from "react-i18next";
 import { useLanguage } from "../../../app/providers/LanguageProvider";
@@ -301,6 +302,11 @@ export default function RegisterScreen({ navigation }: any) {
       navigation.replace("RegisterSuccess", { email });
     } catch (e: any) {
       if (e instanceof ApiError) {
+        const passwordError = fieldError(e, 'password');
+        if (passwordError) {
+          setToast({ visible: true, msg: passwordError });
+          return;
+        }
         const emailErr = e.body?.errors?.email;
         if (emailErr && Array.isArray(emailErr) && emailErr.length) {
           setToast({

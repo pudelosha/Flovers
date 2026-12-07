@@ -20,10 +20,10 @@
       "sampleCodeHint": "{{deviceDetails}} → {{advanced}} → {{emailCode}}",
       "httpEndpoints": "HTTP エンドポイント",
       "addReadingPost": "読み取り値を追加（POST）",
-      "readReadingsGetPost": "読み取り値を取得（GET/POST）",
+      "readReadingsGetPost": "測定値を取得（GET）",
       "samplePayloads": "サンプルペイロード",
       "addReadingBody": "読み取り値追加の本文",
-      "readRequestBody": "読み取りリクエスト本文",
+      "readRequestBody": "読み取りリクエスト（ヘッダーとフィルター）",
       "currentAuthSecret": "現在の認証シークレット",
       "showAuthSecret": "認証シークレットを表示",
       "hideAuthSecret": "認証シークレットを非表示",
@@ -34,7 +34,7 @@
       "rotateConfirmText": "新しいシークレットを生成すると、現在のシークレットは無効になります。その後、デバイス設定を更新してください。",
       "rotate": "ローテーション",
       "overview": "植物のデバイスを追加し、カードのメニューから設定を開いて測定とポンプを設定します。DIY では Arduino/ESP コードをメールで受け取り、Wi-Fi 情報を入力して USB で書き込めます。対応する汎用ファームウェアでは QR と BLE によるペアリングを使用します。",
-      "authenticationInfo": "従来の DIY デバイスはアカウントの共通シークレットを使います。更新するとすべての従来デバイスのアクセスが無効になります。ペアリング済みデバイスの個別認証情報はここには表示されません。"
+      "authenticationInfo": "従来の DIY デバイスはアカウントの共通シークレットを使います。更新するとすべての従来デバイスのアクセスが無効になります。ペアリング済みデバイスの個別認証情報はここには表示されません。\n\n従来の POST リクエストは HTTPS 経由で JSON 本文に認証情報を入れて送信します。従来の GET リクエストでは X-Flovers-Account-Secret と X-Flovers-Device-Key ヘッダーを使用します。アカウントのシークレットやデバイストークンを URL のクエリパラメーターに入れないでください。ペアリング済みボードは X-Flovers-Device-Token を使用します。"
     },
     "deviceDetails": {
       "title": "デバイス設定",

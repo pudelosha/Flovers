@@ -1,4 +1,5 @@
 from pathlib import Path
+from urllib.parse import urlsplit
 import environ
 from datetime import timedelta
 from celery.schedules import crontab
@@ -56,8 +57,8 @@ INSTALLED_APPS = [
 
 MIDDLEWARE = [
     "core.middleware.TrustedProxyHeadersMiddleware",
-    "corsheaders.middleware.CorsMiddleware",
     "django.middleware.security.SecurityMiddleware",
+    "corsheaders.middleware.CorsMiddleware",
     "django.contrib.sessions.middleware.SessionMiddleware",
     "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware",
@@ -101,6 +102,16 @@ else:
 
 AUTH_USER_MODEL = "accounts.User"
 
+AUTH_PASSWORD_VALIDATORS = [
+    {"NAME": "django.contrib.auth.password_validation.UserAttributeSimilarityValidator"},
+    {"NAME": "django.contrib.auth.password_validation.MinimumLengthValidator", "OPTIONS": {"min_length": 8}},
+    {"NAME": "django.contrib.auth.password_validation.CommonPasswordValidator"},
+    {"NAME": "django.contrib.auth.password_validation.NumericPasswordValidator"},
+]
+
+# Only new passwords are checked; existing accounts can continue signing in.
+EMAIL_CHANGE_TIMEOUT_SECONDS = 24 * 60 * 60
+
 # --- DRF ---
 REST_FRAMEWORK = {
     "DEFAULT_AUTHENTICATION_CLASSES": (
@@ -130,6 +141,18 @@ REST_FRAMEWORK = {
 TRUSTED_PROXY_CIDRS = env.list("TRUSTED_PROXY_CIDRS", default=[])
 SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
 USE_X_FORWARDED_HOST = False
+
+# The trusted proxy resolves HTTPS before SecurityMiddleware. Keep the existing
+# edge HTTP redirect; HSTS must also wrap short-circuit CORS preflight responses.
+SECURE_HSTS_SECONDS = env.int("SECURE_HSTS_SECONDS", default=0 if _development else 31536000)
+if SECURE_HSTS_SECONDS < 0:
+    raise ImproperlyConfigured("SECURE_HSTS_SECONDS must not be negative.")
+# Limit policy to this API host; neither other subdomains nor preload are opted in.
+SECURE_HSTS_INCLUDE_SUBDOMAINS = False
+SECURE_HSTS_PRELOAD = False
+CSRF_COOKIE_SECURE = not _development
+SESSION_COOKIE_SECURE = not _development
+
 THROTTLE_CACHE_URL = env("THROTTLE_CACHE_URL", default="").strip()
 if THROTTLE_CACHE_URL:
     CACHES = {"default": {"BACKEND": "django.core.cache.backends.redis.RedisCache", "LOCATION": THROTTLE_CACHE_URL}}
@@ -175,10 +198,47 @@ PLANT_PHOTO_ACCOUNT_QUOTA_BYTES = env.int("PLANT_PHOTO_ACCOUNT_QUOTA_BYTES", def
 PLANT_PHOTO_GLOBAL_QUOTA_BYTES = env.int("PLANT_PHOTO_GLOBAL_QUOTA_BYTES", default=2 * 1024 * 1024 * 1024)
 PLANT_PHOTO_MIN_FREE_BYTES = env.int("PLANT_PHOTO_MIN_FREE_BYTES", default=1024 * 1024 * 1024)
 
+# Recognition accepts bounded camera inputs, never arbitrary full-resolution files.
+RECOGNITION_MAX_UPLOAD_BYTES = env.int("RECOGNITION_MAX_UPLOAD_BYTES", default=5 * 1024 * 1024)
+RECOGNITION_MAX_PIXELS = env.int("RECOGNITION_MAX_PIXELS", default=20_000_000)
+RECOGNITION_TIMEOUT_SECONDS = env.int("RECOGNITION_TIMEOUT_SECONDS", default=20)
+RECOGNITION_USER_MINUTE_LIMIT = env.int("RECOGNITION_USER_MINUTE_LIMIT", default=5)
+RECOGNITION_USER_HOUR_LIMIT = env.int("RECOGNITION_USER_HOUR_LIMIT", default=30)
+RECOGNITION_IP_MINUTE_LIMIT = env.int("RECOGNITION_IP_MINUTE_LIMIT", default=10)
+for _name, _maximum in (("RECOGNITION_MAX_UPLOAD_BYTES", 5 * 1024 * 1024),
+                        ("RECOGNITION_MAX_PIXELS", 20_000_000),
+                        ("RECOGNITION_TIMEOUT_SECONDS", 20),
+                        ("RECOGNITION_USER_MINUTE_LIMIT", 30),
+                        ("RECOGNITION_USER_HOUR_LIMIT", 300),
+                        ("RECOGNITION_IP_MINUTE_LIMIT", 60)):
+    if not 1 <= globals()[_name] <= _maximum:
+        raise ImproperlyConfigured(f"{_name} must be between 1 and {_maximum}.")
+
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
-# --- CORS (dev: open) ---
-CORS_ALLOW_ALL_ORIGINS = True
+# --- Browser CORS: exact origins only, including in development. ---
+CORS_ALLOW_ALL_ORIGINS = False
+CORS_ALLOW_CREDENTIALS = False
+CORS_ALLOWED_ORIGIN_REGEXES = []
+CORS_ALLOWED_ORIGINS = env.list("CORS_ALLOWED_ORIGINS", default=(
+    ["http://localhost:5173", "http://127.0.0.1:5173",
+     "http://localhost:4173", "http://127.0.0.1:4173"] if _development else
+    ["https://flovers.app", "https://www.flovers.app"]
+))
+for _origin in CORS_ALLOWED_ORIGINS:
+    try:
+        _parsed = urlsplit(_origin)
+        if (_parsed.scheme not in ({"http", "https"} if _development else {"https"}) or
+                not _parsed.hostname or _parsed.username is not None or _parsed.password is not None or
+                _parsed.path or _parsed.query or _parsed.fragment or "*" in _origin or
+                any(char in _origin for char in ("\\", "?", "#")) or any(char.isspace() for char in _origin)):
+            raise ValueError
+        _parsed.port  # Reject invalid/out-of-range ports, rather than silently accepting a typo.
+    except ValueError:
+        raise ImproperlyConfigured(
+            "CORS_ALLOWED_ORIGINS must contain exact HTTPS origins without paths, wildcards or credentials. "
+            "HTTP origins are supported only in development/test."
+        ) from None
 
 # --- Celery / Redis ---
 CELERY_BROKER_URL = env("CELERY_BROKER_URL", default="redis://redis:6379/0")

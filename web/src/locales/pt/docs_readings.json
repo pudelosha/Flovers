@@ -82,7 +82,8 @@
         "body": [
           "Os esboços DIY legados usam a chave secreta de autenticação da conta e a chave do dispositivo gerada, com o ID do dispositivo quando necessário.",
           "As placas universais usam credenciais de placa com escopo individual estabelecidas durante o emparelhamento autorizado pelo proprietário. Nunca coloque um token de login móvel ou segredo de conta em um QR de fábrica.",
-          "A placa envia leituras e verifica a configuração de back-end e solicitações de irrigação. Ele deve permanecer conectado para usar esses recursos controlados pelo backend."
+          "A placa envia leituras e verifica a configuração de back-end e solicitações de irrigação. Ele deve permanecer conectado para usar esses recursos controlados pelo backend.",
+          "Os pedidos POST antigos enviam as credenciais no corpo JSON por HTTPS. Os pedidos GET antigos usam os cabeçalhos X-Flovers-Account-Secret e X-Flovers-Device-Key. Nunca coloques segredos da conta nem tokens do dispositivo nos parâmetros URL. As placas emparelhadas usam X-Flovers-Device-Token."
         ]
       },
       {

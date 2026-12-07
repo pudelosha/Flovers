@@ -23,6 +23,7 @@ import type { Suggestion } from '../../types/create-plant.types';
 import type { Permission } from 'react-native';
 import {
   recognizePlantFromUri,
+  RECOGNITION_PHOTO_OPTIONS,
   type ApiRecognitionResult,
 } from '../../../../api/services/plant-recognition.service';
 import { launchCamera, launchImageLibrary } from 'react-native-image-picker';
@@ -272,7 +273,7 @@ export default function PlantScannerModal({ visible, onClose, onPlantDetected }:
       const res = await launchCamera({
         mediaType: 'photo',
         includeBase64: false,
-        quality: 0.9,
+        ...RECOGNITION_PHOTO_OPTIONS,
       });
 
       if (res.didCancel) return;
@@ -312,7 +313,7 @@ export default function PlantScannerModal({ visible, onClose, onPlantDetected }:
         mediaType: 'photo',
         selectionLimit: 1,
         includeBase64: false,
-        quality: 0.9,
+        ...RECOGNITION_PHOTO_OPTIONS,
       });
 
       if (res.didCancel) return;

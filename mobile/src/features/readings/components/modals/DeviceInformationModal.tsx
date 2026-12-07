@@ -17,7 +17,7 @@ type Props = {
 
   // Content props you can pass from screen (or hardcode for now)
   writeEndpoint?: string; // POST add reading
-  readEndpoint?: string; // GET/POST read readings
+  readEndpoint?: string; // GET read readings
   authSecret?: string;
 
   onClose: () => void;
@@ -94,10 +94,14 @@ export default function DeviceInformationModal({
 }`;
 
   const sampleReadQuery = `{
-  "device_key": "YOUR_DEVICE_KEY",
-  "secret":   "YOUR_AUTH_SECRET",
-  "from": "2025-01-01T00:00:00Z",
-  "to":   "2025-01-02T00:00:00Z"
+  "headers": {
+    "X-Flovers-Account-Secret": "YOUR_AUTH_SECRET",
+    "X-Flovers-Device-Key": "YOUR_DEVICE_KEY"
+  },
+  "query": {
+    "from": "2025-01-01T00:00:00Z",
+    "to":   "2025-01-02T00:00:00Z"
+  }
 }`;
 
   return (

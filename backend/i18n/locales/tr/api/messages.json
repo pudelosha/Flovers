@@ -147,5 +147,15 @@
   "range must be one of: day, week, month": "aralık şunlardan biri olmalıdır: gün, hafta, ay",
   "stat must be one of: avg, max, min": "istatistik aşağıdakilerden biri olmalıdır: avg, max, min",
   "timezone must be a non-empty string.": "saat dilimi boş olmayan bir dize olmalıdır.",
-  "token must be a non-empty string.": "belirteç boş olmayan bir dize olmalıdır."
+  "token must be a non-empty string.": "belirteç boş olmayan bir dize olmalıdır.",
+  "Recognition photos must be no larger than 5 MB.": "Tanıma için kullanılan fotoğraflar 5 MB’ı geçmemelidir.",
+  "Image dimensions exceed the recognition limit.": "Görüntü boyutları tanıma sınırını aşıyor.",
+  "Use a single JPEG, PNG or WebP image.": "Tek bir JPEG, PNG veya WebP görüntüsü seçin.",
+  "Upload exactly one image file.": "Yalnızca bir görüntü dosyası yükleyin.",
+  "Too many recognition requests. Please try again later.": "Çok fazla tanıma isteği gönderildi. Lütfen daha sonra tekrar deneyin.",
+  "Plant recognition is busy. Please try again shortly.": "Bitki tanıma hizmeti meşgul. Lütfen birazdan tekrar deneyin.",
+  "Plant recognition took too long. Please try again.": "Bitki tanıma çok uzun sürdü. Lütfen tekrar deneyin.",
+  "Plant recognition is temporarily unavailable. Please try again later.": "Bitki tanıma geçici olarak kullanılamıyor. Lütfen daha sonra tekrar deneyin.",
+  "Plant recognition failed. Please try again.": "Bitki tanınamadı. Lütfen tekrar deneyin.",
+  "Send legacy credentials in X-Flovers-Account-Secret and X-Flovers-Device-Key.": "Eski cihaz kimlik bilgilerini X-Flovers-Account-Secret ve X-Flovers-Device-Key başlıklarında gönderin."
 }

@@ -82,7 +82,8 @@
         "body": [
           "Sketsa DIY lawas menggunakan Kunci Rahasia Auth akun dan Kunci Perangkat yang dihasilkan, dengan ID perangkat jika diperlukan.",
           "Papan universal menggunakan kredensial papan dengan cakupan individual yang ditetapkan selama pemasangan yang disetujui pemilik. Jangan pernah memasukkan token login seluler atau rahasia akun ke dalam QR pabrik.",
-          "Dewan mengirimkan bacaan dan memeriksa konfigurasi backend dan permintaan penyiraman. Itu harus tetap terhubung untuk menggunakan fitur-fitur yang dikontrol backend ini."
+          "Dewan mengirimkan bacaan dan memeriksa konfigurasi backend dan permintaan penyiraman. Itu harus tetap terhubung untuk menggunakan fitur-fitur yang dikontrol backend ini.",
+          "Permintaan POST lama mengirim kredensial dalam isi JSON melalui HTTPS. Permintaan GET lama memakai header X-Flovers-Account-Secret dan X-Flovers-Device-Key. Jangan pernah menaruh rahasia akun atau token perangkat dalam parameter URL. Papan yang sudah dipasangkan memakai X-Flovers-Device-Token."
         ]
       },
       {

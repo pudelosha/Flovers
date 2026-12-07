@@ -82,7 +82,8 @@
         "body": [
           "Starsze szkice DIY korzystają z tajnego klucza uwierzytelniania konta i wygenerowanego klucza urządzenia, wraz z identyfikatorem urządzenia, jeśli jest to wymagane.",
           "Płyty uniwersalne korzystają z danych uwierzytelniających o indywidualnym zakresie, ustalonych podczas parowania autoryzowanego przez właściciela. Nigdy nie umieszczaj mobilnego tokena logowania ani sekretu konta w fabrycznym kodzie QR.",
-          "Płyta wysyła odczyty i sprawdza konfigurację zaplecza oraz żądania nawadniania. Aby móc korzystać z funkcji kontrolowanych przez zaplecze, musi pozostać podłączony."
+          "Płyta wysyła odczyty i sprawdza konfigurację zaplecza oraz żądania nawadniania. Aby móc korzystać z funkcji kontrolowanych przez zaplecze, musi pozostać podłączony.",
+          "Starsze żądania POST przesyłają dane uwierzytelniające w treści JSON przez HTTPS. Starsze żądania GET używają nagłówków X-Flovers-Account-Secret i X-Flovers-Device-Key. Nie umieszczaj sekretów konta ani tokenów urządzeń w parametrach adresu URL. Sparowane płytki używają X-Flovers-Device-Token."
         ]
       },
       {
