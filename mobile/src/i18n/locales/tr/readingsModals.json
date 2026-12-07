@@ -20,10 +20,10 @@
       "sampleCodeHint": "{{deviceDetails}} → {{advanced}} → {{emailCode}}",
       "httpEndpoints": "HTTP uç noktaları",
       "addReadingPost": "Okuma ekle (POST)",
-      "readReadingsGetPost": "Sensör okumalarını okuyun (GET/POST)",
+      "readReadingsGetPost": "Ölçümleri al (GET)",
       "samplePayloads": "Örnek veriler",
       "addReadingBody": "Okuma gövdesi ekle",
-      "readRequestBody": "İstek metnini oku",
+      "readRequestBody": "Okuma isteği (başlıklar ve filtreler)",
       "currentAuthSecret": "Geçerli kimlik doğrulama sırrı",
       "showAuthSecret": "Kimlik doğrulama sırrını göster",
       "hideAuthSecret": "Kimlik doğrulama sırrını gizle",
@@ -34,7 +34,7 @@
       "rotateConfirmText": "Yeni bir sır oluşturmak mevcut sırrı geçersiz kılacaktır. Daha sonra cihaz yapılandırmanızı güncelleyin.",
       "rotate": "Döndür",
       "overview": "Bitkiniz için cihaz ekleyin, ardından kart menüsündeki kurulumu açarak okuma ve pompa ayarlarını yapın. DIY kullanıcıları Arduino/ESP kodunu e-postayla alabilir, Wi-Fi bilgilerini ekleyip USB ile yükleyebilir. Uyumlu evrensel ürün yazılımı QR ve BLE eşleştirmesini kullanacaktır.",
-      "authenticationInfo": "Eski DIY cihazları ortak hesap anahtarı kullanır. Anahtarı yenilemek tüm bu cihazların erişimini geçersiz kılar. Eşleştirilen cihazlar burada gösterilmeyen bireysel kimlik bilgilerini kullanır."
+      "authenticationInfo": "Eski DIY cihazları ortak hesap anahtarı kullanır. Anahtarı yenilemek tüm bu cihazların erişimini geçersiz kılar. Eşleştirilen cihazlar burada gösterilmeyen bireysel kimlik bilgilerini kullanır.\n\nEski POST istekleri kimlik bilgilerini HTTPS üzerinden JSON gövdesinde gönderir. Eski GET istekleri X-Flovers-Account-Secret ve X-Flovers-Device-Key başlıklarını kullanır. Hesap sırlarını veya cihaz belirteçlerini asla URL sorgu parametrelerine koymayın. Eşleştirilen kartlar X-Flovers-Device-Token kullanır."
     },
     "deviceDetails": {
       "title": "Cihaz kurulumu",

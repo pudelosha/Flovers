@@ -20,10 +20,10 @@
       "sampleCodeHint": "{{deviceDetails}} → {{advanced}} → {{emailCode}}",
       "httpEndpoints": "HTTP 엔드포인트",
       "addReadingPost": "측정값 추가(POST)",
-      "readReadingsGetPost": "측정값 읽기(GET/POST)",
+      "readReadingsGetPost": "측정값 조회(GET)",
       "samplePayloads": "샘플 페이로드",
       "addReadingBody": "측정값 추가 본문",
-      "readRequestBody": "읽기 요청 본문",
+      "readRequestBody": "조회 요청(헤더 및 필터)",
       "currentAuthSecret": "현재 인증 시크릿",
       "showAuthSecret": "인증 시크릿 표시",
       "hideAuthSecret": "인증 시크릿 숨기기",
@@ -34,7 +34,7 @@
       "rotateConfirmText": "새 시크릿을 생성하면 현재 시크릿이 무효화됩니다. 이후 기기 구성을 업데이트하세요.",
       "rotate": "교체",
       "overview": "식물에 기기를 추가한 뒤 카드 메뉴에서 설정을 열어 측정과 펌프를 설정하세요. DIY 사용자는 Arduino/ESP 코드를 이메일로 받고 Wi-Fi 정보를 입력한 뒤 USB로 업로드할 수 있습니다. 호환 범용 펌웨어는 QR과 BLE 페어링을 사용하게 됩니다.",
-      "authenticationInfo": "기존 DIY 기기는 계정의 비밀 키를 공유합니다. 키를 바꾸면 해당 기기 모두의 접근이 무효화됩니다. 페어링된 기기는 여기에 표시되지 않는 개별 인증 정보를 사용합니다."
+      "authenticationInfo": "기존 DIY 기기는 계정의 비밀 키를 공유합니다. 키를 바꾸면 해당 기기 모두의 접근이 무효화됩니다. 페어링된 기기는 여기에 표시되지 않는 개별 인증 정보를 사용합니다.\n\n기존 POST 요청은 HTTPS를 통해 JSON 본문에 인증 정보를 보냅니다. 기존 GET 요청은 X-Flovers-Account-Secret 및 X-Flovers-Device-Key 헤더를 사용합니다. 계정 비밀 키나 기기 토큰을 URL 쿼리 매개변수에 넣지 마세요. 페어링된 보드는 X-Flovers-Device-Token을 사용합니다."
     },
     "deviceDetails": {
       "title": "기기 설정",

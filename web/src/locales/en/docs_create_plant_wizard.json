@@ -15,7 +15,8 @@
         "body": [
           "The first tile contains a full-width Scan a plant button and a full-width search field. Recognition offers up to three candidate definitions from a photo.",
           "Popular plants appear below in a two-column image grid. Tapping a popular plant selects it and opens the definition details in step 2.",
-          "Selecting a search result selects the definition but stays on step 1; press Next to continue. Linking a definition is optional."
+          "Selecting a search result selects the definition but stays on step 1; press Next to continue. Linking a definition is optional.",
+          "Recognition accepts one still JPEG, PNG or WebP image up to 5 MB and 20 megapixels. The app resizes newly selected photos before upload. Each account can make up to five recognition attempts per minute and 30 per hour. If recognition is busy or takes too long, wait briefly and try again. Images are processed temporarily and are not saved as plant or journal photos."
         ]
       },
       {

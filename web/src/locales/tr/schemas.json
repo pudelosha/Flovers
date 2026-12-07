@@ -118,7 +118,8 @@
     "title": "Feed belgelerini AL",
     "desc": [
       "Akış uç noktası, bir cihaz için en son okumayı döndürür.",
-      "Yalnızca en son saklanan değerlerin okunması gereken teşhis veya basit entegrasyonlar için kullanılabilir."
+      "Yalnızca en son saklanan değerlerin okunması gereken teşhis veya basit entegrasyonlar için kullanılabilir.",
+      "Eski POST istekleri kimlik bilgilerini HTTPS üzerinden JSON gövdesinde gönderir. Eski GET istekleri X-Flovers-Account-Secret ve X-Flovers-Device-Key başlıklarını kullanır. Hesap sırlarını veya cihaz belirteçlerini asla URL sorgu parametrelerine koymayın. Eşleştirilen kartlar X-Flovers-Device-Token kullanır."
     ],
     "exampleRequest": "Örnek istek",
     "exampleResponse": "Örnek yanıt"

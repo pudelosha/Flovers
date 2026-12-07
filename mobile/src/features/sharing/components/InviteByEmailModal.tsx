@@ -4,6 +4,7 @@ import { useTranslation } from "react-i18next";
 import { useSettings } from "../../../app/providers/SettingsProvider";
 import { useContacts } from "../state/ContactsProvider";
 import { CONTACT_ERROR_MESSAGES } from "../types/contacts.types";
+import { appModalStyles } from '../../../shared/ui/AppModalFrame';
 import ContactModalFrame from "./ContactModalFrame";
 import Dropdown from "../../profile/components/Dropdown";
 import { LANG_OPTIONS } from "../../profile/constants/profile.constants";
@@ -36,7 +37,7 @@ export default function InviteByEmailModal({ visible, onClose }: Props) {
     }
   };
   const selected = LANG_OPTIONS.find(item => item.code === language);
-  return <ContactModalFrame visible={visible} title={t("sharing.emailInvite.title")} onClose={onClose} centerContent={!open}>
+  return <ContactModalFrame visible={visible} title={t("sharing.emailInvite.title")} onClose={onClose}>
     <Text style={[s.hint, { marginHorizontal: 16, marginBottom: 16 }]}>{t("sharing.emailInvite.description")}</Text>
     <Text style={[controls.sectionTitle, { marginTop: 0, marginHorizontal: 16 }]}>{t("sharing.emailInvite.email")}</Text>
     <TextInput style={pr.input} value={email} onChangeText={value => { setEmail(value); setError(null); }}
@@ -50,10 +51,10 @@ export default function InviteByEmailModal({ visible, onClose }: Props) {
         onPress: () => { if (!busy) { setLanguage(item.code); setOpen(false); } } }))} />
     </View>
     {!!error && <Text accessibilityRole="alert" style={[s.error, { marginHorizontal: 16 }]}>{error}</Text>}
-    <View style={[pr.promptButtonsRow, { marginTop: 16, flexWrap: "wrap" }]}>
-      <Pressable accessibilityRole="button" style={[pr.promptBtn, { flex: 1, minWidth: 0, alignItems: "center" }]} onPress={onClose}><Text style={[pr.promptBtnText, { textAlign: "center" }]}>{t("sharing.common.cancel")}</Text></Pressable>
+    <View style={[pr.promptButtonsRow, appModalStyles.actionRow, { marginTop: 16 }]}>
+      <Pressable accessibilityRole="button" style={[pr.promptBtn, appModalStyles.actionButton, { alignItems: "center" }]} onPress={onClose}><Text style={[pr.promptBtnText, { textAlign: "center" }]}>{t("sharing.common.cancel")}</Text></Pressable>
       <Pressable accessibilityRole="button" disabled={!email.trim() || busy} onPress={submit}
-        style={[pr.promptBtn, pr.promptPrimary, { flex: 1, minWidth: 0, alignItems: "center" }, (!email.trim() || busy) && { opacity: 0.45 }]}>
+        style={[pr.promptBtn, pr.promptPrimary, appModalStyles.actionButton, { alignItems: "center" }, (!email.trim() || busy) && { opacity: 0.45 }]}>
         <Text style={[pr.promptBtnText, pr.promptPrimaryText, { textAlign: "center" }]}>{t("sharing.invite.action")}</Text>
       </Pressable>
     </View>

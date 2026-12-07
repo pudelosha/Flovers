@@ -55,7 +55,9 @@
       "requestTimedOut": "タイムアウトしました。再試行してください。",
       "incorrectPassword": "現在のパスワードが正しくありません。",
       "couldNotDeleteAccount": "アカウントを削除できませんでした。もう一度お試しください。",
-      "deleteAccountBlocked": "アカウントの削除を完了できませんでした。サポートにお問い合わせください。"
+      "deleteAccountBlocked": "アカウントの削除を完了できませんでした。サポートにお問い合わせください。",
+      "emailConfirmationSent": "新しいアドレスに届いたメールから変更を確認してください。それまでは現在のアドレスでログインできます。",
+      "emailConfirmationRateLimited": "確認メールを再送する前に、少しお待ちください。"
     }
   }
 }

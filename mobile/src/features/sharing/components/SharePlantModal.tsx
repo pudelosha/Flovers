@@ -13,6 +13,7 @@ import type {
   ShareablePlant,
   SharingRecipient,
 } from '../types/sharing.types';
+import { appModalStyles } from '../../../shared/ui/AppModalFrame';
 import ContactModalFrame from './ContactModalFrame';
 import { SharingButton, sharingStyles as shared } from './SharingUI';
 
@@ -618,7 +619,7 @@ export default function SharePlantModal() {
             </View>
           )}
 
-          <View style={pr.promptButtonsRow}>
+          <View style={[pr.promptButtonsRow, appModalStyles.actionRow]}>
             <Pressable
               style={[pr.promptBtn, styles.footerButton]}
               accessibilityRole="button"
@@ -732,7 +733,7 @@ const styles = StyleSheet.create({
     flexShrink: 1,
   },
   footerButton: {
-    flex: 1,
+    ...appModalStyles.actionButton,
     minHeight: 44,
     alignItems: 'center',
     justifyContent: 'center',

@@ -128,6 +128,7 @@ export default function LanguageFAB({
             android_ripple={{ color: 'rgba(255,255,255,0.2)', borderless: true }}
             style={s.mainFab}
             accessibilityRole="button"
+            testID="language-fab"
             accessibilityLabel={tr('languages.modal.title', 'Language')}
           >
             <Text style={s.flagText}>{current.flag}</Text>
@@ -149,8 +150,8 @@ export default function LanguageFAB({
         {tr('languages.modal.subtitle', 'Select your preferred language')}
       </Text>
 
-      {/* Scrollable list area (keeps header + cancel visible) */}
-      <View style={s.langScrollWrap}>
+      {/* The shared modal scrolls the complete list and its trailing cancel action. */}
+      <View testID="language-options" style={s.langScrollWrap}>
         <View style={s.langList}>
           {LANGS_LOCAL.map(opt => {
             const selected =
@@ -161,6 +162,7 @@ export default function LanguageFAB({
             return (
               <Pressable
                 key={opt.code}
+                testID={`language-option-${opt.code}`}
                 onPress={() => onPickLanguage(opt.code)}
                 style={[s.langRow, selected && s.langRowSelected]}
                 android_ripple={{ color: 'rgba(255,255,255,0.12)' }}
@@ -179,6 +181,8 @@ export default function LanguageFAB({
 
       <View style={s.promptButtonsRow}>
         <Pressable
+          testID="language-cancel"
+          accessibilityRole="button"
           style={s.promptBtn}
           onPress={() => setOpen(false)}
           android_ripple={{ color: 'rgba(255,255,255,0.12)' }}
@@ -264,7 +268,6 @@ const s = StyleSheet.create({
   langScrollWrap: {
     paddingHorizontal: 16,
     paddingBottom: 6,
-    maxHeight: 380, // adjust if needed
   },
   langList: {
     gap: 10,
@@ -289,6 +292,8 @@ const s = StyleSheet.create({
     marginRight: 10,
   },
   langLabel: {
+    flex: 1,
+    minWidth: 0,
     color: '#FFFFFF',
     fontWeight: '800',
     fontSize: 13,

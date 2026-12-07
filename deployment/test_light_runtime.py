@@ -27,6 +27,28 @@ START = deploy.light_start
 
 
 class RuntimeTests(unittest.TestCase):
+    def test_owner_proxy_input_accepts_only_canonical_exact_peers(self):
+        self.assertEqual(runtime.trusted_proxy_environment(""), {})
+        value="172.18.0.1/32,2001:db8::1/128"
+        self.assertEqual(runtime.trusted_proxy_environment(value), {"TRUSTED_PROXY_CIDRS":value})
+        for value in ("0.0.0.0/0", "172.18.0.0/16", "::/0", "172.18.0.1", "proxy.example",
+                      "172.18.0.1/32;echo bad", "172.18.0.1/32\n", " 172.18.0.1/32",
+                      "172.18.0.1/32,172.18.0.1/32", "172.18.0.1/32,", "fe80::1%eth0/128",
+                      "fe80::1%$(echo bad)/128",
+                      ",".join(f"192.0.2.{i}/32" for i in range(1,10))):
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                runtime.trusted_proxy_environment(value)
+
+    def test_subsequent_runtime_overlay_preserves_existing_proxy_configuration(self):
+        configuration=copy.deepcopy(CONFIG)
+        for spec in configuration["services"].values():
+            spec["environment"]={"TRUSTED_PROXY_CIDRS":"172.18.0.1/32", "UNRELATED":"keep in base"}
+        saved=copy.deepcopy(configuration)
+        services,_=runtime.runtime_services(configuration,"web",APPS)
+        self.assertEqual(configuration,saved)
+        for service in services.values():
+            self.assertEqual(service["environment"],{"TRUSTED_PROXY_CIDRS":"172.18.0.1/32"})
+
     def test_light_uses_no_full_policy_or_backup_but_full_still_requires_them(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -149,6 +171,27 @@ class ReleaseTests(unittest.TestCase):
         self.assertEqual(saved["services"]["web"]["image"], IMAGE)
         self.assertNotIn("migrate", saved["services"]["web"]["command"])
         self.guard.record.assert_any_call("healthy", migration_execution=False)
+
+    def test_proxy_override_is_candidate_only_and_keeps_previous_recovery_configuration(self):
+        original=copy.deepcopy(CONFIG)
+        with patch.dict("os.environ", {"DEPLOY_TRUSTED_PROXY_CIDRS":"172.18.0.1/32"}):
+            self.run_release()
+        self.assertEqual(CONFIG,original)
+        previous=json.loads((self.guard.directory/"previous-runtime.json").read_text())
+        candidate=json.loads((self.guard.directory/"candidate-runtime.json").read_text())
+        persisted=json.loads((self.root/deploy.RELEASE_OVERRIDE).read_text())
+        for name in APPS:
+            self.assertNotIn("environment",previous["services"][name])
+            self.assertEqual(candidate["services"][name]["environment"],{"TRUSTED_PROXY_CIDRS":"172.18.0.1/32"})
+            self.assertEqual(persisted["services"][name]["environment"],candidate["services"][name]["environment"])
+
+    def test_bad_proxy_override_aborts_before_mutating_host_or_stopping_services(self):
+        with patch.dict("os.environ", {"DEPLOY_TRUSTED_PROXY_CIDRS":"172.18.0.0/16"}), self.assertRaises(ValueError):
+            self.run_release()
+        self.execute.assert_not_called()
+        self.stop.assert_not_called()
+        self.start.assert_not_called()
+        self.assertFalse((self.root/deploy.RELEASE_OVERRIDE).exists())
 
     def test_conflicting_candidate_history_aborts_before_stopping_old_services(self):
         self.plan.side_effect = [RECEIPT, ValueError("conflicting migrations")]

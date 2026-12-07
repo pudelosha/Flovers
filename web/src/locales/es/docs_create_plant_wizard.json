@@ -15,7 +15,8 @@
         "body": [
           "El primer mosaico contiene un botón Escanear una planta de ancho completo y un campo de búsqueda de ancho completo. El reconocimiento ofrece hasta tres definiciones de candidatos a partir de una fotografía.",
           "Las plantas populares aparecen debajo en una cuadrícula de imágenes de dos columnas. Al tocar una planta popular, se selecciona y se abren los detalles de la definición en el paso 2.",
-          "Al seleccionar un resultado de búsqueda se selecciona la definición pero se permanece en el paso 1; presione Siguiente para continuar. Vincular una definición es opcional."
+          "Al seleccionar un resultado de búsqueda se selecciona la definición pero se permanece en el paso 1; presione Siguiente para continuar. Vincular una definición es opcional.",
+          "El reconocimiento acepta una imagen estática JPEG, PNG o WebP de hasta 5 MB y 20 megapíxeles. La aplicación reduce las fotos recién seleccionadas antes de subirlas. Cada cuenta puede hacer cinco intentos por minuto y 30 por hora. Si el servicio está ocupado o tarda demasiado, espera un poco y vuelve a intentarlo. Las imágenes se procesan temporalmente y no se guardan como fotos de la planta ni del diario."
         ]
       },
       {

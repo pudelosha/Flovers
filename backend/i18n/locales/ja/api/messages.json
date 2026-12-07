@@ -147,5 +147,15 @@
   "range must be one of: day, week, month": "範囲は日、週、月のいずれかである必要があります。",
   "stat must be one of: avg, max, min": "stat は、avg、max、min のいずれかである必要があります。",
   "timezone must be a non-empty string.": "タイムゾーンは空ではない文字列である必要があります。",
-  "token must be a non-empty string.": "トークンは空ではない文字列である必要があります。"
+  "token must be a non-empty string.": "トークンは空ではない文字列である必要があります。",
+  "Recognition photos must be no larger than 5 MB.": "認識用の写真は5 MB以下にしてください。",
+  "Image dimensions exceed the recognition limit.": "画像のサイズが認識の上限を超えています。",
+  "Use a single JPEG, PNG or WebP image.": "JPEG、PNG、WebPの静止画像を1枚選んでください。",
+  "Upload exactly one image file.": "画像ファイルを1つだけアップロードしてください。",
+  "Too many recognition requests. Please try again later.": "認識のリクエストが多すぎます。しばらくしてからお試しください。",
+  "Plant recognition is busy. Please try again shortly.": "植物認識が混み合っています。少し待ってからお試しください。",
+  "Plant recognition took too long. Please try again.": "植物認識に時間がかかりすぎました。もう一度お試しください。",
+  "Plant recognition is temporarily unavailable. Please try again later.": "植物認識を一時的に利用できません。しばらくしてからお試しください。",
+  "Plant recognition failed. Please try again.": "植物を認識できませんでした。もう一度お試しください。",
+  "Send legacy credentials in X-Flovers-Account-Secret and X-Flovers-Device-Key.": "従来の認証情報は X-Flovers-Account-Secret と X-Flovers-Device-Key で送信してください。"
 }

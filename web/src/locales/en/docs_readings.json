@@ -82,7 +82,8 @@
         "body": [
           "Legacy DIY sketches use the account Auth Secret Key and generated Device Key, with the device ID where required.",
           "Universal boards use individually scoped board credentials established during owner-authorized pairing. Never put a mobile login token or account secret in a factory QR.",
-          "The board sends readings and checks backend configuration and watering requests. It must remain connected to use these backend-controlled features."
+          "The board sends readings and checks backend configuration and watering requests. It must remain connected to use these backend-controlled features.",
+          "Legacy POST requests send credentials in the HTTPS JSON body. Legacy GET requests use X-Flovers-Account-Secret and X-Flovers-Device-Key headers. Never put account secrets or device tokens in URL query parameters. Paired boards use X-Flovers-Device-Token."
         ]
       },
       {

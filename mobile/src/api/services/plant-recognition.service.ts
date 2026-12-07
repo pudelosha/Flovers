@@ -4,6 +4,15 @@ const ENDPOINTS = {
   scan: "/plant-recognition/scan/",
 };
 
+// Recognition uses a 224px model input; full camera resolution adds no useful detail.
+export const RECOGNITION_PHOTO_OPTIONS = {
+  maxWidth: 1920,
+  maxHeight: 1920,
+  quality: 0.8,
+  conversionQuality: 0.85,
+  assetRepresentationMode: 'compatible',
+} as const;
+
 export type ApiRecognitionResult = {
   id: number | null; // currently null
   name: string;
@@ -40,6 +49,7 @@ export async function recognizePlantFromUri(
   try {
     data = await request<ApiRecognitionResponse>(ENDPOINTS.scan, "POST", form, {
       auth: opts.auth ?? true,
+      timeoutMs: 25000,
     });
   } catch (err) {
     if (err instanceof ApiError) throw err;

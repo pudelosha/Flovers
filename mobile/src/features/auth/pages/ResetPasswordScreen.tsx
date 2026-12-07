@@ -11,6 +11,7 @@ import { Text, TextInput, Button } from "react-native-paper";
 import { useRoute, RouteProp } from "@react-navigation/native";
 import { useAuth } from "../../../app/providers/useAuth";
 import { ApiError } from "../../../api/client";
+import { fieldError } from "../../../api/fieldError";
 import TopSnackbar from "../../../shared/ui/TopSnackbar";
 import { useTranslation } from "react-i18next";
 import { useLanguage } from "../../../app/providers/LanguageProvider";
@@ -282,7 +283,7 @@ export default function ResetPasswordScreen({ navigation }: any) {
     } catch (e: any) {
       const msg =
         e instanceof ApiError
-          ? e.body?.message || e.message
+          ? fieldError(e, 'new_password') || e.body?.message || e.message
           : getTranslation("resetPassword.errors.generic", "Something went wrong. Please try again.");
       setToast({ visible: true, msg, variant: "error" });
     } finally {

@@ -28,5 +28,19 @@ class ProductionWorkflowTests(unittest.TestCase):
                 value=copy.deepcopy(original);mutate(value)
                 with self.subTest(target=target,mutation=mutate),self.assertRaises(PolicyError):validate(value,target)
 
+    def test_proxy_input_cannot_be_defaulted_skip_validation_or_omit_host_forwarding(self):
+        original=next(source for target,source in self.sources() if target=="backend")
+        mutations=[
+            lambda w:w["on"]["workflow_dispatch"]["inputs"]["trusted_proxy_cidrs"].update(default="0.0.0.0/0"),
+            lambda w:w["on"]["workflow_dispatch"]["inputs"]["trusted_proxy_cidrs"].update(required="true"),
+            lambda w:w["jobs"]["authorize"].update(steps=[s for s in w["jobs"]["authorize"]["steps"] if s.get("name")!="Validate optional exact proxy peers before SSH"]),
+            lambda w:w["jobs"]["release"]["env"].update(DEPLOY_TRUSTED_PROXY_CIDRS="0.0.0.0/0"),
+            lambda w:next(s for s in w["jobs"]["release"]["steps"] if "ssh-action" in s.get("uses", ""))["with"].update(envs="DEPLOY_MODE"),
+            lambda w:w["on"]["workflow_dispatch"]["inputs"].update(skip_ci={"default":"false"}),
+        ]
+        for mutate in mutations:
+            value=copy.deepcopy(original);mutate(value)
+            with self.subTest(mutation=mutate),self.assertRaises(PolicyError):validate(value,"backend")
+
 
 if __name__=="__main__":unittest.main()

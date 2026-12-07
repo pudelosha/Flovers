@@ -18,6 +18,44 @@ Service validation exceptions are mapped to the existing HTTP errors by the view
 
 The readings API tests exercise these modules through their public endpoints, including permission boundaries, firmware compatibility, duplicate completion, cooldowns, exports, and history deletion. Notification mocks target the service where the callback is now used.
 
+## Credential transport
+
+IoT endpoints reject `secret` and `device_token` URL query parameters, including
+blank/repeated values and requests that also contain valid header/body credentials.
+This applies before device lookup and prevents query credentials from being used
+on feed, ingest, pump and paired-device configuration endpoints.
+
+Legacy DIY clients authenticate GET `/readings/feed/` using these HTTPS headers:
+
+```text
+X-Flovers-Account-Secret: <account secret>
+X-Flovers-Device-Key: <device key>
+```
+
+Only non-secret filters such as `device_id`, `from` and `to` belong in the URL.
+The mobile feed adapter uses the same headers. `/readings/device-setup/` returns
+the header examples separately in `sample_headers.read`; `sample_payloads.read`
+contains only filters. The generated setup PDF also describes header transport.
+Feed successes and errors include `Cache-Control: private, no-store` (with the
+other Django never-cache directives), preventing shared caches from reusing a
+header-authenticated response for a different device.
+
+Legacy POST JSON authentication remains supported for installed generated
+firmware, which already sends its credentials in the HTTPS body rather than the
+URL. These requests may also use the legacy headers. Explicit incomplete,
+invalid or conflicting headers never fall back to valid JSON credentials.
+Paired universal firmware continues to use `X-Flovers-Device-Token`; invalid
+tokens never downgrade to account-secret authentication, and factory-bound
+devices cannot use legacy account secrets.
+
+Old custom clients using query-string authentication must be updated before the
+backend release. Historical URL exposure is not erased by this change: review
+restricted access logs and rotate an exposed legacy account secret through the
+owner's existing account-secret action, updating all affected legacy boards.
+Do not print secrets in diagnostics or paste them into browser URLs. Rotation is
+not performed automatically; it would interrupt existing devices. Prefer the
+device-scoped pairing path for new supported hardware.
+
 ## Physical-device backend foundations (IoT Phase 2)
 
 This phase adds backend infrastructure only. It does not enable BLE pairing in the

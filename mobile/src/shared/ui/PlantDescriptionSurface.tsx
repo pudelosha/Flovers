@@ -29,7 +29,9 @@ export default function PlantDescriptionSurface({
         >
           <PlantDescriptionSurface opaqueAt={1} />
         </View>
-        <View style={[StyleSheet.absoluteFill, { top: fadeHeight }]}>
+        {/* Overlap by 1dp so fractional layout/rasterization cannot expose the photo
+            between the fading surface and its opaque continuation. */}
+        <View style={[StyleSheet.absoluteFill, { top: Math.max(0, fadeHeight - 1) }]}>
           <PlantDescriptionSurface solid />
         </View>
       </View>

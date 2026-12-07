@@ -55,7 +55,9 @@
       "requestTimedOut": "Request timed out. Please try again.",
       "incorrectPassword": "Current password is incorrect.",
       "couldNotDeleteAccount": "Could not delete your account. Please try again.",
-      "deleteAccountBlocked": "Account deletion could not be completed. Please contact support."
+      "deleteAccountBlocked": "Account deletion could not be completed. Please contact support.",
+      "emailConfirmationSent": "Check your new email address to confirm the change. Until then, keep signing in with your current email.",
+      "emailConfirmationRateLimited": "Please wait before requesting another confirmation email."
     }
   }
 }

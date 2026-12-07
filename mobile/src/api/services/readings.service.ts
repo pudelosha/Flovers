@@ -264,8 +264,6 @@ export async function fetchReadingsFeed(
   opts: { auth?: boolean } = { auth: true }
 ): Promise<ApiFeedResponse> {
   const q = new URLSearchParams();
-  q.set("secret", params.secret);
-  q.set("device_key", params.deviceKey);
   if (params.deviceId) q.set("device_id", String(params.deviceId));
   if (params.from) q.set("from", params.from);
   if (params.to) q.set("to", params.to);
@@ -275,7 +273,7 @@ export async function fetchReadingsFeed(
     `/readings/feed/?${q.toString()}`,
     "GET",
     undefined,
-    { auth: opts.auth ?? true }
+    { auth: opts.auth ?? true, legacyDeviceAuth: { secret: params.secret, deviceKey: params.deviceKey } }
   );
 }
 

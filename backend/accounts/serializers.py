@@ -1,8 +1,10 @@
 from django.contrib.auth import get_user_model, password_validation
 from django.conf import settings
 from django.core.validators import EmailValidator
+from django.core.exceptions import ValidationError as DjangoValidationError
 from django.db import IntegrityError, transaction
 from django.utils.translation import gettext_lazy as _
+from django.utils.translation import override
 from rest_framework import serializers
 from rest_framework.exceptions import AuthenticationFailed
 from rest_framework_simplejwt.serializers import TokenRefreshSerializer
@@ -10,8 +12,16 @@ from rest_framework_simplejwt.settings import api_settings
 from rest_framework_simplejwt.utils import get_md5_hash_password
 
 from profiles.models import ProfileSettings
+from core.languages import request_language
 
 User = get_user_model()
+
+
+def validate_account_password(password, *, user=None, context=None):
+    context = context or {}
+    language = context.get("language") or request_language(context.get("request"))
+    with override(language):
+        password_validation.validate_password(password, user=user)
 
 
 class RegisterSerializer(serializers.Serializer):
@@ -22,10 +32,8 @@ class RegisterSerializer(serializers.Serializer):
     lang = serializers.CharField(required=False, allow_blank=True, max_length=8)
 
     def validate_email(self, value):
-        value = User.objects.normalize_email(value)
-        if User.objects.filter(email__iexact=value).exists():
-            raise serializers.ValidationError(_("Email is already taken."))
-        return value
+        # Uniqueness is enforced on save. Public signup must not reveal accounts.
+        return User.objects.normalize_email(value)
 
     def validate_lang(self, value: str):
         value = (value or "").strip().lower()
@@ -37,7 +45,12 @@ class RegisterSerializer(serializers.Serializer):
         return value if value in allowed else "en"
 
     def validate_password(self, value):
-        password_validation.validate_password(value)
+        identity = User()
+        for field in ("email", "first_name", "last_name"):
+            attribute = self.initial_data.get(field, "")
+            if isinstance(attribute, str):
+                setattr(identity, field, attribute)
+        validate_account_password(value, user=identity, context=self.context)
         return value
 
     def create(self, validated_data):
@@ -55,7 +68,7 @@ class RegisterSerializer(serializers.Serializer):
                 ProfileSettings.objects.update_or_create(user=user, defaults={"language": lang})
         except IntegrityError:
             if User.objects.filter(email__iexact=validated_data["email"]).exists():
-                raise serializers.ValidationError({"email": _("Email is already taken.")})
+                raise serializers.ValidationError({"email": [_("Email is already taken.")]}, code="unique")
             raise
 
         return user
@@ -89,6 +102,8 @@ class LoginSerializer(serializers.Serializer):
         try:
             user = User.objects.get(email__iexact=email)
         except (User.DoesNotExist, User.MultipleObjectsReturned):
+            # Match the password-hashing cost of an existing account.
+            User().set_password(password)
             raise serializers.ValidationError({"message": _("Invalid credentials.")})
 
         if not user.check_password(password):
@@ -122,7 +137,7 @@ class ResetPasswordSerializer(serializers.Serializer):
     new_password = serializers.CharField(write_only=True, min_length=8, max_length=128)
 
     def validate_new_password(self, value):
-        password_validation.validate_password(value)
+        validate_account_password(value, context=self.context)
         return value
 
 class ChangePasswordSerializer(serializers.Serializer):
@@ -137,7 +152,10 @@ class ChangePasswordSerializer(serializers.Serializer):
         if not user.check_password(current):
             raise serializers.ValidationError({"message": _("Current password is incorrect.")})
 
-        password_validation.validate_password(new, user=user)
+        try:
+            validate_account_password(new, user=user, context=self.context)
+        except DjangoValidationError as exc:
+            raise serializers.ValidationError({"new_password": exc.messages})
         return attrs
 
 class ChangeEmailSerializer(serializers.Serializer):

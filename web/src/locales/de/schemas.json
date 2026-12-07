@@ -117,7 +117,8 @@
     "title": "Messwerte abrufen: GET feed",
     "desc": [
       "Die Adresse feed liefert die zuletzt gespeicherten Messwerte des Geräts.",
-      "Du kannst sie für die Fehlersuche oder für eine Integration nutzen, die nur die aktuellen Werte abfragen soll."
+      "Du kannst sie für die Fehlersuche oder für eine Integration nutzen, die nur die aktuellen Werte abfragen soll.",
+      "Ältere POST-Anfragen übertragen Zugangsdaten im JSON-Inhalt über HTTPS. Ältere GET-Anfragen verwenden die Header X-Flovers-Account-Secret und X-Flovers-Device-Key. Kontogeheimnisse und Gerätetoken dürfen niemals in URL-Abfrageparametern stehen. Gekoppelte Boards verwenden X-Flovers-Device-Token."
     ],
     "exampleRequest": "Beispielanfrage",
     "exampleResponse": "Beispielantwort"

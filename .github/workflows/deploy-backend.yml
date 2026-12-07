@@ -17,6 +17,11 @@ on:
         description: Type DEPLOY BACKEND then the mode and exact revision (separated by spaces)
         required: true
         type: string
+      trusted_proxy_cidrs:
+        description: Optional verified proxy socket peers, exact /32 or /128 CIDRs, LIGHT only
+        required: false
+        default: ""
+        type: string
 
 concurrency:
   group: backend-production
@@ -38,6 +43,19 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 .github/scripts/production_gate.py backend
+      - name: Validate optional exact proxy peers before SSH
+        env:
+          DEPLOY_MODE: ${{ inputs.deployment_mode }}
+          DEPLOY_TRUSTED_PROXY_CIDRS: ${{ inputs.trusted_proxy_cidrs }}
+        run: |
+          python3 - <<'PY'
+          import os
+          from deployment.light_runtime import trusted_proxy_environment
+          value = os.environ.get("DEPLOY_TRUSTED_PROXY_CIDRS", "")
+          if value and os.environ["DEPLOY_MODE"] != "LIGHT":
+              raise ValueError("Runtime proxy overrides are supported only in LIGHT")
+          trusted_proxy_environment(value)
+          PY
 
   quality:
     needs: authorize
@@ -60,6 +78,7 @@ jobs:
       DEPLOY_SHA: ${{ github.sha }}
       DEPLOY_APPROVED_SHA: ${{ github.sha }}
       DEPLOY_MODE: ${{ inputs.deployment_mode }}
+      DEPLOY_TRUSTED_PROXY_CIDRS: ${{ inputs.trusted_proxy_cidrs }}
       DEPLOY_RUN_ID: ${{ github.run_id }}-${{ github.run_attempt }}
       BACKEND_SERVICE: ${{ vars.BACKEND_SERVICE }}
     steps:
@@ -103,7 +122,7 @@ jobs:
           username: deploy
           key: ${{ secrets.VPS_SSH_KEY }}
           fingerprint: ${{ vars.VPS_HOST_FINGERPRINT }}
-          envs: DEPLOY_SHA,DEPLOY_APPROVED_SHA,DEPLOY_MODE,DEPLOY_RUN_ID,DEPLOY_IMAGE,BACKEND_SERVICE,DEPLOY_SCRIPT
+          envs: DEPLOY_SHA,DEPLOY_APPROVED_SHA,DEPLOY_MODE,DEPLOY_TRUSTED_PROXY_CIDRS,DEPLOY_RUN_ID,DEPLOY_IMAGE,BACKEND_SERVICE,DEPLOY_SCRIPT
           command_timeout: 40m
           script: |
             set -eu

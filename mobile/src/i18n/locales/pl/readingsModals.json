@@ -20,10 +20,10 @@
       "sampleCodeHint": "{{deviceDetails}} → {{advanced}} → {{emailCode}}",
       "httpEndpoints": "Punkty końcowe HTTP",
       "addReadingPost": "Dodaj odczyt (POST)",
-      "readReadingsGetPost": "Odczytaj odczyty (GET/POST)",
+      "readReadingsGetPost": "Pobierz odczyty (GET)",
       "samplePayloads": "Przykładowe ładunki danych",
       "addReadingBody": "Treść dodawania odczytu",
-      "readRequestBody": "Treść żądania odczytu",
+      "readRequestBody": "Żądanie odczytu (nagłówki i filtry)",
       "currentAuthSecret": "Bieżący sekret uwierzytelniania",
       "showAuthSecret": "Pokaż sekret uwierzytelniania",
       "hideAuthSecret": "Ukryj sekret uwierzytelniania",
@@ -34,7 +34,7 @@
       "rotateConfirmText": "Wygenerowanie nowego sekretu unieważni bieżący. Następnie zaktualizuj konfigurację urządzenia.",
       "rotate": "Rotuj",
       "overview": "Dodaj urządzenie do rośliny, a następnie otwórz jego menu i wybierz Konfiguracja urządzenia, aby ustawić odczyty i pompę. W trybie DIY możesz otrzymać kod Arduino/ESP e-mailem, wpisać dane Wi-Fi i wgrać go przez USB. Zgodne oprogramowanie uniwersalne będzie korzystać z parowania przez QR i BLE.",
-      "authenticationInfo": "Starsze urządzenia DIY używają wspólnego klucza konta. Jego zmiana unieważnia dostęp wszystkich tych urządzeń. Sparowane urządzenia używają indywidualnych danych dostępu, które nie są tu wyświetlane."
+      "authenticationInfo": "Starsze urządzenia DIY używają wspólnego klucza konta. Jego zmiana unieważnia dostęp wszystkich tych urządzeń. Sparowane urządzenia używają indywidualnych danych dostępu, które nie są tu wyświetlane.\n\nStarsze żądania POST przesyłają dane uwierzytelniające w treści JSON przez HTTPS. Starsze żądania GET używają nagłówków X-Flovers-Account-Secret i X-Flovers-Device-Key. Nie umieszczaj sekretów konta ani tokenów urządzeń w parametrach adresu URL. Sparowane płytki używają X-Flovers-Device-Token."
     },
     "deviceDetails": {
       "title": "Konfiguracja urządzenia",

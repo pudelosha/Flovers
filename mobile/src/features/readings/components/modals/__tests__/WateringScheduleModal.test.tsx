@@ -1,8 +1,24 @@
 import React from "react";
-import { fireEvent, render } from "@testing-library/react-native";
+import { fireEvent, render, within } from "@testing-library/react-native";
 import WateringScheduleModal from "../WateringScheduleModal";
+import { ScrollView, StyleSheet } from "react-native";
 
 describe("WateringScheduleModal", () => {
+  it("keeps X at the standard frame edge while the watering form scrolls", () => {
+    const onClose = jest.fn();
+    const view = render(<WateringScheduleModal visible pumpIncluded durationSupported deviceId={7}
+      onClose={onClose} onScheduleWatering={jest.fn()} />);
+    const close = view.getByTestId('app-modal-close');
+    const position = StyleSheet.flatten(close.props.style);
+    expect(position).toMatchObject({ top: 8, right: 32, position: 'absolute' });
+    const scroll = view.UNSAFE_getByType(ScrollView);
+    expect(within(scroll).queryByTestId('app-modal-close')).toBeNull();
+    fireEvent.scroll(scroll, { nativeEvent: { contentOffset: { x: 0, y: 600 } } });
+    expect(StyleSheet.flatten(view.getByTestId('app-modal-close').props.style)).toEqual(position);
+    fireEvent.press(view.getByTestId('app-modal-close'));
+    expect(onClose).toHaveBeenCalledTimes(1);
+  });
+
   it("passes the selected duration and blocks invalid values", () => {
     const onScheduleWatering = jest.fn();
     const { getByLabelText, getAllByText } = render(

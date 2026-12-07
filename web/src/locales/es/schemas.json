@@ -117,7 +117,8 @@
     "title": "Consultar lecturas: GET feed",
     "desc": [
       "La dirección feed devuelve la última lectura guardada para el dispositivo.",
-      "Puedes usarla para diagnósticos o integraciones que solo necesiten consultar los valores actuales."
+      "Puedes usarla para diagnósticos o integraciones que solo necesiten consultar los valores actuales.",
+      "Las solicitudes POST heredadas envían las credenciales en el cuerpo JSON mediante HTTPS. Las solicitudes GET heredadas usan las cabeceras X-Flovers-Account-Secret y X-Flovers-Device-Key. Nunca incluyas secretos de la cuenta ni tokens del dispositivo en los parámetros URL. Las placas vinculadas usan X-Flovers-Device-Token."
     ],
     "exampleRequest": "Solicitud de ejemplo",
     "exampleResponse": "Respuesta de ejemplo"

@@ -55,7 +55,9 @@
       "requestTimedOut": "Tiempo de espera agotado. Inténtalo de nuevo.",
       "incorrectPassword": "La contraseña actual es incorrecta.",
       "couldNotDeleteAccount": "No se ha podido eliminar tu cuenta. Inténtalo de nuevo.",
-      "deleteAccountBlocked": "No se ha podido completar la eliminación. Contacta con soporte."
+      "deleteAccountBlocked": "No se ha podido completar la eliminación. Contacta con soporte.",
+      "emailConfirmationSent": "Confirma el cambio desde el correo enviado a tu nueva dirección. Mientras tanto, sigue iniciando sesión con la dirección actual.",
+      "emailConfirmationRateLimited": "Espera antes de solicitar otro correo de confirmación."
     }
   }
 }

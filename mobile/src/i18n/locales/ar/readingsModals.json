@@ -20,10 +20,10 @@
       "sampleCodeHint": "{{deviceDetails}} → {{advanced}} → {{emailCode}}",
       "httpEndpoints": "نقاط نهاية HTTP",
       "addReadingPost": "إضافة قراءة (POST)",
-      "readReadingsGetPost": "قراءة القراءات (GET/POST)",
+      "readReadingsGetPost": "جلب القراءات (GET)",
       "samplePayloads": "نماذج الحمولات",
       "addReadingBody": "نص إضافة القراءة",
-      "readRequestBody": "نص طلب القراءة",
+      "readRequestBody": "طلب القراءة (الترويسات والفلاتر)",
       "currentAuthSecret": "سر المصادقة الحالي",
       "showAuthSecret": "إظهار سر المصادقة",
       "hideAuthSecret": "إخفاء سر المصادقة",
@@ -34,7 +34,7 @@
       "rotateConfirmText": "سيؤدي إنشاء سر جديد إلى إبطال السر الحالي. حدّث إعدادات جهازك بعد ذلك.",
       "rotate": "تدوير",
       "overview": "أضف جهازًا للنبتة ثم افتح إعداده من قائمة البطاقة لضبط القراءات والمضخة. في وضع DIY يمكنك استلام كود Arduino/ESP بالبريد وإدخال بيانات Wi-Fi ورفعه عبر USB. سيستخدم البرنامج الثابت الشامل المتوافق QR وBLE للاقتران.",
-      "authenticationInfo": "تستخدم أجهزة DIY القديمة مفتاح حساب مشتركًا. تغييره يبطل وصولها جميعًا. تستخدم الأجهزة المقترنة بيانات وصول فردية لا تُعرض هنا أبدًا."
+      "authenticationInfo": "تستخدم أجهزة DIY القديمة مفتاح حساب مشتركًا. تغييره يبطل وصولها جميعًا. تستخدم الأجهزة المقترنة بيانات وصول فردية لا تُعرض هنا أبدًا.\n\nترسل طلبات POST القديمة بيانات الاعتماد في محتوى JSON عبر HTTPS. وتستخدم طلبات GET القديمة الترويستين X-Flovers-Account-Secret وX-Flovers-Device-Key. لا تضع أسرار الحساب أو رموز الأجهزة في معاملات عنوان URL أبداً. تستخدم اللوحات المقترنة X-Flovers-Device-Token."
     },
     "deviceDetails": {
       "title": "إعداد الجهاز",

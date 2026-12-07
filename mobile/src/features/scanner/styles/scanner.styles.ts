@@ -76,6 +76,25 @@ export const scannerStyles = StyleSheet.create({
     zIndex: 3,
   },
 
+  aimArea: {
+    ...StyleSheet.absoluteFillObject,
+    top: SCANNER_CAMERA_OVERLAP,
+    padding: 24,
+    alignItems: "center",
+    justifyContent: "center",
+    zIndex: 4,
+  },
+  aimSquare: {
+    width: "70%",
+    maxWidth: 220,
+    maxHeight: "85%",
+    aspectRatio: 1,
+    borderWidth: 2,
+    borderColor: "#FFFFFF",
+    borderRadius: 16,
+    backgroundColor: "transparent",
+  },
+
   placeholder: { flex: 1, alignItems: "center", justifyContent: "center", paddingVertical: 24 },
   placeholderText: { color: "#FFFFFF", fontWeight: "800" },
   placeholderHint: { color: "rgba(255,255,255,0.9)", fontWeight: "600", marginTop: 6 },

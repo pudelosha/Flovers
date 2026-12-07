@@ -59,6 +59,12 @@ def test_device_setup_returns_secret_and_endpoint_samples():
     assert data["secret"]
     assert data["endpoints"]["ingest"] == "https://api.example.com/readings/ingest/"
     assert data["sample_payloads"]["ingest"]["device_key"] == "AB12CD34"
+    assert "secret" not in data["sample_payloads"]["read"]
+    assert "device_key" not in data["sample_payloads"]["read"]
+    assert data["sample_headers"]["read"] == {
+        "X-Flovers-Account-Secret": "ACCOUNT_SECRET",
+        "X-Flovers-Device-Key": "AB12CD34",
+    }
 
 
 @pytest.mark.django_db

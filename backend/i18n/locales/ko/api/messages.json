@@ -147,5 +147,15 @@
   "range must be one of: day, week, month": "범위는 일, 주, 월 중 하나여야 합니다.",
   "stat must be one of: avg, max, min": "통계는 평균, 최대, 최소 중 하나여야 합니다.",
   "timezone must be a non-empty string.": "시간대는 비어 있지 않은 문자열이어야 합니다.",
-  "token must be a non-empty string.": "토큰은 비어 있지 않은 문자열이어야 합니다."
+  "token must be a non-empty string.": "토큰은 비어 있지 않은 문자열이어야 합니다.",
+  "Recognition photos must be no larger than 5 MB.": "인식용 사진은 5 MB 이하여야 합니다.",
+  "Image dimensions exceed the recognition limit.": "이미지 크기가 인식 한도를 초과합니다.",
+  "Use a single JPEG, PNG or WebP image.": "JPEG, PNG 또는 WebP 정지 이미지 한 장을 선택하세요.",
+  "Upload exactly one image file.": "이미지 파일 하나만 업로드하세요.",
+  "Too many recognition requests. Please try again later.": "인식 요청이 너무 많습니다. 나중에 다시 시도하세요.",
+  "Plant recognition is busy. Please try again shortly.": "식물 인식 서비스가 사용 중입니다. 잠시 후 다시 시도하세요.",
+  "Plant recognition took too long. Please try again.": "식물 인식에 시간이 너무 오래 걸렸습니다. 다시 시도하세요.",
+  "Plant recognition is temporarily unavailable. Please try again later.": "현재 식물 인식을 사용할 수 없습니다. 나중에 다시 시도하세요.",
+  "Plant recognition failed. Please try again.": "식물을 인식하지 못했습니다. 다시 시도하세요.",
+  "Send legacy credentials in X-Flovers-Account-Secret and X-Flovers-Device-Key.": "기존 인증 정보는 X-Flovers-Account-Secret 및 X-Flovers-Device-Key 헤더로 보내세요."
 }

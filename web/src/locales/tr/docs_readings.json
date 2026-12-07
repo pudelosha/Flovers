@@ -82,7 +82,8 @@
         "body": [
           "Eski Kendin Yap çizimleri, gerektiğinde cihaz kimliğiyle birlikte hesap Kimlik Doğrulama Gizli Anahtarını ve oluşturulan Cihaz Anahtarını kullanır.",
           "Evrensel kartlar, sahibin yetkilendirdiği eşleştirme sırasında oluşturulan ayrı ayrı kapsamlandırılmış kart kimlik bilgilerini kullanır. Fabrika QR'sine asla mobil giriş belirteci veya hesap sırrı koymayın.",
-          "Kart okumalar gönderir ve arka uç yapılandırmasını ve sulama isteklerini kontrol eder. Bu arka uç tarafından kontrol edilen özellikleri kullanmak için bağlı kalması gerekir."
+          "Kart okumalar gönderir ve arka uç yapılandırmasını ve sulama isteklerini kontrol eder. Bu arka uç tarafından kontrol edilen özellikleri kullanmak için bağlı kalması gerekir.",
+          "Eski POST istekleri kimlik bilgilerini HTTPS üzerinden JSON gövdesinde gönderir. Eski GET istekleri X-Flovers-Account-Secret ve X-Flovers-Device-Key başlıklarını kullanır. Hesap sırlarını veya cihaz belirteçlerini asla URL sorgu parametrelerine koymayın. Eşleştirilen kartlar X-Flovers-Device-Token kullanır."
         ]
       },
       {

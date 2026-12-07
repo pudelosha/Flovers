@@ -20,10 +20,10 @@
       "sampleCodeHint": "{{deviceDetails}} → {{advanced}} → {{emailCode}}",
       "httpEndpoints": "HTTP endpoints",
       "addReadingPost": "Add reading (POST)",
-      "readReadingsGetPost": "Read readings (GET/POST)",
+      "readReadingsGetPost": "Read readings (GET)",
       "samplePayloads": "Sample payloads",
       "addReadingBody": "Add reading body",
-      "readRequestBody": "Read request body",
+      "readRequestBody": "Read request (headers and filters)",
       "currentAuthSecret": "Current auth secret",
       "showAuthSecret": "Show auth secret",
       "hideAuthSecret": "Hide auth secret",
@@ -34,7 +34,7 @@
       "rotateConfirmText": "Generating a new secret will invalidate the current one. Update your device configuration afterwards.",
       "rotate": "Rotate",
       "overview": "Add a device for your plant, then open Device setup from its tile menu to set reading and pump options. DIY users can email Arduino/ESP code, enter their Wi-Fi details and upload it by USB. Compatible universal firmware will use QR and BLE pairing.",
-      "authenticationInfo": "Legacy DIY devices share an account secret. Rotating it invalidates all those devices. Paired devices use individual credentials that are never displayed here."
+      "authenticationInfo": "Legacy DIY devices share an account secret. Rotating it invalidates all those devices. Paired devices use individual credentials that are never displayed here.\n\nLegacy POST requests send credentials in the HTTPS JSON body. Legacy GET requests use X-Flovers-Account-Secret and X-Flovers-Device-Key headers. Never put account secrets or device tokens in URL query parameters. Paired boards use X-Flovers-Device-Token."
     },
     "deviceDetails": {
       "title": "Device setup",

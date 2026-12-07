@@ -147,5 +147,15 @@
   "range must be one of: day, week, month": "диапазон должен быть одним из: день, неделя, месяц",
   "stat must be one of: avg, max, min": "статистика должна быть одной из: avg, max, min",
   "timezone must be a non-empty string.": "часовой пояс должен быть непустой строкой.",
-  "token must be a non-empty string.": "токен должен быть непустой строкой."
+  "token must be a non-empty string.": "токен должен быть непустой строкой.",
+  "Recognition photos must be no larger than 5 MB.": "Размер фото для распознавания не должен превышать 5 МБ.",
+  "Image dimensions exceed the recognition limit.": "Размеры изображения превышают предел для распознавания.",
+  "Use a single JPEG, PNG or WebP image.": "Выберите одно изображение JPEG, PNG или WebP.",
+  "Upload exactly one image file.": "Загрузите только один файл изображения.",
+  "Too many recognition requests. Please try again later.": "Слишком много запросов на распознавание. Повторите попытку позже.",
+  "Plant recognition is busy. Please try again shortly.": "Сервис распознавания растений занят. Повторите попытку через некоторое время.",
+  "Plant recognition took too long. Please try again.": "Распознавание заняло слишком много времени. Повторите попытку.",
+  "Plant recognition is temporarily unavailable. Please try again later.": "Распознавание растений временно недоступно. Повторите попытку позже.",
+  "Plant recognition failed. Please try again.": "Не удалось распознать растение. Повторите попытку.",
+  "Send legacy credentials in X-Flovers-Account-Secret and X-Flovers-Device-Key.": "Передавайте учётные данные старых устройств в X-Flovers-Account-Secret и X-Flovers-Device-Key."
 }

@@ -47,6 +47,11 @@ def credentials(device, include_id=True):
     return data
 
 
+def header_credentials(device):
+    return {"HTTP_X_FLOVERS_ACCOUNT_SECRET": "stage3-test-secret",
+            "HTTP_X_FLOVERS_DEVICE_KEY": device.device_key}
+
+
 def ingest(device, timestamp, metrics):
     return APIClient().post(reverse("ingest"), {
         **credentials(device), "timestamp": timestamp, "metrics": metrics,
@@ -75,7 +80,7 @@ def test_polling_cannot_starve_completion_and_feed_budgets(device):
             now[0] = 2000000000.0 + i * 60
             assert client.post(reverse("pump-next-task"), credentials(device), format="json").status_code == 200
         assert client.post(reverse("pump-complete"), {**credentials(device), "source": "automatic", "success": True}, format="json").status_code == 200
-        assert client.get(reverse("feed"), credentials(device)).status_code == 200
+        assert client.get(reverse("feed"), **header_credentials(device)).status_code == 200
 
 
 def test_device_id_and_key_forms_share_authenticated_identity(device):
@@ -161,7 +166,7 @@ def test_current_modal_aliases_can_be_saved_not_only_validated(device):
 def test_disabled_account_cannot_read_or_drive_its_iot_device(device):
     get_user_model().objects.filter(pk=device.user_id).update(is_active=False)
     client = APIClient()
-    assert client.get(reverse("feed"), credentials(device)).status_code == 403
+    assert client.get(reverse("feed"), **header_credentials(device)).status_code == 403
     assert client.post(reverse("pump-next-task"), credentials(device), format="json").status_code == 403
 
 

@@ -108,3 +108,33 @@ to exercise them locally; see [quality checks](../.github/QUALITY_CHECKS.md).
 No database migration, mobile rebuild, or new VPS environment variable is needed
 for this dependency change. These checks run on build runners, avoiding extra
 recognition-model processes alongside the live app on the 20 GB VPS.
+
+### Recognition request limits
+
+Authenticated recognition uploads accept one static JPEG, PNG or WebP, up to
+5 MiB, 20 million pixels and 8192 pixels on either edge. Oversized files are
+rejected while streaming; decoding happens outside the web process. Mobile
+camera/gallery recognition photos are reduced to 1920 pixels before upload.
+Recognition does not save these images as plant or journal photos.
+
+Atomic database budgets allow five attempts per account per minute, thirty per
+hour and ten per source IP per minute. PostgreSQL session advisory locks allow
+only one recognition worker across web processes; busy requests receive 503
+with Retry-After rather than entering a queue. This requires direct PostgreSQL
+connections or session pooling; transaction-mode connection pooling is not
+supported. SQLite development uses an OS file lock on the local host.
+
+Each job runs in a short-lived child process with a 20-second wall deadline.
+Linux additionally enforces 15 CPU seconds, no core dumps, a 384 MiB address-space
+limit while decoding untrusted images, and 256 MiB allocation headroom above the
+loaded Torch/model address space during inference. Trusted model loading has its
+own memory baseline; 384 MiB is not an overall model RSS limit. The child uses one
+Torch/BLAS thread, receives no application credentials and is killed if its web
+parent dies. Windows development retains the byte, pixel, admission and wall-time
+limits; Linux-specific OS protections are exercised by the backend CI lane.
+
+Settings prefixed RECOGNITION_ can lower upload, pixel and timeout limits. Rate
+budgets have bounded configuration ranges in app/settings.py. 429 responses
+indicate exhausted budgets; busy/time-limited workers return 503. Internal model
+exceptions are logged server-side and never included in API responses. The
+success payload and legacy probability/confidence fields remain unchanged.

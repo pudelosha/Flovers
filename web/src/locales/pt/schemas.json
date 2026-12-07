@@ -117,7 +117,8 @@
     "title": "Consultar leituras: GET feed",
     "desc": [
       "O endpoint feed retorna as últimas leituras salvas do dispositivo.",
-      "Use para diagnóstico ou em integrações que só precisam consultar os valores mais recentes."
+      "Use para diagnóstico ou em integrações que só precisam consultar os valores mais recentes.",
+      "Os pedidos POST antigos enviam as credenciais no corpo JSON por HTTPS. Os pedidos GET antigos usam os cabeçalhos X-Flovers-Account-Secret e X-Flovers-Device-Key. Nunca coloques segredos da conta nem tokens do dispositivo nos parâmetros URL. As placas emparelhadas usam X-Flovers-Device-Token."
     ],
     "exampleRequest": "Exemplo de solicitação",
     "exampleResponse": "Exemplo de resposta"

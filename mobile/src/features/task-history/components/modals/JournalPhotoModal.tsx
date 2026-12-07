@@ -13,6 +13,7 @@ import {
 import DateTimePicker from "../../../../shared/theme/DateTimePicker";
 import MaterialCommunityIcons from "../../../../shared/theme/Icon";
 import { launchCamera, launchImageLibrary, type CameraOptions } from 'react-native-image-picker';
+import { appModalStyles } from '../../../../shared/ui/AppModalFrame';
 import AppModalHost from '../../../../shared/ui/AppModalHost';
 import { useTranslation } from 'react-i18next';
 import ContactModalFrame from '../../../sharing/components/ContactModalFrame';
@@ -317,13 +318,13 @@ export default function JournalPhotoModal({
     icon?: string,
     primary = false,
     disabled = false,
-    equalWidth = false,
+    footerAction = false,
   ) => (
     <Pressable
       accessibilityRole="button"
       style={[
         styles.button,
-        equalWidth && styles.equalButton,
+        footerAction && appModalStyles.actionButton,
         primary && styles.primary,
         disabled && styles.disabled,
       ]}
@@ -581,10 +582,6 @@ const styles = StyleSheet.create({
     textAlign: 'center',
     flexShrink: 1,
   },
-  equalButton: {
-    flex: 1,
-    minWidth: 0,
-  },
   primary: {
     backgroundColor: '#0B7285',
   },
@@ -607,9 +604,7 @@ const styles = StyleSheet.create({
     lineHeight: 20,
   },
   actions: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    gap: 12,
+    ...appModalStyles.actionRow,
     marginTop: 8,
   },
 });

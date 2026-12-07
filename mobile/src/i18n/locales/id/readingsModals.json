@@ -20,10 +20,10 @@
       "sampleCodeHint": "{{deviceDetails}} → {{advanced}} → {{emailCode}}",
       "httpEndpoints": "Titik akhir HTTP",
       "addReadingPost": "Tambahkan bacaan (POST)",
-      "readReadingsGetPost": "Membaca pembacaan sensor (GET/POST)",
+      "readReadingsGetPost": "Ambil pembacaan (GET)",
       "samplePayloads": "Contoh muatan",
       "addReadingBody": "Tambahkan badan bacaan",
-      "readRequestBody": "Baca isi permintaan",
+      "readRequestBody": "Permintaan pembacaan (header dan filter)",
       "currentAuthSecret": "Rahasia autentikasi saat ini",
       "showAuthSecret": "Tampilkan rahasia autentikasi",
       "hideAuthSecret": "Sembunyikan rahasia autentikasi",
@@ -34,7 +34,7 @@
       "rotateConfirmText": "Membuat rahasia baru akan membatalkan rahasia yang ada saat ini. Perbarui konfigurasi perangkat Anda setelahnya.",
       "rotate": "Putar",
       "overview": "Tambahkan perangkat untuk tanaman, lalu buka pengaturan dari menu kartu untuk mengatur pembacaan dan pompa. Pengguna DIY dapat menerima kode Arduino/ESP lewat email, mengisi detail Wi-Fi dan mengunggahnya melalui USB. Firmware universal yang kompatibel akan menggunakan QR dan BLE untuk pemasangan.",
-      "authenticationInfo": "Perangkat DIY lama berbagi rahasia akun. Menggantinya membatalkan akses semua perangkat tersebut. Perangkat yang dipasangkan memakai kredensial individual yang tidak pernah ditampilkan di sini."
+      "authenticationInfo": "Perangkat DIY lama berbagi rahasia akun. Menggantinya membatalkan akses semua perangkat tersebut. Perangkat yang dipasangkan memakai kredensial individual yang tidak pernah ditampilkan di sini.\n\nPermintaan POST lama mengirim kredensial dalam isi JSON melalui HTTPS. Permintaan GET lama memakai header X-Flovers-Account-Secret dan X-Flovers-Device-Key. Jangan pernah menaruh rahasia akun atau token perangkat dalam parameter URL. Papan yang sudah dipasangkan memakai X-Flovers-Device-Token."
     },
     "deviceDetails": {
       "title": "Pengaturan perangkat",

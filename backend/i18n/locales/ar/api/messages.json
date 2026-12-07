@@ -147,5 +147,15 @@
   "range must be one of: day, week, month": "يجب أن يكون النطاق واحدًا من: يوم، أسبوع، شهر",
   "stat must be one of: avg, max, min": "يجب أن يكون الإحصائيات واحدًا من: avg، max، min",
   "timezone must be a non-empty string.": "يجب أن تكون المنطقة الزمنية سلسلة غير فارغة.",
-  "token must be a non-empty string.": "يجب أن يكون الرمز المميز عبارة عن سلسلة غير فارغة."
+  "token must be a non-empty string.": "يجب أن يكون الرمز المميز عبارة عن سلسلة غير فارغة.",
+  "Recognition photos must be no larger than 5 MB.": "يجب ألا يتجاوز حجم صورة التعرف 5 ميغابايت.",
+  "Image dimensions exceed the recognition limit.": "تتجاوز أبعاد الصورة الحد المسموح للتعرف.",
+  "Use a single JPEG, PNG or WebP image.": "اختر صورة واحدة بصيغة JPEG أو PNG أو WebP.",
+  "Upload exactly one image file.": "ارفع ملف صورة واحدًا فقط.",
+  "Too many recognition requests. Please try again later.": "طلبات التعرف كثيرة جدًا. حاول مرة أخرى لاحقًا.",
+  "Plant recognition is busy. Please try again shortly.": "خدمة التعرف على النباتات مشغولة. حاول مجددًا بعد قليل.",
+  "Plant recognition took too long. Please try again.": "استغرق التعرف على النبات وقتًا طويلًا. حاول مرة أخرى.",
+  "Plant recognition is temporarily unavailable. Please try again later.": "التعرف على النباتات غير متاح مؤقتًا. حاول مرة أخرى لاحقًا.",
+  "Plant recognition failed. Please try again.": "تعذر التعرف على النبات. حاول مرة أخرى.",
+  "Send legacy credentials in X-Flovers-Account-Secret and X-Flovers-Device-Key.": "أرسل بيانات اعتماد الأجهزة القديمة في X-Flovers-Account-Secret وX-Flovers-Device-Key."
 }

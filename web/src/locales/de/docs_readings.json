@@ -82,7 +82,8 @@
         "body": [
           "Ältere DIY-Skizzen verwenden den geheimen Authentifizierungsschlüssel des Kontos und den generierten Geräteschlüssel sowie gegebenenfalls die Geräte-ID.",
           "Universal-Boards verwenden individuell begrenzte Board-Anmeldeinformationen, die während der vom Eigentümer autorisierten Kopplung erstellt wurden. Legen Sie niemals ein mobiles Anmeldetoken oder ein Kontogeheimnis in einen Fabrik-QR ein.",
-          "Das Board sendet Messwerte und prüft die Backend-Konfiguration und Bewässerungsanfragen. Um diese Backend-gesteuerten Funktionen nutzen zu können, muss die Verbindung bestehen bleiben."
+          "Das Board sendet Messwerte und prüft die Backend-Konfiguration und Bewässerungsanfragen. Um diese Backend-gesteuerten Funktionen nutzen zu können, muss die Verbindung bestehen bleiben.",
+          "Ältere POST-Anfragen übertragen Zugangsdaten im JSON-Inhalt über HTTPS. Ältere GET-Anfragen verwenden die Header X-Flovers-Account-Secret und X-Flovers-Device-Key. Kontogeheimnisse und Gerätetoken dürfen niemals in URL-Abfrageparametern stehen. Gekoppelte Boards verwenden X-Flovers-Device-Token."
         ]
       },
       {

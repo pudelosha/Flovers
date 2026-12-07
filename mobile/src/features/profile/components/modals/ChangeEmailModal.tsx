@@ -47,8 +47,14 @@ export default function ChangeEmailModal({ visible, onClose, showToast }: Props)
         { new_email: newEmail.trim(), password: currentPassword },
         { auth: true },
       );
-      await updateUser({ email: res?.data?.email || newEmail.trim() }, session);
-      showToast(res?.message || t('profileModals.toasts.emailUpdated'), 'success');
+      if (session !== getAuthSessionId()) return;
+      if (res?.data?.confirmation_required) {
+        showToast(t('profileModals.toasts.emailConfirmationSent'), 'success');
+      } else {
+        // Continue supporting older backends until the security update is deployed.
+        await updateUser({ email: res?.data?.email || newEmail.trim() }, session);
+        showToast(res?.message || t('profileModals.toasts.emailUpdated'), 'success');
+      }
       onClose();
     } catch (e: any) {
       console.warn('Change email failed', e);
@@ -60,7 +66,9 @@ export default function ChangeEmailModal({ visible, onClose, showToast }: Props)
       showToast(
         unauthorized
           ? t('profile.toasts.unauthorizedLoginAgain')
-          : t('profileModals.toasts.couldNotChangeEmail'),
+          : e?.status === 429
+            ? t('profileModals.toasts.emailConfirmationRateLimited')
+            : t('profileModals.toasts.couldNotChangeEmail'),
         'error',
       );
     } finally {

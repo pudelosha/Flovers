@@ -20,10 +20,10 @@
       "sampleCodeHint": "{{deviceDetails}} → {{advanced}} → {{emailCode}}",
       "httpEndpoints": "Endpoint HTTP",
       "addReadingPost": "Aggiungi lettura (POST)",
-      "readReadingsGetPost": "Leggi letture (GET/POST)",
+      "readReadingsGetPost": "Leggi rilevamenti (GET)",
       "samplePayloads": "Payload di esempio",
       "addReadingBody": "Corpo aggiunta lettura",
-      "readRequestBody": "Corpo richiesta lettura",
+      "readRequestBody": "Richiesta di lettura (header e filtri)",
       "currentAuthSecret": "Segreto di autenticazione attuale",
       "showAuthSecret": "Mostra segreto di autenticazione",
       "hideAuthSecret": "Nascondi segreto di autenticazione",
@@ -34,7 +34,7 @@
       "rotateConfirmText": "La generazione di un nuovo segreto invaliderà quello attuale. Aggiorna successivamente la configurazione del dispositivo.",
       "rotate": "Ruota",
       "overview": "Aggiungi un dispositivo alla pianta e apri la configurazione dal menu del riquadro per impostare letture e pompa. In modalità DIY puoi ricevere il codice Arduino/ESP via email, inserire i dati Wi-Fi e caricarlo tramite USB. Il firmware universale compatibile userà QR e BLE per l’abbinamento.",
-      "authenticationInfo": "I dispositivi DIY precedenti condividono un segreto dell’account. Rigenerarlo invalida l’accesso di tutti questi dispositivi. I dispositivi abbinati usano credenziali individuali, mai mostrate qui."
+      "authenticationInfo": "I dispositivi DIY precedenti condividono un segreto dell’account. Rigenerarlo invalida l’accesso di tutti questi dispositivi. I dispositivi abbinati usano credenziali individuali, mai mostrate qui.\n\nLe richieste POST legacy inviano le credenziali nel corpo JSON tramite HTTPS. Le richieste GET legacy usano gli header X-Flovers-Account-Secret e X-Flovers-Device-Key. Non inserire mai segreti dell’account o token del dispositivo nei parametri URL. Le schede abbinate usano X-Flovers-Device-Token."
     },
     "deviceDetails": {
       "title": "Configurazione dispositivo",

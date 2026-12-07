@@ -77,7 +77,7 @@ def test_activate_account_invalid_token_returns_400(client):
 
     assert response.status_code == 400
     assert data["status"] == "error"
-    assert data["message"] == "Activation token is invalid or expired."
+    assert data["message"] == "Activation link is invalid or expired."
     assert user.is_active is False
 
 

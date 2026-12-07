@@ -1,5 +1,7 @@
+import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { bottomNavigationHeight } from "../../../shared/constants/layout";
 import React, { useState, useEffect, useCallback, useRef } from "react";
-import { View, StyleSheet, Platform, Linking, Pressable, Animated, Easing, useWindowDimensions, AnimatedView } from "../../../shared/theme/native";
+import { View, StyleSheet, Platform, Linking, Pressable, Animated, Easing, AnimatedView } from "../../../shared/theme/native";
 import { ScrollView } from "../../../shared/ui/HeaderScrollView";
 import { useIsFocused, useNavigation, useFocusEffect, useRoute } from "@react-navigation/native";
 import { Text } from "../../../shared/theme/native";
@@ -42,7 +44,8 @@ export default function ScannerScreen() {
   const { colors } = useAppTheme();
   
 
-  const { height: screenHeight } = useWindowDimensions();
+  const insets = useSafeAreaInsets();
+  const bottomSpacing = bottomNavigationHeight(insets.bottom) + 21;
   const isFocused = useIsFocused();
   const navigation = useNavigation<any>();
   const route = useRoute();
@@ -57,7 +60,7 @@ export default function ScannerScreen() {
   const [lastScanned, setLastScanned] = useState<string>("");
 
   // measured heights (below header)
-  const [contentHeight, setContentHeight] = useState(screenHeight);
+  const [contentHeight, setContentHeight] = useState(0);
   const [infoHeight, setInfoHeight] = useState(0);
 
   const device = useCameraDevice("back");
@@ -138,14 +141,14 @@ export default function ScannerScreen() {
 
   // ----- Dynamic camera frame height based on real layout -----
   const TOP_SPACER = 5;
-  const BOTTOM_SPACER = 130;
+  const BOTTOM_SPACER = bottomSpacing;
 
   const available =
     contentHeight - infoHeight - TOP_SPACER - BOTTOM_SPACER;
 
-  // min 200, expand if there's more room, cap a bit so it doesn't dominate huge screens
+  // Fill the measured viewport; retain scrolling on compact screens or with long translations.
   // The hidden upper strip sits behind the instruction card; keep at least 200dp visible.
-  const cameraHeight = Math.max(200, Math.min(available, 320)) + SCANNER_CAMERA_OVERLAP;
+  const cameraHeight = Math.max(200, available) + SCANNER_CAMERA_OVERLAP;
 
   return (
     <View style={{ flex: 1 }}>
@@ -243,6 +246,9 @@ export default function ScannerScreen() {
                     codeScanner={codeScanner}
                   />
                   <View style={styles.roundedMask} pointerEvents="none" />
+                  <View testID="scanner-aim-guide" pointerEvents="none" style={styles.aimArea}>
+                    <View style={styles.aimSquare} />
+                  </View>
                   <ScannerOverlay value={lastScanned} onClear={() => setLastScanned("")} />
                 </>
               ) : (

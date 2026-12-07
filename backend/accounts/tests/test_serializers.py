@@ -48,7 +48,7 @@ def test_register_serializer_creates_inactive_user():
 
 
 @pytest.mark.django_db
-def test_register_serializer_rejects_duplicate_email_case_insensitive():
+def test_register_serializer_checks_duplicate_email_on_save():
     User.objects.create_user(
         email="test@example.com",
         password="strong-password-123",
@@ -59,8 +59,11 @@ def test_register_serializer_rejects_duplicate_email_case_insensitive():
         "password": "strong-password-123",
     })
 
-    assert serializer.is_valid() is False
-    assert "email" in serializer.errors
+    assert serializer.is_valid()
+    from rest_framework.exceptions import ValidationError
+    with pytest.raises(ValidationError) as error:
+        serializer.save()
+    assert "email" in error.value.detail
 
 
 @pytest.mark.parametrize(

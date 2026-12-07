@@ -92,6 +92,8 @@ type RequestOpts = {
   accessToken?: string;
   responseType?: "blob";
   maxResponseBytes?: number;
+  // Legacy feed authentication uses headers, never URL query parameters.
+  legacyDeviceAuth?: { secret: string; deviceKey: string };
 };
 
 function isAbortError(e: any) {
@@ -236,6 +238,11 @@ async function requestInternal<T>(
   };
   const url = `${API_BASE_NORM}${path}`;
   const requestToken = inMemoryToken;
+
+  if (opts.legacyDeviceAuth) {
+    headers["X-Flovers-Account-Secret"] = opts.legacyDeviceAuth.secret;
+    headers["X-Flovers-Device-Key"] = opts.legacyDeviceAuth.deviceKey;
+  }
 
   if (opts.accessToken) {
     headers.Authorization = `Bearer ${opts.accessToken}`;

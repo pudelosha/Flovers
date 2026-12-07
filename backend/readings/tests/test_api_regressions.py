@@ -95,9 +95,9 @@ def test_legacy_foreign_plant_device_cannot_use_hardware_api(endpoint):
 
 def test_legacy_foreign_plant_device_cannot_read_feed():
     user, device = malformed_legacy_device()
-    response = APIClient().get(reverse("feed"), {
-        "secret": "legacy-secret", "device_key": device.device_key,
-    })
+    response = APIClient().get(reverse("feed"),
+                               HTTP_X_FLOVERS_ACCOUNT_SECRET="legacy-secret",
+                               HTTP_X_FLOVERS_DEVICE_KEY=device.device_key)
     assert response.status_code == 404
 
 

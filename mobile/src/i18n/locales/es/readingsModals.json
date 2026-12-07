@@ -20,10 +20,10 @@
       "sampleCodeHint": "{{deviceDetails}} → {{advanced}} → {{emailCode}}",
       "httpEndpoints": "Endpoints HTTP",
       "addReadingPost": "Añadir lectura (POST)",
-      "readReadingsGetPost": "Leer lecturas (GET/POST)",
+      "readReadingsGetPost": "Obtener lecturas (GET)",
       "samplePayloads": "Cargas útiles de ejemplo",
       "addReadingBody": "Cuerpo para añadir lectura",
-      "readRequestBody": "Cuerpo de la solicitud de lectura",
+      "readRequestBody": "Solicitud de lectura (cabeceras y filtros)",
       "currentAuthSecret": "Secreto de autenticación actual",
       "showAuthSecret": "Mostrar secreto de autenticación",
       "hideAuthSecret": "Ocultar secreto de autenticación",
@@ -34,7 +34,7 @@
       "rotateConfirmText": "Generar un nuevo secreto invalidará el actual. Actualiza la configuración de tu dispositivo después.",
       "rotate": "Rotar",
       "overview": "Añade un dispositivo a tu planta y abre su configuración desde el menú de la tarjeta para ajustar lecturas y bomba. En modo DIY puedes recibir código Arduino/ESP por email, introducir los datos Wi-Fi y cargarlo por USB. El firmware universal compatible usará vinculación QR y BLE.",
-      "authenticationInfo": "Los dispositivos DIY antiguos comparten un secreto de la cuenta. Renovarlo invalida el acceso de todos ellos. Los dispositivos vinculados usan credenciales individuales que nunca se muestran aquí."
+      "authenticationInfo": "Los dispositivos DIY antiguos comparten un secreto de la cuenta. Renovarlo invalida el acceso de todos ellos. Los dispositivos vinculados usan credenciales individuales que nunca se muestran aquí.\n\nLas solicitudes POST heredadas envían las credenciales en el cuerpo JSON mediante HTTPS. Las solicitudes GET heredadas usan las cabeceras X-Flovers-Account-Secret y X-Flovers-Device-Key. Nunca incluyas secretos de la cuenta ni tokens del dispositivo en los parámetros URL. Las placas vinculadas usan X-Flovers-Device-Token."
     },
     "deviceDetails": {
       "title": "Configuración del dispositivo",

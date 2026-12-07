@@ -117,7 +117,8 @@
     "title": "Pobieranie odczytów: GET feed",
     "desc": [
       "Adres feed zwraca ostatnie zapisane odczyty urządzenia.",
-      "Możesz go użyć do diagnostyki lub w integracji, która potrzebuje tylko pobrać aktualne wartości."
+      "Możesz go użyć do diagnostyki lub w integracji, która potrzebuje tylko pobrać aktualne wartości.",
+      "Starsze żądania POST przesyłają dane uwierzytelniające w treści JSON przez HTTPS. Starsze żądania GET używają nagłówków X-Flovers-Account-Secret i X-Flovers-Device-Key. Nie umieszczaj sekretów konta ani tokenów urządzeń w parametrach adresu URL. Sparowane płytki używają X-Flovers-Device-Token."
     ],
     "exampleRequest": "Przykładowe żądanie",
     "exampleResponse": "Przykładowa odpowiedź"

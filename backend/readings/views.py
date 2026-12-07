@@ -1,4 +1,5 @@
 import secrets
+from django.views.decorators.cache import never_cache
 import logging
 
 from django.conf import settings
@@ -304,6 +305,10 @@ class ReadingDeviceViewSet(viewsets.ModelViewSet):
             f"  Ingest: {settings.SITE_URL}/readings/ingest/",
             f"  Feed:   {settings.SITE_URL}/readings/feed/",
             "",
+            "Feed GET authentication headers (never put secrets in the URL):",
+            "  X-Flovers-Account-Secret: ACCOUNT_SECRET",
+            "  X-Flovers-Device-Key: DEVICE_KEY",
+            "",
             "Sample Ingest JSON:",
             '{ "secret": "SECRET", "device_id": ID, "device_key": "KEY", "metrics": { "temperature": 22.8 } }',
         ]
@@ -358,11 +363,15 @@ def device_setup(request):
                     },
                 },
                 "read": {
-                    "secret": "ACCOUNT_SECRET",
-                    "device_key": "AB12CD34",
                     "from": "2025-10-30T00:00:00Z",
                     "to": "2025-10-31T23:59:59Z",
                     "limit": 200,
+                },
+            },
+            "sample_headers": {
+                "read": {
+                    "X-Flovers-Account-Secret": "ACCOUNT_SECRET",
+                    "X-Flovers-Device-Key": "AB12CD34",
                 },
             },
             "secret": secret,
@@ -651,14 +660,17 @@ def pump_complete(request):
     return Response(result)
 
 
+@never_cache
 @device_request_atomic
 @api_view(["GET"])
 @permission_classes([permissions.AllowAny])
 @throttle_classes([AnonRateThrottle, FeedPerDeviceThrottle])
 def feed(request):
     """
-    Query: ?secret=...&device_key=AB12CD34[&device_id=123][&from=ISO][&to=ISO]
-    (device_id optional — device_key + secret is sufficient)
+    Legacy headers: X-Flovers-Account-Secret and X-Flovers-Device-Key.
+    Paired hardware: X-Flovers-Device-Token.
+    Optional non-secret query filters: device_id, from, to.
+    Account secrets and device tokens in URLs are rejected, on every IoT route.
 
     Returns only the latest reading (as an array with at most one item).
     """

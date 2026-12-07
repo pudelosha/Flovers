@@ -133,6 +133,17 @@ function enterPasswords(view: ReturnType<typeof render>, first: string, second =
   const fields = view.UNSAFE_getAllByType(TextInput);
   fireEvent.changeText(fields[0], first); fireEvent.changeText(fields[1], second);
 }
+
+it('shows password-policy errors without losing the reset form or navigating', async () => {
+  mockParams = { uid: 'uid', token: 'token' };
+  mockReset.mockRejectedValue(new ApiError(400, { message: 'Password reset failed.', errors: { new_password: ['Choose a less common password.'] } }));
+  const navigation = { navigate: jest.fn() };
+  const view = render(<ResetPasswordScreen navigation={navigation} />);
+  enterPasswords(view, 'password123');
+  await act(async () => { fireEvent.press(view.getByText('resetPassword.changePassword')); });
+  expect(view.getByRole('alert').props.children).toBe('Choose a less common password.');
+  expect(navigation.navigate).not.toHaveBeenCalled();
+});
 it.each(['missing-link', 'too-short', 'mismatch'])('blocks password reset with %s', invalid => {
   mockParams = invalid === 'missing-link' ? {} : { uid: 'uid', token: 'token' };
   const view = render(<ResetPasswordScreen navigation={{ navigate: jest.fn() }} />);

@@ -20,10 +20,10 @@
       "sampleCodeHint": "{{deviceDetails}} → {{advanced}} → {{emailCode}}",
       "httpEndpoints": "Endpoints HTTP",
       "addReadingPost": "Adicionar leitura (POST)",
-      "readReadingsGetPost": "Ler leituras (GET/POST)",
+      "readReadingsGetPost": "Obter leituras (GET)",
       "samplePayloads": "Payloads de exemplo",
       "addReadingBody": "Corpo para adicionar leitura",
-      "readRequestBody": "Corpo da solicitação de leitura",
+      "readRequestBody": "Pedido de leitura (cabeçalhos e filtros)",
       "currentAuthSecret": "Segredo de autenticação atual",
       "showAuthSecret": "Mostrar segredo de autenticação",
       "hideAuthSecret": "Ocultar segredo de autenticação",
@@ -34,7 +34,7 @@
       "rotateConfirmText": "Gerar um novo segredo invalidará o atual. Atualize a configuração do seu dispositivo depois.",
       "rotate": "Rotacionar",
       "overview": "Adicione um dispositivo à planta e abra a configuração no menu do cartão para ajustar leituras e bomba. No modo DIY pode receber código Arduino/ESP por email, inserir os dados Wi-Fi e carregá-lo por USB. O firmware universal compatível usará emparelhamento QR e BLE.",
-      "authenticationInfo": "Os dispositivos DIY antigos partilham um segredo da conta. Renovar o segredo invalida o acesso de todos eles. Os dispositivos emparelhados usam credenciais individuais que nunca são mostradas aqui."
+      "authenticationInfo": "Os dispositivos DIY antigos partilham um segredo da conta. Renovar o segredo invalida o acesso de todos eles. Os dispositivos emparelhados usam credenciais individuais que nunca são mostradas aqui.\n\nOs pedidos POST antigos enviam as credenciais no corpo JSON por HTTPS. Os pedidos GET antigos usam os cabeçalhos X-Flovers-Account-Secret e X-Flovers-Device-Key. Nunca coloques segredos da conta nem tokens do dispositivo nos parâmetros URL. As placas emparelhadas usam X-Flovers-Device-Token."
     },
     "deviceDetails": {
       "title": "Configuração do dispositivo",

@@ -115,7 +115,6 @@ export default function DeviceDetailsModal({
         onClose={onClose}
         closeLabel={tr('readingsModals.common.close', 'Close')}
         scrollable={false}
-        closeButtonRight={8}
       >
         <ScrollView
           keyboardDismissMode="on-drag"

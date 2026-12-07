@@ -15,7 +15,8 @@
         "body": [
           "O primeiro bloco contém um botão Digitalizar uma planta de largura total e um campo de pesquisa de largura total. O reconhecimento oferece até três definições de candidatos em uma foto.",
           "As plantas populares aparecem abaixo em uma grade de imagens de duas colunas. Tocar em uma planta popular a seleciona e abre os detalhes de definição na etapa 2.",
-          "Selecionar um resultado de pesquisa seleciona a definição, mas permanece na etapa 1; pressione Próximo para continuar. Vincular uma definição é opcional."
+          "Selecionar um resultado de pesquisa seleciona a definição, mas permanece na etapa 1; pressione Próximo para continuar. Vincular uma definição é opcional.",
+          "O reconhecimento aceita uma única imagem estática JPEG, PNG ou WebP até 5 MB e 20 megapíxeis. A aplicação reduz as fotografias recém-selecionadas antes de as enviar. Cada conta pode fazer cinco tentativas por minuto e 30 por hora. Se o serviço estiver ocupado ou demorar demasiado, espera um pouco e tenta novamente. As imagens são processadas temporariamente e não são guardadas como fotografias da planta ou do diário."
         ]
       },
       {
