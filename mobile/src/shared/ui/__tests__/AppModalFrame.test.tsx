@@ -1,5 +1,5 @@
-import React from "react";
-import { ScrollView, StyleSheet, Text, View } from "react-native";
+import React, { useState } from "react";
+import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
 import { fireEvent, render, within } from "@testing-library/react-native";
 import AppModalFrame, { appModalStyles } from "../AppModalFrame";
 import AppModalHost from "../AppModalHost";
@@ -26,7 +26,11 @@ it.each([
   expect(panel.borderRadius).toBe(0); expect(glass.borderRadius).toBe(0);
   const scroll = view.UNSAFE_getByType(ScrollView);
   const content = StyleSheet.flatten(scroll.props.contentContainerStyle);
-  expect(content.paddingTop).toBe(44); expect(content.paddingBottom).toBe(20);
+  expect(content.paddingTop).toBe(44); expect(content.paddingBottom).toBe(44);
+  expect(content.justifyContent).toBe("center");
+  expect(content.flexShrink).toBe(0);
+  expect(content.height).toBeUndefined(); expect(content.maxHeight).toBeUndefined();
+  expect(content.flex).toBeUndefined();
   expect(content.flexGrow).toBe(1); expect(scroll.props.nestedScrollEnabled).toBe(true);
   expect(within(scroll).getByText("Save changes")).toBeTruthy();
   expect(within(scroll).queryByTestId("app-modal-close")).toBeNull();
@@ -60,6 +64,60 @@ it("centers a short confirmation with symmetric spacing and supports specialized
   expect(view.UNSAFE_getAllByType(ScrollView)).toHaveLength(1);
   expect(view.getByTestId("camera-form").props.scrollEnabled).toBe(false);
   expect(within(view.getByTestId("camera-form")).queryByTestId("app-modal-close")).toBeNull();
+});
+
+it("applies the same adaptive alignment to ordinary, sharing and self-scrolling forms", () => {
+  const view = render(<AppModalFrame visible title="Add location" onClose={jest.fn()}><Text>Name</Text></AppModalFrame>);
+  const automatic = StyleSheet.flatten(view.UNSAFE_getByType(ScrollView).props.contentContainerStyle);
+  expect(automatic).toMatchObject({ flexGrow: 1, flexShrink: 0, justifyContent: "center", paddingTop: 44, paddingBottom: 44 });
+  view.rerender(<AppModalFrame visible sharingLayout title="Share plants" onClose={jest.fn()}><Text>Contacts</Text></AppModalFrame>);
+  expect(StyleSheet.flatten(view.UNSAFE_getByType(ScrollView).props.contentContainerStyle)).toEqual(automatic);
+  view.rerender(<AppModalFrame visible scrollable={false} onClose={jest.fn()}>
+    <ScrollView style={appModalStyles.scroll} contentContainerStyle={appModalStyles.scrollContent}><Text>Device settings</Text></ScrollView>
+  </AppModalFrame>);
+  expect(StyleSheet.flatten(view.UNSAFE_getByType(ScrollView).props.contentContainerStyle)).toEqual(automatic);
+});
+
+it("keeps controls mounted and X fixed when a form grows, shrinks or its viewport changes", () => {
+  const close = jest.fn();
+  function Form({ height }: { height: number }) {
+    const [expanded, setExpanded] = useState(false);
+    const [name, setName] = useState('');
+    return <View style={{ height }}>
+      <AppModalFrame visible title="Add device" onClose={close}>
+        <TextInput testID="device-name" value={name} onChangeText={setName} />
+        <Pressable onPress={() => setExpanded(value => !value)}><Text>Choose plant</Text></Pressable>
+        {expanded && Array.from({ length: 30 }, (_, index) => <Text key={index}>Plant {index}</Text>)}
+        <Pressable onPress={close}><Text>Save device</Text></Pressable>
+      </AppModalFrame>
+    </View>;
+  }
+  const view = render(<Form height={932} />);
+  fireEvent.changeText(view.getByTestId('device-name'), 'Bedroom sensor');
+  const closeStyle = StyleSheet.flatten(view.getByTestId('app-modal-close').props.style);
+  fireEvent.press(view.getByText('Choose plant'));
+  view.rerender(<Form height={420} />);
+  const scroll = view.UNSAFE_getByType(ScrollView);
+  expect(within(scroll).getByText('Plant 0')).toBeTruthy();
+  expect(within(scroll).getByText('Plant 29')).toBeTruthy();
+  expect(within(scroll).getByText('Save device')).toBeTruthy();
+  expect(view.getByTestId('device-name').props.value).toBe('Bedroom sensor');
+  fireEvent.scroll(scroll, { nativeEvent: { contentOffset: { x: 0, y: 1200 } } });
+  expect(StyleSheet.flatten(view.getByTestId('app-modal-close').props.style)).toEqual(closeStyle);
+  fireEvent.press(view.getByText('Choose plant'));
+  view.rerender(<Form height={932} />);
+  expect(view.queryByText('Plant 0')).toBeNull();
+  expect(view.getByTestId('device-name').props.value).toBe('Bedroom sensor');
+  expect(close).not.toHaveBeenCalled();
+  fireEvent.press(view.getByText('Save device'));
+  expect(close).toHaveBeenCalledTimes(1);
+});
+
+it("keeps an explicit top-aligned photo workspace without moving the fixed close button", () => {
+  const view = render(<AppModalFrame visible centerContent={false} title="Gallery" onClose={jest.fn()}><Text>Full photo</Text></AppModalFrame>);
+  expect(StyleSheet.flatten(view.UNSAFE_getByType(ScrollView).props.contentContainerStyle)).toMatchObject({ flexGrow: 1, flexShrink: 0, justifyContent: 'flex-start', paddingTop: 44 });
+  expect(within(view.UNSAFE_getByType(ScrollView)).queryByTestId('app-modal-close')).toBeNull();
+  expect(view.getByTestId('app-modal-close')).toBeTruthy();
 });
 
 

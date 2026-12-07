@@ -382,7 +382,7 @@ export default function PlantScannerModal({ visible, onClose, onPlantDetected }:
           style={appModalStyles.scroll}
           ref={scrollRef}
           keyboardShouldPersistTaps="handled"
-          contentContainerStyle={[styles.scrollContent, appModalStyles.scrollContent]}
+          contentContainerStyle={[styles.scrollContent, appModalStyles.scrollContent, appModalStyles.topContent]}
           showsVerticalScrollIndicator={false}
         >
           <Text

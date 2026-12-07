@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { Keyboard, Platform, Pressable, StyleSheet, Text, TextInput, View } from "../../../../shared/theme/native";
 import MaterialCommunityIcons from "../../../../shared/theme/Icon";
 import { useTranslation } from "react-i18next";
-import AppModalFrame from "../../../../shared/ui/AppModalFrame";
+import AppModalFrame, { appModalStyles } from "../../../../shared/ui/AppModalFrame";
 import { useSettings } from "../../../../app/providers/SettingsProvider";
 import { postponeReminderTask } from "../../../../api/services/reminders.service";
 
@@ -116,12 +116,12 @@ export default function PostponeTaskModal({ visible, task, onClose, onSaved, onC
         </Pressable>}
       </View>}
       {!!error && <Text accessibilityRole="alert" style={s.error}>{error}</Text>}
-      <View style={s.row}>
-        <Pressable accessibilityRole="button" disabled={working} style={[s.button,s.half]} onPress={close}>
+      <View style={[s.row, appModalStyles.actionRow]}>
+        <Pressable accessibilityRole="button" disabled={working} style={[s.button,appModalStyles.actionButton]} onPress={close}>
           <Text style={s.buttonText}>{t("homeModals.common.cancel",{defaultValue:"Cancel"})}</Text>
         </Pressable>
         <Pressable accessibilityRole="button" disabled={!valid || working} accessibilityState={{disabled:!valid || working}}
-          style={[s.button,s.half,s.primary,(!valid || working) && s.disabled]} onPress={submit}>
+          style={[s.button,appModalStyles.actionButton,s.primary,(!valid || working) && s.disabled]} onPress={submit}>
           <Text style={s.buttonText}>{t("homeModals.postpone.save",{defaultValue:"Postpone"})}</Text>
         </Pressable>
       </View>
@@ -134,7 +134,7 @@ const s=StyleSheet.create({
  row:{flexDirection:"row",gap:10},button:{borderRadius:16,paddingVertical:12,paddingHorizontal:14,
  backgroundColor:"rgba(255,255,255,0.14)",alignItems:"center",justifyContent:"center"},
  buttonText:{color:"#FFFFFF",fontWeight:"800",fontSize:14,textAlign:"center",flexShrink:1},
- half:{flex:1,minWidth:0},shortcut:{flex:1,minWidth:0,paddingHorizontal:6},primary:{backgroundColor:"#0B7285"},disabled:{opacity:0.4},
+ shortcut:{flex:1,minWidth:0,paddingHorizontal:6},primary:{backgroundColor:"#0B7285"},disabled:{opacity:0.4},
  dateField:{flexDirection:"row",alignItems:"center",borderRadius:16,backgroundColor:"rgba(255,255,255,0.12)",paddingHorizontal:12},
  input:{flex:1,minWidth:0,color:"#FFFFFF",fontSize:15,paddingVertical:12},calendar:{width:40,height:44,alignItems:"center",justifyContent:"center"},
  error:{color:"#FFAAAA",fontSize:14,lineHeight:20},

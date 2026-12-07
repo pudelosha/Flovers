@@ -1,7 +1,7 @@
 import React,{useCallback,useEffect,useRef,useState} from "react";
 import {View,Text,Pressable,StyleSheet} from "../../../../shared/theme/native";
 import {useTranslation} from "react-i18next";
-import AppModalFrame from "../../../../shared/ui/AppModalFrame";
+import AppModalFrame, { appModalStyles } from "../../../../shared/ui/AppModalFrame";
 import {undoReminderTask} from "../../../../api/services/reminders.service";
 import type {TaskHistoryItem} from "../../types/task-history.types";
 
@@ -33,7 +33,7 @@ export default function UndoTaskCompletionModal({visible,item,onClose,onSaved,on
    <Text style={s.plant}>{item?.plant}</Text>
    <Text style={s.text}>{t("taskHistory.undo.description",{defaultValue:"Reopen this task with its original due date and remove the unchanged next task created by its completion. The reminder stays unchanged. Any XP awarded is reversed for the person who completed it. The completion note is removed and the earlier task note is restored. Already delivered notifications cannot be recalled."})}</Text>
    {!!error && <Text accessibilityRole="alert" style={s.error}>{error}</Text>}
-   <View style={s.row}>
+   <View style={[s.row, appModalStyles.actionRow]}>
     <Pressable accessibilityRole="button" disabled={busy} style={s.button} onPress={close}>
      <Text style={s.buttonText}>{t("taskHistoryModals.common.cancel",{defaultValue:"Cancel"})}</Text>
     </Pressable>
@@ -47,5 +47,5 @@ export default function UndoTaskCompletionModal({visible,item,onClose,onSaved,on
 }
 const s=StyleSheet.create({content:{marginHorizontal:16,gap:18},plant:{color:"#FFFFFF",fontSize:16,fontWeight:"800"},
  text:{color:"#FFFFFF",fontSize:14,lineHeight:21},error:{color:"#FFAAAA",fontSize:14},row:{flexDirection:"row",gap:10},
- button:{flex:1,minWidth:0,minHeight:44,borderRadius:16,paddingVertical:12,paddingHorizontal:14,backgroundColor:"rgba(255,255,255,0.14)",alignItems:"center",justifyContent:"center"},
+ button:{...appModalStyles.actionButton,minHeight:44,borderRadius:16,paddingVertical:12,paddingHorizontal:14,backgroundColor:"rgba(255,255,255,0.14)",alignItems:"center",justifyContent:"center"},
  primary:{backgroundColor:"#0B7285"},disabled:{opacity:0.4},buttonText:{color:"#FFFFFF",fontSize:14,fontWeight:"800",textAlign:"center",flexShrink:1}});

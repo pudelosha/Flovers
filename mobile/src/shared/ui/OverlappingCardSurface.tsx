@@ -2,6 +2,7 @@ import React from 'react';
 import { StyleSheet } from '../theme/native';
 import LinearGradient from '../theme/Gradient';
 import { useAppTheme } from '../theme/ThemeContext';
+import { themeColor } from '../theme/palette';
 
 /** Lighter upper surface for a panel overlapping a standard glass card. */
 export default function OverlappingCardSurface({
@@ -17,7 +18,7 @@ export default function OverlappingCardSurface({
       pointerEvents="none"
       colors={
         isLight
-          ? [colors.surfaceAlt, colors.surface]
+          ? [themeColor('rgba(255,255,255,0.14)', 'background', true), colors.surface]
           : ['rgba(255,255,255,0.12)', 'rgba(255,255,255,0.10)']
       }
       start={{ x: 0, y: 0.5 }}

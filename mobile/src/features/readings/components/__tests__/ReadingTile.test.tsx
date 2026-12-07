@@ -107,7 +107,7 @@ it('retains the two-section layout with light-theme surfaces', () => {
     </ThemeContext.Provider>,
   );
   expect(view.getByTestId('device-readings-surface').props.colors).toEqual([
-    LIGHT_COLORS.surfaceAlt,
+    'rgba(15,115,85,0.091)',
     LIGHT_COLORS.surface,
   ]);
   expect(view.getByTestId('device-pump-section')).toBeTruthy();

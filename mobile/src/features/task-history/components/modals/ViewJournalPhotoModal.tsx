@@ -267,6 +267,7 @@ export default function ViewJournalPhotoModal({
           t('taskHistory.photo.gallery', { defaultValue: 'Gallery' }),
         )}
         onClose={onClose}
+        centerContent={false}
         fullScreen
         loading={initialLoading}
       >
