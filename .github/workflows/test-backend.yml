@@ -46,7 +46,17 @@ jobs:
           --health-interval 5s
           --health-timeout 5s
           --health-retries 12
+      redis:
+        image: redis:7-alpine
+        ports:
+          - 6379:6379
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
     env:
+      CI_THROTTLE_REDIS_URL: redis://127.0.0.1:6379/2
       DJANGO_SETTINGS_MODULE: app.ci_settings
       CI_DATABASE_URL: postgres://flovers_ci:flovers_ci@127.0.0.1:5432/flovers_ci
     defaults:

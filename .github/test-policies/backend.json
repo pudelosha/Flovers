@@ -44,6 +44,11 @@
     "readings.tests.test_manufacturing::test_competing_batch_requests_allocate_once",
     "readings.tests.test_manufacturing::test_manufactured_board_competing_claims_have_one_winner",
     "profiles.tests.test_public_support_concurrency::test_only_one_parallel_submission_can_take_the_last_allowance[sender]",
-    "profiles.tests.test_public_support_concurrency::test_only_one_parallel_submission_can_take_the_last_allowance[inbox]"
+    "profiles.tests.test_public_support_concurrency::test_only_one_parallel_submission_can_take_the_last_allowance[inbox]",
+    "core.tests.test_admin_login_concurrency::test_only_one_worker_can_take_the_last_admin_login_allowance[identity]",
+    "core.tests.test_admin_login_concurrency::test_only_one_worker_can_take_the_last_admin_login_allowance[ip]",
+    "core.tests.test_shared_throttle_redis::test_two_api_worker_processes_share_the_same_redis_allowance[user]",
+    "core.tests.test_shared_throttle_redis::test_two_api_worker_processes_share_the_same_redis_allowance[anon]",
+    "core.tests.test_shared_throttle_redis::test_shared_cache_outage_cannot_fall_back_to_per_worker_allowances"
   ]
 }

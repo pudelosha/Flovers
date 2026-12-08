@@ -15,7 +15,51 @@ Copy the relevant entries from `backend.production.env.example` into the existin
 
 Keep the production runtime environment file restricted to mode `0600`, and preserve its signing keys across deployments. Web, worker and Beat must receive the same configured values.
 
-`EMAIL_TIMEOUT` defaults to 30 seconds and accepts 1â€“120 seconds, keeping an individual SMTP operation bounded below the notification delivery lease. Configure `THROTTLE_CACHE_URL` to a shared Redis database, such as `redis://redis:6379/2`, for all web workers. Its database must be distinct from Celery's broker/result databases. Without it, Django's local memory cache applies quotas separately in each process; DRF throttles also use non-atomic cache operations and are not a strict distributed admission limit.
+`EMAIL_TIMEOUT` defaults to 30 seconds and accepts 1?120 seconds, keeping an individual SMTP operation bounded below the notification delivery lease.
+
+Production API throttles now require a shared Redis cache. With `THROTTLE_CACHE_URL`
+unset, production selects `redis://redis:6379/2`; set an explicit `redis://` or
+`rediss://` URL with a database number for a different topology. An explicitly
+empty/invalid URL aborts startup instead of silently falling back to one counter
+per web worker. The cache database must be separate from Celery's broker/result
+databases; matching host, port and database configurations are rejected. Verify
+separation manually if DNS aliases refer to the same Redis server. Do not clear
+this database operationally: that resets API allowances. Connection/read timeouts
+are bounded to two seconds; Redis failure rejects affected API requests rather
+than using a local fallback. Existing API rates, user/device scopes and response
+formats stay unchanged. Local development/tests may use local-memory caches.
+
+Shared Redis fixes per-worker quota multiplication, but DRF's existing cache
+read/update throttles remain approximate under simultaneous requests. They are
+not a strict distributed admission lock. Account email, recognition and admin
+login protections use separate database-backed atomic admission budgets.
+
+## Admin login attempt limits
+
+Admin form POSTs allow 20 attempts per client IP and 10 attempts per normalized
+login identity in a 15-minute fixed window, including successful submissions.
+Known and unknown identities receive the same limits and generic HTTP 429 reply,
+with `Retry-After: 900` and `Cache-Control: no-store`. Counters expire logically
+on the next attempt after the window; no permanent account lock or automatic
+reset on successful login is introduced. Existing authenticated admin sessions
+remain usable. GETs and CSRF-rejected requests do not spend login allowances.
+
+The existing `AccountRateLimit` table stores HMAC identities and serializes
+concurrent attempts across web processes. Cache clears/restarts do not reset
+these limits. Database admission errors return a generic HTTP 503 without
+attempting password verification. The existing CSRF checks and staff/session
+requirements remain in force. Correct `TRUSTED_PROXY_CIDRS` configuration is
+required to distinguish actual clients behind a reverse proxy; otherwise the
+proxy's address shares one IP allowance. Passwords are never stored in counters.
+A targeted attempt flood can temporarily exhaust an identity's allowance; wait
+for the 15-minute window rather than restarting services or disabling limits.
+
+Release this as a backend-only change, with no new migration or mobile build.
+Before release, verify Redis database 2 (or the explicit dedicated replacement)
+is reachable by every web worker and that no empty `THROTTLE_CACHE_URL` overrides
+the production default. Existing runtime signing keys must remain unchanged.
+The backend CI lane includes disposable PostgreSQL 16/Redis 7 and requires the
+admin concurrency and separate-process API throttle regressions to pass.
 
 The Docker build context excludes `.env` files and the `secrets` directory. Mount credentials at runtime, preserve restrictive permissions and keep secrets outside the repository. Existing images may still contain previously copied credentials; rebuild and rotate any credentials that were exposed.
 
