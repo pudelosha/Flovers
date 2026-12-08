@@ -33,7 +33,7 @@ def test_push_unregister_requires_authentication():
 
 
 @pytest.mark.django_db
-def test_public_contact_sends_to_support_and_requested_sender_without_user():
+def test_public_contact_sends_only_to_support_even_when_a_legacy_client_requests_a_copy():
     payload = {"email": "visitor@example.com", "subject": "Question", "message": "How can I start?",
                "copy_to_user": True, "lang": "pl", "website": ""}
     with patch("profiles.views_support.send_templated_email") as send:
@@ -42,11 +42,11 @@ def test_public_contact_sends_to_support_and_requested_sender_without_user():
     message = SupportMessage.objects.get()
     assert message.user_id is None and message.user_email == payload["email"]
     assert message.body == payload["message"]
-    assert send.call_count == 2
+    assert message.copy_to_user is False
+    assert send.call_count == 1
     assert send.call_args_list[0].kwargs["reply_to"] == [payload["email"]]
-    assert send.call_args_list[1].kwargs["to_email"] == payload["email"]
-    assert send.call_args_list[1].kwargs["lang"] == "pl"
-    assert send.call_args_list[1].kwargs["context"]["message"] == payload["message"]
+    assert send.call_args.kwargs["to_email"] != payload["email"]
+    assert send.call_args.kwargs["context"]["message"] == payload["message"]
 
 
 @pytest.mark.django_db

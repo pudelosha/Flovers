@@ -83,6 +83,13 @@ test('public footer pages and store availability', async ({ page }) => {
   }
   await expect(page.locator('#contact-email')).toBeVisible();
   await expect(page.locator('#contact-email')).toHaveAttribute('type', 'email');
+  // Public contact never offers unverified email copies. Check the real form
+  // without submitting messages or fabricating API responses in the smoke lane.
+  await expect(page.locator('form').getByRole('checkbox')).toHaveCount(0);
+  for (const [id, limit] of [['contact-email', '254'], ['contact-subject', '200'], ['contact-message', '5000']]) {
+    await expect(page.locator(`#${id}`)).toBeVisible();
+    await expect(page.locator(`#${id}`)).toHaveAttribute('maxlength', limit);
+  }
 });
 
 test('responsive layout keeps navigation and content inside viewport', async ({ page }, testInfo) => {

@@ -99,6 +99,34 @@ environment and exact-main CI gates. Existing running configuration is still
 validated first; previous configuration/images are recorded for recovery. No
 live environment file is edited in preparation and FULL behavior is unchanged.
 
+## Public website support delivery
+
+The anonymous contact form delivers only to the configured support inbox. Its
+supplied sender address is unverified and is used only for a reply-to address and
+the support record. It is never a delivery destination. Legacy `copy_to_user`
+inputs are ignored, including when a submitter supplies an authenticated token
+to the public endpoint. The website no longer offers the public copy checkbox.
+Authenticated in-app Contact support and Report bug keep their existing optional
+copy to the account's own address; request payloads cannot replace that address.
+
+Admission uses the existing database-backed `AccountRateLimit` table, with HMAC
+identifiers, ordered row locks and namespaces separate from account email limits:
+5 submissions per hour and 20 per day per IP; 5 per hour and 10 per day per claimed
+sender address; and 50 per hour and 200 per day across the public inbox. These are
+fixed windows anchored at first use. Sender and inbox counters are reserved
+together before persistence/delivery. Invalid forms and honeypots spend only the
+IP allowance. SMTP failures still spend the allowance to bound retries. Limits
+survive process changes/cache clears; storage errors fail closed with HTTP 503.
+HTTP 429 includes a generic localized response and a conservative one-hour retry
+hint. A daily allowance may remain exhausted after that hint.
+
+This change needs backend deployment and website publication, with the backend
+first so older public forms cannot request copies during rollout. It adds no
+migration and requires no mobile update. The claimed email is not account
+ownership proof: external account-deletion requests still require independent
+ownership verification before any action. No automated account deletion is
+performed by this contact endpoint.
+
 ## Owner-approved production deployment
 
 Backend and website publication now require explicit owner dispatch on `main`, an exact revision/confirmation, successful component CI, and a protected environment review. Merging or pushing does not start production deployment. The workflows fail closed until separately approved environment protection and host prerequisites exist.

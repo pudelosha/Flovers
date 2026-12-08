@@ -128,7 +128,6 @@ REST_FRAMEWORK = {
         "feed_per_device": "120/hour",
         "pump_poll_per_device": "120/hour",
         "pump_complete_per_device": "120/hour",
-        "public_contact": "5/hour",
         "contact_invitation_hour": "20/hour",
         "contact_invitation_day": "100/day",
         "plant_sharing_write": "20/min",
