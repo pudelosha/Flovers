@@ -5,12 +5,12 @@ import * as Keychain from "react-native-keychain";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { AuthContext, AuthProvider } from "../AuthContext";
 import { getAuthSessionId } from "../../../api/client";
-import { bootstrapAuth, loginUser } from "../../../api/services/auth.service";
+import { bootstrapAuth, loginUser, revokeRefreshToken } from "../../../api/services/auth.service";
 import { unregisterPushNotifications } from "../../../api/services/push.service";
 
 jest.mock("../../../api/services/auth.service", () => ({
   ...jest.requireActual("../../../api/services/auth.service"),
-  bootstrapAuth: jest.fn(), loginUser: jest.fn(),
+  bootstrapAuth: jest.fn(), loginUser: jest.fn(), revokeRefreshToken: jest.fn(async () => undefined),
 }));
 jest.mock("../../../api/services/push.service", () => ({
   stopPushNotifications: jest.fn(), unregisterPushNotifications: jest.fn(async () => undefined),
@@ -25,6 +25,7 @@ function Probe() {
 const mockedBootstrap = bootstrapAuth as jest.Mock;
 const mockedLogin = loginUser as jest.Mock;
 const mockedUnregister = unregisterPushNotifications as jest.Mock;
+const mockedRevoke = revokeRefreshToken as jest.Mock;
 const readStored = jest.requireActual("../../../api/services/auth.service").bootstrapAuth;
 function deferred<T>() {
   let resolve!: (value: T) => void;
@@ -42,6 +43,7 @@ describe("AuthProvider session lifecycle", () => {
     mockedBootstrap.mockReset().mockResolvedValue({ access: null, refresh: null, user: null });
     mockedLogin.mockReset();
     mockedUnregister.mockReset().mockResolvedValue(undefined);
+    mockedRevoke.mockReset().mockResolvedValue(undefined);
   });
 
   it("clears authentication and durable storage without waiting for push deregistration", async () => {
@@ -55,6 +57,7 @@ describe("AuthProvider session lifecycle", () => {
     expect(auth.token).toBeNull();
     expect(mockedUnregister).toHaveBeenCalledTimes(1);
     expect(mockedUnregister).toHaveBeenCalledWith("access-a");
+    expect(mockedRevoke).toHaveBeenCalledWith("refresh-a");
     await act(async () => { await loggingOut; });
     expect((await readStored()).access).toBeNull();
     await act(async () => { unregister.resolve(); await loggingOut; });
@@ -128,4 +131,48 @@ it("keeps the login screen unauthenticated when native secure storage fails",asy
  (Keychain.setGenericPassword as jest.Mock).mockRejectedValueOnce(new Error("keystore unavailable"));
  await act(async()=>{await expect(auth.login({email:"a@example.test",password:"password8"})).rejects.toMatchObject({code:"secure_auth_storage_unavailable"});});
  expect(auth.token).toBeNull();await expect(readStored()).resolves.toEqual({access:null,refresh:null,user:null});
+});
+
+
+it("clears local credentials immediately even while remote revocation is pending", async () => {
+  mockedBootstrap.mockResolvedValue({ access: null, refresh: null, user: null });
+  render(<AuthProvider><Probe /></AuthProvider>);
+  await waitFor(() => expect(auth.loading).toBe(false));
+  await login("a");
+  const revocation = deferred<void>();
+  mockedRevoke.mockClear().mockReturnValueOnce(revocation.promise);
+  await act(async () => { await auth.logout(); });
+  expect(auth.token).toBeNull();
+  expect(mockedRevoke).toHaveBeenCalledWith("refresh-a");
+  await expect(readStored()).resolves.toEqual({ access: null, refresh: null, user: null });
+  await login("b");
+  await act(async () => { revocation.resolve(); });
+  expect(auth.token).toBe("access-b");
+  expect((await readStored()).refresh).toBe("refresh-b");
+});
+
+it("does not undo local logout when revocation fails offline", async () => {
+  mockedBootstrap.mockResolvedValue({ access: null, refresh: null, user: null });
+  render(<AuthProvider><Probe /></AuthProvider>);
+  await waitFor(() => expect(auth.loading).toBe(false));
+  await login("a");
+  mockedRevoke.mockRejectedValueOnce(new Error("synthetic offline"));
+  await act(async () => { await auth.logout(); });
+  expect(auth.token).toBeNull();
+  await expect(readStored()).resolves.toEqual({ access: null, refresh: null, user: null });
+});
+
+it("revokes credentials from a login response that arrives after local logout", async () => {
+  mockedBootstrap.mockResolvedValue({ access: null, refresh: null, user: null });
+  render(<AuthProvider><Probe /></AuthProvider>);
+  await waitFor(() => expect(auth.loading).toBe(false));
+  const result = deferred<any>();
+  mockedLogin.mockReturnValueOnce(result.promise);
+  let pending!: Promise<void>;
+  act(() => { pending = auth.login({ email: "late@example.test", password: "synthetic-password" }); });
+  await act(async () => { await auth.logout(); });
+  mockedRevoke.mockClear();
+  await act(async () => { result.resolve({ access: "late-access", refresh: "late-refresh", user: null }); await pending; });
+  expect(mockedRevoke).toHaveBeenCalledWith("late-refresh");
+  expect(auth.token).toBeNull();
 });

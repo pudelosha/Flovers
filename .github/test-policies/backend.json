@@ -42,6 +42,7 @@
     "readings.tests.test_codegen::test_generated_pump_retries_do_not_repeat_physical_execution",
     "readings.tests.test_provisioning::test_competing_claims_have_exactly_one_winner",
     "readings.tests.test_manufacturing::test_competing_batch_requests_allocate_once",
-    "readings.tests.test_manufacturing::test_manufactured_board_competing_claims_have_one_winner"
+    "readings.tests.test_manufacturing::test_manufactured_board_competing_claims_have_one_winner",
+    "accounts.tests.test_logout_concurrency::test_parallel_logout_revokes_once_and_all_subsequent_refreshes_fail"
   ]
 }

@@ -175,3 +175,7 @@ class ChangeEmailSerializer(serializers.Serializer):
 
         attrs["new_email"] = new_email
         return attrs
+
+
+class LogoutSerializer(serializers.Serializer):
+    refresh = serializers.CharField(write_only=True, max_length=4096, trim_whitespace=False)

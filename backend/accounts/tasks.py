@@ -102,3 +102,10 @@ def send_email_change_task(request_id: str, nonce: str, lang: str | None = None)
         subject_key="accounts.email_change.subject", lang=lang,
         context={"user": change.user, "link": link},
     )
+
+
+@shared_task
+def flush_expired_auth_tokens():
+    """Keep the built-in refresh-token registry bounded without restoring tokens."""
+    from django.core.management import call_command
+    call_command("flushexpiredtokens")
