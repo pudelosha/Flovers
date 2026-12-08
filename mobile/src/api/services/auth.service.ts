@@ -175,3 +175,12 @@ export async function loginUser(p: LoginPayload): Promise<LoginResult> {
 
   return { access, refresh, user };
 }
+
+
+/** Best-effort remote logout uses only the captured refresh token, never a new session. */
+export async function revokeRefreshToken(refresh: string | null): Promise<void> {
+  if (!refresh) return;
+  await request<void>("/auth/logout/", "POST", { refresh }, {
+    auth: false, timeoutMs: 5000, refreshAuth: false, notifyUnauthorized: false,
+  });
+}

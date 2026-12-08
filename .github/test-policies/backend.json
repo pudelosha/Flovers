@@ -49,6 +49,7 @@
     "core.tests.test_admin_login_concurrency::test_only_one_worker_can_take_the_last_admin_login_allowance[ip]",
     "core.tests.test_shared_throttle_redis::test_two_api_worker_processes_share_the_same_redis_allowance[user]",
     "core.tests.test_shared_throttle_redis::test_two_api_worker_processes_share_the_same_redis_allowance[anon]",
-    "core.tests.test_shared_throttle_redis::test_shared_cache_outage_cannot_fall_back_to_per_worker_allowances"
+    "core.tests.test_shared_throttle_redis::test_shared_cache_outage_cannot_fall_back_to_per_worker_allowances",
+    "accounts.tests.test_logout_concurrency::test_parallel_logout_revokes_once_and_all_subsequent_refreshes_fail"
   ]
 }

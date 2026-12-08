@@ -41,6 +41,7 @@ INSTALLED_APPS = [
     "django.contrib.staticfiles",
     # 3rd party
     "rest_framework",
+    "rest_framework_simplejwt.token_blacklist",
     "corsheaders",
     # local
     "accounts",
@@ -178,6 +179,9 @@ SIMPLE_JWT = {
     "REFRESH_TOKEN_LIFETIME": timedelta(days=7),
     "SIGNING_KEY": JWT_SIGNING_KEY,
     "CHECK_REVOKE_TOKEN": True,
+    # Preserve the existing refresh response contract. Logout revokes this token
+    # explicitly; rotating it would strand previously supported mobile clients.
+    "ROTATE_REFRESH_TOKENS": False,
     "TOKEN_REFRESH_SERIALIZER": "accounts.serializers.PasswordAwareTokenRefreshSerializer",
 }
 
@@ -290,6 +294,10 @@ IOT_TLS_CA_CERT = env("IOT_TLS_CA_CERT", default="")
 
 # --- Celery ---
 CELERY_BEAT_SCHEDULE = {
+    "flush-expired-auth-tokens-daily": {
+        "task": "accounts.tasks.flush_expired_auth_tokens",
+        "schedule": crontab(hour=3, minute=23),
+    },
     "deliver-contact-invitations-every-minute": {
         "task": "contacts.tasks.deliver_invitation_emails",
         "schedule": crontab(),

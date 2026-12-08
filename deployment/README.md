@@ -63,6 +63,53 @@ admin concurrency and separate-process API throttle regressions to pass.
 
 The Docker build context excludes `.env` files and the `secrets` directory. Mount credentials at runtime, preserve restrictive permissions and keep secrets outside the repository. Existing images may still contain previously copied credentials; rebuild and rotate any credentials that were exposed.
 
+## Refresh-token logout revocation
+
+`POST /auth/logout/` (also `/api/auth/logout/`) accepts `{"refresh": "..."}`.
+A valid refresh credential is added to SimpleJWT's database blacklist; all later
+refreshes using it return 401. The endpoint needs no usable access token and
+ignores access/session headers, so an expired access token cannot prevent
+revocation and a newer login cannot accidentally supply the logout identity.
+Revocation is scoped to the submitted refresh token, not every device. Invalid,
+expired and already-revoked credentials return the same empty 204 response.
+Missing/oversized payloads return 400, shared IP admission can return 429, and
+blacklist storage failures return 503 rather than claiming success. Never put
+refresh credentials in URLs or logs.
+
+The updated mobile app snapshots the previous refresh token before clearing
+local encrypted storage and sends a best-effort request with a five-second
+network timeout, no access header, no refresh retry and no global unauthorized
+callback. Local logout does not wait for HTTP or native push cleanup. Late login
+responses that were cancelled by logout also have their minted refresh token
+revoked. A delayed result cannot clear a later session.
+
+**Limits:** offline logout or a failed/timed-out revocation request cannot prove
+server revocation. No pending credential is retained after local clearing to
+retry later. A copied refresh token can therefore remain usable until expiry or
+password change in those cases. Older mobile builds still perform local-only
+logout until updated. Existing access tokens retain their 30-minute lifetime;
+this change does not add an access-token blacklist or log out other devices.
+Refresh rotation stays explicitly disabled, preserving the previous supported
+client's access-only refresh response and avoiding lost rotated credentials.
+
+**Release order:** deploy the backend with the built-in
+`rest_framework_simplejwt.token_blacklist` migrations before distributing the
+new mobile build. The pinned SimpleJWT package supplies migrations through
+`0013_alter_blacklistedtoken_options_and_more`; there is no new custom migration
+file, but the new app's database tables **must** be migrated before login traffic
+uses this image. Validate the migration plan and normal release gates; do not
+use a migration-free startup path against an unmigrated database. No migration,
+production operation or mobile publication is performed by implementing this fix.
+
+Web, worker and Beat must use the same release. A daily 03:23 UTC Beat task calls
+SimpleJWT's `flushexpiredtokens`; it removes expired outstanding/blacklist rows
+and preserves live revocations. Do not truncate these tables or unapply their
+migrations: that would undo logout revocations. SimpleJWT stores outstanding
+refresh-token strings in PostgreSQL, so restrict database/admin/export access as
+for other credentials and never log or publish those records. Database recovery
+from an older backup can restore earlier token state; account password changes
+remain the existing emergency method for invalidating access and refresh tokens.
+
 ## Choose the existing proxy topology
 
 **Caddy on the host:** use `Caddyfile.example` as the reverse-proxy portion of the existing site. Publish the backend only as `127.0.0.1:8000:8000`. The peer address seen inside Docker may be the Docker bridge gateway rather than `127.0.0.1`; inspect the socket peer in the actual deployment, then set `TRUSTED_PROXY_CIDRS` to that exact address (`/32` for IPv4, `/128` for IPv6). Do not assume a bridge subnet or trust all private addresses. The example overwrites forwarded identity headers with Caddy's direct client address and TLS scheme. If a CDN or another proxy precedes Caddy, explicitly configure that separate trust chain before preserving its client identity. See [Caddy's reverse proxy documentation](https://caddyserver.com/docs/caddyfile/directives/reverse_proxy).
