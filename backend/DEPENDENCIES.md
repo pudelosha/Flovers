@@ -138,3 +138,55 @@ budgets have bounded configuration ranges in app/settings.py. 429 responses
 indicate exhausted budgets; busy/time-limited workers return 503. Internal model
 exceptions are logged server-side and never included in API responses. The
 success payload and legacy probability/confidence fields remain unchanged.
+
+
+## Targeted security maintenance (2026-12-08)
+
+The hashed production/CI locks now resolve `filelock==4.3.3` and
+`setuptools==84.2.1`. Security floors in `requirements.in` prevent a later
+resolution from silently returning to the affected versions. Other backend
+package versions, including Django and the CPU Torch/TorchVision pair, are
+unchanged. Both a clean Python 3.12.16 environment (the pinned release runtime)
+and the existing Windows runtime must pass dependency/model checks. See the
+[filelock advisory](https://github.com/advisories/GHSA-22wc-j8c9-7gxg) and
+[setuptools advisory](https://github.com/advisories/GHSA-xmj3-9gf7-h52w).
+
+The same maintenance change updates the mobile/website npm locks for affected
+Babel, parser, networking and build packages. Both now resolve i18next 26.7.2;
+the website resolves React Router/DOM 7.18.7 and Vite 7.3.8. Mobile CLI packages
+are aligned to 20.1.2, replacing their old XML parser dependency. A narrowly
+scoped Firestore override selects gRPC-JS 1.14.7 while leaving the native
+Firebase packages unchanged. React and React Native versions are unchanged.
+The i18next major update is intentional: its patched release starts at 26.3.4.
+A behavioral regression exercises resource merging without shared built-in
+corruption in both frontend suites. See the
+[i18next advisory](https://github.com/advisories/GHSA-6jcc-5g8w-32mx) and
+[router advisory](https://github.com/advisories/GHSA-x8j4-g9rr-8j87).
+
+A fresh OSV scan of these locks found no advisories for the backend or website.
+Four mobile packages still carry advisories and must not be reported as fixed:
+
+| Package | Dependency path and reason for deferral |
+| --- | --- |
+| `decode-uri-component` 0.2.2 | React Navigation uses CommonJS `query-string` 7, which calls this as a function. The patched 0.5.1 package is ESM; forcing it under the old CommonJS consumer would break parsing. Follow the upstream navigation/query-string transition; malicious percent-encoded inputs remain a risk. |
+| `glob` 7.2.3 | React Native/codegen, Jest 29, rimraf and coverage tooling retain the old API. The patched major changes callback-based APIs. Do not globally override it to 14. The reported issue concerns absolute ignores when a working path contains braces; use trusted source trees and ordinary workspace paths. |
+| `image-size` 1.2.1 | Metro 0.83 consumes the old default callable API. Patched 2.x changes that API. Upgrade Metro with the supported React Native toolchain rather than overriding its image parser. Metro processes build assets; uploaded plant/journal images are decoded elsewhere. Do not bundle untrusted assets. |
+| `minimatch` 9.0.9 | The TypeScript ESLint parser pins this major; patched 11.x needs a coordinated tooling upgrade. Its glob escape/resource-exhaustion advisories remain open. Project globs and lint inputs should remain trusted. |
+
+These are tracked compatibility constraints, not assertions that exploitation
+is impossible. Re-query advisories before release; findings and patched versions
+can change. No blanket npm `--force`, legacy peer-dependency mode, framework
+upgrade, advisory suppression or disabled quality gate is used.
+
+Validation includes clean locked installs, dependency compatibility, real CPU
+recognition, backend tests, frontend unit tests, mobile TypeScript/ESLint, native
+CLI configuration, Android production JS/asset bundling, website production
+build and desktop/mobile browser smoke tests. Hosted Linux/PostgreSQL and native
+Android emulator/build gates still apply before release; a JS bundle is not an
+APK or native E2E result. Local PostgreSQL/compiler-dependent skips must remain
+visible and cannot be accepted as CI success.
+
+This broader maintenance change requires new backend, website and mobile builds
+to reach users. It introduces no database migration. Release/publication is a
+separate owner-approved action; no production service or data is touched by the
+local update or its synthetic tests.
