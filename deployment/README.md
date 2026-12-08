@@ -15,7 +15,7 @@ Copy the relevant entries from `backend.production.env.example` into the existin
 
 Keep the production runtime environment file restricted to mode `0600`, and preserve its signing keys across deployments. Web, worker and Beat must receive the same configured values.
 
-`EMAIL_TIMEOUT` defaults to 30 seconds and accepts 1?120 seconds, keeping an individual SMTP operation bounded below the notification delivery lease.
+`EMAIL_TIMEOUT` defaults to 30 seconds and accepts 1-120 seconds, keeping an individual SMTP operation bounded below the notification delivery lease.
 
 Production API throttles now require a shared Redis cache. With `THROTTLE_CACHE_URL`
 unset, production selects `redis://redis:6379/2`; set an explicit `redis://` or
