@@ -21,6 +21,9 @@ class SupportContactSerializer(serializers.Serializer):
 
 
 class PublicSupportContactSerializer(SupportContactSerializer):
+    # Accept legacy payloads without ever treating their copy option as consent
+    # or as proof that the submitter controls the supplied email address.
+    copy_to_user = serializers.BooleanField(read_only=True, default=False)
     email = serializers.EmailField(max_length=254)
     lang = serializers.CharField(required=False, default="en", max_length=8)
     website = serializers.CharField(required=False, default="", allow_blank=True, max_length=200)

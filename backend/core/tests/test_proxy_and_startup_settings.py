@@ -68,6 +68,7 @@ def test_rotating_forwarded_prefix_does_not_bypass_public_contact_quota(trusted_
         for index in range(6):
             remote = "10.0.0.2" if trusted_peer else "198.51.100.8"
             forwarded = f"203.0.113.{index}, 198.51.100.8" if trusted_peer else f"203.0.113.{index}"
-            response = client.post(reverse("profile-support-public-contact"), {"email": "sender@example.com", "subject": "Help", "message": "Fixture", "copy_to_user": False}, format="json", REMOTE_ADDR=remote, HTTP_X_FORWARDED_FOR=forwarded)
+            # Distinct senders isolate the IP allowance from the separate sender budget.
+            response = client.post(reverse("profile-support-public-contact"), {"email": f"sender-{index}@example.com", "subject": "Help", "message": "Fixture", "copy_to_user": False}, format="json", REMOTE_ADDR=remote, HTTP_X_FORWARDED_FOR=forwarded)
             responses.append(response.status_code)
     assert responses == [200, 200, 200, 200, 200, 429]
