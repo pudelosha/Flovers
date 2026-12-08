@@ -41,6 +41,7 @@ INSTALLED_APPS = [
     "django.contrib.staticfiles",
     # 3rd party
     "rest_framework",
+    "rest_framework_simplejwt.token_blacklist",
     "corsheaders",
     # local
     "accounts",
@@ -63,6 +64,7 @@ MIDDLEWARE = [
     "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware",
     "django.contrib.auth.middleware.AuthenticationMiddleware",
+    "core.admin_security.AdminLoginThrottleMiddleware",
     "django.contrib.messages.middleware.MessageMiddleware",
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
 ]
@@ -128,7 +130,6 @@ REST_FRAMEWORK = {
         "feed_per_device": "120/hour",
         "pump_poll_per_device": "120/hour",
         "pump_complete_per_device": "120/hour",
-        "public_contact": "5/hour",
         "contact_invitation_hour": "20/hour",
         "contact_invitation_day": "100/day",
         "plant_sharing_write": "20/min",
@@ -153,9 +154,24 @@ SECURE_HSTS_PRELOAD = False
 CSRF_COOKIE_SECURE = not _development
 SESSION_COOKIE_SECURE = not _development
 
-THROTTLE_CACHE_URL = env("THROTTLE_CACHE_URL", default="").strip()
+# Production must never silently use per-worker memory for API quotas.
+THROTTLE_CACHE_URL = env("THROTTLE_CACHE_URL", default="" if _development else "redis://redis:6379/2").strip()
+if not _development and not THROTTLE_CACHE_URL:
+    raise ImproperlyConfigured("THROTTLE_CACHE_URL must select a shared Redis database in production.")
 if THROTTLE_CACHE_URL:
-    CACHES = {"default": {"BACKEND": "django.core.cache.backends.redis.RedisCache", "LOCATION": THROTTLE_CACHE_URL}}
+    from urllib.parse import urlsplit
+    try:
+        _cache_url = urlsplit(THROTTLE_CACHE_URL)
+        if (_cache_url.scheme not in {"redis", "rediss"} or not _cache_url.hostname
+                or not _cache_url.path.removeprefix("/").isdigit() or _cache_url.query or _cache_url.fragment):
+            raise ValueError
+        _cache_url.port  # validate the port without exposing credentials in errors
+    except ValueError:
+        raise ImproperlyConfigured("THROTTLE_CACHE_URL must be a Redis URL with an explicit database number.") from None
+    CACHES = {"default": {
+        "BACKEND": "django.core.cache.backends.redis.RedisCache", "LOCATION": THROTTLE_CACHE_URL,
+        "OPTIONS": {"socket_connect_timeout": 2, "socket_timeout": 2},
+    }}
 
 # --- JWT ---
 SIMPLE_JWT = {
@@ -163,6 +179,9 @@ SIMPLE_JWT = {
     "REFRESH_TOKEN_LIFETIME": timedelta(days=7),
     "SIGNING_KEY": JWT_SIGNING_KEY,
     "CHECK_REVOKE_TOKEN": True,
+    # Preserve the existing refresh response contract. Logout revokes this token
+    # explicitly; rotating it would strand previously supported mobile clients.
+    "ROTATE_REFRESH_TOKENS": False,
     "TOKEN_REFRESH_SERIALIZER": "accounts.serializers.PasswordAwareTokenRefreshSerializer",
 }
 
@@ -243,6 +262,20 @@ for _origin in CORS_ALLOWED_ORIGINS:
 # --- Celery / Redis ---
 CELERY_BROKER_URL = env("CELERY_BROKER_URL", default="redis://redis:6379/0")
 CELERY_RESULT_BACKEND = env("CELERY_RESULT_BACKEND", default="redis://redis:6379/1")
+if THROTTLE_CACHE_URL:
+    def _redis_database_identity(value):
+        parsed = urlsplit(value)
+        if parsed.scheme not in {"redis", "rediss"}:
+            return None
+        return (parsed.hostname, parsed.port or 6379, int(parsed.path.removeprefix("/") or "0"))
+
+    try:
+        if any(_redis_database_identity(THROTTLE_CACHE_URL) == _redis_database_identity(value)
+               for value in (CELERY_BROKER_URL, CELERY_RESULT_BACKEND)):
+            raise ImproperlyConfigured("The throttle Redis database must be separate from Celery broker and result databases.")
+    except ValueError:
+        raise ImproperlyConfigured("Redis database configuration is invalid.") from None
+
 
 # --- Public base URL (used for email links) ---
 SITE_URL = env(
@@ -261,6 +294,10 @@ IOT_TLS_CA_CERT = env("IOT_TLS_CA_CERT", default="")
 
 # --- Celery ---
 CELERY_BEAT_SCHEDULE = {
+    "flush-expired-auth-tokens-daily": {
+        "task": "accounts.tasks.flush_expired_auth_tokens",
+        "schedule": crontab(hour=3, minute=23),
+    },
     "deliver-contact-invitations-every-minute": {
         "task": "contacts.tasks.deliver_invitation_emails",
         "schedule": crontab(),

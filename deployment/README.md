@@ -15,9 +15,100 @@ Copy the relevant entries from `backend.production.env.example` into the existin
 
 Keep the production runtime environment file restricted to mode `0600`, and preserve its signing keys across deployments. Web, worker and Beat must receive the same configured values.
 
-`EMAIL_TIMEOUT` defaults to 30 seconds and accepts 1â€“120 seconds, keeping an individual SMTP operation bounded below the notification delivery lease. Configure `THROTTLE_CACHE_URL` to a shared Redis database, such as `redis://redis:6379/2`, for all web workers. Its database must be distinct from Celery's broker/result databases. Without it, Django's local memory cache applies quotas separately in each process; DRF throttles also use non-atomic cache operations and are not a strict distributed admission limit.
+`EMAIL_TIMEOUT` defaults to 30 seconds and accepts 1-120 seconds, keeping an individual SMTP operation bounded below the notification delivery lease.
+
+Production API throttles now require a shared Redis cache. With `THROTTLE_CACHE_URL`
+unset, production selects `redis://redis:6379/2`; set an explicit `redis://` or
+`rediss://` URL with a database number for a different topology. An explicitly
+empty/invalid URL aborts startup instead of silently falling back to one counter
+per web worker. The cache database must be separate from Celery's broker/result
+databases; matching host, port and database configurations are rejected. Verify
+separation manually if DNS aliases refer to the same Redis server. Do not clear
+this database operationally: that resets API allowances. Connection/read timeouts
+are bounded to two seconds; Redis failure rejects affected API requests rather
+than using a local fallback. Existing API rates, user/device scopes and response
+formats stay unchanged. Local development/tests may use local-memory caches.
+
+Shared Redis fixes per-worker quota multiplication, but DRF's existing cache
+read/update throttles remain approximate under simultaneous requests. They are
+not a strict distributed admission lock. Account email, recognition and admin
+login protections use separate database-backed atomic admission budgets.
+
+## Admin login attempt limits
+
+Admin form POSTs allow 20 attempts per client IP and 10 attempts per normalized
+login identity in a 15-minute fixed window, including successful submissions.
+Known and unknown identities receive the same limits and generic HTTP 429 reply,
+with `Retry-After: 900` and `Cache-Control: no-store`. Counters expire logically
+on the next attempt after the window; no permanent account lock or automatic
+reset on successful login is introduced. Existing authenticated admin sessions
+remain usable. GETs and CSRF-rejected requests do not spend login allowances.
+
+The existing `AccountRateLimit` table stores HMAC identities and serializes
+concurrent attempts across web processes. Cache clears/restarts do not reset
+these limits. Database admission errors return a generic HTTP 503 without
+attempting password verification. The existing CSRF checks and staff/session
+requirements remain in force. Correct `TRUSTED_PROXY_CIDRS` configuration is
+required to distinguish actual clients behind a reverse proxy; otherwise the
+proxy's address shares one IP allowance. Passwords are never stored in counters.
+A targeted attempt flood can temporarily exhaust an identity's allowance; wait
+for the 15-minute window rather than restarting services or disabling limits.
+
+Release this as a backend-only change, with no new migration or mobile build.
+Before release, verify Redis database 2 (or the explicit dedicated replacement)
+is reachable by every web worker and that no empty `THROTTLE_CACHE_URL` overrides
+the production default. Existing runtime signing keys must remain unchanged.
+The backend CI lane includes disposable PostgreSQL 16/Redis 7 and requires the
+admin concurrency and separate-process API throttle regressions to pass.
 
 The Docker build context excludes `.env` files and the `secrets` directory. Mount credentials at runtime, preserve restrictive permissions and keep secrets outside the repository. Existing images may still contain previously copied credentials; rebuild and rotate any credentials that were exposed.
+
+## Refresh-token logout revocation
+
+`POST /auth/logout/` (also `/api/auth/logout/`) accepts `{"refresh": "..."}`.
+A valid refresh credential is added to SimpleJWT's database blacklist; all later
+refreshes using it return 401. The endpoint needs no usable access token and
+ignores access/session headers, so an expired access token cannot prevent
+revocation and a newer login cannot accidentally supply the logout identity.
+Revocation is scoped to the submitted refresh token, not every device. Invalid,
+expired and already-revoked credentials return the same empty 204 response.
+Missing/oversized payloads return 400, shared IP admission can return 429, and
+blacklist storage failures return 503 rather than claiming success. Never put
+refresh credentials in URLs or logs.
+
+The updated mobile app snapshots the previous refresh token before clearing
+local encrypted storage and sends a best-effort request with a five-second
+network timeout, no access header, no refresh retry and no global unauthorized
+callback. Local logout does not wait for HTTP or native push cleanup. Late login
+responses that were cancelled by logout also have their minted refresh token
+revoked. A delayed result cannot clear a later session.
+
+**Limits:** offline logout or a failed/timed-out revocation request cannot prove
+server revocation. No pending credential is retained after local clearing to
+retry later. A copied refresh token can therefore remain usable until expiry or
+password change in those cases. Older mobile builds still perform local-only
+logout until updated. Existing access tokens retain their 30-minute lifetime;
+this change does not add an access-token blacklist or log out other devices.
+Refresh rotation stays explicitly disabled, preserving the previous supported
+client's access-only refresh response and avoiding lost rotated credentials.
+
+**Release order:** deploy the backend with the built-in
+`rest_framework_simplejwt.token_blacklist` migrations before distributing the
+new mobile build. The pinned SimpleJWT package supplies migrations through
+`0013_alter_blacklistedtoken_options_and_more`; there is no new custom migration
+file, but the new app's database tables **must** be migrated before login traffic
+uses this image. Validate the migration plan and normal release gates; do not
+use a migration-free startup path against an unmigrated database. No migration,
+production operation or mobile publication is performed by implementing this fix.
+
+Web, worker and Beat must use the same release. A daily 03:23 UTC Beat task calls
+SimpleJWT's `flushexpiredtokens`; it removes expired outstanding/blacklist rows
+and preserves live revocations. Do not truncate these tables or unapply their
+migrations: that would undo logout revocations. SimpleJWT stores outstanding
+refresh-token strings in PostgreSQL, so restrict database/admin/export access as
+for other credentials and never log or publish those records. Database recovery
+from an older backup can restore earlier token state; account password changes
+remain the existing emergency method for invalidating access and refresh tokens.
 
 ## Choose the existing proxy topology
 
@@ -98,6 +189,34 @@ Beat in the candidate's persistent release override, inside the normal protected
 environment and exact-main CI gates. Existing running configuration is still
 validated first; previous configuration/images are recorded for recovery. No
 live environment file is edited in preparation and FULL behavior is unchanged.
+
+## Public website support delivery
+
+The anonymous contact form delivers only to the configured support inbox. Its
+supplied sender address is unverified and is used only for a reply-to address and
+the support record. It is never a delivery destination. Legacy `copy_to_user`
+inputs are ignored, including when a submitter supplies an authenticated token
+to the public endpoint. The website no longer offers the public copy checkbox.
+Authenticated in-app Contact support and Report bug keep their existing optional
+copy to the account's own address; request payloads cannot replace that address.
+
+Admission uses the existing database-backed `AccountRateLimit` table, with HMAC
+identifiers, ordered row locks and namespaces separate from account email limits:
+5 submissions per hour and 20 per day per IP; 5 per hour and 10 per day per claimed
+sender address; and 50 per hour and 200 per day across the public inbox. These are
+fixed windows anchored at first use. Sender and inbox counters are reserved
+together before persistence/delivery. Invalid forms and honeypots spend only the
+IP allowance. SMTP failures still spend the allowance to bound retries. Limits
+survive process changes/cache clears; storage errors fail closed with HTTP 503.
+HTTP 429 includes a generic localized response and a conservative one-hour retry
+hint. A daily allowance may remain exhausted after that hint.
+
+This change needs backend deployment and website publication, with the backend
+first so older public forms cannot request copies during rollout. It adds no
+migration and requires no mobile update. The claimed email is not account
+ownership proof: external account-deletion requests still require independent
+ownership verification before any action. No automated account deletion is
+performed by this contact endpoint.
 
 ## Owner-approved production deployment
 

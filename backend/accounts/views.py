@@ -5,7 +5,7 @@ import logging
 from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.core.exceptions import ValidationError as DjangoValidationError
-from django.db import transaction
+from django.db import DatabaseError, transaction
 from django.db.models.deletion import ProtectedError, RestrictedError
 from django.utils.encoding import force_str
 from django.utils.http import urlsafe_base64_decode
@@ -17,10 +17,12 @@ from rest_framework.views import APIView
 from rest_framework.throttling import UserRateThrottle
 from rest_framework.exceptions import ValidationError
 from rest_framework_simplejwt.tokens import RefreshToken
+from rest_framework_simplejwt.exceptions import TokenError
 
 from .serializers import (
     RegisterSerializer,
     LoginSerializer,
+    LogoutSerializer,
     EmailOnlySerializer,
     ForgotPasswordSerializer,
     ResetPasswordSerializer,
@@ -130,6 +132,29 @@ class LoginView(APIView):
             },
         }
         return ok("Login successful.", data)
+
+
+class LogoutView(APIView):
+    # Possession of the refresh token authorizes revoking only that token.
+    # Ignore expired access headers, cookie sessions and any newer login.
+    permission_classes = [AllowAny]
+    authentication_classes = []
+    throttle_classes = [AccountIPThrottle]
+
+    def post(self, request):
+        serializer = LogoutSerializer(data=request.data)
+        serializer.is_valid(raise_exception=True)
+        try:
+            RefreshToken(serializer.validated_data["refresh"]).blacklist()
+        except TokenError:
+            # Expired, malformed and already-revoked credentials are already
+            # unusable. Never reveal which account or token existed.
+            pass
+        except DatabaseError:
+            logger.warning("Refresh-token revocation storage is unavailable")
+            return fail("Logout could not be completed. Please try again later.",
+                        code=status.HTTP_503_SERVICE_UNAVAILABLE)
+        return Response(status=status.HTTP_204_NO_CONTENT)
 
 
 class ActivateAccountView(APIView):

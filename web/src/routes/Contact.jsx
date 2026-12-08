@@ -41,7 +41,6 @@ export default function Contact() {
   const [website, setWebsite] = useState("");
   const [subject, setSubject] = useState("");
   const [message, setMessage] = useState("");
-  const [copyToMe, setCopyToMe] = useState(true);
   const [saving, setSaving] = useState(false);
 
   const [toast, setToast] = useState({
@@ -88,7 +87,7 @@ export default function Contact() {
       setSaving(true);
 
       const res = await withTimeout(signal => sendPublicContact(API_BASE, {
-        email: email.trim(), subject: s, message: m, copy_to_user: copyToMe,
+        email: email.trim(), subject: s, message: m,
         lang: i18n.resolvedLanguage || i18n.language || "en", website,
       }, signal), 30000);
 
@@ -96,7 +95,6 @@ export default function Contact() {
 
       setSubject("");
       setMessage("");
-      setCopyToMe(true);
     } catch (err) {
       const httpStatus = err?.status;
 
@@ -150,8 +148,9 @@ export default function Contact() {
               tabIndex={-1} autoComplete="off" maxLength={200} />
           </div>
           <div className="field">
-            <label className="label">{t("contact:form.subjectLabel")}</label>
+            <label className="label" htmlFor="contact-subject">{t("contact:form.subjectLabel")}</label>
             <input
+              id="contact-subject"
               className="input input-soft"
               value={subject}
               onChange={(e) => setSubject(e.target.value)}
@@ -163,8 +162,9 @@ export default function Contact() {
           </div>
 
           <div className="field">
-            <label className="label">{t("contact:form.messageLabel")}</label>
+            <label className="label" htmlFor="contact-message">{t("contact:form.messageLabel")}</label>
             <textarea
+              id="contact-message"
               className="input input-soft textarea"
               value={message}
               onChange={(e) => setMessage(e.target.value)}
@@ -174,16 +174,6 @@ export default function Contact() {
               required
             />
           </div>
-
-          <label className="check-row">
-            <input
-              type="checkbox"
-              checked={copyToMe}
-              onChange={(e) => setCopyToMe(e.target.checked)}
-              disabled={saving}
-            />
-            <span>{t("contact:form.copyToMe")}</span>
-          </label>
 
           <div className="row">
             <button

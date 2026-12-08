@@ -4,7 +4,7 @@ import {
   AuthUserInfo, RegisterPayload, registerUser, loginUser,
   resendActivation as resendActivationSvc, requestPasswordReset as requestPasswordResetSvc,
   resetPassword as resetPasswordSvc, confirmEmail as confirmEmailSvc,
-  bootstrapAuth, persistAuth, clearAuth, updateStoredAccessToken, updateStoredUser,
+  bootstrapAuth, persistAuth, clearAuth, updateStoredAccessToken, updateStoredUser, revokeRefreshToken,
 } from "../../api/services/auth.service";
 import { stopPushNotifications, unregisterPushNotifications } from "../../api/services/push.service";
 
@@ -37,6 +37,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     if (expectedSession !== undefined && expectedSession !== getAuthSessionId()) return;
     ++operationRef.current;
     const previousAccess = accessRef.current;
+    const previousRefresh = refreshRef.current;
     // Local logout and durable clearing must not wait for native push or network I/O.
     setAuthToken(null);
     accessRef.current = null;
@@ -47,6 +48,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     setLoading(false);
     const clearing = clearAuth();
     void unregisterPushNotifications(previousAccess).catch(() => {});
+    revokeRefreshToken(previousRefresh).catch(() => {});
     await clearing;
   }, []);
 
@@ -90,11 +92,17 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const login = useCallback(async (p: { email: string; password: string }) => {
     const operation = ++operationRef.current;
     const auth = await loginUser(p);
-    if (operation !== operationRef.current) return;
+    if (operation !== operationRef.current) {
+      revokeRefreshToken(auth.refresh).catch(() => {});
+      return;
+    }
     // Publish authentication only after the encrypted session is durable.
     try {
       await persistAuth(auth.access, auth.refresh, auth.user);
-      if (operation !== operationRef.current) return;
+      if (operation !== operationRef.current) {
+        revokeRefreshToken(auth.refresh).catch(() => {});
+        return;
+      }
       setAuthToken(auth.access);
       accessRef.current = auth.access;
       refreshRef.current = auth.refresh;
@@ -103,6 +111,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       setUser(auth.user);
       setLoading(false);
     } catch (error) {
+      revokeRefreshToken(auth.refresh).catch(() => {});
       if (operation === operationRef.current) await logoutSession(getAuthSessionId());
       throw error;
     }
