@@ -71,3 +71,31 @@ def test_rotating_forwarded_prefix_does_not_bypass_public_contact_quota(trusted_
             response = client.post(reverse("profile-support-public-contact"), {"email": "sender@example.com", "subject": "Help", "message": "Fixture", "copy_to_user": False}, format="json", REMOTE_ADDR=remote, HTTP_X_FORWARDED_FOR=forwarded)
             responses.append(response.status_code)
     assert responses == [200, 200, 200, 200, 200, 429]
+
+
+
+def test_production_api_throttles_default_to_shared_redis_and_keep_existing_rates():
+    configured = load_settings(SECRET_KEY="fixture-private-secret-key-123456789", JWT_SIGNING_KEY="fixture-private-jwt-signing-key-123456789")
+    assert configured["THROTTLE_CACHE_URL"] == "redis://redis:6379/2"
+    assert configured["CACHES"]["default"]["BACKEND"] == "django.core.cache.backends.redis.RedisCache"
+    assert configured["CACHES"]["default"]["OPTIONS"] == {"socket_connect_timeout": 2, "socket_timeout": 2}
+    assert configured["REST_FRAMEWORK"]["DEFAULT_THROTTLE_RATES"]["user"] == "200/min"
+    assert configured["REST_FRAMEWORK"]["DEFAULT_THROTTLE_RATES"]["anon"] == "50/min"
+    assert "CACHES" not in load_settings(APP_ENV="test")
+
+
+@pytest.mark.parametrize("url", ["", "locmem://", "https://cache.invalid/2", "redis://cache/", "redis://cache/2?db=0", "redis://cache:invalid/2"])
+def test_production_cannot_disable_or_misconfigure_shared_throttle_cache(url):
+    with pytest.raises(ImproperlyConfigured, match="THROTTLE_CACHE_URL"):
+        load_settings(SECRET_KEY="fixture-private-secret-key-123456789", JWT_SIGNING_KEY="fixture-private-jwt-signing-key-123456789", THROTTLE_CACHE_URL=url)
+
+
+@pytest.mark.parametrize("url", ["redis://redis:6379/0", "redis://redis/1", "rediss://redis:6379/0"])
+def test_throttle_cache_cannot_share_a_database_with_celery(url):
+    with pytest.raises(ImproperlyConfigured, match="separate from Celery"):
+        load_settings(APP_ENV="test", THROTTLE_CACHE_URL=url)
+
+
+def test_shared_cache_supports_explicit_secure_remote_configuration_without_logging_credentials():
+    configured = load_settings(APP_ENV="test", THROTTLE_CACHE_URL="rediss://cache-user:synthetic-only@cache.invalid:6380/3")
+    assert configured["CACHES"]["default"]["LOCATION"] == "rediss://cache-user:synthetic-only@cache.invalid:6380/3"
