@@ -88,9 +88,16 @@ export default function ViewJournalPhotoModal({
   const selectedIndex = photos.findIndex(item => item.id === selectedId);
   const plantOptions = useMemo(() => {
     const options = new Map(plants.map(plant => [plant.id, plant.name]));
-    if (catalogReady)
-      for (const item of catalog!.items) options.set(item.plantId, item.plant);
-    return Array.from(options, ([id, name]) => ({ id, name }));
+    const counts = new Map<string, number>();
+    if (catalogReady) {
+      for (const item of catalog!.items) {
+        options.set(item.plantId, item.plant);
+        counts.set(item.plantId, (counts.get(item.plantId) ?? 0) + 1);
+      }
+    }
+    return Array.from(options, ([id, name]) => ({
+      id, name, count: catalogReady ? counts.get(id) ?? 0 : undefined,
+    }));
   }, [plants, catalog, catalogReady]);
   useEffect(() => {
     if (!visible) return;
@@ -302,6 +309,7 @@ export default function ViewJournalPhotoModal({
               ...plantOptions.map(plant => ({
                 key: plant.id,
                 text: plant.name,
+                count: plant.count,
                 selected: plantId === plant.id,
                 onPress: () => {
                   setPlantId(plant.id);
