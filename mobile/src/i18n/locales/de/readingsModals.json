@@ -33,12 +33,12 @@
       "rotateConfirmTitle": "Geheimnis rotieren?",
       "rotateConfirmText": "Das Generieren eines neuen Geheimnisses macht das aktuelle ungültig. Aktualisieren Sie anschließend Ihre Gerätekonfiguration.",
       "rotate": "Rotieren",
-      "overview": "Fügen Sie ein Gerät zur Pflanze hinzu und öffnen Sie dessen Einrichtung im Kachelmenü. Dort stellen Sie Messungen und Pumpe ein. Im DIY-Modus erhalten Sie Arduino/ESP-Code per E-Mail, ergänzen die WLAN-Daten und spielen ihn per USB auf. Kompatible Universal-Firmware wird QR- und BLE-Kopplung verwenden.",
+      "overview": "Sende dir das universelle ESP32-C3-ZIP per E-Mail, entpacke es und lade den vollständigen Sketch über USB hoch. Scanne dann den Platinen-QR und kopple über BLE, um WLAN einzurichten. Eine leere Platine benötigt zuerst eine eindeutige lokale NVS-Identität, einen passenden QR und die Registrierung des öffentlichen Schlüssels durch einen Betreiber. Das ZIP enthält keine privaten Platinenschlüssel; der Sketch allein erstellt keine Identität.",
       "authenticationInfo": "Ältere DIY-Geräte teilen einen Kontoschlüssel. Ein neuer Schlüssel macht den Zugriff aller dieser Geräte ungültig. Gekoppelte Geräte verwenden individuelle Zugangsdaten, die hier nicht angezeigt werden.\n\nÄltere POST-Anfragen übertragen Zugangsdaten im JSON-Inhalt über HTTPS. Ältere GET-Anfragen verwenden die Header X-Flovers-Account-Secret und X-Flovers-Device-Key. Kontogeheimnisse und Gerätetoken dürfen niemals in URL-Abfrageparametern stehen. Gekoppelte Boards verwenden X-Flovers-Device-Token."
     },
     "deviceDetails": {
       "title": "Gerät einrichten",
-      "description": "Ältere DIY-Geräte teilen einen Kontoschlüssel. Ein neuer Schlüssel macht den Zugriff aller dieser Geräte ungültig. Gekoppelte Geräte verwenden individuelle Zugangsdaten, die hier nicht angezeigt werden.",
+      "description": "Sende dir das universelle ESP32-C3-ZIP per E-Mail, entpacke es und lade den vollständigen Sketch über USB hoch. Scanne dann den Platinen-QR und kopple über BLE, um WLAN einzurichten. Speichere Sensoren, Messintervall und Pumpeneinstellungen in der Geräteeinrichtung. Eine gekoppelte Online-Platine synchronisiert sie ohne erneutes Flashen; Offline-Änderungen bleiben ausstehend. Wenn das Originaletikett verfügbar ist, enthält das ZIP auch device-qr.png zum Drucken. Halte das ZIP privat: Der QR enthält das BLE-Einrichtungsgeheimnis. Fehlt es, lies DEVICE_LABEL.txt; es wird keine Ersatzidentität erzeugt.",
       "loading": "Gerätedetails werden geladen...",
       "deviceName": "Gerätename",
       "deviceKey": "Geräteschlüssel",
@@ -78,8 +78,8 @@
       "recallWatering": "Geplante Bewässerung zurückrufen",
       "scheduleWatering": "Bewässerung planen",
       "durationLabel": "Bewässerungsdauer (Sekunden)",
-      "firmwareDuration": "Es gilt die im Gerätecode festgelegte Dauer.",
-      "durationHint": "Wähle 1–300 Sekunden. Für die automatische Bewässerung gilt weiterhin die im Gerätecode festgelegte Dauer.",
+      "firmwareDuration": "Pumpenlaufzeit: 1–300 Sekunden, Standard 20. Die automatische Dauer stammt aus den Geräteeinstellungen; jede geplante Bewässerung kann eine eigene Dauer haben.",
+      "durationHint": "Pumpenlaufzeit: 1–300 Sekunden, Standard 20. Die automatische Dauer stammt aus den Geräteeinstellungen; jede geplante Bewässerung kann eine eigene Dauer haben.",
       "durationFirmwareRequired": "Lade den aktuellen Gerätecode hoch und warte, bis sich das Gerät verbindet, um die Dauer auszuwählen. Bis dahin gilt auch für die manuelle Bewässerung die im Code festgelegte Dauer.",
       "durationValue": "{{seconds}} s"
     },
@@ -150,7 +150,7 @@
       "authSecret": "Auth-Geheimnis",
       "deviceKey": "Geräteschlüssel",
       "sendCodeViaEmail": "Code per E-Mail senden",
-      "saveCodeAsText": "Code als Text speichern",
+      "saveCodeAsText": "Firmware-ZIP herunterladen",
       "enabled": "Aktiviert",
       "ingestReadingsFromDevice": "Messwerte von diesem Gerät aufnehmen",
       "notesOptional": "Notizen… (optional)",
@@ -169,7 +169,7 @@
       "intervalHours": "Messintervall (Stunden)",
       "decreaseInterval": "Messintervall verkürzen",
       "increaseInterval": "Messintervall verlängern",
-      "intervalFirmwareHint": "Wähle 1–1440 Minuten (Standard: 60). Erzeuge nach einer Änderung neuen Code und lade ihn auf das Board.",
+      "intervalFirmwareHint": "Speichere Sensoren, Messintervall und Pumpeneinstellungen in der Geräteeinrichtung. Eine gekoppelte Online-Platine synchronisiert sie ohne erneutes Flashen; Offline-Änderungen bleiben ausstehend.",
       "pumpCooldownMinutes": "Pause zwischen automatischen Bewässerungen (Minuten)",
       "pumpCooldownHint": "Wähle 1–32767 Minuten (Standard 60). Das Board übernimmt den Serverwert beim nächsten Abruf. Die Laufzeit der Pumpe ändert sich dadurch nicht.",
       "pumpCooldownInvalid": "Gib eine ganze Zahl von 1 bis 32767 ein.",
@@ -179,7 +179,7 @@
       "sendPushMissingReadings": "Push-Mitteilung senden, wenn Messwerte ausbleiben",
       "missingReadingsInfo": "Bei aktiven Geräten erfolgt eine einmalige Warnung, wenn ein Messwert überfällig ist. Ein neuer Messwert setzt die Warnung zurück. Diese Optionen sind unabhängig von Bodenfeuchte- und Bewässerungsmitteilungen.",
       "pumpDurationLabel": "Pumpenlaufzeit (Sekunden)",
-      "pumpDurationHint": "Wähle 1–300 Sekunden (Standard: 20). Dieser Wert wird in den erzeugten Gerätecode übernommen. Erzeuge den Code nach einer Änderung erneut und lade ihn auf das Board. Für geplantes Gießen kannst du eine andere Dauer wählen.",
+      "pumpDurationHint": "Pumpenlaufzeit: 1–300 Sekunden, Standard 20. Die automatische Dauer stammt aus den Geräteeinstellungen; jede geplante Bewässerung kann eine eigene Dauer haben. Speichere Sensoren, Messintervall und Pumpeneinstellungen in der Geräteeinrichtung. Eine gekoppelte Online-Platine synchronisiert sie ohne erneutes Flashen; Offline-Änderungen bleiben ausstehend.",
       "pumpDurationInvalid": "Gib eine ganze Zahl von 1 bis 300 ein."
     },
     "configuration": {
@@ -200,11 +200,11 @@
       "applied": "Vom Gerät übernommen",
       "rejected": "Vom Gerät abgelehnt",
       "legacySaved": "In Flovers gespeichert; Gerätebestätigung fehlt",
-      "legacyConfigurationHint": "Bei DIY-Geräten müssen Sie nach Änderungen am Messintervall oder an der Pumpenlaufzeit den Code neu erzeugen und aufspielen. Wartezeit und automatische Bewässerung werden beim Abrufen der Aufgaben aktualisiert.",
+      "legacyConfigurationHint": "Installierte ältere Sketches bleiben unterstützt, erhalten aber nicht automatisch BLE oder Fernkonfiguration. Stelle nach einmaliger Identitätsbereitstellung auf die universelle Firmware um. Lösche NVS nicht bei normalen Updates.",
       "saveFailed": "Konfiguration konnte nicht gespeichert werden. Ihre Änderungen bleiben erhalten. Versuchen Sie es erneut.",
       "saving": "Speichern…",
       "saveConfiguration": "Konfiguration speichern",
-      "pairingUnavailable": "BLE-Kopplung und WLAN-Änderungen sind in dieser Version noch nicht verfügbar. DIY-Code können Sie weiterhin unten erzeugen.",
+      "pairingUnavailable": "Kopplung ist hier nicht verfügbar. Verwende die aktuelle App und eine bereitgestellte ESP32-C3-Platine mit universeller Firmware.",
       "pairDevice": "Gerät koppeln",
       "continuePairing": "Kopplung fortsetzen",
       "reconfigureWifi": "WLAN ändern",
@@ -253,7 +253,9 @@
       },
       "revoke": "Platinenzugriff widerrufen",
       "revokeHint": "Aktuelle Platine trennen? Ihr Schlüssel wird widerrufen und automatisches Bewässern deaktiviert. Pflanzen, Messwerte und Pumpensperrzeiten bleiben erhalten. Bei verlorenem Schlüssel erneut koppeln.",
-      "confirmRevoke": "Widerruf bestätigen"
+      "confirmRevoke": "Widerruf bestätigen",
+      "labelStorageInfo": "Der originale Kopplungs-QR wird für spätere Firmware-ZIPs und Nachdrucke verschlüsselt gespeichert. Halte E-Mail-ZIPs und gedruckte Etiketten privat.",
+      "labelSaveFailed": "Kopplung erfolgreich, aber der druckbare QR konnte nicht gespeichert werden. Verwende das Originaletikett oder wiederhole die WLAN-Einrichtung zum Speichern."
     }
   }
 }

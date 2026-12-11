@@ -179,7 +179,7 @@ def test_replayed_completion_is_idempotent(mock_notify, success, django_capture_
 
 @pytest.mark.parametrize("pump_included", [False, True])
 @pytest.mark.parametrize("interval_hours", [1, 6, 24])
-def test_device_setup_generates_configured_sampling_interval(pump_included, interval_hours):
+def test_device_setup_delivers_one_universal_bundle_for_all_sampling_intervals(pump_included, interval_hours):
     device, _ = pump_device()
     device.pump_included = pump_included
     device.interval_hours = interval_hours
@@ -189,9 +189,12 @@ def test_device_setup_generates_configured_sampling_interval(pump_included, inte
 
     code = client.post(reverse("reading-device-code-text", args=[device.pk]), format="json")
     assert code.status_code == 200
-    assert f"SEND_INTERVAL_MS = {interval_hours * 60}UL * 60UL * 1000UL;" in code.content.decode()
+    from readings.firmware_bundle import build_firmware_bundle
+    from readings.provisioning import runtime_config
+    assert code.content == build_firmware_bundle(device)
+    assert runtime_config(device)["reading_interval_minutes"] == interval_hours * 60
 
     with patch("readings.views.send_device_code_email") as send_email:
         emailed = client.post(reverse("reading-device-send-code-email", args=[device.pk]), format="json")
         assert emailed.status_code == 200
-        assert f"SEND_INTERVAL_MS = {interval_hours * 60}UL * 60UL * 1000UL;" in send_email.call_args.kwargs["code_text"]
+        assert send_email.call_args.kwargs["bundle"] == code.content

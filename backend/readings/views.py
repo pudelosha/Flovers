@@ -44,7 +44,7 @@ from .throttles import (
     PumpPollPerDeviceThrottle,
     PumpCompletePerDeviceThrottle,
 )
-from .codegen import generate_arduino_code
+from .firmware_bundle import build_firmware_bundle, FILENAME
 from .emails import send_device_code_email
 from .notifications import (
     send_moisture_alert_notifications,
@@ -229,50 +229,18 @@ class ReadingDeviceViewSet(viewsets.ModelViewSet):
 
     @action(detail=True, methods=["post"], url_path="code.txt")
     def code_text(self, request, pk=None):
-        device = self.get_object()
-        secret = _get_secret_str(request.user)
-        base_url = getattr(settings, "SITE_URL", "http://127.0.0.1:8000")
-        code = generate_arduino_code(
-            base_url=base_url,
-            secret=secret,
-            device_id=device.id,
-            device_key=device.device_key,
-            sensors=device.sensors or {},
-            pump_included=device.pump_included,
-            automatic_pump_launch=device.automatic_pump_launch,
-            pump_threshold_pct=device.pump_threshold_pct,
-            pump_duration_seconds=device.pump_duration_seconds,
-            interval_minutes=device.effective_interval_minutes,
-            tls_ca_cert=getattr(settings, "IOT_TLS_CA_CERT", "") or None,
-        )
-        return HttpResponse(code, content_type="text/plain; charset=utf-8")
+        device = self.get_object()  # A retained pairing label is owner-only.
+        response = HttpResponse(build_firmware_bundle(device), content_type="application/zip")
+        response["Content-Disposition"] = f'attachment; filename="{FILENAME}"'
+        response["Cache-Control"] = "no-store"
+        return response
 
     @action(detail=True, methods=["post"], url_path="send-code-email")
     def send_code_email(self, request, pk=None):
         device = self.get_object()
-        secret = _get_secret_str(request.user)
-        base_url = getattr(settings, "SITE_URL", "http://127.0.0.1:8000")
-
-        code = generate_arduino_code(
-            base_url=base_url,
-            secret=secret,
-            device_id=device.id,
-            device_key=device.device_key,
-            sensors=device.sensors or {},
-            pump_included=device.pump_included,
-            automatic_pump_launch=device.automatic_pump_launch,
-            pump_threshold_pct=device.pump_threshold_pct,
-            pump_duration_seconds=device.pump_duration_seconds,
-            interval_minutes=device.effective_interval_minutes,
-            tls_ca_cert=getattr(settings, "IOT_TLS_CA_CERT", "") or None,
-        )
-
-        send_device_code_email(
-            user=request.user,
-            device=device,
-            code_text=code,
-        )
-
+        sent = send_device_code_email(user=request.user, device=device, bundle=build_firmware_bundle(device))
+        if not sent:
+            return Response({"detail": "Firmware email could not be sent. Please try again."}, status=503)
         return Response({"detail": f"Device code was sent to {request.user.email}."})
 
     @action(detail=True, methods=["get"], url_path="doc.pdf")

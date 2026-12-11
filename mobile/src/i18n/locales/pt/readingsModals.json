@@ -33,12 +33,12 @@
       "rotateConfirmTitle": "Rotacionar segredo?",
       "rotateConfirmText": "Gerar um novo segredo invalidará o atual. Atualize a configuração do seu dispositivo depois.",
       "rotate": "Rotacionar",
-      "overview": "Adicione um dispositivo à planta e abra a configuração no menu do cartão para ajustar leituras e bomba. No modo DIY pode receber código Arduino/ESP por email, inserir os dados Wi-Fi e carregá-lo por USB. O firmware universal compatível usará emparelhamento QR e BLE.",
+      "overview": "Envie para si o ZIP universal ESP32-C3, extraia-o e carregue o sketch completo por USB. Depois leia o QR da placa e emparelhe por BLE para configurar o Wi-Fi. Uma placa vazia precisa primeiro de uma identidade NVS local única, QR correspondente e registo da chave pública por um operador. O ZIP não contém chaves privadas; carregar apenas o sketch não cria uma identidade.",
       "authenticationInfo": "Os dispositivos DIY antigos partilham um segredo da conta. Renovar o segredo invalida o acesso de todos eles. Os dispositivos emparelhados usam credenciais individuais que nunca são mostradas aqui.\n\nOs pedidos POST antigos enviam as credenciais no corpo JSON por HTTPS. Os pedidos GET antigos usam os cabeçalhos X-Flovers-Account-Secret e X-Flovers-Device-Key. Nunca coloques segredos da conta nem tokens do dispositivo nos parâmetros URL. As placas emparelhadas usam X-Flovers-Device-Token."
     },
     "deviceDetails": {
       "title": "Configuração do dispositivo",
-      "description": "Os dispositivos DIY antigos partilham um segredo da conta. Renovar o segredo invalida o acesso de todos eles. Os dispositivos emparelhados usam credenciais individuais que nunca são mostradas aqui.",
+      "description": "Envie para si o ZIP universal ESP32-C3, extraia-o e carregue o sketch completo por USB. Depois leia o QR da placa e emparelhe por BLE para configurar o Wi-Fi. Guarde sensores, intervalo e definições da bomba na Configuração do dispositivo. Uma placa emparelhada online sincroniza sem novo carregamento; alterações offline ficam pendentes. Se a etiqueta original estiver disponível, o ZIP inclui device-qr.png para imprimir. Mantenha o ZIP privado: o QR contém o segredo de configuração BLE. Caso contrário, leia DEVICE_LABEL.txt; não é gerada outra identidade.",
       "loading": "Carregando detalhes do dispositivo...",
       "deviceName": "Nome do dispositivo",
       "deviceKey": "Chave do dispositivo",
@@ -78,8 +78,8 @@
       "recallWatering": "Cancelar rega agendada",
       "scheduleWatering": "Agendar rega",
       "durationLabel": "Duração da rega (segundos)",
-      "firmwareDuration": "É usada a duração definida no código do dispositivo.",
-      "durationHint": "Escolhe entre 1 e 300 segundos. A rega automática continua a usar a duração definida no código do dispositivo.",
+      "firmwareDuration": "Duração da bomba: 1–300 segundos, predefinição 20. A duração automática vem das definições do dispositivo; cada rega agendada pode ter a sua própria duração.",
+      "durationHint": "Duração da bomba: 1–300 segundos, predefinição 20. A duração automática vem das definições do dispositivo; cada rega agendada pode ter a sua própria duração.",
       "durationFirmwareRequired": "Para escolher a duração, carrega o código atualizado no dispositivo e espera que se ligue. Até lá, a rega manual usa a duração definida no código.",
       "durationValue": "{{seconds}} s"
     },
@@ -150,7 +150,7 @@
       "authSecret": "Segredo de autenticação",
       "deviceKey": "Chave do dispositivo",
       "sendCodeViaEmail": "Enviar código por e-mail",
-      "saveCodeAsText": "Salvar código como texto",
+      "saveCodeAsText": "Transferir ZIP do firmware",
       "enabled": "Ativado",
       "ingestReadingsFromDevice": "Ingerir leituras deste dispositivo",
       "notesOptional": "Notas… (opcional)",
@@ -169,7 +169,7 @@
       "intervalHours": "Intervalo de leituras (horas)",
       "decreaseInterval": "Reduzir intervalo de leituras",
       "increaseInterval": "Aumentar intervalo de leituras",
-      "intervalFirmwareHint": "Escolha de 1 a 1440 minutos (60 por predefinição). Depois de alterar, gere o código atualizado e carregue-o na placa.",
+      "intervalFirmwareHint": "Guarde sensores, intervalo e definições da bomba na Configuração do dispositivo. Uma placa emparelhada online sincroniza sem novo carregamento; alterações offline ficam pendentes.",
       "pumpCooldownMinutes": "Pausa entre regas automáticas (minutos)",
       "pumpCooldownHint": "Escolhe entre 1 e 32767 minutos (60 por predefinição). A placa recebe o valor do servidor na consulta seguinte. A duração da bomba não muda.",
       "pumpCooldownInvalid": "Introduz um número inteiro entre 1 e 32767.",
@@ -179,7 +179,7 @@
       "sendPushMissingReadings": "Enviar notificação push quando não forem recebidas leituras",
       "missingReadingsInfo": "Nos dispositivos ativos, é enviado um único alerta quando uma leitura se atrasa. Uma nova leitura reinicia o alerta. Estas opções são independentes das notificações de humidade do solo e rega.",
       "pumpDurationLabel": "Tempo de funcionamento da bomba (segundos)",
-      "pumpDurationHint": "Escolha entre 1 e 300 segundos (20 por predefinição). Este valor é incluído no código gerado para o dispositivo. Após uma alteração, volte a gerar o código e carregue-o na placa. A rega agendada pode ter uma duração diferente.",
+      "pumpDurationHint": "Duração da bomba: 1–300 segundos, predefinição 20. A duração automática vem das definições do dispositivo; cada rega agendada pode ter a sua própria duração. Guarde sensores, intervalo e definições da bomba na Configuração do dispositivo. Uma placa emparelhada online sincroniza sem novo carregamento; alterações offline ficam pendentes.",
       "pumpDurationInvalid": "Introduza um número inteiro entre 1 e 300."
     },
     "configuration": {
@@ -200,11 +200,11 @@
       "applied": "Aplicada pelo dispositivo",
       "rejected": "Rejeitada pelo dispositivo",
       "legacySaved": "Guardada no Flovers; falta a confirmação do dispositivo",
-      "legacyConfigurationHint": "Nos dispositivos DIY, alterar o intervalo ou a duração da bomba exige gerar e carregar novamente o código. A pausa e a rega automática são atualizadas quando a placa consulta as tarefas.",
+      "legacyConfigurationHint": "Os sketches antigos continuam suportados, mas não recebem BLE ou configuração remota automaticamente. Atualize para o firmware universal após preparar a identidade uma vez. Não apague NVS numa atualização normal.",
       "saveFailed": "Não foi possível guardar a configuração. As alterações continuam no formulário; tente novamente.",
       "saving": "A guardar…",
       "saveConfiguration": "Guardar configuração",
-      "pairingUnavailable": "O emparelhamento BLE e a alteração do Wi-Fi ainda não estão disponíveis nesta versão. Pode continuar a gerar código DIY abaixo.",
+      "pairingUnavailable": "O emparelhamento não está disponível aqui. Utilize a aplicação atual e uma placa ESP32-C3 preparada com firmware universal.",
       "pairDevice": "Emparelhar dispositivo",
       "continuePairing": "Continuar emparelhamento",
       "reconfigureWifi": "Alterar Wi-Fi",
@@ -253,7 +253,9 @@
       },
       "revoke": "Revogar acesso da placa",
       "revokeHint": "Desligar a placa atual? A credencial será revogada e a rega automática desativada. A planta, leituras e intervalos de segurança são mantidos. Se perdeu a credencial, pode emparelhar novamente.",
-      "confirmRevoke": "Confirmar revogação"
+      "confirmRevoke": "Confirmar revogação",
+      "labelStorageInfo": "O QR original de emparelhamento é guardado cifrado para futuros ZIP e reimpressões. Mantenha privados os ZIP recebidos e as etiquetas impressas.",
+      "labelSaveFailed": "O emparelhamento foi concluído, mas não foi possível guardar o QR imprimível. Use a etiqueta original ou repita a configuração Wi-Fi para o guardar."
     }
   }
 }

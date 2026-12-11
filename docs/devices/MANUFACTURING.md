@@ -7,8 +7,10 @@ or enable watering. A real factory run is an explicit local operator operation.
 ## Boundaries and identity custody
 
 The backend allocates inventory and stores public enrollment keys, PoP SHA-256 digests,
-serial numbers, batch information and public verification receipts. It never accepts
-bootstrap private keys, raw PoPs, QR payloads or NVS images. Existing legacy enrollment
+serial numbers, batch information and public verification receipts. The public inventory/enrollment operations never accept
+bootstrap private keys, raw PoPs, QR payloads or NVS images. A separate owner-label
+feature can retain an ORIGINAL pairing QR encrypted for firmware ZIP reprints;
+see backend/readings/PAIRING_LABELS.md. Signing seeds and NVS images stay offline. Existing legacy enrollment
 and DIY firmware remain supported. Newly manufactured inventory has a null public key
 until enrollment and is not pairable until marked ready.
 
@@ -28,8 +30,9 @@ existing binding; backend ownership checks and physical bootstrap proof still ap
 
 Encrypted factory kits use scrypt (N=32768,r=8,p=1) and AES-256-GCM. A passphrase is
 entered through a hidden prompt, never a command argument or environment variable.
-There is no server-side label reprint: Django cannot reconstruct a PoP from its digest.
-Reprinting decrypts the existing local kit in memory and never regenerates identities.
+Django cannot reconstruct a PoP from its digest. Server reprints require an
+explicitly retained, encrypted ORIGINAL label. Without it, reprinting decrypts
+the existing local kit in memory and never regenerates identities.
 Retain the encrypted kit and its independently stored passphrase if reprinting is needed.
 
 ## Backend commands: public material only
@@ -91,7 +94,8 @@ python firmware/factory/manage.py labels --vault /protected/batch.flv --format s
 
 Copy ONLY `public-batch-enrollment.json` back to Django. Never transfer
 `factory-private.json`, `factory-nvs.csv`, the private working directory, the vault,
-passphrase or printed QR payloads to the VPS. The archive command retains its source
+or passphrase to the VPS. The only exception for label data is the explicit
+original-label import described in PAIRING_LABELS.md; it never imports a signing seed. The archive command retains its source
 directory; verify encrypted kit recovery before explicitly removing private staging
 files under the station's encrypted-storage policy. Python cannot reliably wipe
 immutable secrets from memory; SSD/COW deletion or overwriting is not a guarantee.

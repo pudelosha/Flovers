@@ -5,14 +5,18 @@ New devices default to 20 seconds. Migration `readings.0010` gives existing devi
 30 seconds, preserving the previous generated-sketch default. Partial updates by
 older app clients leave the saved value unchanged. Shared viewers cannot edit it.
 
-Both code download and code email pass this saved value to `generate_arduino_code`.
-The generated `PUMP_RUN_MS` constant is the saved number of seconds multiplied by
-1000. Changing the app setting does not remotely change an uploaded sketch: the
-owner must generate and upload the code again. Automatic watering uses this
-compiled constant. A manual job with an explicit `duration_seconds` continues to
-use its own 1-300 second duration. The Schedule watering form defaults to 20 seconds
-on each opening, independently of the device default. Requests from legacy clients
-that omit a duration retain the existing board-code fallback behavior.
+App code download and email now deliver the same universal ESP32-C3 source ZIP,
+not a device-specific sketch. `readings.firmware_bundle.build_firmware_bundle`
+uses the pump-capable universal generator for all device configurations. The
+paired board receives `pump_duration_seconds` via versioned runtime configuration;
+changing it no longer requires reflashing. An offline change stays pending until
+acknowledged. Initial pairing still requires a provisioned physical identity.
+
+Previously installed legacy sketches retain their compiled duration until upgraded.
+Their authentication and existing protocol remain supported; they are not generated
+by the app anymore. A manual job with an explicit `duration_seconds` uses its own
+1-300 second duration. The Schedule watering form defaults to 20 seconds for each
+opening. Requests without a duration retain the board fallback behavior.
 
 Updated firmware includes its actual compiled duration in automatic claim requests.
 The server validates this optional value and reserves cooldown plus the actual run

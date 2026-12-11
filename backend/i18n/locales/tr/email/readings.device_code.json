@@ -1,6 +1,7 @@
 {
   "subject": "Flovers cihaz kodunuz",
   "title": "Cihaz kodunuz hazır",
-  "intro_line1": "İşte \"{device_name}\" cihazı için oluşturulan kod.",
-  "intro_line2": "ESP32 cihazınıza yüklemeden önce koda WiFi SSID'nizi ve şifrenizi girin."
+  "intro_line1": "Evrensel ESP32-C3 ZIP dosyasını kendinize e-postalayın, çıkarın ve tüm taslağı USB ile yükleyin. Ardından kartın QR kodunu tarayıp Wi-Fi ayarı için BLE ile eşleştirin.",
+  "intro_line2": "Boş bir kart önce benzersiz yerel NVS kimliği, eşleşen QR ve operatör tarafından açık anahtar kaydı gerektirir. ZIP özel kart anahtarlarını içermez; yalnızca taslak yüklemek kimlik oluşturmaz.",
+  "label_hint": "Orijinal etiket varsa ZIP, yazdırmak için device-qr.png de içerir. ZIP'i gizli tutun: QR, BLE kurulum sırrını içerir. Yoksa DEVICE_LABEL.txt dosyasını okuyun; yeni kimlik oluşturulmaz."
 }

@@ -306,11 +306,14 @@ def test_code_download_and_email_use_the_same_saved_minute_interval(context):
     context.device.save(update_fields=["interval_minutes"])
     download = context.client.post(reverse("reading-device-code-text", args=[context.device.pk]), format="json")
     assert download.status_code == 200
-    assert "SEND_INTERVAL_MS = 17UL * 60UL * 1000UL;" in download.content.decode()
+    from readings.firmware_bundle import build_firmware_bundle
+    from readings.provisioning import runtime_config
+    assert download.content == build_firmware_bundle(context.device)
+    assert runtime_config(context.device)["reading_interval_minutes"] == 17
     with patch("readings.views.send_device_code_email") as send:
         response = context.client.post(reverse("reading-device-send-code-email", args=[context.device.pk]), format="json")
     assert response.status_code == 200
-    assert "SEND_INTERVAL_MS = 17UL * 60UL * 1000UL;" in send.call_args.kwargs["code_text"]
+    assert send.call_args.kwargs["bundle"] == download.content
 
 
 @pytest.mark.parametrize("minutes", [1, 17, 60, 90, 1440])

@@ -123,3 +123,12 @@ approved LIGHT deployment runs pending forward migrations after stopping writers
 and verifies completion before starting the candidate. It does not require FULL
 backup evidence and never rolls migrations back automatically. APK installation
 alone does not apply this schema or authorize flashing a board.
+
+## Original label reprints
+
+The pairing modal explains that, after confirmed pairing or Wi-Fi setup, the
+already scanned QR can be retained encrypted by the backend for future owner ZIPs.
+This uses a separate owner-only POST devices/{id}/pairing-label/ endpoint. It never
+sends SSID/password, account tokens or signing seeds with the label. The mobile app
+still does not persist raw QR data locally. Label retention failure is reported
+separately and does not undo or misreport an already successful hardware pairing.

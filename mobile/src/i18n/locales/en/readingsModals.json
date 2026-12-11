@@ -33,12 +33,12 @@
       "rotateConfirmTitle": "Rotate secret?",
       "rotateConfirmText": "Generating a new secret will invalidate the current one. Update your device configuration afterwards.",
       "rotate": "Rotate",
-      "overview": "Add a device for your plant, then open Device setup from its tile menu to set reading and pump options. DIY users can email Arduino/ESP code, enter their Wi-Fi details and upload it by USB. Compatible universal firmware will use QR and BLE pairing.",
+      "overview": "Email the universal ESP32-C3 ZIP, extract it and upload the complete sketch by USB. Then scan the board QR and pair through BLE to set up Wi-Fi. A blank board first needs a unique local NVS identity, matching QR and public-key enrollment by an operator. The ZIP does not contain private board keys; uploading the sketch alone does not provision an identity.",
       "authenticationInfo": "Legacy DIY devices share an account secret. Rotating it invalidates all those devices. Paired devices use individual credentials that are never displayed here.\n\nLegacy POST requests send credentials in the HTTPS JSON body. Legacy GET requests use X-Flovers-Account-Secret and X-Flovers-Device-Key headers. Never put account secrets or device tokens in URL query parameters. Paired boards use X-Flovers-Device-Token."
     },
     "deviceDetails": {
       "title": "Device setup",
-      "description": "Legacy DIY devices share an account secret. Rotating it invalidates all those devices. Paired devices use individual credentials that are never displayed here.",
+      "description": "Email the universal ESP32-C3 ZIP, extract it and upload the complete sketch by USB. Then scan the board QR and pair through BLE to set up Wi-Fi. Save sensors, reading interval and pump settings in Device setup. An online paired board synchronizes them without reflashing; offline changes remain pending. When the original device label is available, the ZIP also contains device-qr.png for printing. Keep the ZIP private: the QR contains the BLE setup secret. If unavailable, read DEVICE_LABEL.txt; no replacement identity is generated.",
       "loading": "Loading device details...",
       "deviceName": "Device name",
       "deviceKey": "Device key",
@@ -78,8 +78,8 @@
       "recallWatering": "Recall scheduled watering",
       "scheduleWatering": "Schedule watering",
       "durationLabel": "Watering duration (seconds)",
-      "firmwareDuration": "Uses the duration set in the board's code.",
-      "durationHint": "Choose 1–300 seconds. Automatic watering still uses the duration set in the board's code.",
+      "firmwareDuration": "Pump duration: 1–300 seconds, default 20. Automatic duration comes from saved device settings; each scheduled watering can use its own duration.",
+      "durationHint": "Pump duration: 1–300 seconds, default 20. Automatic duration comes from saved device settings; each scheduled watering can use its own duration.",
       "durationFirmwareRequired": "To choose a duration, upload the latest device code and wait for the board to connect. Until then, manual watering uses the duration set in its code.",
       "durationValue": "{{seconds}} s"
     },
@@ -150,7 +150,7 @@
       "authSecret": "Auth secret",
       "deviceKey": "Device key",
       "sendCodeViaEmail": "Send code via email",
-      "saveCodeAsText": "Save code as text",
+      "saveCodeAsText": "Download firmware ZIP",
       "enabled": "Enabled",
       "ingestReadingsFromDevice": "Ingest readings from this device",
       "notesOptional": "Notes… (optional)",
@@ -169,7 +169,7 @@
       "intervalHours": "Reading interval (hours)",
       "decreaseInterval": "Decrease reading interval",
       "increaseInterval": "Increase reading interval",
-      "intervalFirmwareHint": "Choose 1–1440 minutes (default 60). After changing the interval, generate and upload the updated board code.",
+      "intervalFirmwareHint": "Save sensors, reading interval and pump settings in Device setup. An online paired board synchronizes them without reflashing; offline changes remain pending.",
       "pumpCooldownMinutes": "Automatic watering cooldown (minutes)",
       "pumpCooldownHint": "Choose 1–32767 minutes (default 60). The server applies this value when the board next checks for watering tasks. It does not change watering duration.",
       "pumpCooldownInvalid": "Enter a whole number from 1 to 32767.",
@@ -179,7 +179,7 @@
       "sendPushMissingReadings": "Send push notification when readings are not received",
       "missingReadingsInfo": "For active devices, notify once when a reading is overdue. A new reading resets the alert. These options work independently of soil moisture and watering notifications.",
       "pumpDurationLabel": "Pump run time (seconds)",
-      "pumpDurationHint": "Choose 1–300 seconds (default 20). This sets the duration in generated device code. Generate and upload the code again to apply a change. Scheduled watering can use a different duration.",
+      "pumpDurationHint": "Pump duration: 1–300 seconds, default 20. Automatic duration comes from saved device settings; each scheduled watering can use its own duration. Save sensors, reading interval and pump settings in Device setup. An online paired board synchronizes them without reflashing; offline changes remain pending.",
       "pumpDurationInvalid": "Enter a whole number from 1 to 300."
     },
     "configuration": {
@@ -200,11 +200,11 @@
       "applied": "Applied by device",
       "rejected": "Rejected by device",
       "legacySaved": "Saved in Flovers; device application not confirmed",
-      "legacyConfigurationHint": "For DIY devices, changing the interval or pump duration requires generating and uploading the code again. Cooldown and automatic watering settings are fetched when the board checks for tasks.",
+      "legacyConfigurationHint": "Existing legacy sketches remain supported but do not gain BLE or remote configuration automatically. Upgrade to the universal firmware after one-time identity provisioning. Never erase existing NVS during a routine update.",
       "saveFailed": "Could not save configuration. Your changes are still here; try again.",
       "saving": "Saving…",
       "saveConfiguration": "Save configuration",
-      "pairingUnavailable": "BLE pairing and Wi-Fi reconfiguration are not available in this version yet. DIY code generation remains available below.",
+      "pairingUnavailable": "Pairing is unavailable here. Use the current app and a provisioned universal ESP32-C3 board.",
       "pairDevice": "Pair device",
       "continuePairing": "Continue pairing",
       "reconfigureWifi": "Reconfigure Wi-Fi",
@@ -253,7 +253,9 @@
       },
       "revoke": "Revoke board access",
       "revokeHint": "Disconnect the current board? Its credential will be revoked and automatic watering disabled. Plants, readings and cooldown history remain. Pair again if the board lost its credential.",
-      "confirmRevoke": "Confirm revocation"
+      "confirmRevoke": "Confirm revocation",
+      "labelStorageInfo": "The original pairing QR is retained encrypted for future firmware ZIPs and label reprints. Keep emailed ZIPs and printed labels private.",
+      "labelSaveFailed": "Pairing succeeded, but the printable QR could not be saved. Use the original label or retry Wi-Fi setup to retain it."
     }
   }
 }

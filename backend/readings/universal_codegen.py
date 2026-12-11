@@ -6,7 +6,7 @@ from urllib.parse import urlsplit
 from . import codegen as core
 
 
-def generate_universal_firmware(*, base_url: str, pump_included: bool = False) -> dict[str, str]:
+def generate_universal_firmware(*, base_url: str, pump_included: bool = False, tls_ca_cert: str | None = None) -> dict[str, str]:
     base = base_url.rstrip("/")
     parsed = urlsplit(base)
     if (parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password
@@ -49,7 +49,7 @@ unsigned long lastAutoPumpMs = 0;
 unsigned long activePumpCooldownMs = AUTO_PUMP_MIN_INTERVAL_MS;
 '''
     sections = [
-        core._section_includes(), core._section_tls_config(), core._section_pins(pump_enabled=pump),
+        core._section_includes(), core._section_tls_config(tls_ca_cert), core._section_pins(pump_enabled=pump),
         core._section_calibration(), globals_, core._section_ntp(), core._section_types(pump_enabled=pump),
         '#include "FloversUniversal.h"',
         core._section_time_helpers(), core._section_time_sync(), core._section_sensor_init(),

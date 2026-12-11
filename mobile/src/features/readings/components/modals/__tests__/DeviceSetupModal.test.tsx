@@ -169,6 +169,8 @@ it('shows technical details in Advanced but never exposes legacy credentials for
   expect(view.getByText('hw-test')).toBeTruthy();
   expect(view.queryByLabelText('Show Auth Secret Key')).toBeNull();
   expect(props.onLoadLegacySecret).not.toHaveBeenCalled();
+  fireEvent.press(view.getByRole('button', { name: 'Email code' }));
+  expect(props.onEmailCode).toHaveBeenCalledTimes(1);
 });
 it('does not let a late secret response leak into another device setup visit', async () => {
   const pending = deferred<string>(); props.onLoadLegacySecret.mockReturnValueOnce(pending.promise);

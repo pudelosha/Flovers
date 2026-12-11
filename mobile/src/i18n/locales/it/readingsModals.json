@@ -33,12 +33,12 @@
       "rotateConfirmTitle": "Ruotare il segreto?",
       "rotateConfirmText": "La generazione di un nuovo segreto invaliderà quello attuale. Aggiorna successivamente la configurazione del dispositivo.",
       "rotate": "Ruota",
-      "overview": "Aggiungi un dispositivo alla pianta e apri la configurazione dal menu del riquadro per impostare letture e pompa. In modalità DIY puoi ricevere il codice Arduino/ESP via email, inserire i dati Wi-Fi e caricarlo tramite USB. Il firmware universale compatibile userà QR e BLE per l’abbinamento.",
+      "overview": "Inviati lo ZIP universale ESP32-C3, estrailo e carica lo sketch completo tramite USB. Poi scansiona il QR della scheda e abbinala via BLE per configurare il Wi-Fi. Una scheda vuota richiede un'identità NVS locale univoca, il relativo QR e la registrazione della chiave pubblica da parte di un operatore. Lo ZIP non contiene chiavi private; il solo sketch non crea un'identità.",
       "authenticationInfo": "I dispositivi DIY precedenti condividono un segreto dell’account. Rigenerarlo invalida l’accesso di tutti questi dispositivi. I dispositivi abbinati usano credenziali individuali, mai mostrate qui.\n\nLe richieste POST legacy inviano le credenziali nel corpo JSON tramite HTTPS. Le richieste GET legacy usano gli header X-Flovers-Account-Secret e X-Flovers-Device-Key. Non inserire mai segreti dell’account o token del dispositivo nei parametri URL. Le schede abbinate usano X-Flovers-Device-Token."
     },
     "deviceDetails": {
       "title": "Configurazione dispositivo",
-      "description": "I dispositivi DIY precedenti condividono un segreto dell’account. Rigenerarlo invalida l’accesso di tutti questi dispositivi. I dispositivi abbinati usano credenziali individuali, mai mostrate qui.",
+      "description": "Inviati lo ZIP universale ESP32-C3, estrailo e carica lo sketch completo tramite USB. Poi scansiona il QR della scheda e abbinala via BLE per configurare il Wi-Fi. Salva sensori, intervallo e impostazioni della pompa in Configurazione dispositivo. Una scheda abbinata online li sincronizza senza ricaricare il firmware; le modifiche offline restano in attesa. Se l'etichetta originale è disponibile, lo ZIP include device-qr.png da stampare. Mantieni privato lo ZIP: il QR contiene il segreto di configurazione BLE. Altrimenti leggi DEVICE_LABEL.txt; non viene creata un'altra identità.",
       "loading": "Caricamento dettagli dispositivo...",
       "deviceName": "Nome dispositivo",
       "deviceKey": "Chiave dispositivo",
@@ -78,8 +78,8 @@
       "recallWatering": "Richiama irrigazione programmata",
       "scheduleWatering": "Programma irrigazione",
       "durationLabel": "Durata dell’irrigazione (secondi)",
-      "firmwareDuration": "Viene usata la durata impostata nel codice del dispositivo.",
-      "durationHint": "Scegli da 1 a 300 secondi. L’irrigazione automatica continua a usare la durata impostata nel codice del dispositivo.",
+      "firmwareDuration": "Durata pompa: 1–300 secondi, predefinita 20. La durata automatica usa le impostazioni del dispositivo; ogni irrigazione programmata può avere una durata propria.",
+      "durationHint": "Durata pompa: 1–300 secondi, predefinita 20. La durata automatica usa le impostazioni del dispositivo; ogni irrigazione programmata può avere una durata propria.",
       "durationFirmwareRequired": "Per scegliere la durata, carica il codice aggiornato sul dispositivo e attendi che si connetta. Fino ad allora, l’irrigazione manuale usa la durata impostata nel codice.",
       "durationValue": "{{seconds}} s"
     },
@@ -150,7 +150,7 @@
       "authSecret": "Segreto di autenticazione",
       "deviceKey": "Chiave dispositivo",
       "sendCodeViaEmail": "Invia codice via email",
-      "saveCodeAsText": "Salva codice come testo",
+      "saveCodeAsText": "Scarica ZIP firmware",
       "enabled": "Abilitato",
       "ingestReadingsFromDevice": "Acquisisci letture da questo dispositivo",
       "notesOptional": "Note… (opzionale)",
@@ -169,7 +169,7 @@
       "intervalHours": "Intervallo letture (ore)",
       "decreaseInterval": "Riduci intervallo letture",
       "increaseInterval": "Aumenta intervallo letture",
-      "intervalFirmwareHint": "Scegli da 1 a 1440 minuti (valore predefinito: 60). Dopo una modifica, genera il codice aggiornato e caricalo sulla scheda.",
+      "intervalFirmwareHint": "Salva sensori, intervallo e impostazioni della pompa in Configurazione dispositivo. Una scheda abbinata online li sincronizza senza ricaricare il firmware; le modifiche offline restano in attesa.",
       "pumpCooldownMinutes": "Pausa tra annaffiature automatiche (minuti)",
       "pumpCooldownHint": "Scegli da 1 a 32767 minuti (predefinito 60). La scheda riceve il valore dal server al prossimo controllo. La durata della pompa non cambia.",
       "pumpCooldownInvalid": "Inserisci un numero intero da 1 a 32767.",
@@ -179,7 +179,7 @@
       "sendPushMissingReadings": "Invia una notifica push quando non arrivano letture",
       "missingReadingsInfo": "Per i dispositivi attivi viene inviato un solo avviso quando una lettura è in ritardo. Una nuova lettura reimposta l’avviso. Queste opzioni sono indipendenti dalle notifiche di umidità del terreno e irrigazione.",
       "pumpDurationLabel": "Durata della pompa (secondi)",
-      "pumpDurationHint": "Scegli da 1 a 300 secondi (predefinito: 20). Questo valore viene inserito nel codice generato per il dispositivo. Dopo una modifica, genera di nuovo il codice e caricalo sulla scheda. Per un’annaffiatura programmata puoi scegliere una durata diversa.",
+      "pumpDurationHint": "Durata pompa: 1–300 secondi, predefinita 20. La durata automatica usa le impostazioni del dispositivo; ogni irrigazione programmata può avere una durata propria. Salva sensori, intervallo e impostazioni della pompa in Configurazione dispositivo. Una scheda abbinata online li sincronizza senza ricaricare il firmware; le modifiche offline restano in attesa.",
       "pumpDurationInvalid": "Inserisci un numero intero da 1 a 300."
     },
     "configuration": {
@@ -200,11 +200,11 @@
       "applied": "Applicata dal dispositivo",
       "rejected": "Rifiutata dal dispositivo",
       "legacySaved": "Salvata in Flovers; manca la conferma del dispositivo",
-      "legacyConfigurationHint": "Per i dispositivi DIY, cambiare intervallo di lettura o durata della pompa richiede di generare e caricare di nuovo il codice. La pausa e le impostazioni di irrigazione automatica si aggiornano quando la scheda controlla le attività.",
+      "legacyConfigurationHint": "Gli sketch precedenti restano supportati ma non acquisiscono automaticamente BLE o configurazione remota. Passa al firmware universale dopo la preparazione iniziale dell'identità. Non cancellare NVS durante gli aggiornamenti ordinari.",
       "saveFailed": "Impossibile salvare la configurazione. Le modifiche sono ancora nel modulo; riprova.",
       "saving": "Salvataggio…",
       "saveConfiguration": "Salva configurazione",
-      "pairingUnavailable": "L’abbinamento BLE e la modifica del Wi-Fi non sono ancora disponibili in questa versione. Puoi ancora generare il codice DIY qui sotto.",
+      "pairingUnavailable": "L'abbinamento non è disponibile qui. Usa l'app aggiornata e una scheda ESP32-C3 predisposta con firmware universale.",
       "pairDevice": "Abbina dispositivo",
       "continuePairing": "Continua abbinamento",
       "reconfigureWifi": "Cambia Wi-Fi",
@@ -253,7 +253,9 @@
       },
       "revoke": "Revoca accesso alla scheda",
       "revokeHint": "Scollegare la scheda attuale? La credenziale verrà revocata e l’irrigazione automatica disattivata. Pianta, letture e intervalli di sicurezza restano. Se la scheda ha perso la credenziale, puoi abbinarla di nuovo.",
-      "confirmRevoke": "Conferma revoca"
+      "confirmRevoke": "Conferma revoca",
+      "labelStorageInfo": "Il QR originale di abbinamento viene conservato cifrato per i futuri ZIP e le ristampe. Mantieni privati ZIP ricevuti ed etichette stampate.",
+      "labelSaveFailed": "Abbinamento riuscito, ma il QR stampabile non è stato salvato. Usa l'etichetta originale o ripeti la configurazione Wi-Fi per conservarlo."
     }
   }
 }

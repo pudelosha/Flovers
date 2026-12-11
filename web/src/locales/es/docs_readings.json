@@ -6,7 +6,7 @@
         "heading": "Seguir las condiciones de tus plantas",
         "body": [
           "Readings gestiona dispositivos vinculados a plantas de su propiedad y muestra sus mediciones de temperatura, humedad, luz y humedad del suelo.",
-          "Se admiten dos rutas de dispositivos: placas de bricolaje heredadas que utilizan código Arduino generado y firmware ESP32 universal compatible proporcionado a través de Bluetooth y una etiqueta QR de fábrica.",
+          "Envíate el ZIP universal ESP32-C3, extráelo y carga el sketch completo por USB. Después escanea el QR de la placa y empareja por BLE para configurar el Wi-Fi.",
           "La implementación del firmware universal no significa que Flovers actualmente suministre placas ensambladas. El cableado del hardware, la calibración y las pruebas físicas de la bomba siguen siendo responsabilidad del constructor.",
           "Una bomba es opcional. Su tiempo de ejecución automática es 1–300 segundos, por defecto 20. Una solicitud de riego programada manualmente tiene su propia duración y, de forma predeterminada, también es 20 segundos."
         ]
@@ -92,16 +92,18 @@
           "La configuración del dispositivo muestra el estado de emparejamiento seguido del intervalo de lectura. Guardar y sincronizar envía la configuración deseada al backend; la placa aplica y reconoce una versión de configuración.",
           "Un tablero fuera de línea puede dejar la sincronización pendiente. Una configuración guardada no es prueba de que el hardware ya la haya aplicado. El estado distingue la configuración deseada y la aplicada.",
           "Los controles de tiempo de funcionamiento de la bomba, enfriamiento y riego automático permanecen visibles pero deshabilitados cuando el dispositivo no tiene bomba. El umbral de humedad del suelo está por debajo del interruptor de riego automático y está desactivado mientras el riego automático está desactivado.",
-          "Expanda Avanzado para ver la clave del dispositivo, la identificación del hardware, el firmware, el último contacto, la última lectura y el estado de diagnóstico. El código heredado y las herramientas de secreto de cuenta se aplican a los dispositivos de bricolaje heredados.",
+          "Guarda sensores, intervalo y ajustes de la bomba en Configuración del dispositivo. Una placa emparejada y conectada los sincroniza sin recargar firmware; los cambios sin conexión quedan pendientes.",
           "Utilice Emparejar dispositivo para obtener una placa compatible con la etiqueta de fábrica. El cambio de Wi-Fi, la sustitución y la revocación son acciones explícitas del propietario. El emparejamiento o el reemplazo dejan el riego automático desactivado hasta que lo habilites deliberadamente."
         ]
       },
       {
         "heading": "Los detalles del dispositivo",
         "body": [
-          "Para un dispositivo de bricolaje heredado, abra la información del dispositivo y elija Código de correo electrónico para recibir un boceto generado en el correo electrónico y como un archivo adjunto .ino.",
-          "El boceto utiliza la configuración del sensor y la bomba del dispositivo. Proporcione sus detalles de Wi-Fi, verifique las asignaciones de pines y la calibración, luego compílelos y cárguelos para su placa.",
-          "En su lugar, las placas universales utilizan su firmware compatible y su identidad de fábrica; no necesitan un boceto recién enviado por correo electrónico para los cambios de configuración del tiempo de ejecución admitidos."
+          "Envíate el ZIP universal ESP32-C3, extráelo y carga el sketch completo por USB. Después escanea el QR de la placa y empareja por BLE para configurar el Wi-Fi.",
+          "Una placa nueva necesita una identidad NVS local única, su QR y el registro de la clave pública por un operador. El ZIP no contiene claves privadas de la placa; cargar el sketch no crea una identidad.",
+          "Guarda sensores, intervalo y ajustes de la bomba en Configuración del dispositivo. Una placa emparejada y conectada los sincroniza sin recargar firmware; los cambios sin conexión quedan pendientes.",
+          "Los sketches antiguos siguen siendo compatibles, pero no reciben BLE ni configuración remota automáticamente. Actualiza al firmware universal tras preparar la identidad una vez. No borres NVS en una actualización normal.",
+          "Si la etiqueta original está disponible, el ZIP incluye device-qr.png para imprimir. Mantén el ZIP privado: el QR contiene el secreto de configuración BLE. Si falta, lee DEVICE_LABEL.txt; no se genera otra identidad. El QR original de emparejamiento se guarda cifrado para futuros ZIP y reimpresiones. Mantén privados los ZIP recibidos y las etiquetas impresas."
         ]
       },
       {
@@ -119,8 +121,8 @@
       {
         "heading": "Cuándo se ejecuta la solicitud",
         "body": [
-          "El código generado separa el envío de lecturas de la búsqueda de solicitudes manuales.",
-          "El intervalo de lectura predeterminado es 60 minutos. Los bocetos heredados compilan este intervalo en el código; Las placas universales compatibles lo reciben mediante sincronización de configuración. El riego manual se sondea por separado, una vez por minuto de forma predeterminada.",
+          "Guarda sensores, intervalo y ajustes de la bomba en Configuración del dispositivo. Una placa emparejada y conectada los sincroniza sin recargar firmware; los cambios sin conexión quedan pendientes.",
+          "Lecturas: cada 1–1440 minutos, 60 por defecto. La placa conectada consulta riegos manuales y configuración aproximadamente cada minuto. El acceso BLE dura unos cinco minutos tras encenderla.",
           "Las condiciones de riego automático se comprueban en el ciclo de lectura configurado.",
           "Las solicitudes manuales se consultan más a menudo: una vez por minuto de forma predeterminada.",
           "Así pueden ejecutarse antes sin enviar todas las lecturas cada minuto.",
@@ -138,7 +140,7 @@
           "Requiere una bomba y un sensor de humedad habilitados, arranque automático activado, un umbral válido, un dispositivo activo y confirmación del servidor.",
           "Configura la pausa del riego automático en el formulario del dispositivo: 1–32767 minutos, 60 por defecto. La placa la recibe en una consulta posterior y el servidor también la aplica. AUTO_PUMP_MIN_INTERVAL_MS es solo un valor local de respaldo.",
           "El riego manual tiene prioridad. Si se ejecuta, se omite el automático durante ese ciclo.",
-          "Las duraciones automáticas y manuales están predeterminadas en 20 segundos y permiten 1–300 segundos. Configure el tiempo de ejecución automático en Configuración del dispositivo. El firmware universal compatible lo sincroniza; Es posible que sea necesario regenerar y cargar los bocetos heredados."
+          "Duración de la bomba: 1–300 segundos, 20 por defecto. La duración automática usa los ajustes del dispositivo; cada riego programado puede tener su propia duración. Guarda sensores, intervalo y ajustes de la bomba en Configuración del dispositivo. Una placa emparejada y conectada los sincroniza sin recargar firmware; los cambios sin conexión quedan pendientes."
         ]
       },
       {
@@ -183,11 +185,11 @@
       {
         "heading": "El código generado para Arduino o ESP",
         "body": [
-          "El código es una base que puedes adaptar para placas de tipo ESP32.",
-          "Gestiona Wi-Fi, sincronización horaria, inicialización y lectura de sensores, envío de medidas, solicitudes manuales, ajustes automáticos del servidor, control de la bomba y comunicación del resultado.",
-          "El envío de lecturas y la búsqueda de solicitudes manuales se gestionan por separado.",
-          "El intervalo de lectura predeterminado es 60 minutos. Los bocetos heredados compilan este intervalo en el código; Las placas universales compatibles lo reciben mediante sincronización de configuración. El riego manual se sondea por separado, una vez por minuto de forma predeterminada.",
-          "Antes de subir el programa revisa Wi-Fi, pines, calibración de humedad, PUMP_RUN_MS e intervalos de consulta. Configura la pausa automática en línea en el formulario del dispositivo."
+          "Envíate el ZIP universal ESP32-C3, extráelo y carga el sketch completo por USB. Después escanea el QR de la placa y empareja por BLE para configurar el Wi-Fi.",
+          "Una placa nueva necesita una identidad NVS local única, su QR y el registro de la clave pública por un operador. El ZIP no contiene claves privadas de la placa; cargar el sketch no crea una identidad.",
+          "Guarda sensores, intervalo y ajustes de la bomba en Configuración del dispositivo. Una placa emparejada y conectada los sincroniza sin recargar firmware; los cambios sin conexión quedan pendientes.",
+          "Duración de la bomba: 1–300 segundos, 20 por defecto. La duración automática usa los ajustes del dispositivo; cada riego programado puede tener su propia duración.",
+          "Los sketches antiguos siguen siendo compatibles, pero no reciben BLE ni configuración remota automáticamente. Actualiza al firmware universal tras preparar la identidad una vez. No borres NVS en una actualización normal."
         ]
       },
       {

@@ -1,7 +1,29 @@
 # Flovers universal ESP32-C3 firmware
 
-IoT Phase 3 adds universal source bundles; generated/emailed DIY sketches remain
-supported. Both reuse `backend/readings/codegen.py` for sensors, payloads, TLS,
+## Default app firmware delivery
+
+Email code and the owner-only POST `devices/{id}/code.txt/` endpoint deliver
+`flovers-universal-esp32c3.zip` (application/zip), built by
+`backend/readings/firmware_bundle.py`. Despite the retained legacy route name,
+this is a complete multi-file sketch, not plain text. Both delivery methods use
+identical deterministic bytes for the same board and retained label. There is one pump-capable source for all users;
+`pump_included` and automatic watering remain backend-controlled and fail closed.
+No account secrets, logical device IDs, Wi-Fi credentials, seed or PoP are embedded
+in the firmware source. An owner ZIP may additionally contain device-qr.png with
+the original BLE PoP; treat that ZIP as private possession material.
+The existing legacy generator and protocol tests remain for installed-client
+compatibility, but no app endpoint generates the old hardcoded sketch.
+
+Extract and follow UPLOAD.md. Already provisioned boards keep their NVS identity.
+Blank/legacy boards require the existing offline identity/NVS/QR workflow and
+operator public-key enrollment before BLE pairing; email does not fabricate or
+send private identities. The original factory custody boundaries remain unchanged.
+There is no automatic firmware OTA update or implicit factory reset. Verify the
+partition map before changing partition schemes; never overwrite persistent pump
+receipts/cooldown as part of an ordinary firmware upgrade.
+
+Previously installed DIY sketches remain supported; all new app deliveries use
+the universal source bundle. Both reuse `backend/readings/codegen.py` for sensors, payloads, TLS,
 manual receipts, backend automatic claims, persistent cooldown and cycle policy.
 No separate pump implementation exists. These tools never upload or run firmware.
 
@@ -134,3 +156,19 @@ on actual C3 hardware. No hardware testing or flashing is claimed in this phase.
 References: [Espressif provisioning](https://docs.espressif.com/projects/esp-idf/en/v5.4.1/esp32c3/api-reference/provisioning/wifi_provisioning.html),
 [NVS limitations](https://docs.espressif.com/projects/esp-idf/en/stable/esp32c3/api-reference/storage/nvs_flash.html),
 [Ed25519 API](https://rweather.github.io/arduinolibs/classEd25519.html).
+
+## Printable QR in owner firmware ZIPs
+
+The standalone create_identity.py CLI also writes device-qr.png beside the original
+JSON. Batch manufacturing continues to use its existing labels command and vault
+format. After
+backend-confirmed pairing or Wi-Fi reconfiguration, the app offers its already
+scanned ORIGINAL label to an owner-only endpoint. Its exact six-field schema,
+hardware ID, BLE name and PoP digest must match the enrolled board. There is no
+new key, identity or QR credential generation. Firmware/pump behavior is unchanged.
+
+Django retains only an authenticated-encrypted label, not a signing seed or NVS
+image. ZIP retrieval resolves the currently bound physical board through the
+logical-device owner; there is no public label-read endpoint. An operator can
+import an existing device-qr.json using import_device_pairing_label. Read
+backend/readings/PAIRING_LABELS.md before key rotation or importing label data.

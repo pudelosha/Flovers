@@ -122,11 +122,12 @@ class ReadingDevice(models.Model):
 
 
 class PhysicalDevice(models.Model):
-    """Factory-enrolled identity. No private bootstrap key or BLE PoP on server."""
+    """Factory identity; no signing seed. Optional printable BLE label is encrypted."""
 
     hardware_id = models.CharField(max_length=64, unique=True)
     bootstrap_public_key = models.CharField(max_length=64, unique=True, null=True, blank=True)
     provisioning_pop_digest = models.CharField(max_length=64, unique=True, null=True, blank=True)
+    pairing_label_ciphertext = models.TextField(blank=True, default="", editable=False)
     serial_number = models.CharField(max_length=80, unique=True, null=True, blank=True)
     manufacturing_batch = models.ForeignKey("ManufacturingBatch", null=True, blank=True,
         on_delete=models.PROTECT, related_name="devices")

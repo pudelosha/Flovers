@@ -66,17 +66,21 @@ def test_codegen_rejects_invalid_duration(seconds):
 
 
 @override_settings(SITE_URL="https://api.example.test")
-def test_download_and_email_both_embed_saved_duration(device):
+def test_download_and_email_use_universal_firmware_and_duration_is_runtime_config(device):
     device.pump_duration_seconds = 45
     device.save(update_fields=["pump_duration_seconds"])
     api=client(device)
     response=api.post(reverse("reading-device-code-text",args=[device.pk]),{},format="json")
     assert response.status_code == 200, response.content
-    assert b"const unsigned long PUMP_RUN_MS = 45000UL;" in response.content
+    from readings.firmware_bundle import build_firmware_bundle
+    from readings.provisioning import runtime_config
+    assert response.content == build_firmware_bundle(device)
+    assert runtime_config(device)["pump_duration_seconds"] == 45
+    downloaded = response.content
     with patch("readings.views.send_device_code_email") as sender:
         response=api.post(reverse("reading-device-send-code-email",args=[device.pk]),{},format="json")
     assert response.status_code == 200, response.data
-    assert "const unsigned long PUMP_RUN_MS = 45000UL;" in sender.call_args.kwargs["code_text"]
+    assert sender.call_args.kwargs["bundle"] == downloaded
 
 
 @pytest.mark.parametrize("seconds", [1, 20, 300])

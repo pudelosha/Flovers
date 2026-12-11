@@ -8,7 +8,7 @@
   "lead": [
     "Auf dieser Seite wird dokumentiert, wie IoT-Geräte in Flovers integriert werden.",
     "Geräte können Umgebungsmesswerte an das Backend senden, über die mobile App prüfen, ob ein manueller Bewässerungsauftrag geplant wurde, und abgeschlossene Pumpenläufe an Flovers zurückmelden.",
-    "Es werden zwei Pfade unterstützt: Legacy-generierte Arduino-Skizzen und kompatible universelle ESP32-Firmware mit BLE-Bereitstellung.",
+    "Sende dir das universelle ESP32-C3-ZIP per E-Mail, entpacke es und lade den vollständigen Sketch über USB hoch. Scanne dann den Platinen-QR und kopple über BLE, um WLAN einzurichten.",
     "Beim universellen Pairing werden vom Eigentümer authentifizierte Pairing-Sitzungen und eine werkseitige Hardwareidentität verwendet. Die Konfiguration verfügt über gewünschte und angewendete Versionen, die vom Vorstand bestätigt wurden. In dieser Implementierung gibt es keine SoftAP-Bereitstellung, OTA-Aktualisierung oder Offline-Bewässerungsfunktion.",
     "Zu den Laufzeiteinstellungen gehören das Leseintervall, die Pumpendauer, der automatische Bewässerungsstatus, der Schwellenwert und die Abklingzeit. Bei einem Offline-Board kann ein Update ausstehen. Durch das Koppeln und Ersetzen wird eine Pumpe nicht automatisch aktiviert.",
     "Beim Bau eines Geräts müssen Spannung, Verkabelung, Kalibrierung, Relaisverhalten und Schutz vor Wasser überprüft werden. Verlassen Sie sich bei der unbeaufsichtigten Bewässerung nicht auf ein ungetestetes Gerät."
@@ -27,8 +27,8 @@
       "gießt automatisch, wenn die Bodenfeuchte unter dem eingestellten Grenzwert liegt und der Server den Vorgang freigibt",
       "meldet den Abschluss des Gießvorgangs"
     ],
-    "defaultTiming": "Standardmäßig sendet das Programm einmal pro Stunde Messwerte. Manuelle Gießaufträge prüft es unabhängig davon, standardmäßig einmal pro Minute. So kann die Pumpe auf einen Auftrag aus der App reagieren, ohne auf die nächste Messung zu warten.",
-    "adjustmentNote": "Überprüfen Sie bei älteren DIY-Skizzen vor dem Hochladen WLAN, Pins, Sensorkalibrierung und kompiliertes Timing. Die universelle Firmware wird über BLE mit Sicherheit 1 und Besitznachweis bereitgestellt; Unterstützte Laufzeiteinstellungen werden über das Geräte-Setup synchronisiert. Keiner der Wege beseitigt die Notwendigkeit, Hardware und Wassersicherheit zu testen."
+    "defaultTiming": "Messungen: alle 1–1440 Minuten, Standard 60. Die Online-Platine prüft manuelle Bewässerung und Konfiguration etwa jede Minute. BLE-Einrichtung ist nach dem Einschalten ungefähr fünf Minuten verfügbar.",
+    "adjustmentNote": "Eine leere Platine benötigt zuerst eine eindeutige lokale NVS-Identität, einen passenden QR und die Registrierung des öffentlichen Schlüssels durch einen Betreiber. Das ZIP enthält keine privaten Platinenschlüssel; der Sketch allein erstellt keine Identität. Speichere Sensoren, Messintervall und Pumpeneinstellungen in der Geräteeinrichtung. Eine gekoppelte Online-Platine synchronisiert sie ohne erneutes Flashen; Offline-Änderungen bleiben ausstehend."
   },
   "endpoints": {
     "title": "API-Adressen",
@@ -86,8 +86,8 @@
     "desc": [
       "Diese Adresse wird von Geräten mit Pumpe verwendet.",
       "Das Gerät fragt nach, ob du in der App einen manuellen Gießauftrag erteilt hast. Die Antwort enthält:",
-      "Setze supports_manual_duration nur auf true, wenn die Firmware duration_seconds für manuelles Gießen auswertet. Das generierte Beispiel unterstützt dies. Automatisches Gießen nutzt weiterhin PUMP_RUN_MS aus dem Sketch.",
-      "Wähle für manuelles Gießen 1–300 Sekunden und nutze aktuelle generierte Firmware. Automatisches Gießen verwendet weiterhin PUMP_RUN_MS aus dem Sketch. Ein nicht abgeholter manueller Auftrag verfällt nach zwei Stunden."
+      "Pumpenlaufzeit: 1–300 Sekunden, Standard 20. Die automatische Dauer stammt aus den Geräteeinstellungen; jede geplante Bewässerung kann eine eigene Dauer haben.",
+      "Pumpenlaufzeit: 1–300 Sekunden, Standard 20. Die automatische Dauer stammt aus den Geräteeinstellungen; jede geplante Bewässerung kann eine eigene Dauer haben. Speichere Sensoren, Messintervall und Pumpeneinstellungen in der Geräteeinrichtung. Eine gekoppelte Online-Platine synchronisiert sie ohne erneutes Flashen; Offline-Änderungen bleiben ausstehend."
     ],
     "items": [
       "die Angabe, ob die Pumpe jetzt starten soll",
@@ -124,26 +124,23 @@
     "exampleResponse": "Beispielantwort"
   },
   "generatedFirmware": {
-    "title": "Code für dein Arduino- oder ESP32-Board",
+    "title": "ESP32-C3 / BLE / USB",
     "desc": [
-      "In der App kannst du Code für das ausgewählte Gerät erzeugen.",
-      "Er enthält die API-Adressen, Zugangsdaten (secret und device_key), Gerätekennung sowie die Einstellungen für Sensoren und Pumpe.",
-      "Setze supports_manual_duration nur auf true, wenn die Firmware duration_seconds für manuelles Gießen auswertet. Das generierte Beispiel unterstützt dies. Automatisches Gießen nutzt weiterhin PUMP_RUN_MS aus dem Sketch.",
-      "Die erzeugte Firmware sendet standardmäßig alle 60 Minuten. Im Geräteformular sind 1–1440 ganze Minuten möglich. Erzeuge nach einer Änderung neuen Code und lade ihn auf das Board. Manuelle Bewässerungsaufträge werden unabhängig davon standardmäßig jede Minute geprüft."
+      "Sende dir das universelle ESP32-C3-ZIP per E-Mail, entpacke es und lade den vollständigen Sketch über USB hoch. Scanne dann den Platinen-QR und kopple über BLE, um WLAN einzurichten.",
+      "Eine leere Platine benötigt zuerst eine eindeutige lokale NVS-Identität, einen passenden QR und die Registrierung des öffentlichen Schlüssels durch einen Betreiber. Das ZIP enthält keine privaten Platinenschlüssel; der Sketch allein erstellt keine Identität.",
+      "Speichere Sensoren, Messintervall und Pumpeneinstellungen in der Geräteeinrichtung. Eine gekoppelte Online-Platine synchronisiert sie ohne erneutes Flashen; Offline-Änderungen bleiben ausstehend.",
+      "Installierte ältere Sketches bleiben unterstützt, erhalten aber nicht automatisch BLE oder Fernkonfiguration. Stelle nach einmaliger Identitätsbereitstellung auf die universelle Firmware um. Lösche NVS nicht bei normalen Updates.",
+      "Wenn das Originaletikett verfügbar ist, enthält das ZIP auch device-qr.png zum Drucken. Halte das ZIP privat: Der QR enthält das BLE-Einrichtungsgeheimnis. Fehlt es, lies DEVICE_LABEL.txt; es wird keine Ersatzidentität erzeugt. Der originale Kopplungs-QR wird für spätere Firmware-ZIPs und Nachdrucke verschlüsselt gespeichert. Halte E-Mail-ZIPs und gedruckte Etiketten privat."
     ],
-    "adjustIntro": "Prüfe vor dem Hochladen WLAN-Zugang, Pins, Feuchtekalibrierung, PUMP_RUN_MS und Abfrageintervalle. Die Online-Gießpause wird im Geräteformular eingestellt. Automatische und manuelle Pumpenläufe dauern standardmäßig 20 Sekunden, zulässig sind 1–300 Sekunden. Stelle die automatische Dauer im Geräteformular ein und lade neu erzeugten Code auf die Platine. Die manuelle Dauer wird je Bewässerungsauftrag gewählt.",
+    "adjustIntro": "Pumpenlaufzeit: 1–300 Sekunden, Standard 20. Die automatische Dauer stammt aus den Geräteeinstellungen; jede geplante Bewässerung kann eine eigene Dauer haben. Speichere Sensoren, Messintervall und Pumpeneinstellungen in der Geräteeinrichtung. Eine gekoppelte Online-Platine synchronisiert sie ohne erneutes Flashen; Offline-Änderungen bleiben ausstehend.",
     "adjustItems": [
-      "WLAN-Name (SSID) und Passwort",
-      "SDA_PIN und SCL_PIN",
+      "SDA_PIN / SCL_PIN",
       "SOIL_PIN",
       "PUMP_PIN",
-      "SOIL_DRY_VALUE und SOIL_WET_VALUE",
-      "PUMP_RUN_MS",
-      "SEND_INTERVAL_MS",
-      "MANUAL_PUMP_CHECK_INTERVAL_MS",
-      "AUTO_PUMP_MIN_INTERVAL_MS — nur lokaler Ersatzwert; online gilt die Gießpause aus dem Geräteformular"
+      "SOIL_DRY_VALUE / SOIL_WET_VALUE",
+      "Speichere Sensoren, Messintervall und Pumpeneinstellungen in der Geräteeinrichtung. Eine gekoppelte Online-Platine synchronisiert sie ohne erneutes Flashen; Offline-Änderungen bleiben ausstehend."
     ],
-    "codeLabel": "Beispielprogramm: Sensorwerte und Pumpensteuerung"
+    "codeLabel": "flovers-universal-esp32c3.zip"
   },
   "behavior": {
     "title": "Messen und Gießen Schritt für Schritt",
@@ -194,7 +191,7 @@
         "Einen manuellen Gießauftrag erteilst du in der App.",
         "Dieser Auftrag wird unabhängig von folgenden Werten ausgeführt:",
         "Das Board behandelt ihn als ausdrücklichen Auftrag, die Pumpe einmal einzuschalten. Es prüft dabei nicht die Bedingungen für automatisches Gießen.",
-        "Wähle für manuelles Gießen 1–300 Sekunden und nutze aktuelle generierte Firmware. Automatisches Gießen verwendet weiterhin PUMP_RUN_MS aus dem Sketch. Ein nicht abgeholter manueller Auftrag verfällt nach zwei Stunden."
+        "Pumpenlaufzeit: 1–300 Sekunden, Standard 20. Die automatische Dauer stammt aus den Geräteeinstellungen; jede geplante Bewässerung kann eine eigene Dauer haben."
       ],
       "items": [
         "der aktuellen Bodenfeuchte",

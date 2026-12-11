@@ -1,6 +1,7 @@
 {
   "subject": "Flovers 장치 코드",
   "title": "장치 코드가 준비되었습니다",
-  "intro_line1": "다음은 장치 \"{device_name}\"에 대해 생성된 코드입니다.",
-  "intro_line2": "ESP32에 업로드하기 전에 코드에 WiFi SSID와 비밀번호를 입력하세요."
+  "intro_line1": "공통 ESP32-C3 ZIP을 이메일로 받아 압축을 풀고 전체 스케치를 USB로 업로드하세요. 보드 QR을 스캔하고 BLE로 페어링해 Wi-Fi를 설정하세요.",
+  "intro_line2": "빈 보드는 고유한 로컬 NVS 식별 정보, 해당 QR, 운영자의 공개 키 등록이 먼저 필요합니다. ZIP에는 보드 개인 키가 없으며 스케치 업로드만으로 식별 정보가 생성되지 않습니다.",
+  "label_hint": "원본 라벨이 있으면 ZIP에 인쇄용 device-qr.png도 포함됩니다. QR에 BLE 설정 비밀 정보가 있으므로 ZIP을 비공개로 보관하세요. 없으면 DEVICE_LABEL.txt를 확인하세요. 새 식별 정보는 생성되지 않습니다."
 }

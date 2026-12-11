@@ -33,12 +33,12 @@
       "rotateConfirmTitle": "轮换密钥？",
       "rotateConfirmText": "生成新密钥将使当前密钥失效。请随后更新您的设备配置。",
       "rotate": "轮换",
-      "overview": "为植物添加设备，然后从卡片菜单打开设备设置，配置读数和水泵。DIY 用户可通过电子邮件获取 Arduino/ESP 代码，填写 Wi-Fi 信息后通过 USB 上传。兼容的通用固件将使用 QR 和 BLE 配对。",
+      "overview": "将通用ESP32-C3 ZIP发送到自己的邮箱，解压后通过USB上传整个项目。然后扫描板卡QR，通过BLE配对并设置Wi-Fi。 空白板卡须先准备唯一的本地NVS身份、对应QR，并由运营人员登记公钥。ZIP不包含板卡私钥；仅上传程序不会创建身份。",
       "authenticationInfo": "旧版 DIY 设备共用账户密钥。更换密钥会使这些设备的访问凭据全部失效。已配对设备使用独立凭据，且不会在此显示。\n\n旧版 POST 请求通过 HTTPS 在 JSON 请求体中发送凭据。旧版 GET 请求使用 X-Flovers-Account-Secret 和 X-Flovers-Device-Key 请求头。切勿将账户密钥或设备令牌放入 URL 查询参数。已配对的开发板使用 X-Flovers-Device-Token。"
     },
     "deviceDetails": {
       "title": "设备设置",
-      "description": "旧版 DIY 设备共用账户密钥。更换密钥会使这些设备的访问凭据全部失效。已配对设备使用独立凭据，且不会在此显示。",
+      "description": "将通用ESP32-C3 ZIP发送到自己的邮箱，解压后通过USB上传整个项目。然后扫描板卡QR，通过BLE配对并设置Wi-Fi。 在设备设置中保存传感器、读取间隔和水泵设置。在线已配对板卡无需重新刷写即可同步；离线更改保持待处理。 原始标签可用时，ZIP还包含可打印的device-qr.png。QR含有BLE设置密钥，请妥善保管ZIP。若不可用，请阅读DEVICE_LABEL.txt；系统不会创建替代身份。",
       "loading": "正在加载设备详情...",
       "deviceName": "设备名称",
       "deviceKey": "设备密钥",
@@ -78,8 +78,8 @@
       "recallWatering": "撤回计划浇水",
       "scheduleWatering": "安排浇水",
       "durationLabel": "浇水时长（秒）",
-      "firmwareDuration": "使用设备代码中设置的时长。",
-      "durationHint": "请输入 1–300 秒。自动浇水仍使用设备代码中设置的时长。",
+      "firmwareDuration": "水泵运行时间为1–300秒，默认20秒。自动浇水使用设备设置；每次计划浇水可单独设置时长。",
+      "durationHint": "水泵运行时间为1–300秒，默认20秒。自动浇水使用设备设置；每次计划浇水可单独设置时长。",
       "durationFirmwareRequired": "如需选择时长，请将最新代码上传到设备，并等待设备连接。在此之前，手动浇水将使用代码中设置的时长。",
       "durationValue": "{{seconds}} s"
     },
@@ -150,7 +150,7 @@
       "authSecret": "认证密钥",
       "deviceKey": "设备密钥",
       "sendCodeViaEmail": "通过电子邮件发送代码",
-      "saveCodeAsText": "将代码保存为文本",
+      "saveCodeAsText": "下载固件ZIP",
       "enabled": "已启用",
       "ingestReadingsFromDevice": "接收来自此设备的读数",
       "notesOptional": "备注…（可选）",
@@ -169,7 +169,7 @@
       "intervalHours": "读数间隔（小时）",
       "decreaseInterval": "缩短读数间隔",
       "increaseInterval": "延长读数间隔",
-      "intervalFirmwareHint": "请输入 1–1440 分钟（默认 60）。修改后，请重新生成代码并上传到开发板。",
+      "intervalFirmwareHint": "在设备设置中保存传感器、读取间隔和水泵设置。在线已配对板卡无需重新刷写即可同步；离线更改保持待处理。",
       "pumpCooldownMinutes": "自动浇水间隔（分钟）",
       "pumpCooldownHint": "请选择1–32767分钟（默认60）。开发板下次检查任务时会从服务器获取该设置。此设置不会改变水泵运行时长。",
       "pumpCooldownInvalid": "请输入1到32767之间的整数。",
@@ -179,7 +179,7 @@
       "sendPushMissingReadings": "未收到读数时发送推送通知",
       "missingReadingsInfo": "对于已启用的设备，读数逾期时仅提醒一次。收到新读数后会重置提醒。这些选项独立于土壤湿度和浇水通知。",
       "pumpDurationLabel": "水泵运行时间（秒）",
-      "pumpDurationHint": "可设为1–300秒，默认为20秒。此设置会写入生成的设备代码。修改后，请重新生成代码并上传到开发板。手动安排的浇水任务可以使用不同的时长。",
+      "pumpDurationHint": "水泵运行时间为1–300秒，默认20秒。自动浇水使用设备设置；每次计划浇水可单独设置时长。 在设备设置中保存传感器、读取间隔和水泵设置。在线已配对板卡无需重新刷写即可同步；离线更改保持待处理。",
       "pumpDurationInvalid": "请输入1到300之间的整数。"
     },
     "configuration": {
@@ -200,11 +200,11 @@
       "applied": "设备已应用",
       "rejected": "设备已拒绝",
       "legacySaved": "已保存到 Flovers，设备尚未确认",
-      "legacyConfigurationHint": "DIY 设备更改读取间隔或水泵运行时间后，需要重新生成并上传代码。冷却时间和自动浇水设置会在开发板检查任务时更新。",
+      "legacyConfigurationHint": "旧程序仍受支持，但不会自动获得BLE或远程配置功能。完成一次性身份准备后升级到通用固件。常规更新时不要擦除NVS。",
       "saveFailed": "无法保存配置。更改仍保留在表单中，请重试。",
       "saving": "正在保存…",
       "saveConfiguration": "保存配置",
-      "pairingUnavailable": "此版本暂不支持 BLE 配对和更改 Wi-Fi。您仍可在下方生成 DIY 代码。",
+      "pairingUnavailable": "此处无法配对。请使用最新应用和已准备身份、安装通用固件的ESP32-C3板卡。",
       "pairDevice": "配对设备",
       "continuePairing": "继续配对",
       "reconfigureWifi": "更改 Wi-Fi",
@@ -253,7 +253,9 @@
       },
       "revoke": "撤销电路板访问权限",
       "revokeHint": "断开当前电路板？其凭据将被撤销，自动浇水将关闭。植物、读数和水泵安全间隔记录将保留。若电路板丢失凭据，可重新配对。",
-      "confirmRevoke": "确认撤销"
+      "confirmRevoke": "确认撤销",
+      "labelStorageInfo": "原始配对QR将加密保存，用于以后的ZIP和标签重印。请勿公开邮件ZIP和打印的标签。",
+      "labelSaveFailed": "配对已成功，但无法保存可打印QR。请使用原始标签，或重新设置Wi-Fi以保存。"
     }
   }
 }

@@ -6,7 +6,7 @@
         "heading": "Sensores e dispositivos",
         "body": [
           "O Readings gerencia dispositivos vinculados às plantas que você possui e exibe suas medições de temperatura, umidade, luz e umidade do solo.",
-          "Dois caminhos de dispositivos são suportados: placas DIY legadas usando código Arduino gerado e firmware ESP32 universal compatível provisionado por Bluetooth e uma etiqueta QR de fábrica.",
+          "Envie para si o ZIP universal ESP32-C3, extraia-o e carregue o sketch completo por USB. Depois leia o QR da placa e emparelhe por BLE para configurar o Wi-Fi.",
           "A implementação universal do firmware não significa que a Flovers atualmente fornece placas montadas. A fiação do hardware, a calibração e os testes físicos da bomba permanecem de responsabilidade do construtor.",
           "Uma bomba é opcional. Seu tempo de execução automático é de 1–300 segundos, padrão 20. Uma solicitação de irrigação programada manualmente tem sua própria duração, também padronizada para 20 segundos."
         ]
@@ -92,16 +92,18 @@
           "A configuração do dispositivo mostra o status de emparelhamento seguido do intervalo de leitura. Salvar e sincronizar envia as configurações desejadas para o backend; a placa aplica e reconhece uma versão de configuração.",
           "Um quadro offline pode deixar a sincronização pendente. Uma configuração salva não é prova de que o hardware já a tenha aplicado. O status distingue a configuração desejada da aplicada.",
           "O tempo de funcionamento da bomba, o arrefecimento e os controlos de rega automática permanecem visíveis, mas desativados quando o dispositivo não tem bomba. O limite de umidade do solo está abaixo do botão de rega automática e fica desativado enquanto a rega automática está desligada.",
-          "Expanda Avançado para chave do dispositivo, ID de hardware, firmware, último contato, última leitura e status de diagnóstico. Código legado e ferramentas secretas de conta se aplicam a dispositivos DIY legados.",
+          "Guarde sensores, intervalo e definições da bomba na Configuração do dispositivo. Uma placa emparelhada online sincroniza sem novo carregamento; alterações offline ficam pendentes.",
           "Use o dispositivo Emparelhar para uma placa compatível rotulada de fábrica. Alterar Wi-Fi, substituição e revogação são ações explícitas do proprietário. O emparelhamento ou substituição deixa a rega automática desativada até que você a ative deliberadamente."
         ]
       },
       {
         "heading": "Detalhes do dispositivo",
         "body": [
-          "Para um dispositivo DIY legado, abra as informações do dispositivo e escolha Código de e-mail para receber um esboço gerado no e-mail e como um anexo .ino.",
-          "O esboço usa o sensor do dispositivo e as configurações da bomba. Forneça os detalhes do seu Wi-Fi, verifique as atribuições e calibração dos pinos e, em seguida, compile e carregue-os para a sua placa.",
-          "As placas universais usam seu firmware compatível e identidade de fábrica; eles não precisam de um esboço recém-enviado por e-mail para alterações nas configurações de tempo de execução suportadas."
+          "Envie para si o ZIP universal ESP32-C3, extraia-o e carregue o sketch completo por USB. Depois leia o QR da placa e emparelhe por BLE para configurar o Wi-Fi.",
+          "Uma placa vazia precisa primeiro de uma identidade NVS local única, QR correspondente e registo da chave pública por um operador. O ZIP não contém chaves privadas; carregar apenas o sketch não cria uma identidade.",
+          "Guarde sensores, intervalo e definições da bomba na Configuração do dispositivo. Uma placa emparelhada online sincroniza sem novo carregamento; alterações offline ficam pendentes.",
+          "Os sketches antigos continuam suportados, mas não recebem BLE ou configuração remota automaticamente. Atualize para o firmware universal após preparar a identidade uma vez. Não apague NVS numa atualização normal.",
+          "Se a etiqueta original estiver disponível, o ZIP inclui device-qr.png para imprimir. Mantenha o ZIP privado: o QR contém o segredo de configuração BLE. Caso contrário, leia DEVICE_LABEL.txt; não é gerada outra identidade. O QR original de emparelhamento é guardado cifrado para futuros ZIP e reimpressões. Mantenha privados os ZIP recebidos e as etiquetas impressas."
         ]
       },
       {
@@ -119,8 +121,8 @@
       {
         "heading": "Quando os pedidos são verificados",
         "body": [
-          "O código gerado usa intervalos diferentes para enviar leituras e procurar pedidos manuais.",
-          "O intervalo de leitura padrão é 60 minutos. Os esboços legados compilam esse intervalo no código; placas universais compatíveis recebem-no através da sincronização de configuração. A rega manual é pesquisada separadamente, uma vez por minuto por padrão.",
+          "Guarde sensores, intervalo e definições da bomba na Configuração do dispositivo. Uma placa emparelhada online sincroniza sem novo carregamento; alterações offline ficam pendentes.",
+          "Leituras: a cada 1–1440 minutos, predefinição 60. A placa online verifica regas manuais e configuração aproximadamente a cada minuto. O BLE fica disponível cerca de cinco minutos após ligar.",
           "As condições de rega automática são verificadas no ciclo de leitura configurado.",
           "Os pedidos manuais são verificados com mais frequência: por padrão, a cada minuto.",
           "Isso permite atender ao pedido rapidamente sem enviar todas as leituras a cada minuto.",
@@ -138,7 +140,7 @@
           "Para funcionar, a bomba, o sensor de umidade e a rega automática precisam estar ativados. Também são necessários um limite válido, um dispositivo ativo e a confirmação das configurações pelo servidor.",
           "Define a pausa da rega automática no formulário do dispositivo: 1–32767 minutos, com 60 por predefinição. A placa recebe-a numa consulta posterior e o servidor também a aplica. AUTO_PUMP_MIN_INTERVAL_MS é apenas um valor local de recurso.",
           "A rega manual tem prioridade. Se ela acontecer, a placa não faz uma rega automática no mesmo ciclo.",
-          "As durações automáticas e manuais são padronizadas para segundos 20 e permitem segundos 1–300. Defina o tempo de execução automático na configuração do dispositivo. O firmware universal suportado sincroniza-o; esboços legados podem precisar ser regenerados e carregados."
+          "Duração da bomba: 1–300 segundos, predefinição 20. A duração automática vem das definições do dispositivo; cada rega agendada pode ter a sua própria duração. Guarde sensores, intervalo e definições da bomba na Configuração do dispositivo. Uma placa emparelhada online sincroniza sem novo carregamento; alterações offline ficam pendentes."
         ]
       },
       {
@@ -183,11 +185,11 @@
       {
         "heading": "Código gerado para Arduino ou ESP",
         "body": [
-          "O código é um ponto de partida para placas como a ESP32. Revise e adapte antes de usar.",
-          "Ele se conecta ao Wi-Fi, sincroniza a hora, inicializa e lê os sensores, envia as leituras e verifica os pedidos manuais. Também consulta as configurações da rega automática, pede autorização ao servidor, aciona a bomba quando necessário e informa o resultado.",
-          "O envio das leituras e a busca de pedidos manuais são feitos separadamente.",
-          "O intervalo de leitura padrão é 60 minutos. Os esboços legados compilam esse intervalo no código; placas universais compatíveis recebem-no através da sincronização de configuração. A rega manual é pesquisada separadamente, uma vez por minuto por padrão.",
-          "Antes de carregar, revê Wi-Fi, pinos, calibração de humidade, PUMP_RUN_MS e intervalos de consulta. Define a pausa automática online no formulário do dispositivo."
+          "Envie para si o ZIP universal ESP32-C3, extraia-o e carregue o sketch completo por USB. Depois leia o QR da placa e emparelhe por BLE para configurar o Wi-Fi.",
+          "Uma placa vazia precisa primeiro de uma identidade NVS local única, QR correspondente e registo da chave pública por um operador. O ZIP não contém chaves privadas; carregar apenas o sketch não cria uma identidade.",
+          "Guarde sensores, intervalo e definições da bomba na Configuração do dispositivo. Uma placa emparelhada online sincroniza sem novo carregamento; alterações offline ficam pendentes.",
+          "Duração da bomba: 1–300 segundos, predefinição 20. A duração automática vem das definições do dispositivo; cada rega agendada pode ter a sua própria duração.",
+          "Os sketches antigos continuam suportados, mas não recebem BLE ou configuração remota automaticamente. Atualize para o firmware universal após preparar a identidade uma vez. Não apague NVS numa atualização normal."
         ]
       },
       {

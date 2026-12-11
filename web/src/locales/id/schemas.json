@@ -9,7 +9,7 @@
   "lead": [
     "Halaman ini mendokumentasikan bagaimana perangkat IoT berintegrasi dengan Flovers.",
     "Perangkat dapat mengirimkan pembacaan lingkungan ke backend, memeriksa apakah pekerjaan penyiraman manual telah dijadwalkan dari aplikasi seluler, dan melaporkan pengoperasian pompa yang telah selesai kembali ke Flovers.",
-    "Dua jalur didukung: sketsa Arduino yang dihasilkan secara lama dan firmware ESP32 universal yang kompatibel dengan penyediaan BLE.",
+    "Kirim ZIP universal ESP32-C3 ke email Anda, ekstrak, lalu unggah seluruh sketch melalui USB. Pindai QR papan dan pasangkan melalui BLE untuk mengatur Wi-Fi.",
     "Pemasangan universal menggunakan sesi pemasangan yang diautentikasi pemilik dan identitas perangkat keras pabrik. Konfigurasi memiliki versi yang diinginkan dan diterapkan, yang diakui oleh dewan. Tidak ada penyediaan SoftAP, pembaruan OTA atau fitur penyiraman offline dalam implementasi ini.",
     "Pengaturan runtime mencakup interval pembacaan, durasi pompa, status penyiraman otomatis, ambang batas, dan cooldown. Papan offline dapat membiarkan pembaruan tertunda. Pemasangan dan penggantian tidak mengaktifkan pompa secara otomatis.",
     "Membangun perangkat memerlukan pemeriksaan voltase, perkabelan, kalibrasi, perilaku relai, dan perlindungan terhadap air. Jangan mengandalkan perangkat yang belum teruji untuk menyiram tanpa pengawasan."
@@ -28,8 +28,8 @@
       "jalankan penyiraman otomatis ketika kelembaban tanah berada di bawah ambang batas yang dikonfigurasi",
       "laporkan penyelesaian penyiraman kembali ke backend"
     ],
-    "defaultTiming": "Secara default, pembacaan sensor dikirim satu kali per jam. Pekerjaan penyiraman manual diperiksa lebih sering, misalnya sekali per menit, sehingga permintaan penyiraman yang dibuat dari aplikasi seluler dapat diambil tanpa menunggu siklus pembacaan setiap jam berikutnya.",
-    "adjustmentNote": "Untuk sketsa DIY lawas, periksa Wi-Fi, pin, kalibrasi sensor, dan kompilasi waktu sebelum mengunggah. Firmware universal disediakan melalui BLE dengan Keamanan 1 dan bukti kepemilikan; pengaturan waktu proses yang didukung disinkronkan dari Pengaturan Perangkat. Tidak ada jalur yang menghilangkan kebutuhan untuk menguji perangkat keras dan keamanan air."
+    "defaultTiming": "Pembacaan: setiap 1–1440 menit, bawaan 60. Papan online memeriksa penyiraman manual dan konfigurasi sekitar setiap menit. Penyiapan BLE tersedia sekitar lima menit setelah dinyalakan.",
+    "adjustmentNote": "Papan kosong memerlukan identitas NVS lokal yang unik, QR yang sesuai, dan pendaftaran kunci publik oleh operator. ZIP tidak berisi kunci pribadi papan; mengunggah sketch saja tidak membuat identitas. Simpan sensor, interval pembacaan, dan pengaturan pompa di Pengaturan perangkat. Papan terpasang yang online menyinkronkan tanpa unggah ulang; perubahan offline tetap menunggu."
   },
   "endpoints": {
     "title": "Titik akhir API",
@@ -87,8 +87,8 @@
     "desc": [
       "Titik akhir ini digunakan oleh perangkat dengan dukungan pompa.",
       "Perangkat menanyakan backend apakah ada pekerjaan penyiraman manual terjadwal. The backend returns:",
-      "Setel supports_manual_duration ke true hanya jika firmware membaca duration_seconds untuk penyiraman manual. Contoh hasil generasi mendukungnya. Penyiraman otomatis tetap menggunakan PUMP_RUN_MS dari sketch.",
-      "Pilih durasi manual 1–300 detik dan gunakan firmware hasil generasi terbaru. Penyiraman otomatis tetap memakai PUMP_RUN_MS dalam sketch. Permintaan manual yang tidak diambil kedaluwarsa setelah dua jam."
+      "Durasi pompa: 1–300 detik, bawaan 20. Durasi otomatis berasal dari pengaturan perangkat; setiap penyiraman terjadwal dapat memakai durasi sendiri.",
+      "Durasi pompa: 1–300 detik, bawaan 20. Durasi otomatis berasal dari pengaturan perangkat; setiap penyiraman terjadwal dapat memakai durasi sendiri. Simpan sensor, interval pembacaan, dan pengaturan pompa di Pengaturan perangkat. Papan terpasang yang online menyinkronkan tanpa unggah ulang; perubahan offline tetap menunggu."
     ],
     "items": [
       "apakah pompa harus bekerja sekarang",
@@ -125,26 +125,23 @@
     "exampleResponse": "Contoh respons"
   },
   "generatedFirmware": {
-    "title": "Firmware Arduino / ESP32 dihasilkan",
+    "title": "ESP32-C3 / BLE / USB",
     "desc": [
-      "Aplikasi ini dapat menghasilkan firmware untuk perangkat yang dipilih.",
-      "Firmware yang dihasilkan mencakup titik akhir API yang benar, rahasia autentikasi, kunci perangkat, ID perangkat, sensor yang diaktifkan, dan pengaturan pompa untuk perangkat tersebut.",
-      "Setel supports_manual_duration ke true hanya jika firmware membaca duration_seconds untuk penyiraman manual. Contoh hasil generasi mendukungnya. Penyiraman otomatis tetap menggunakan PUMP_RUN_MS dari sketch.",
-      "Kode yang dibuat mengirim pembacaan setiap 60 menit secara bawaan. Atur 1–1440 menit penuh di formulir perangkat, lalu buat dan unggah kode terbaru. Permintaan penyiraman manual diperiksa secara terpisah, setiap satu menit secara bawaan."
+      "Kirim ZIP universal ESP32-C3 ke email Anda, ekstrak, lalu unggah seluruh sketch melalui USB. Pindai QR papan dan pasangkan melalui BLE untuk mengatur Wi-Fi.",
+      "Papan kosong memerlukan identitas NVS lokal yang unik, QR yang sesuai, dan pendaftaran kunci publik oleh operator. ZIP tidak berisi kunci pribadi papan; mengunggah sketch saja tidak membuat identitas.",
+      "Simpan sensor, interval pembacaan, dan pengaturan pompa di Pengaturan perangkat. Papan terpasang yang online menyinkronkan tanpa unggah ulang; perubahan offline tetap menunggu.",
+      "Sketch lama tetap didukung tetapi tidak otomatis mendapat BLE atau konfigurasi jarak jauh. Beralihlah ke firmware universal setelah penyiapan identitas satu kali. Jangan hapus NVS saat pembaruan biasa.",
+      "Jika label asli tersedia, ZIP juga berisi device-qr.png untuk dicetak. Jaga ZIP tetap pribadi: QR memuat rahasia penyiapan BLE. Jika tidak ada, baca DEVICE_LABEL.txt; identitas pengganti tidak dibuat. QR pemasangan asli disimpan terenkripsi untuk ZIP dan cetak ulang berikutnya. Jaga kerahasiaan ZIP dari email dan label cetak."
     ],
-    "adjustIntro": "Sebelum mengunggah, periksa Wi-Fi, pin, kalibrasi kelembapan, PUMP_RUN_MS, dan interval pemeriksaan. Atur jeda otomatis daring di formulir perangkat. Durasi pompa otomatis dan manual awalnya 20 detik, dengan rentang 1–300 detik. Atur durasi otomatis di formulir perangkat, lalu buat dan unggah kode baru ke papan. Durasi manual dipilih untuk setiap permintaan penyiraman.",
+    "adjustIntro": "Durasi pompa: 1–300 detik, bawaan 20. Durasi otomatis berasal dari pengaturan perangkat; setiap penyiraman terjadwal dapat memakai durasi sendiri. Simpan sensor, interval pembacaan, dan pengaturan pompa di Pengaturan perangkat. Papan terpasang yang online menyinkronkan tanpa unggah ulang; perubahan offline tetap menunggu.",
     "adjustItems": [
-      "Wi-Fi SSID dan kata sandi",
-      "SDA_PIN dan SCL_PIN",
-      "TANAH_PIN",
-      "POMPA_PIN",
-      "SOIL_DRY_VALUE dan SOIL_WET_VALUE",
-      "PUMP_RUN_MS",
-      "SEND_INTERVAL_MS",
-      "MANUAL_PUMP_CHECK_INTERVAL_MS",
-      "AUTO_PUMP_MIN_INTERVAL_MS — hanya cadangan lokal; saat daring, jeda mengikuti formulir perangkat"
+      "SDA_PIN / SCL_PIN",
+      "SOIL_PIN",
+      "PUMP_PIN",
+      "SOIL_DRY_VALUE / SOIL_WET_VALUE",
+      "Simpan sensor, interval pembacaan, dan pengaturan pompa di Pengaturan perangkat. Papan terpasang yang online menyinkronkan tanpa unggah ulang; perubahan offline tetap menunggu."
     ],
-    "codeLabel": "Firmware Arduino yang dihasilkan: pembacaan sensor + kontrol pompa air"
+    "codeLabel": "flovers-universal-esp32c3.zip"
   },
   "behavior": {
     "title": "Ringkasan perilaku firmware",
@@ -195,7 +192,7 @@
         "Penyiraman manual dijadwalkan dari aplikasi seluler.",
         "Penyiraman manual sengaja mengabaikan:",
         "Artinya, ketika pengguna menjadwalkan penyiraman secara manual, dewan akan memperlakukannya sebagai permintaan eksplisit untuk menjalankan pompa satu kali.",
-        "Pilih durasi manual 1–300 detik dan gunakan firmware hasil generasi terbaru. Penyiraman otomatis tetap memakai PUMP_RUN_MS dalam sketch. Permintaan manual yang tidak diambil kedaluwarsa setelah dua jam."
+        "Durasi pompa: 1–300 detik, bawaan 20. Durasi otomatis berasal dari pengaturan perangkat; setiap penyiraman terjadwal dapat memakai durasi sendiri."
       ],
       "items": [
         "kelembaban tanah saat ini",

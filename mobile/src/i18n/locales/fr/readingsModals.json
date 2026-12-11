@@ -33,12 +33,12 @@
       "rotateConfirmTitle": "Renouveler le secret ?",
       "rotateConfirmText": "La génération d’un nouveau secret invalidera l’actuel. Mettez ensuite à jour la configuration de votre appareil.",
       "rotate": "Renouveler",
-      "overview": "Ajoutez un appareil à votre plante, puis ouvrez sa configuration depuis le menu de sa fiche pour régler mesures et pompe. En mode DIY, recevez le code Arduino/ESP par e-mail, ajoutez vos données Wi-Fi et téléversez-le par USB. Le micrologiciel universel compatible utilisera une association QR et BLE.",
+      "overview": "Envoyez-vous le ZIP universel ESP32-C3, extrayez-le et téléversez le sketch complet par USB. Scannez ensuite le QR de la carte et associez-la par BLE pour configurer le Wi-Fi. Une carte vierge nécessite une identité NVS locale unique, un QR correspondant et l'enregistrement de sa clé publique par un opérateur. Le ZIP ne contient aucune clé privée de carte ; téléverser le sketch ne crée pas d'identité.",
       "authenticationInfo": "Les anciens appareils DIY partagent un secret de compte. Le renouveler invalide leur accès à tous. Les appareils associés utilisent des identifiants individuels qui ne sont jamais affichés ici.\n\nLes anciennes requêtes POST transmettent les identifiants dans le corps JSON via HTTPS. Les anciennes requêtes GET utilisent les en-têtes X-Flovers-Account-Secret et X-Flovers-Device-Key. Ne placez jamais les secrets du compte ni les jetons d’appareil dans les paramètres URL. Les cartes associées utilisent X-Flovers-Device-Token."
     },
     "deviceDetails": {
       "title": "Configuration de l’appareil",
-      "description": "Les anciens appareils DIY partagent un secret de compte. Le renouveler invalide leur accès à tous. Les appareils associés utilisent des identifiants individuels qui ne sont jamais affichés ici.",
+      "description": "Envoyez-vous le ZIP universel ESP32-C3, extrayez-le et téléversez le sketch complet par USB. Scannez ensuite le QR de la carte et associez-la par BLE pour configurer le Wi-Fi. Enregistrez capteurs, intervalle et réglages de pompe dans Configuration de l'appareil. Une carte associée en ligne les synchronise sans nouveau téléversement ; les changements hors ligne restent en attente. Si l'étiquette originale est disponible, le ZIP contient aussi device-qr.png à imprimer. Gardez le ZIP privé : le QR contient le secret de configuration BLE. Sinon, lisez DEVICE_LABEL.txt ; aucune identité de remplacement n'est créée.",
       "loading": "Chargement des détails de l’appareil...",
       "deviceName": "Nom de l’appareil",
       "deviceKey": "Clé de l’appareil",
@@ -78,8 +78,8 @@
       "recallWatering": "Rappeler l’arrosage programmé",
       "scheduleWatering": "Programmer l’arrosage",
       "durationLabel": "Durée d’arrosage (secondes)",
-      "firmwareDuration": "La durée définie dans le code de l’appareil est utilisée.",
-      "durationHint": "Choisissez entre 1 et 300 secondes. L’arrosage automatique conserve la durée définie dans le code de l’appareil.",
+      "firmwareDuration": "Durée de pompe : 1–300 secondes, 20 par défaut. La durée automatique vient des réglages de l'appareil ; chaque arrosage programmé peut avoir sa propre durée.",
+      "durationHint": "Durée de pompe : 1–300 secondes, 20 par défaut. La durée automatique vient des réglages de l'appareil ; chaque arrosage programmé peut avoir sa propre durée.",
       "durationFirmwareRequired": "Pour choisir la durée, installez le dernier code sur l’appareil et attendez sa connexion. En attendant, l’arrosage manuel utilise la durée définie dans le code.",
       "durationValue": "{{seconds}} s"
     },
@@ -150,7 +150,7 @@
       "authSecret": "Secret d’authentification",
       "deviceKey": "Clé de l’appareil",
       "sendCodeViaEmail": "Envoyer le code par e-mail",
-      "saveCodeAsText": "Enregistrer le code sous forme de texte",
+      "saveCodeAsText": "Télécharger le ZIP du firmware",
       "enabled": "Activé",
       "ingestReadingsFromDevice": "Ingérer les lectures de cet appareil",
       "notesOptional": "Notes… (facultatif)",
@@ -169,7 +169,7 @@
       "intervalHours": "Intervalle des mesures (heures)",
       "decreaseInterval": "Réduire l’intervalle des mesures",
       "increaseInterval": "Augmenter l’intervalle des mesures",
-      "intervalFirmwareHint": "Choisissez de 1 à 1440 minutes (60 par défaut). Après une modification, générez le code à jour et téléversez-le sur la carte.",
+      "intervalFirmwareHint": "Enregistrez capteurs, intervalle et réglages de pompe dans Configuration de l'appareil. Une carte associée en ligne les synchronise sans nouveau téléversement ; les changements hors ligne restent en attente.",
       "pumpCooldownMinutes": "Pause entre les arrosages automatiques (minutes)",
       "pumpCooldownHint": "Choisissez de 1 à 32767 minutes (60 par défaut). La carte récupère ce réglage au prochain contrôle du serveur. La durée de fonctionnement de la pompe ne change pas.",
       "pumpCooldownInvalid": "Saisissez un nombre entier de 1 à 32767.",
@@ -179,7 +179,7 @@
       "sendPushMissingReadings": "Envoyer une notification push si aucun relevé n’est reçu",
       "missingReadingsInfo": "Pour les appareils actifs, une seule alerte est envoyée lorsqu’un relevé est en retard. Un nouveau relevé réinitialise l’alerte. Ces options sont indépendantes des notifications d’humidité du sol et d’arrosage.",
       "pumpDurationLabel": "Durée de fonctionnement de la pompe (secondes)",
-      "pumpDurationHint": "Choisissez entre 1 et 300 secondes (20 par défaut). Cette valeur est intégrée au code généré pour l’appareil. Après une modification, générez à nouveau le code et chargez-le sur la carte. Un arrosage programmé peut avoir une durée différente.",
+      "pumpDurationHint": "Durée de pompe : 1–300 secondes, 20 par défaut. La durée automatique vient des réglages de l'appareil ; chaque arrosage programmé peut avoir sa propre durée. Enregistrez capteurs, intervalle et réglages de pompe dans Configuration de l'appareil. Une carte associée en ligne les synchronise sans nouveau téléversement ; les changements hors ligne restent en attente.",
       "pumpDurationInvalid": "Saisissez un nombre entier entre 1 et 300."
     },
     "configuration": {
@@ -200,11 +200,11 @@
       "applied": "Appliquée par l’appareil",
       "rejected": "Refusée par l’appareil",
       "legacySaved": "Enregistrée dans Flovers ; confirmation de l’appareil absente",
-      "legacyConfigurationHint": "Sur les appareils DIY, modifier l’intervalle de mesure ou la durée de la pompe nécessite de générer puis de téléverser le code à nouveau. Le délai et l’arrosage automatique sont mis à jour lors de la vérification des tâches.",
+      "legacyConfigurationHint": "Les anciens sketches restent pris en charge sans recevoir automatiquement BLE ou la configuration à distance. Passez au firmware universel après la préparation initiale de l'identité. N'effacez pas NVS lors d'une mise à jour normale.",
       "saveFailed": "Impossible d’enregistrer la configuration. Vos modifications sont conservées ; réessayez.",
       "saving": "Enregistrement…",
       "saveConfiguration": "Enregistrer la configuration",
-      "pairingUnavailable": "L’association BLE et la modification du Wi-Fi ne sont pas encore disponibles dans cette version. La génération du code DIY reste disponible ci-dessous.",
+      "pairingUnavailable": "L'association n'est pas disponible ici. Utilisez l'application actuelle et une carte ESP32-C3 préparée avec le firmware universel.",
       "pairDevice": "Associer l’appareil",
       "continuePairing": "Reprendre l’association",
       "reconfigureWifi": "Modifier le Wi-Fi",
@@ -253,7 +253,9 @@
       },
       "revoke": "Révoquer l’accès de la carte",
       "revokeHint": "Déconnecter la carte actuelle ? Son identifiant sera révoqué et l’arrosage automatique désactivé. Plante, mesures et délais de sécurité sont conservés. Si la carte a perdu son identifiant, associez-la à nouveau.",
-      "confirmRevoke": "Confirmer la révocation"
+      "confirmRevoke": "Confirmer la révocation",
+      "labelStorageInfo": "Le QR d'association original est conservé chiffré pour les futurs ZIP et réimpressions. Gardez les ZIP reçus par e-mail et les étiquettes imprimées privés.",
+      "labelSaveFailed": "L'association a réussi, mais le QR imprimable n'a pas pu être enregistré. Utilisez l'étiquette originale ou recommencez la configuration Wi-Fi pour le conserver."
     }
   }
 }

@@ -6,7 +6,7 @@
         "heading": "Wofür Messwerte da sind",
         "body": [
           "Readings verwaltet Geräte, die mit Ihren Pflanzen verbunden sind, und zeigt deren Temperatur-, Feuchtigkeits-, Licht- und Bodenfeuchtigkeitsmessungen an.",
-          "Es werden zwei Gerätepfade unterstützt: ältere DIY-Boards mit generiertem Arduino-Code und kompatible universelle ESP32-Firmware, die über Bluetooth und ein werkseitiges QR-Label bereitgestellt wird.",
+          "Sende dir das universelle ESP32-C3-ZIP per E-Mail, entpacke es und lade den vollständigen Sketch über USB hoch. Scanne dann den Platinen-QR und kopple über BLE, um WLAN einzurichten.",
           "Die universelle Firmware-Implementierung bedeutet nicht, dass Flovers derzeit bestückte Platinen liefert. Die Hardware-Verkabelung, Kalibrierung und physische Pumpenprüfung liegen weiterhin in der Verantwortung des Herstellers.",
           "Eine Pumpe ist optional. Die automatische Laufzeit beträgt 1–300 Sekunden, der Standardwert ist 20. Eine manuell geplante Bewässerungsanforderung hat ihre eigene Dauer und beträgt standardmäßig ebenfalls 20 Sekunden."
         ]
@@ -92,16 +92,18 @@
           "Das Geräte-Setup zeigt den Kopplungsstatus gefolgt vom Leseintervall an. Save & Sync sendet die gewünschten Einstellungen an das Backend; Die Karte wendet eine Konfigurationsversion an und erkennt sie an.",
           "Bei einem Offline-Board kann die Synchronisierung ausstehen. Eine gespeicherte Einstellung ist kein Beweis dafür, dass die Hardware sie bereits angewendet hat. Der Status unterscheidet gewünschte und angewendete Konfiguration.",
           "Pumpenlaufzeit, Abkühlzeit und automatische Bewässerungssteuerung bleiben sichtbar, werden jedoch deaktiviert, wenn das Gerät keine Pumpe hat. Der Bodenfeuchtigkeitsschwellenwert liegt unter dem automatischen Bewässerungsschalter und ist deaktiviert, während die automatische Bewässerung ausgeschaltet ist.",
-          "Erweitern Sie „Erweitert“ für Geräteschlüssel, Hardware-ID, Firmware, letzter Kontakt, letzter Messwert und Diagnosestatus. Ältere Code- und Kontogeheimnis-Tools gelten für ältere DIY-Geräte.",
+          "Speichere Sensoren, Messintervall und Pumpeneinstellungen in der Geräteeinrichtung. Eine gekoppelte Online-Platine synchronisiert sie ohne erneutes Flashen; Offline-Änderungen bleiben ausstehend.",
           "Verwenden Sie „Gerät koppeln“ für eine kompatible, werkseitig gekennzeichnete Platine. WLAN-Änderung, Austausch und Widerruf sind ausdrückliche Handlungen des Eigentümers. Beim Koppeln oder Ersetzen bleibt die automatische Bewässerung deaktiviert, bis Sie sie bewusst aktivieren."
         ]
       },
       {
         "heading": "Gerätedetails",
         "body": [
-          "Öffnen Sie für ein älteres DIY-Gerät dessen Geräteinformationen und wählen Sie „E-Mail-Code“, um eine generierte Skizze in der E-Mail und als .ino-Anhang zu erhalten.",
-          "Die Skizze verwendet die Sensor- und Pumpeneinstellungen des Geräts. Geben Sie Ihre WLAN-Daten ein, überprüfen Sie die Pinbelegung und Kalibrierung, kompilieren Sie sie und laden Sie sie für Ihr Board hoch.",
-          "Universalplatinen verwenden stattdessen ihre kompatible Firmware und Werksidentität; Sie benötigen keine neu per E-Mail gesendete Skizze für unterstützte Änderungen der Laufzeiteinstellungen."
+          "Sende dir das universelle ESP32-C3-ZIP per E-Mail, entpacke es und lade den vollständigen Sketch über USB hoch. Scanne dann den Platinen-QR und kopple über BLE, um WLAN einzurichten.",
+          "Eine leere Platine benötigt zuerst eine eindeutige lokale NVS-Identität, einen passenden QR und die Registrierung des öffentlichen Schlüssels durch einen Betreiber. Das ZIP enthält keine privaten Platinenschlüssel; der Sketch allein erstellt keine Identität.",
+          "Speichere Sensoren, Messintervall und Pumpeneinstellungen in der Geräteeinrichtung. Eine gekoppelte Online-Platine synchronisiert sie ohne erneutes Flashen; Offline-Änderungen bleiben ausstehend.",
+          "Installierte ältere Sketches bleiben unterstützt, erhalten aber nicht automatisch BLE oder Fernkonfiguration. Stelle nach einmaliger Identitätsbereitstellung auf die universelle Firmware um. Lösche NVS nicht bei normalen Updates.",
+          "Wenn das Originaletikett verfügbar ist, enthält das ZIP auch device-qr.png zum Drucken. Halte das ZIP privat: Der QR enthält das BLE-Einrichtungsgeheimnis. Fehlt es, lies DEVICE_LABEL.txt; es wird keine Ersatzidentität erzeugt. Der originale Kopplungs-QR wird für spätere Firmware-ZIPs und Nachdrucke verschlüsselt gespeichert. Halte E-Mail-ZIPs und gedruckte Etiketten privat."
         ]
       },
       {
@@ -119,8 +121,8 @@
       {
         "heading": "Wann das Gerät Gießaufträge abholt",
         "body": [
-          "Der erzeugte Gerätecode regelt getrennt, wann Messwerte gesendet und manuelle Gießaufträge geprüft werden.",
-          "Das Standardleseintervall beträgt 60 Minuten. Ältere Skizzen kompilieren dieses Intervall in den Code; Kompatible Universalplatinen erhalten es durch Konfigurationssynchronisation. Die manuelle Bewässerung wird standardmäßig einmal pro Minute separat abgefragt.",
+          "Speichere Sensoren, Messintervall und Pumpeneinstellungen in der Geräteeinrichtung. Eine gekoppelte Online-Platine synchronisiert sie ohne erneutes Flashen; Offline-Änderungen bleiben ausstehend.",
+          "Messungen: alle 1–1440 Minuten, Standard 60. Die Online-Platine prüft manuelle Bewässerung und Konfiguration etwa jede Minute. BLE-Einrichtung ist nach dem Einschalten ungefähr fünf Minuten verfügbar.",
           "Die automatische Bewässerung wird im jeweils eingestellten Messzyklus geprüft.",
           "Auf offene manuelle Gießaufträge prüft es häufiger: standardmäßig einmal pro Minute.",
           "So reagiert es schneller auf deine Aufträge, ohne jede Minute Messwerte senden zu müssen.",
@@ -138,7 +140,7 @@
           "Dafür müssen das Gerät aktiv, die Pumpenfunktion und der Bodenfeuchtesensor eingeschaltet sowie der automatische Pumpenstart aktiviert sein. Außerdem braucht es einen gültigen Grenzwert und die Bestätigung der aktuellen Pumpeneinstellungen durch den Server.",
           "Stelle die automatische Gießpause im Geräteformular auf 1–32767 Minuten ein; Standard sind 60. Das Board übernimmt sie bei einer späteren Abfrage, und auch der Server prüft sie. AUTO_PUMP_MIN_INTERVAL_MS dient nur als lokaler Ersatzwert.",
           "Manuelles Gießen hat Vorrang. Führt das Gerät in einem Zyklus einen manuellen Gießauftrag aus, überspringt es das automatische Gießen in diesem Zyklus.",
-          "Die automatische und manuelle Dauer beträgt standardmäßig 20 Sekunden und erlaubt 1–300 Sekunden. Stellen Sie die automatische Laufzeit im Geräte-Setup ein. Unterstützte universelle Firmware synchronisiert es; Ältere Skizzen müssen möglicherweise neu generiert und hochgeladen werden."
+          "Pumpenlaufzeit: 1–300 Sekunden, Standard 20. Die automatische Dauer stammt aus den Geräteeinstellungen; jede geplante Bewässerung kann eine eigene Dauer haben. Speichere Sensoren, Messintervall und Pumpeneinstellungen in der Geräteeinrichtung. Eine gekoppelte Online-Platine synchronisiert sie ohne erneutes Flashen; Offline-Änderungen bleiben ausstehend."
         ]
       },
       {
@@ -183,11 +185,11 @@
       {
         "heading": "Erzeugter Arduino- oder ESP-Code",
         "body": [
-          "Der erzeugte Code dient als Ausgangspunkt für deine eigene Anpassung, etwa für eine ESP32-Platine.",
-          "Er verbindet das Gerät mit dem WLAN, synchronisiert die Zeit, startet die Sensoren, liest sie aus und sendet die Messwerte an den Server. Außerdem prüft er manuelle Gießaufträge und die vom Server vorgegebenen Einstellungen für automatisches Gießen, steuert die Pumpe und meldet den Abschluss.",
-          "Das Senden von Messwerten und das Prüfen manueller Gießaufträge erfolgen getrennt.",
-          "Das Standardleseintervall beträgt 60 Minuten. Ältere Skizzen kompilieren dieses Intervall in den Code; Kompatible Universalplatinen erhalten es durch Konfigurationssynchronisation. Die manuelle Bewässerung wird standardmäßig einmal pro Minute separat abgefragt.",
-          "Prüfe vor dem Hochladen WLAN-Zugang, Pins, Feuchtekalibrierung, PUMP_RUN_MS und Abfrageintervalle. Die Online-Gießpause wird im Geräteformular eingestellt."
+          "Sende dir das universelle ESP32-C3-ZIP per E-Mail, entpacke es und lade den vollständigen Sketch über USB hoch. Scanne dann den Platinen-QR und kopple über BLE, um WLAN einzurichten.",
+          "Eine leere Platine benötigt zuerst eine eindeutige lokale NVS-Identität, einen passenden QR und die Registrierung des öffentlichen Schlüssels durch einen Betreiber. Das ZIP enthält keine privaten Platinenschlüssel; der Sketch allein erstellt keine Identität.",
+          "Speichere Sensoren, Messintervall und Pumpeneinstellungen in der Geräteeinrichtung. Eine gekoppelte Online-Platine synchronisiert sie ohne erneutes Flashen; Offline-Änderungen bleiben ausstehend.",
+          "Pumpenlaufzeit: 1–300 Sekunden, Standard 20. Die automatische Dauer stammt aus den Geräteeinstellungen; jede geplante Bewässerung kann eine eigene Dauer haben.",
+          "Installierte ältere Sketches bleiben unterstützt, erhalten aber nicht automatisch BLE oder Fernkonfiguration. Stelle nach einmaliger Identitätsbereitstellung auf die universelle Firmware um. Lösche NVS nicht bei normalen Updates."
         ]
       },
       {

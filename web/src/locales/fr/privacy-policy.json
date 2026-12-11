@@ -34,7 +34,8 @@
         "adresse IP",
         "données relatives à l'orientation de l'appareil (par exemple, pour optimiser l'exposition des plantes à la lumière)",
         "données saisies par l'utilisateur concernant les plantes, les mesures et les capteurs IoT",
-        "photos des plantes envoyées par l’Utilisateur, leurs liens avec les plantes et les Comptes, et informations techniques associées aux images"
+        "photos des plantes envoyées par l’Utilisateur, leurs liens avec les plantes et les Comptes, et informations techniques associées aux images",
+        "Le QR d'association original est conservé chiffré pour les futurs ZIP et réimpressions. Gardez les ZIP reçus par e-mail et les étiquettes imprimées privés."
       ],
       "note": "Pour synchroniser et afficher les photos, le Service traite le contenu des images, leur association au Compte et à la plante de l’Utilisateur, ainsi que des informations techniques telles que les dimensions de l’image, la taille du fichier et la date et l’heure de l’envoi. Une photo peut elle-même révéler des informations personnelles, par exemple des visages ou des détails d’un logement."
     },

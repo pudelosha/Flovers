@@ -6,7 +6,7 @@
         "heading": "A cosa servono le Misurazioni",
         "body": [
           "Readings gestisce i dispositivi collegati alle piante che possiedi e ne visualizza le misurazioni di temperatura, umidità, luce e umidità del suolo.",
-          "Sono supportati due percorsi del dispositivo: schede fai-da-te legacy che utilizzano il codice Arduino generato e firmware ESP32 universale compatibile fornito tramite Bluetooth e un'etichetta QR di fabbrica.",
+          "Inviati lo ZIP universale ESP32-C3, estrailo e carica lo sketch completo tramite USB. Poi scansiona il QR della scheda e abbinala via BLE per configurare il Wi-Fi.",
           "L'implementazione universale del firmware non significa che Flovers attualmente fornisca schede assemblate. Il cablaggio dell'hardware, la calibrazione e il test fisico della pompa rimangono responsabilità del costruttore.",
           "Una pompa è facoltativa. Il tempo di esecuzione automatico è 1–300 secondi, predefinito 20. Una richiesta di irrigazione programmata manualmente ha una propria durata, anch'essa impostata per impostazione predefinita su 20 secondi."
         ]
@@ -92,16 +92,18 @@
           "La configurazione del dispositivo mostra lo stato di associazione seguito dall'intervallo di lettura. Salva e sincronizza invia le impostazioni desiderate al backend; la scheda applica e riconosce una versione di configurazione.",
           "Una scheda offline può lasciare la sincronizzazione in sospeso. Un'impostazione salvata non è la prova che l'hardware l'abbia già applicata. Lo stato distingue la configurazione desiderata da quella applicata.",
           "Il tempo di funzionamento della pompa, il raffreddamento e i controlli di irrigazione automatica rimangono visibili ma disabilitati quando il dispositivo non è dotato di pompa. La soglia dell'umidità del suolo è al di sotto dell'attivazione dell'irrigazione automatica ed è disabilitata mentre l'irrigazione automatica è disattivata.",
-          "Espandi Avanzate per chiave dispositivo, ID hardware, firmware, ultimo contatto, ultima lettura e stato diagnostico. Il codice legacy e gli strumenti segreti dell'account si applicano ai dispositivi fai-da-te legacy.",
+          "Salva sensori, intervallo e impostazioni della pompa in Configurazione dispositivo. Una scheda abbinata online li sincronizza senza ricaricare il firmware; le modifiche offline restano in attesa.",
           "Utilizzare Associa dispositivo per una scheda compatibile con etichetta di fabbrica. Modifica Wi-Fi, sostituzione e revoca sono azioni esplicite del proprietario. L'associazione o la sostituzione lascia l'irrigazione automatica disabilitata finché non la abiliti deliberatamente."
         ]
       },
       {
         "heading": "Dettagli dispositivo",
         "body": [
-          "Per un dispositivo fai-da-te legacy, apri le informazioni sul dispositivo e scegli Codice e-mail per ricevere uno schizzo generato nell'e-mail e come allegato .ino.",
-          "Lo schizzo utilizza il sensore del dispositivo e le impostazioni della pompa. Fornisci i dettagli del tuo Wi-Fi, controlla le assegnazioni dei pin e la calibrazione, quindi compilalo e caricalo per la tua scheda.",
-          "Le schede universali utilizzano invece il firmware compatibile e l'identità di fabbrica; non necessitano di uno schizzo appena inviato via email per le modifiche alle impostazioni di runtime supportate."
+          "Inviati lo ZIP universale ESP32-C3, estrailo e carica lo sketch completo tramite USB. Poi scansiona il QR della scheda e abbinala via BLE per configurare il Wi-Fi.",
+          "Una scheda vuota richiede un'identità NVS locale univoca, il relativo QR e la registrazione della chiave pubblica da parte di un operatore. Lo ZIP non contiene chiavi private; il solo sketch non crea un'identità.",
+          "Salva sensori, intervallo e impostazioni della pompa in Configurazione dispositivo. Una scheda abbinata online li sincronizza senza ricaricare il firmware; le modifiche offline restano in attesa.",
+          "Gli sketch precedenti restano supportati ma non acquisiscono automaticamente BLE o configurazione remota. Passa al firmware universale dopo la preparazione iniziale dell'identità. Non cancellare NVS durante gli aggiornamenti ordinari.",
+          "Se l'etichetta originale è disponibile, lo ZIP include device-qr.png da stampare. Mantieni privato lo ZIP: il QR contiene il segreto di configurazione BLE. Altrimenti leggi DEVICE_LABEL.txt; non viene creata un'altra identità. Il QR originale di abbinamento viene conservato cifrato per i futuri ZIP e le ristampe. Mantieni privati ZIP ricevuti ed etichette stampate."
         ]
       },
       {
@@ -119,8 +121,8 @@
       {
         "heading": "Quando il dispositivo controlla le richieste",
         "body": [
-          "Il codice generato gestisce separatamente l’invio delle misurazioni e il controllo delle richieste di annaffiatura manuale.",
-          "L'intervallo di lettura predefinito è 60 minuti. Gli schizzi legacy compilano questo intervallo nel codice; le schede universali compatibili lo ricevono tramite la sincronizzazione della configurazione. Per impostazione predefinita, l'irrigazione manuale viene interrogata separatamente, una volta al minuto.",
+          "Salva sensori, intervallo e impostazioni della pompa in Configurazione dispositivo. Una scheda abbinata online li sincronizza senza ricaricare il firmware; le modifiche offline restano in attesa.",
+          "Letture: ogni 1–1440 minuti, predefinito 60. La scheda online controlla irrigazione manuale e configurazione circa ogni minuto. Il BLE è disponibile per circa cinque minuti dopo l'accensione.",
           "Le condizioni per l’irrigazione automatica vengono controllate durante il ciclo di lettura configurato.",
           "Controlla più spesso le richieste manuali in attesa: di norma una volta al minuto.",
           "Così può rispondere più rapidamente alle tue richieste senza inviare misurazioni ogni minuto.",
@@ -138,7 +140,7 @@
           "Per funzionare servono un dispositivo attivo, il supporto per la pompa, il sensore di umidità del terreno e l’avvio automatico attivati, una soglia valida e la conferma del server sulle impostazioni attuali della pompa.",
           "Imposta la pausa tra irrigazioni automatiche nel modulo del dispositivo: 1–32767 minuti, con 60 come valore predefinito. La scheda la riceve a una successiva richiesta e anche il server la controlla. AUTO_PUMP_MIN_INTERVAL_MS è solo un valore locale di ripiego.",
           "L’annaffiatura manuale ha la precedenza. Se viene eseguita durante un ciclo, quella automatica viene saltata per quel ciclo.",
-          "Le durate automatiche e manuali sono impostate per impostazione predefinita su 20 secondi e consentono 1–300 secondi. Imposta il runtime automatico in Configurazione dispositivo. Il firmware universale supportato lo sincronizza; potrebbe essere necessario rigenerare e caricare gli schizzi legacy."
+          "Durata pompa: 1–300 secondi, predefinita 20. La durata automatica usa le impostazioni del dispositivo; ogni irrigazione programmata può avere una durata propria. Salva sensori, intervallo e impostazioni della pompa in Configurazione dispositivo. Una scheda abbinata online li sincronizza senza ricaricare il firmware; le modifiche offline restano in attesa."
         ]
       },
       {
@@ -183,11 +185,11 @@
       {
         "heading": "Codice Arduino o ESP generato",
         "body": [
-          "Il codice generato è un punto di partenza da adattare alla tua scheda, per esempio ESP32.",
-          "Gestisce il collegamento Wi-Fi, la sincronizzazione dell’ora, l’avvio dei sensori, la lettura dei valori e l’invio al server. Controlla anche le richieste manuali e le impostazioni automatiche gestite dal server, aziona la pompa e conferma il completamento.",
-          "L’invio delle misurazioni e il controllo delle richieste manuali avvengono separatamente.",
-          "L'intervallo di lettura predefinito è 60 minuti. Gli schizzi legacy compilano questo intervallo nel codice; le schede universali compatibili lo ricevono tramite la sincronizzazione della configurazione. Per impostazione predefinita, l'irrigazione manuale viene interrogata separatamente, una volta al minuto.",
-          "Prima del caricamento controlla Wi-Fi, pin, calibrazione dell’umidità, PUMP_RUN_MS e intervalli di controllo. Configura la pausa automatica online nel modulo del dispositivo."
+          "Inviati lo ZIP universale ESP32-C3, estrailo e carica lo sketch completo tramite USB. Poi scansiona il QR della scheda e abbinala via BLE per configurare il Wi-Fi.",
+          "Una scheda vuota richiede un'identità NVS locale univoca, il relativo QR e la registrazione della chiave pubblica da parte di un operatore. Lo ZIP non contiene chiavi private; il solo sketch non crea un'identità.",
+          "Salva sensori, intervallo e impostazioni della pompa in Configurazione dispositivo. Una scheda abbinata online li sincronizza senza ricaricare il firmware; le modifiche offline restano in attesa.",
+          "Durata pompa: 1–300 secondi, predefinita 20. La durata automatica usa le impostazioni del dispositivo; ogni irrigazione programmata può avere una durata propria.",
+          "Gli sketch precedenti restano supportati ma non acquisiscono automaticamente BLE o configurazione remota. Passa al firmware universale dopo la preparazione iniziale dell'identità. Non cancellare NVS durante gli aggiornamenti ordinari."
         ]
       },
       {

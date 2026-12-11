@@ -33,12 +33,12 @@
       "rotateConfirmTitle": "Zrotować sekret?",
       "rotateConfirmText": "Wygenerowanie nowego sekretu unieważni bieżący. Następnie zaktualizuj konfigurację urządzenia.",
       "rotate": "Rotuj",
-      "overview": "Dodaj urządzenie do rośliny, a następnie otwórz jego menu i wybierz Konfiguracja urządzenia, aby ustawić odczyty i pompę. W trybie DIY możesz otrzymać kod Arduino/ESP e-mailem, wpisać dane Wi-Fi i wgrać go przez USB. Zgodne oprogramowanie uniwersalne będzie korzystać z parowania przez QR i BLE.",
+      "overview": "Wyślij sobie ZIP z uniwersalnym kodem ESP32-C3, rozpakuj i wgraj cały szkic przez USB. Następnie zeskanuj QR płytki i sparuj ją przez BLE, aby ustawić Wi-Fi. Nowa płytka wymaga unikalnej lokalnej tożsamości NVS, zgodnego QR i rejestracji klucza publicznego przez operatora. ZIP nie zawiera prywatnych kluczy płytki; samo wgranie szkicu nie tworzy tożsamości.",
       "authenticationInfo": "Starsze urządzenia DIY używają wspólnego klucza konta. Jego zmiana unieważnia dostęp wszystkich tych urządzeń. Sparowane urządzenia używają indywidualnych danych dostępu, które nie są tu wyświetlane.\n\nStarsze żądania POST przesyłają dane uwierzytelniające w treści JSON przez HTTPS. Starsze żądania GET używają nagłówków X-Flovers-Account-Secret i X-Flovers-Device-Key. Nie umieszczaj sekretów konta ani tokenów urządzeń w parametrach adresu URL. Sparowane płytki używają X-Flovers-Device-Token."
     },
     "deviceDetails": {
       "title": "Konfiguracja urządzenia",
-      "description": "Starsze urządzenia DIY używają wspólnego klucza konta. Jego zmiana unieważnia dostęp wszystkich tych urządzeń. Sparowane urządzenia używają indywidualnych danych dostępu, które nie są tu wyświetlane.",
+      "description": "Wyślij sobie ZIP z uniwersalnym kodem ESP32-C3, rozpakuj i wgraj cały szkic przez USB. Następnie zeskanuj QR płytki i sparuj ją przez BLE, aby ustawić Wi-Fi. Zapisz czujniki, odstęp odczytów i ustawienia pompy w Konfiguracji urządzenia. Sparowana płytka online synchronizuje je bez ponownego wgrywania kodu; zmiany offline pozostają oczekujące. Gdy oryginalna etykieta urządzenia jest dostępna, ZIP zawiera też device-qr.png do wydruku. Chroń ZIP: QR zawiera sekret konfiguracji BLE. Gdy etykiety brakuje, przeczytaj DEVICE_LABEL.txt; nowa tożsamość nie jest generowana.",
       "loading": "Ładowanie szczegółów urządzenia...",
       "deviceName": "Nazwa urządzenia",
       "deviceKey": "Klucz urządzenia",
@@ -78,8 +78,8 @@
       "recallWatering": "Odwołaj zaplanowane podlewanie",
       "scheduleWatering": "Zaplanuj podlewanie",
       "durationLabel": "Czas podlewania (sekundy)",
-      "firmwareDuration": "Czas podlewania jest ustawiony w kodzie urządzenia.",
-      "durationHint": "Wpisz od 1 do 300 sekund. Automatyczne podlewanie nadal korzysta z czasu ustawionego w kodzie urządzenia.",
+      "firmwareDuration": "Czas pracy pompy: 1–300 sekund, domyślnie 20. Podlewanie automatyczne używa ustawień urządzenia; każde zaplanowane podlewanie może mieć własny czas.",
+      "durationHint": "Czas pracy pompy: 1–300 sekund, domyślnie 20. Podlewanie automatyczne używa ustawień urządzenia; każde zaplanowane podlewanie może mieć własny czas.",
       "durationFirmwareRequired": "Aby ustawić czas podlewania, wgraj najnowszy kod do urządzenia i poczekaj, aż się połączy. Do tego czasu ręczne podlewanie korzysta z czasu ustawionego w kodzie.",
       "durationValue": "{{seconds}} s"
     },
@@ -150,7 +150,7 @@
       "authSecret": "Sekret uwierzytelniania",
       "deviceKey": "Klucz urządzenia",
       "sendCodeViaEmail": "Wyślij kod e-mailem",
-      "saveCodeAsText": "Zapisz kod jako tekst",
+      "saveCodeAsText": "Pobierz ZIP z kodem",
       "enabled": "Włączone",
       "ingestReadingsFromDevice": "Pobieraj odczyty z tego urządzenia",
       "notesOptional": "Notatki… (opcjonalnie)",
@@ -169,7 +169,7 @@
       "intervalHours": "Odstęp między odczytami (godziny)",
       "decreaseInterval": "Skróć odstęp między odczytami",
       "increaseInterval": "Wydłuż odstęp między odczytami",
-      "intervalFirmwareHint": "Wybierz od 1 do 1440 minut (domyślnie 60). Po zmianie wygeneruj nowy kod i wgraj go na płytkę.",
+      "intervalFirmwareHint": "Zapisz czujniki, odstęp odczytów i ustawienia pompy w Konfiguracji urządzenia. Sparowana płytka online synchronizuje je bez ponownego wgrywania kodu; zmiany offline pozostają oczekujące.",
       "pumpCooldownMinutes": "Przerwa między automatycznymi podlewaniami (minuty)",
       "pumpCooldownHint": "Wybierz od 1 do 32767 minut (domyślnie 60). Płytka pobierze to ustawienie przy następnym sprawdzeniu zadań. Nie zmienia ono czasu pracy pompy.",
       "pumpCooldownInvalid": "Wpisz liczbę całkowitą od 1 do 32767.",
@@ -179,7 +179,7 @@
       "sendPushMissingReadings": "Wyślij powiadomienie push, gdy urządzenie nie przesyła odczytów",
       "missingReadingsInfo": "Dla aktywnego urządzenia wyślemy jeden alert, gdy odczyt się spóźni. Nowy odczyt resetuje alert. Te ustawienia są niezależne od powiadomień o wilgotności gleby i podlewaniu.",
       "pumpDurationLabel": "Czas pracy pompy (sekundy)",
-      "pumpDurationHint": "Wybierz od 1 do 300 sekund (domyślnie 20). Ta wartość trafia do wygenerowanego kodu urządzenia. Po zmianie wygeneruj kod ponownie i wgraj go na płytkę. Przy ręcznym planowaniu podlewania możesz ustawić inny czas.",
+      "pumpDurationHint": "Czas pracy pompy: 1–300 sekund, domyślnie 20. Podlewanie automatyczne używa ustawień urządzenia; każde zaplanowane podlewanie może mieć własny czas. Zapisz czujniki, odstęp odczytów i ustawienia pompy w Konfiguracji urządzenia. Sparowana płytka online synchronizuje je bez ponownego wgrywania kodu; zmiany offline pozostają oczekujące.",
       "pumpDurationInvalid": "Wpisz liczbę całkowitą od 1 do 300."
     },
     "configuration": {
@@ -200,11 +200,11 @@
       "applied": "Zastosowano w urządzeniu",
       "rejected": "Odrzucono przez urządzenie",
       "legacySaved": "Zapisano we Flovers; urządzenie nie potwierdziło zmian",
-      "legacyConfigurationHint": "W urządzeniach DIY zmiana częstotliwości odczytów lub czasu pracy pompy wymaga wygenerowania i ponownego wgrania kodu. Przerwę między podlewaniami i ustawienia automatycznego podlewania płytka pobiera przy sprawdzaniu zadań.",
+      "legacyConfigurationHint": "Dotychczasowe szkice nadal działają, lecz nie otrzymują automatycznie BLE ani zdalnej konfiguracji. Przejdź na uniwersalny kod po jednorazowym przygotowaniu tożsamości. Nie kasuj NVS przy zwykłej aktualizacji.",
       "saveFailed": "Nie udało się zapisać konfiguracji. Zmiany pozostają w formularzu — spróbuj ponownie.",
       "saving": "Zapisywanie…",
       "saveConfiguration": "Zapisz konfigurację",
-      "pairingUnavailable": "Parowanie przez BLE i zmiana sieci Wi-Fi nie są jeszcze dostępne w tej wersji. Poniżej nadal możesz wygenerować kod DIY.",
+      "pairingUnavailable": "Parowanie jest tu niedostępne. Użyj aktualnej aplikacji i przygotowanej płytki ESP32-C3 z uniwersalnym kodem.",
       "pairDevice": "Sparuj urządzenie",
       "continuePairing": "Kontynuuj parowanie",
       "reconfigureWifi": "Zmień sieć Wi-Fi",
@@ -253,7 +253,9 @@
       },
       "revoke": "Odbierz dostęp płytce",
       "revokeHint": "Odłączyć obecną płytkę? Jej klucz zostanie unieważniony, a automatyczne podlewanie wyłączone. Roślina, odczyty i historia przerw pompy zostaną zachowane. Jeśli płytka utraciła klucz, możesz sparować ją ponownie.",
-      "confirmRevoke": "Potwierdź odebranie dostępu"
+      "confirmRevoke": "Potwierdź odebranie dostępu",
+      "labelStorageInfo": "Oryginalny QR parowania jest przechowywany w postaci zaszyfrowanej do przyszłych plików ZIP i ponownych wydruków. Chroń ZIP-y z poczty i wydrukowane etykiety.",
+      "labelSaveFailed": "Parowanie powiodło się, ale nie udało się zapisać QR do wydruku. Użyj oryginalnej etykiety lub ponów konfigurację Wi-Fi, aby ją zachować."
     }
   }
 }

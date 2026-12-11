@@ -6,7 +6,7 @@
         "heading": "Bu ekranın amacı",
         "body": [
           "Okumalar, sahip olduğunuz bitkilere bağlı cihazları yönetir ve sıcaklık, nem, ışık ve toprak nemi ölçümlerini görüntüler.",
-          "İki cihaz yolu desteklenir: oluşturulan Arduino kodunu kullanan eski DIY kartları ve Bluetooth ve fabrika QR etiketi aracılığıyla sağlanan uyumlu evrensel ESP32 ürün yazılımı.",
+          "Evrensel ESP32-C3 ZIP dosyasını kendinize e-postalayın, çıkarın ve tüm taslağı USB ile yükleyin. Ardından kartın QR kodunu tarayıp Wi-Fi ayarı için BLE ile eşleştirin.",
           "Evrensel ürün yazılımı uygulaması, Flovers'ın şu anda monte edilmiş kartlar sağladığı anlamına gelmez. Donanım kablolaması, kalibrasyonu ve fiziksel pompa testi üreticinin sorumluluğundadır.",
           "Bir pompa isteğe bağlıdır. Otomatik çalışma süresi 1–300 saniyedir, varsayılan 20'dur. Manuel olarak programlanan bir sulama isteğinin kendi süresi vardır ve ayrıca varsayılan olarak 20 saniyeye ayarlanır."
         ]
@@ -92,16 +92,18 @@
           "Cihaz Kurulumu, eşleştirme durumunu ve ardından okuma aralığını gösterir. Kaydet ve senkronize et, istenen ayarları arka uca gönderir; kart bir konfigürasyon versiyonunu uygular ve onaylar.",
           "Çevrimdışı bir pano senkronizasyonu beklemede bırakabilir. Kaydedilmiş bir ayar, donanımın onu zaten uyguladığının kanıtı değildir. Durum istenen ve uygulanan konfigürasyonu birbirinden ayırır.",
           "Pompa çalışma süresi, soğuma ve otomatik sulama kontrolleri görünür kalır ancak cihazda pompa olmadığında devre dışı bırakılır. Toprak nemi eşiği, otomatik sulama geçişinin altındadır ve otomatik sulama kapalıyken devre dışı bırakılır.",
-          "Cihaz Anahtarı, donanım kimliği, ürün yazılımı, son iletişim, son okuma ve tanılama durumu için Gelişmiş'i genişletin. Eski kod ve hesap sırrı araçları, eski Kendin Yap cihazları için geçerlidir.",
+          "Cihaz kurulumunda sensörleri, okuma aralığını ve pompa ayarlarını kaydedin. Çevrimiçi eşleşmiş kart yeniden yükleme olmadan eşitler; çevrimdışı değişiklikler bekler.",
           "Fabrika etiketli uyumlu bir kart için Cihazı Eşleştir'i kullanın. Wi-Fi'yi değiştirme, değiştirme ve iptal etme, sahibinin açık eylemleridir. Eşleştirme veya değiştirme, siz bilinçli olarak etkinleştirene kadar otomatik sulamayı devre dışı bırakır."
         ]
       },
       {
         "heading": "Cihaz ayrıntıları",
         "body": [
-          "Eski bir Kendin Yap cihazı için, cihaz bilgilerini açın ve oluşturulan taslağı e-postayla ve .ino eki olarak almak için E-posta kodunu seçin.",
-          "Çizimde cihazın sensör ve pompa ayarları kullanılmaktadır. Wi-Fi ayrıntılarınızı sağlayın, pin atamalarını ve kalibrasyonu kontrol edin, ardından bunu derleyip panonuz için yükleyin.",
-          "Evrensel kartlar bunun yerine uyumlu donanım yazılımlarını ve fabrika kimliklerini kullanır; desteklenen çalışma zamanı ayarı değişiklikleri için yeni e-postayla gönderilen bir taslağa ihtiyaçları yoktur."
+          "Evrensel ESP32-C3 ZIP dosyasını kendinize e-postalayın, çıkarın ve tüm taslağı USB ile yükleyin. Ardından kartın QR kodunu tarayıp Wi-Fi ayarı için BLE ile eşleştirin.",
+          "Boş bir kart önce benzersiz yerel NVS kimliği, eşleşen QR ve operatör tarafından açık anahtar kaydı gerektirir. ZIP özel kart anahtarlarını içermez; yalnızca taslak yüklemek kimlik oluşturmaz.",
+          "Cihaz kurulumunda sensörleri, okuma aralığını ve pompa ayarlarını kaydedin. Çevrimiçi eşleşmiş kart yeniden yükleme olmadan eşitler; çevrimdışı değişiklikler bekler.",
+          "Eski taslaklar desteklenir ancak BLE veya uzaktan ayar otomatik eklenmez. Bir kerelik kimlik hazırlığından sonra evrensel ürün yazılımına geçin. Normal güncellemede NVS'yi silmeyin.",
+          "Orijinal etiket varsa ZIP, yazdırmak için device-qr.png de içerir. ZIP'i gizli tutun: QR, BLE kurulum sırrını içerir. Yoksa DEVICE_LABEL.txt dosyasını okuyun; yeni kimlik oluşturulmaz. Orijinal eşleştirme QR'ı gelecekteki ZIP'ler ve yeniden baskı için şifreli saklanır. E-posta ZIP'lerini ve basılı etiketleri gizli tutun."
         ]
       },
       {
@@ -119,8 +121,8 @@
       {
         "heading": "Manuel sulama görevi zamanlaması",
         "body": [
-          "Oluşturulan cihaz kodu, sensör okumaları ve manuel sulama kontrolleri için ayrı zamanlama kullanır.",
-          "Varsayılan okuma aralığı 60 dakikadır. Eski çizimler bu aralığı kodda derler; uyumlu evrensel kartlar bunu konfigürasyon senkronizasyonu yoluyla alır. Manuel sulama, varsayılan olarak dakikada bir kez olmak üzere ayrı olarak yoklanır.",
+          "Cihaz kurulumunda sensörleri, okuma aralığını ve pompa ayarlarını kaydedin. Çevrimiçi eşleşmiş kart yeniden yükleme olmadan eşitler; çevrimdışı değişiklikler bekler.",
+          "Okumalar: 1–1440 dakikada bir, varsayılan 60. Çevrimiçi kart manuel sulamayı ve ayarları yaklaşık her dakika kontrol eder. BLE kurulumu açılıştan sonra yaklaşık beş dakika kullanılabilir.",
           "Otomatik sulama koşulları, ayarlanan okuma döngüsü sırasında kontrol edilir.",
           "Bekleyen manuel sulama görevleri, varsayılan olarak dakikada bir kez olmak üzere daha sık kontrol edilir.",
           "Bu, her dakika sensör okumaları gönderilmeden manuel sulama taleplerinin daha hızlı alınmasını sağlar.",
@@ -138,7 +140,7 @@
           "Otomatik sulama, su pompası desteğinin etkinleştirilmesine, toprak nemi sensörünün etkinleştirilmesine, otomatik pompa başlatmanın etkinleştirilmesine, geçerli bir toprak nemi eşiğine, cihazın etkin olmasına ve mevcut pompa ayarlarının arka uç onayına bağlıdır.",
           "Otomatik sulama beklemesini cihaz formunda 1–32767 dakika olarak ayarlayın; varsayılan 60’tır. Kart bunu sonraki sorguda alır ve sunucu da uygular. AUTO_PUMP_MIN_INTERVAL_MS yalnızca yerel yedek değerdir.",
           "Aynı döngüde manuel sulamanın otomatik sulamaya göre önceliği vardır. Manuel sulama çalışıyorsa, o döngü için otomatik sulama atlanır.",
-          "Otomatik ve manuel süreler varsayılan olarak 20 saniyedir ve 1–300 saniyeye izin verir. Cihaz Kurulumunda otomatik çalışma süresini ayarlayın. Desteklenen evrensel ürün yazılımı onu senkronize eder; eski eskizlerin yeniden oluşturulması ve yüklenmesi gerekebilir."
+          "Pompa süresi: 1–300 saniye, varsayılan 20. Otomatik süre cihaz ayarlarından gelir; her planlı sulamanın kendi süresi olabilir. Cihaz kurulumunda sensörleri, okuma aralığını ve pompa ayarlarını kaydedin. Çevrimiçi eşleşmiş kart yeniden yükleme olmadan eşitler; çevrimdışı değişiklikler bekler."
         ]
       },
       {
@@ -183,11 +185,11 @@
       {
         "heading": "Oluşturulan Arduino veya ESP kodu",
         "body": [
-          "Oluşturulan kod, ESP32 tarzı kartlar için düzenlemeye hazır bir başlangıç noktası olarak tasarlanmıştır.",
-          "Wi-Fi bağlantısı mantığını, zaman senkronizasyonunu, sensörü başlatmayı, etkin sensörleri okumayı, sensör okumalarını arka uca göndermeyi, manuel sulama görevlerini kontrol etmeyi, arka uç kontrollü otomatik sulama ayarlarını kontrol etmeyi, gerektiğinde bir pompayı çalıştırmayı ve pompanın tamamlandığını raporlamayı içerir.",
-          "Oluşturulan kod, okuma yükleme ve manuel sulama görevi kontrollerini ayrı tutar.",
-          "Varsayılan okuma aralığı 60 dakikadır. Eski çizimler bu aralığı kodda derler; uyumlu evrensel kartlar bunu konfigürasyon senkronizasyonu yoluyla alır. Manuel sulama, varsayılan olarak dakikada bir kez olmak üzere ayrı olarak yoklanır.",
-          "Yüklemeden önce Wi-Fi, pinler, nem kalibrasyonu, PUMP_RUN_MS ve sorgu aralıklarını kontrol edin. Çevrimiçi otomatik sulama beklemesini cihaz formundan ayarlayın."
+          "Evrensel ESP32-C3 ZIP dosyasını kendinize e-postalayın, çıkarın ve tüm taslağı USB ile yükleyin. Ardından kartın QR kodunu tarayıp Wi-Fi ayarı için BLE ile eşleştirin.",
+          "Boş bir kart önce benzersiz yerel NVS kimliği, eşleşen QR ve operatör tarafından açık anahtar kaydı gerektirir. ZIP özel kart anahtarlarını içermez; yalnızca taslak yüklemek kimlik oluşturmaz.",
+          "Cihaz kurulumunda sensörleri, okuma aralığını ve pompa ayarlarını kaydedin. Çevrimiçi eşleşmiş kart yeniden yükleme olmadan eşitler; çevrimdışı değişiklikler bekler.",
+          "Pompa süresi: 1–300 saniye, varsayılan 20. Otomatik süre cihaz ayarlarından gelir; her planlı sulamanın kendi süresi olabilir.",
+          "Eski taslaklar desteklenir ancak BLE veya uzaktan ayar otomatik eklenmez. Bir kerelik kimlik hazırlığından sonra evrensel ürün yazılımına geçin. Normal güncellemede NVS'yi silmeyin."
         ]
       },
       {

@@ -33,7 +33,7 @@
     },
     "empty": {
       "title": "Aún no hay dispositivos",
-      "description": "Añade un dispositivo a tu planta. El menú de la tarjeta abre la configuración y el código DIY. Información contiene la documentación API y la gestión del secreto de los dispositivos DIY antiguos."
+      "description": "Envíate el ZIP universal ESP32-C3, extráelo y carga el sketch completo por USB. Después escanea el QR de la placa y empareja por BLE para configurar el Wi-Fi."
     },
     "toasts": {
       "unauthorized": "No autorizado. Inicia sesión de nuevo.",

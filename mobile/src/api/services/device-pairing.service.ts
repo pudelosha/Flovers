@@ -1,3 +1,4 @@
+import type { DeviceQr } from '../../features/readings/pairing/deviceQr';
 import { request } from '../client';
 
 export type DeviceIdentity = {
@@ -18,6 +19,7 @@ export type PairingResult = {
 const options = { auth: true, timeoutMs: 15000 };
 export const devicePairingApi = {
   identity: (id: number) => request<DeviceIdentity>(`/readings/devices/${id}/identity/`, 'GET', undefined, options),
+  retainLabel: (id: number, qr: DeviceQr) => request<void>(`/readings/devices/${id}/pairing-label/`, 'POST', qr, options),
   revoke: (id: number) => request<void>(`/readings/devices/${id}/identity/`, 'DELETE', undefined, options),
   start: (deviceId: number, hardwareId: string, replacesHardwareId?: string) => request<PairingSession>(
     '/readings/pairing/', 'POST', { device_id: deviceId, hardware_id: hardwareId,

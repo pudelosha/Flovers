@@ -33,12 +33,12 @@
       "rotateConfirmTitle": "Putar rahasia?",
       "rotateConfirmText": "Membuat rahasia baru akan membatalkan rahasia yang ada saat ini. Perbarui konfigurasi perangkat Anda setelahnya.",
       "rotate": "Putar",
-      "overview": "Tambahkan perangkat untuk tanaman, lalu buka pengaturan dari menu kartu untuk mengatur pembacaan dan pompa. Pengguna DIY dapat menerima kode Arduino/ESP lewat email, mengisi detail Wi-Fi dan mengunggahnya melalui USB. Firmware universal yang kompatibel akan menggunakan QR dan BLE untuk pemasangan.",
+      "overview": "Kirim ZIP universal ESP32-C3 ke email Anda, ekstrak, lalu unggah seluruh sketch melalui USB. Pindai QR papan dan pasangkan melalui BLE untuk mengatur Wi-Fi. Papan kosong memerlukan identitas NVS lokal yang unik, QR yang sesuai, dan pendaftaran kunci publik oleh operator. ZIP tidak berisi kunci pribadi papan; mengunggah sketch saja tidak membuat identitas.",
       "authenticationInfo": "Perangkat DIY lama berbagi rahasia akun. Menggantinya membatalkan akses semua perangkat tersebut. Perangkat yang dipasangkan memakai kredensial individual yang tidak pernah ditampilkan di sini.\n\nPermintaan POST lama mengirim kredensial dalam isi JSON melalui HTTPS. Permintaan GET lama memakai header X-Flovers-Account-Secret dan X-Flovers-Device-Key. Jangan pernah menaruh rahasia akun atau token perangkat dalam parameter URL. Papan yang sudah dipasangkan memakai X-Flovers-Device-Token."
     },
     "deviceDetails": {
       "title": "Pengaturan perangkat",
-      "description": "Perangkat DIY lama berbagi rahasia akun. Menggantinya membatalkan akses semua perangkat tersebut. Perangkat yang dipasangkan memakai kredensial individual yang tidak pernah ditampilkan di sini.",
+      "description": "Kirim ZIP universal ESP32-C3 ke email Anda, ekstrak, lalu unggah seluruh sketch melalui USB. Pindai QR papan dan pasangkan melalui BLE untuk mengatur Wi-Fi. Simpan sensor, interval pembacaan, dan pengaturan pompa di Pengaturan perangkat. Papan terpasang yang online menyinkronkan tanpa unggah ulang; perubahan offline tetap menunggu. Jika label asli tersedia, ZIP juga berisi device-qr.png untuk dicetak. Jaga ZIP tetap pribadi: QR memuat rahasia penyiapan BLE. Jika tidak ada, baca DEVICE_LABEL.txt; identitas pengganti tidak dibuat.",
       "loading": "Memuat detail perangkat...",
       "deviceName": "Nama perangkat",
       "deviceKey": "Kunci perangkat",
@@ -78,8 +78,8 @@
       "recallWatering": "Ingat penyiraman terjadwal",
       "scheduleWatering": "Jadwalkan penyiraman",
       "durationLabel": "Durasi penyiraman (detik)",
-      "firmwareDuration": "Menggunakan durasi yang ditetapkan dalam kode papan.",
-      "durationHint": "Pilih 1–300 detik. Penyiraman otomatis tetap menggunakan durasi yang ditentukan pada kode papan.",
+      "firmwareDuration": "Durasi pompa: 1–300 detik, bawaan 20. Durasi otomatis berasal dari pengaturan perangkat; setiap penyiraman terjadwal dapat memakai durasi sendiri.",
+      "durationHint": "Durasi pompa: 1–300 detik, bawaan 20. Durasi otomatis berasal dari pengaturan perangkat; setiap penyiraman terjadwal dapat memakai durasi sendiri.",
       "durationFirmwareRequired": "Untuk memilih durasi, unggah kode perangkat terbaru dan tunggu hingga papan terhubung. Sampai saat itu, penyiraman manual menggunakan durasi yang ditentukan dalam kodenya.",
       "durationValue": "{{seconds}} dtk"
     },
@@ -150,7 +150,7 @@
       "authSecret": "Rahasia autentikasi",
       "deviceKey": "Kunci perangkat",
       "sendCodeViaEmail": "Kirim kode melalui email",
-      "saveCodeAsText": "Simpan kode sebagai teks",
+      "saveCodeAsText": "Unduh ZIP firmware",
       "enabled": "Diaktifkan",
       "ingestReadingsFromDevice": "Serap pembacaan sensor dari perangkat ini",
       "notesOptional": "Catatan… (opsional)",
@@ -169,7 +169,7 @@
       "intervalHours": "Interval pembacaan (jam)",
       "decreaseInterval": "Kurangi interval pembacaan",
       "increaseInterval": "Tambah interval pembacaan",
-      "intervalFirmwareHint": "Pilih 1–1440 menit (bawaan 60). Setelah mengubah interval, buat kode terbaru dan unggah ke papan.",
+      "intervalFirmwareHint": "Simpan sensor, interval pembacaan, dan pengaturan pompa di Pengaturan perangkat. Papan terpasang yang online menyinkronkan tanpa unggah ulang; perubahan offline tetap menunggu.",
       "pumpCooldownMinutes": "Jeda antarpenyiraman otomatis (menit)",
       "pumpCooldownHint": "Pilih 1–32767 menit (bawaan 60). Papan mengambil pengaturan dari server saat pemeriksaan tugas berikutnya. Durasi pompa tidak berubah.",
       "pumpCooldownInvalid": "Masukkan bilangan bulat dari 1 hingga 32767.",
@@ -179,7 +179,7 @@
       "sendPushMissingReadings": "Kirim notifikasi push jika pembacaan tidak diterima",
       "missingReadingsInfo": "Untuk perangkat aktif, peringatan dikirim sekali saat pembacaan terlambat. Pembacaan baru mengatur ulang peringatan. Opsi ini terpisah dari notifikasi kelembapan tanah dan penyiraman.",
       "pumpDurationLabel": "Durasi pompa (detik)",
-      "pumpDurationHint": "Pilih 1–300 detik (default 20). Nilai ini dimasukkan ke kode perangkat yang dibuat. Setelah mengubahnya, buat ulang kode dan unggah ke papan. Penyiraman terjadwal dapat menggunakan durasi yang berbeda.",
+      "pumpDurationHint": "Durasi pompa: 1–300 detik, bawaan 20. Durasi otomatis berasal dari pengaturan perangkat; setiap penyiraman terjadwal dapat memakai durasi sendiri. Simpan sensor, interval pembacaan, dan pengaturan pompa di Pengaturan perangkat. Papan terpasang yang online menyinkronkan tanpa unggah ulang; perubahan offline tetap menunggu.",
       "pumpDurationInvalid": "Masukkan bilangan bulat dari 1 hingga 300."
     },
     "configuration": {
@@ -200,11 +200,11 @@
       "applied": "Diterapkan oleh perangkat",
       "rejected": "Ditolak oleh perangkat",
       "legacySaved": "Tersimpan di Flovers; belum dikonfirmasi perangkat",
-      "legacyConfigurationHint": "Untuk perangkat DIY, perubahan interval atau durasi pompa memerlukan pembuatan dan pengunggahan ulang kode. Jeda dan penyiraman otomatis diperbarui saat papan memeriksa tugas.",
+      "legacyConfigurationHint": "Sketch lama tetap didukung tetapi tidak otomatis mendapat BLE atau konfigurasi jarak jauh. Beralihlah ke firmware universal setelah penyiapan identitas satu kali. Jangan hapus NVS saat pembaruan biasa.",
       "saveFailed": "Konfigurasi tidak dapat disimpan. Perubahan masih ada di formulir; coba lagi.",
       "saving": "Menyimpan…",
       "saveConfiguration": "Simpan konfigurasi",
-      "pairingUnavailable": "Pemasangan BLE dan perubahan Wi-Fi belum tersedia dalam versi ini. Kode DIY tetap dapat dibuat di bawah.",
+      "pairingUnavailable": "Pemasangan tidak tersedia di sini. Gunakan aplikasi terbaru dan papan ESP32-C3 yang telah disiapkan dengan firmware universal.",
       "pairDevice": "Pasangkan perangkat",
       "continuePairing": "Lanjutkan pemasangan",
       "reconfigureWifi": "Ubah Wi-Fi",
@@ -253,7 +253,9 @@
       },
       "revoke": "Cabut akses papan",
       "revokeHint": "Putuskan papan saat ini? Kredensialnya akan dicabut dan penyiraman otomatis dinonaktifkan. Tanaman, bacaan dan jeda pengaman tetap disimpan. Pasangkan kembali jika papan kehilangan kredensial.",
-      "confirmRevoke": "Konfirmasi pencabutan"
+      "confirmRevoke": "Konfirmasi pencabutan",
+      "labelStorageInfo": "QR pemasangan asli disimpan terenkripsi untuk ZIP dan cetak ulang berikutnya. Jaga kerahasiaan ZIP dari email dan label cetak.",
+      "labelSaveFailed": "Pemasangan berhasil, tetapi QR cetak tidak dapat disimpan. Gunakan label asli atau ulangi pengaturan Wi-Fi untuk menyimpannya."
     }
   }
 }

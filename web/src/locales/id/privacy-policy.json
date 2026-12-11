@@ -34,7 +34,8 @@
         "Alamat IP",
         "data orientasi perangkat (misalnya untuk mengoptimalkan paparan cahaya tanaman hias)",
         "data yang dimasukkan oleh pengguna terkait tanaman hias, pengukuran, dan pembacaan sensor IoT",
-        "foto tanaman yang diunggah Pengguna, kaitannya dengan tanaman dan Akun, serta informasi teknis gambar yang terkait"
+        "foto tanaman yang diunggah Pengguna, kaitannya dengan tanaman dan Akun, serta informasi teknis gambar yang terkait",
+        "QR pemasangan asli disimpan terenkripsi untuk ZIP dan cetak ulang berikutnya. Jaga kerahasiaan ZIP dari email dan label cetak."
       ],
       "note": "Untuk menyinkronkan dan menampilkan foto, Layanan memproses isi foto, kaitannya dengan Akun dan tanaman milik Pengguna, serta informasi teknis seperti dimensi gambar, ukuran file, dan waktu unggahan. Foto itu sendiri dapat mengungkap informasi pribadi, misalnya wajah atau detail rumah."
     },

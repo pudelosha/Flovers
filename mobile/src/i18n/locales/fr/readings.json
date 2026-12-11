@@ -33,7 +33,7 @@
     },
     "empty": {
       "title": "Aucun appareil pour le moment",
-      "description": "Ajoutez un appareil à votre plante. Le menu de sa fiche donne accès à la configuration et au code DIY. Informations contient la documentation API et la gestion du secret des anciens appareils DIY."
+      "description": "Envoyez-vous le ZIP universel ESP32-C3, extrayez-le et téléversez le sketch complet par USB. Scannez ensuite le QR de la carte et associez-la par BLE pour configurer le Wi-Fi."
     },
     "toasts": {
       "unauthorized": "Non autorisé. Veuillez vous reconnecter.",
