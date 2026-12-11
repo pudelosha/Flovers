@@ -48,7 +48,7 @@ for (const language of LANGS) {
         assert.ok(typeof paragraph === "string" && paragraph.trim());
         assert.ok(markup.includes(renderToStaticMarkup(React.createElement("li", null, paragraph))));
       }
-      assert.ok(markup.includes("2026-10-30"));
+      assert.ok(markup.includes(namespace === "privacy-policy" ? "2026-12-11" : "2026-10-30"));
       assert.ok(!markup.includes(`${prefix}.${section}`));
       assert.ok(!markup.includes("ec.europa.eu/consumers/odr"));
     }
