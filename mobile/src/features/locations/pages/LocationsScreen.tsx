@@ -459,6 +459,10 @@ export default function LocationsScreen() {
                 onPressBody={closeFabMenu}
                 onPressMenu={() => onToggleMenu(item.id)}
                 onEdit={() => openEditLocation(item)}
+                onShowPlants={() => {
+                  closeFloatingMenus();
+                  nav.navigate("Plants", { locationFilter: { name: item.name } });
+                }}
                 onDelete={() => askDeleteLocation(item)}
               />
             </AnimatedView>

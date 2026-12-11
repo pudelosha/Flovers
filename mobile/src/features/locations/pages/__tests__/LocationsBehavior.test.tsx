@@ -6,9 +6,10 @@ import * as api from '../../../../api/services/locations.service';
 import { ApiError } from '../../../../api/client';
 
 const mockT = (key: string) => key;
+const mockNavigate = jest.fn();
 let mockFocused = true;
 jest.mock('react-i18next', () => ({ useTranslation: () => ({ t: mockT }) }));
-jest.mock('@react-navigation/native', () => ({ useNavigation: () => ({ navigate: jest.fn() }),
+jest.mock('@react-navigation/native', () => ({ useNavigation: () => ({ navigate: mockNavigate }),
   useFocusEffect: (effect: any) => require('react').useEffect(() => mockFocused ? effect() : undefined, [effect, mockFocused]),
 }));
 jest.mock('../../../../api/services/locations.service', () => ({
@@ -156,4 +157,19 @@ it('ignores the previous visit response after leaving and returning to the scree
   mockFocused = true; view.rerender(<Screen />); await act(async () => {});
   await act(async () => old.resolve([{ ...room, name: 'Previous visit' }]));
   expect(view.getByText('Return visit')).toBeTruthy(); expect(view.queryByText('Previous visit')).toBeNull();
+});
+
+
+it('offers Show plants second and opens Plants with the chosen location', async () => {
+  const view = await loaded();
+  fireEvent.press(view.getByText('Kitchen'));
+  const menuLabels = view.getAllByText(/^(Edit location|Show plants|Delete location)$/);
+  expect(menuLabels.map(label => label.props.children)).toEqual([
+    'Edit location', 'Show plants', 'Delete location',
+  ]);
+  fireEvent.press(view.getByText('Show plants'));
+  expect(mockNavigate).toHaveBeenCalledWith('Plants', { locationFilter: { name: 'Kitchen' } });
+  expect(view.queryByText('Show plants')).toBeNull();
+  expect(api.updateLocation).not.toHaveBeenCalled();
+  expect(api.deleteLocation).not.toHaveBeenCalled();
 });

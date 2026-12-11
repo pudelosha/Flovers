@@ -21,6 +21,7 @@ type Props = {
   onPressBody: () => void;
   onPressMenu: () => void;
   onEdit: () => void;
+  onShowPlants: () => void;
   onDelete: () => void;
 };
 
@@ -34,6 +35,7 @@ export default function LocationTile({
   onPressBody,
   onPressMenu,
   onEdit,
+  onShowPlants,
   onDelete,
 }: Props) {
   const { t } = useTranslation();
@@ -148,6 +150,22 @@ export default function LocationTile({
             />
             <Text style={s.menuItemText}>
               {tr('locations.menu.edit', 'Edit location')}
+            </Text>
+          </Pressable>
+
+          <Pressable
+            style={s.menuItem}
+            onPress={onShowPlants}
+            android_ripple={{ color: 'rgba(255,255,255,0.16)' }}
+          >
+            <MaterialCommunityIcons
+              name="flower-outline"
+              size={16}
+              color="#FFFFFF"
+              style={{ marginRight: 6 }}
+            />
+            <Text style={s.menuItemText}>
+              {tr('locations.menu.showPlants', 'Show plants')}
             </Text>
           </Pressable>
 
