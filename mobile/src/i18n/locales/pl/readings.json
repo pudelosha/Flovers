@@ -33,7 +33,7 @@
     },
     "empty": {
       "title": "Nie ma jeszcze urządzeń",
-      "description": "Dodaj urządzenie do rośliny. W menu jego kafelka znajdziesz konfigurację oraz kod DIY. Sekcja Informacje zawiera opis API i zarządzanie kluczem starszych urządzeń DIY."
+      "description": "Wyślij sobie ZIP z uniwersalnym kodem ESP32-C3, rozpakuj i wgraj cały szkic przez USB. Następnie zeskanuj QR płytki i sparuj ją przez BLE, aby ustawić Wi-Fi."
     },
     "toasts": {
       "unauthorized": "Brak autoryzacji. Zaloguj się ponownie.",

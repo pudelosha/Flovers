@@ -237,12 +237,12 @@ export default function DeviceSetupModal({ visible, loading = false, sending = f
               {(['temperature', 'humidity', 'light', 'moisture'] as const).filter(key => device.sensors[key]).map(key =>
                 <Text key={key} style={s.dropdownValue}>{t(`readingsModals.deviceDetails.sensor${key === 'moisture' ? 'Moisture' : key[0].toUpperCase() + key.slice(1)}`)}</Text>)}
             </Block>
+            </>}
             {dirty && <Text style={[s.confirmText, { paddingHorizontal: 0, marginBottom: 0 }]}>{text('saveBeforeCode')}</Text>}
             <Pressable accessibilityRole="button" onPress={onEmailCode} disabled={sending || saving || dirty || !device.device_key}
               style={[pr.promptBtn, pr.promptPrimary, { alignItems: 'center', opacity: sending || saving || dirty || !device.device_key ? 0.5 : 1 }]}>
               <Text style={pr.promptPrimaryText}>{t(sending ? 'readingsModals.deviceDetails.emailingCode' : 'readingsModals.deviceDetails.emailCode')}</Text>
             </Pressable>
-            </>}
           </View>}
         </>
         <Pressable accessibilityRole="button" style={[pr.promptBtn, { alignItems: 'center' }]} onPress={close} disabled={saving}>

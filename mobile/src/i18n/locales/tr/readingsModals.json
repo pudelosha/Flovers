@@ -33,12 +33,12 @@
       "rotateConfirmTitle": "Gizli döndürülsün mü?",
       "rotateConfirmText": "Yeni bir sır oluşturmak mevcut sırrı geçersiz kılacaktır. Daha sonra cihaz yapılandırmanızı güncelleyin.",
       "rotate": "Döndür",
-      "overview": "Bitkiniz için cihaz ekleyin, ardından kart menüsündeki kurulumu açarak okuma ve pompa ayarlarını yapın. DIY kullanıcıları Arduino/ESP kodunu e-postayla alabilir, Wi-Fi bilgilerini ekleyip USB ile yükleyebilir. Uyumlu evrensel ürün yazılımı QR ve BLE eşleştirmesini kullanacaktır.",
+      "overview": "Evrensel ESP32-C3 ZIP dosyasını kendinize e-postalayın, çıkarın ve tüm taslağı USB ile yükleyin. Ardından kartın QR kodunu tarayıp Wi-Fi ayarı için BLE ile eşleştirin. Boş bir kart önce benzersiz yerel NVS kimliği, eşleşen QR ve operatör tarafından açık anahtar kaydı gerektirir. ZIP özel kart anahtarlarını içermez; yalnızca taslak yüklemek kimlik oluşturmaz.",
       "authenticationInfo": "Eski DIY cihazları ortak hesap anahtarı kullanır. Anahtarı yenilemek tüm bu cihazların erişimini geçersiz kılar. Eşleştirilen cihazlar burada gösterilmeyen bireysel kimlik bilgilerini kullanır.\n\nEski POST istekleri kimlik bilgilerini HTTPS üzerinden JSON gövdesinde gönderir. Eski GET istekleri X-Flovers-Account-Secret ve X-Flovers-Device-Key başlıklarını kullanır. Hesap sırlarını veya cihaz belirteçlerini asla URL sorgu parametrelerine koymayın. Eşleştirilen kartlar X-Flovers-Device-Token kullanır."
     },
     "deviceDetails": {
       "title": "Cihaz kurulumu",
-      "description": "Eski DIY cihazları ortak hesap anahtarı kullanır. Anahtarı yenilemek tüm bu cihazların erişimini geçersiz kılar. Eşleştirilen cihazlar burada gösterilmeyen bireysel kimlik bilgilerini kullanır.",
+      "description": "Evrensel ESP32-C3 ZIP dosyasını kendinize e-postalayın, çıkarın ve tüm taslağı USB ile yükleyin. Ardından kartın QR kodunu tarayıp Wi-Fi ayarı için BLE ile eşleştirin. Cihaz kurulumunda sensörleri, okuma aralığını ve pompa ayarlarını kaydedin. Çevrimiçi eşleşmiş kart yeniden yükleme olmadan eşitler; çevrimdışı değişiklikler bekler. Orijinal etiket varsa ZIP, yazdırmak için device-qr.png de içerir. ZIP'i gizli tutun: QR, BLE kurulum sırrını içerir. Yoksa DEVICE_LABEL.txt dosyasını okuyun; yeni kimlik oluşturulmaz.",
       "loading": "Cihaz ayrıntıları yükleniyor...",
       "deviceName": "Cihaz adı",
       "deviceKey": "Cihaz anahtarı",
@@ -78,8 +78,8 @@
       "recallWatering": "Planlanmış sulamayı hatırlayın",
       "scheduleWatering": "Sulamayı programlayın",
       "durationLabel": "Sulama süresi (saniye)",
-      "firmwareDuration": "Kurulun kodunda ayarlanan süreyi kullanır.",
-      "durationHint": "1-300 saniyeyi seçin. Otomatik sulama hâlâ pano kodunda ayarlanan süreyi kullanır.",
+      "firmwareDuration": "Pompa süresi: 1–300 saniye, varsayılan 20. Otomatik süre cihaz ayarlarından gelir; her planlı sulamanın kendi süresi olabilir.",
+      "durationHint": "Pompa süresi: 1–300 saniye, varsayılan 20. Otomatik süre cihaz ayarlarından gelir; her planlı sulamanın kendi süresi olabilir.",
       "durationFirmwareRequired": "Bir süre seçmek için en son cihaz kodunu yükleyin ve kartın bağlanmasını bekleyin. O zamana kadar manuel sulama, kodunda ayarlanan süreyi kullanır.",
       "durationValue": "{{seconds}}'ler"
     },
@@ -150,7 +150,7 @@
       "authSecret": "Kimlik doğrulama sırrı",
       "deviceKey": "Cihaz anahtarı",
       "sendCodeViaEmail": "Kodu e-postayla gönder",
-      "saveCodeAsText": "Kodu metin olarak kaydet",
+      "saveCodeAsText": "Ürün yazılımı ZIP indir",
       "enabled": "Etkin",
       "ingestReadingsFromDevice": "Bu cihazdan sensör okumalarını alın",
       "notesOptional": "Notlar… (isteğe bağlı)",
@@ -169,7 +169,7 @@
       "intervalHours": "Okuma aralığı (saat)",
       "decreaseInterval": "Okuma aralığını azalt",
       "increaseInterval": "Okuma aralığını artır",
-      "intervalFirmwareHint": "1–1440 dakika seçin (varsayılan 60). Aralığı değiştirdikten sonra güncel kodu oluşturup karta yükleyin.",
+      "intervalFirmwareHint": "Cihaz kurulumunda sensörleri, okuma aralığını ve pompa ayarlarını kaydedin. Çevrimiçi eşleşmiş kart yeniden yükleme olmadan eşitler; çevrimdışı değişiklikler bekler.",
       "pumpCooldownMinutes": "Otomatik sulamalar arasındaki bekleme (dakika)",
       "pumpCooldownHint": "1–32767 dakika seçin (varsayılan 60). Kart, sonraki görev kontrolünde ayarı sunucudan alır. Pompanın çalışma süresi değişmez.",
       "pumpCooldownInvalid": "1 ile 32767 arasında bir tam sayı girin.",
@@ -179,7 +179,7 @@
       "sendPushMissingReadings": "Okuma alınmadığında anlık bildirim gönder",
       "missingReadingsInfo": "Etkin cihazlarda okuma geciktiğinde bir kez uyarı gönderilir. Yeni bir okuma uyarıyı sıfırlar. Bu seçenekler toprak nemi ve sulama bildirimlerinden bağımsızdır.",
       "pumpDurationLabel": "Pompa çalışma süresi (saniye)",
-      "pumpDurationHint": "1–300 saniye seçin (varsayılan 20). Bu değer, cihaz için oluşturulan koda eklenir. Değişiklikten sonra kodu yeniden oluşturup karta yükleyin. Planlanan sulama için farklı bir süre seçebilirsiniz.",
+      "pumpDurationHint": "Pompa süresi: 1–300 saniye, varsayılan 20. Otomatik süre cihaz ayarlarından gelir; her planlı sulamanın kendi süresi olabilir. Cihaz kurulumunda sensörleri, okuma aralığını ve pompa ayarlarını kaydedin. Çevrimiçi eşleşmiş kart yeniden yükleme olmadan eşitler; çevrimdışı değişiklikler bekler.",
       "pumpDurationInvalid": "1 ile 300 arasında bir tam sayı girin."
     },
     "configuration": {
@@ -200,11 +200,11 @@
       "applied": "Cihaz tarafından uygulandı",
       "rejected": "Cihaz tarafından reddedildi",
       "legacySaved": "Flovers’a kaydedildi; cihaz henüz onaylamadı",
-      "legacyConfigurationHint": "DIY cihazlarda okuma aralığını veya pompa süresini değiştirmek için kodu yeniden oluşturup yükleyin. Bekleme süresi ve otomatik sulama ayarları, kart görevleri kontrol ettiğinde güncellenir.",
+      "legacyConfigurationHint": "Eski taslaklar desteklenir ancak BLE veya uzaktan ayar otomatik eklenmez. Bir kerelik kimlik hazırlığından sonra evrensel ürün yazılımına geçin. Normal güncellemede NVS'yi silmeyin.",
       "saveFailed": "Yapılandırma kaydedilemedi. Değişiklikler formda duruyor; tekrar deneyin.",
       "saving": "Kaydediliyor…",
       "saveConfiguration": "Yapılandırmayı kaydet",
-      "pairingUnavailable": "BLE eşleştirmesi ve Wi-Fi değiştirme bu sürümde henüz kullanılamıyor. Aşağıdan DIY kodu oluşturmaya devam edebilirsiniz.",
+      "pairingUnavailable": "Burada eşleştirme kullanılamıyor. Güncel uygulamayı ve evrensel ürün yazılımlı, hazırlanmış ESP32-C3 kartını kullanın.",
       "pairDevice": "Cihazı eşleştir",
       "continuePairing": "Eşleştirmeye devam et",
       "reconfigureWifi": "Wi-Fi değiştir",
@@ -253,7 +253,9 @@
       },
       "revoke": "Kart erişimini iptal et",
       "revokeHint": "Mevcut kartın bağlantısı kesilsin mi? Kimlik bilgisi iptal edilir ve otomatik sulama kapatılır. Bitki, okumalar ve pompa güvenlik aralıkları korunur. Kart kimlik bilgisini kaybettiyse yeniden eşleştirebilirsiniz.",
-      "confirmRevoke": "İptali onayla"
+      "confirmRevoke": "İptali onayla",
+      "labelStorageInfo": "Orijinal eşleştirme QR'ı gelecekteki ZIP'ler ve yeniden baskı için şifreli saklanır. E-posta ZIP'lerini ve basılı etiketleri gizli tutun.",
+      "labelSaveFailed": "Eşleştirme başarılı, ancak yazdırılabilir QR kaydedilemedi. Orijinal etiketi kullanın veya kaydetmek için Wi-Fi kurulumunu tekrarlayın."
     }
   }
 }

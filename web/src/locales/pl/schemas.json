@@ -8,7 +8,7 @@
   "lead": [
     "Ta strona dokumentuje integrację urządzeń IoT z Flovers.",
     "Urządzenia mogą wysyłać odczyty środowiskowe do backendu, sprawdzać, czy w aplikacji mobilnej zaplanowano zadanie ręcznego nawadniania i raportować zakończone prace pompy z powrotem do Flovers.",
-    "Obsługiwane są dwie ścieżki: starsze szkice Arduino i kompatybilne uniwersalne oprogramowanie układowe ESP32 z obsługą BLE.",
+    "Wyślij sobie ZIP z uniwersalnym kodem ESP32-C3, rozpakuj i wgraj cały szkic przez USB. Następnie zeskanuj QR płytki i sparuj ją przez BLE, aby ustawić Wi-Fi.",
     "Parowanie uniwersalne wykorzystuje sesje parowania uwierzytelniane przez właściciela i fabryczną tożsamość sprzętu. Konfiguracja ma wersje pożądane i stosowane, zatwierdzone przez zarząd. W tej implementacji nie ma udostępniania SoftAP, aktualizacji OTA ani funkcji nawadniania w trybie offline.",
     "Ustawienia czasu pracy obejmują interwał odczytu, czas trwania pompy, stan automatycznego nawadniania, próg i czas schładzania. Tablica offline może pozostawić aktualizację w oczekiwaniu. Parowanie i wymiana nie powodują automatycznego włączenia pompy.",
     "Zbudowanie urządzenia wymaga sprawdzenia napięcia, okablowania, kalibracji, zachowania przekaźników i zabezpieczenia przed wodą. Nie należy polegać na nieprzetestowanym urządzeniu w przypadku nawadniania bez nadzoru."
@@ -27,8 +27,8 @@
       "automatycznie podlewa, gdy wilgotność gleby spadnie poniżej ustalonego progu i serwer wyrazi zgodę",
       "potwierdza zakończenie podlewania"
     ],
-    "defaultTiming": "Domyślnie program wysyła odczyty raz na godzinę. Polecenia ręcznego podlewania sprawdza osobno, domyślnie co minutę. Dzięki temu pompa może zareagować na polecenie z aplikacji bez czekania na kolejny pomiar.",
-    "adjustmentNote": "W przypadku starszych szkiców DIY przed przesłaniem sprawdź Wi-Fi, piny, kalibrację czujnika i skompilowany czas. Uniwersalne oprogramowanie sprzętowe jest dostarczane przez BLE z zabezpieczeniem 1 i dowodem posiadania; obsługiwane ustawienia środowiska wykonawczego synchronizują się z poziomu konfiguracji urządzenia. Żadna ze ścieżek nie eliminuje konieczności testowania sprzętu i bezpieczeństwa wody."
+    "defaultTiming": "Odczyty: co 1–1440 minut, domyślnie 60. Płytka online sprawdza ręczne podlewanie i konfigurację mniej więcej co minutę. BLE jest dostępne przez około pięć minut po włączeniu.",
+    "adjustmentNote": "Nowa płytka wymaga unikalnej lokalnej tożsamości NVS, zgodnego QR i rejestracji klucza publicznego przez operatora. ZIP nie zawiera prywatnych kluczy płytki; samo wgranie szkicu nie tworzy tożsamości. Zapisz czujniki, odstęp odczytów i ustawienia pompy w Konfiguracji urządzenia. Sparowana płytka online synchronizuje je bez ponownego wgrywania kodu; zmiany offline pozostają oczekujące."
   },
   "endpoints": {
     "title": "Adresy API",
@@ -86,8 +86,8 @@
     "desc": [
       "Z tego adresu korzystają urządzenia wyposażone w pompę.",
       "Urządzenie sprawdza, czy w aplikacji zlecono ręczne podlewanie. W odpowiedzi otrzymuje:",
-      "Ustaw supports_manual_duration na true tylko wtedy, gdy program odczytuje duration_seconds i stosuje ten czas do ręcznego podlewania. Wygenerowany przykład to obsługuje. Automatyczne podlewanie nadal używa PUMP_RUN_MS ze szkicu.",
-      "Dla ręcznego podlewania wybierz czas od 1 do 300 sekund. Płytka musi mieć aktualny wygenerowany program obsługujący ten parametr. Podlewanie automatyczne nadal korzysta z PUMP_RUN_MS w szkicu. Nieodebrane zlecenie ręczne wygasa po dwóch godzinach."
+      "Czas pracy pompy: 1–300 sekund, domyślnie 20. Podlewanie automatyczne używa ustawień urządzenia; każde zaplanowane podlewanie może mieć własny czas.",
+      "Czas pracy pompy: 1–300 sekund, domyślnie 20. Podlewanie automatyczne używa ustawień urządzenia; każde zaplanowane podlewanie może mieć własny czas. Zapisz czujniki, odstęp odczytów i ustawienia pompy w Konfiguracji urządzenia. Sparowana płytka online synchronizuje je bez ponownego wgrywania kodu; zmiany offline pozostają oczekujące."
     ],
     "items": [
       "informację, czy ma teraz uruchomić pompę",
@@ -124,26 +124,23 @@
     "exampleResponse": "Przykładowa odpowiedź"
   },
   "generatedFirmware": {
-    "title": "Kod na płytkę Arduino / ESP32",
+    "title": "ESP32-C3 / BLE / USB",
     "desc": [
-      "W aplikacji możesz wygenerować kod dla wybranego urządzenia.",
-      "Znajdziesz w nim adresy API, dane dostępu (secret i device_key), identyfikator urządzenia oraz ustawienia czujników i pompy.",
-      "Ustaw supports_manual_duration na true tylko wtedy, gdy program odczytuje duration_seconds i stosuje ten czas do ręcznego podlewania. Wygenerowany przykład to obsługuje. Automatyczne podlewanie nadal używa PUMP_RUN_MS ze szkicu.",
-      "Wygenerowany program domyślnie przesyła odczyty co 60 minut. W formularzu urządzenia ustaw od 1 do 1440 pełnych minut, a następnie wygeneruj i wgraj nowy kod. Zaplanowane ręczne podlewanie jest sprawdzane osobno, domyślnie co minutę."
+      "Wyślij sobie ZIP z uniwersalnym kodem ESP32-C3, rozpakuj i wgraj cały szkic przez USB. Następnie zeskanuj QR płytki i sparuj ją przez BLE, aby ustawić Wi-Fi.",
+      "Nowa płytka wymaga unikalnej lokalnej tożsamości NVS, zgodnego QR i rejestracji klucza publicznego przez operatora. ZIP nie zawiera prywatnych kluczy płytki; samo wgranie szkicu nie tworzy tożsamości.",
+      "Zapisz czujniki, odstęp odczytów i ustawienia pompy w Konfiguracji urządzenia. Sparowana płytka online synchronizuje je bez ponownego wgrywania kodu; zmiany offline pozostają oczekujące.",
+      "Dotychczasowe szkice nadal działają, lecz nie otrzymują automatycznie BLE ani zdalnej konfiguracji. Przejdź na uniwersalny kod po jednorazowym przygotowaniu tożsamości. Nie kasuj NVS przy zwykłej aktualizacji.",
+      "Gdy oryginalna etykieta urządzenia jest dostępna, ZIP zawiera też device-qr.png do wydruku. Chroń ZIP: QR zawiera sekret konfiguracji BLE. Gdy etykiety brakuje, przeczytaj DEVICE_LABEL.txt; nowa tożsamość nie jest generowana. Oryginalny QR parowania jest przechowywany w postaci zaszyfrowanej do przyszłych plików ZIP i ponownych wydruków. Chroń ZIP-y z poczty i wydrukowane etykiety."
     ],
-    "adjustIntro": "Przed wgraniem sprawdź dane Wi-Fi, piny, kalibrację wilgotności, PUMP_RUN_MS i odstępy sprawdzania. Przerwę między automatycznymi podlewaniami ustaw w formularzu urządzenia. Czas automatycznego i ręcznego podlewania domyślnie wynosi 20 sekund; zakres to 1–300 sekund. Czas automatyczny ustaw w formularzu urządzenia, a potem wygeneruj i wgraj nowy kod na płytkę. Czas ręczny wybierasz osobno dla każdego zlecenia podlewania.",
+    "adjustIntro": "Czas pracy pompy: 1–300 sekund, domyślnie 20. Podlewanie automatyczne używa ustawień urządzenia; każde zaplanowane podlewanie może mieć własny czas. Zapisz czujniki, odstęp odczytów i ustawienia pompy w Konfiguracji urządzenia. Sparowana płytka online synchronizuje je bez ponownego wgrywania kodu; zmiany offline pozostają oczekujące.",
     "adjustItems": [
-      "nazwa sieci (SSID) i hasło Wi-Fi",
-      "SDA_PIN i SCL_PIN",
+      "SDA_PIN / SCL_PIN",
       "SOIL_PIN",
       "PUMP_PIN",
-      "SOIL_DRY_VALUE i SOIL_WET_VALUE",
-      "PUMP_RUN_MS",
-      "SEND_INTERVAL_MS",
-      "MANUAL_PUMP_CHECK_INTERVAL_MS",
-      "AUTO_PUMP_MIN_INTERVAL_MS — tylko wartość awaryjna; podczas pracy online obowiązuje przerwa z formularza urządzenia"
+      "SOIL_DRY_VALUE / SOIL_WET_VALUE",
+      "Zapisz czujniki, odstęp odczytów i ustawienia pompy w Konfiguracji urządzenia. Sparowana płytka online synchronizuje je bez ponownego wgrywania kodu; zmiany offline pozostają oczekujące."
     ],
-    "codeLabel": "Przykładowy program: odczyty z czujników i sterowanie pompą"
+    "codeLabel": "flovers-universal-esp32c3.zip"
   },
   "behavior": {
     "title": "Pomiary i podlewanie krok po kroku",
@@ -194,7 +191,7 @@
         "Ręczne podlewanie zlecasz w aplikacji mobilnej.",
         "Takie polecenie jest wykonywane niezależnie od:",
         "Płytka traktuje je jako polecenie jednorazowego uruchomienia pompy, bez sprawdzania warunków automatycznego podlewania.",
-        "Dla ręcznego podlewania wybierz czas od 1 do 300 sekund. Płytka musi mieć aktualny wygenerowany program obsługujący ten parametr. Podlewanie automatyczne nadal korzysta z PUMP_RUN_MS w szkicu. Nieodebrane zlecenie ręczne wygasa po dwóch godzinach."
+        "Czas pracy pompy: 1–300 sekund, domyślnie 20. Podlewanie automatyczne używa ustawień urządzenia; każde zaplanowane podlewanie może mieć własny czas."
       ],
       "items": [
         "aktualnej wilgotności gleby",

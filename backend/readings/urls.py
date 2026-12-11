@@ -26,6 +26,7 @@ urlpatterns = [
     path("pairing/complete/", provisioning_views.pairing_complete, name="iot-pairing-complete"),
     path("pairing/<uuid:session_id>/", provisioning_views.pairing_status, name="iot-pairing-status"),
     path("devices/<int:device_id>/identity/", provisioning_views.device_identity, name="iot-device-identity"),
+    path("devices/<int:device_id>/pairing-label/", provisioning_views.retain_pairing_label, name="iot-pairing-label"),
     path("configuration/", provisioning_views.configuration, name="iot-configuration"),
     path("configuration/ack/", provisioning_views.configuration_ack, name="iot-configuration-ack"),
     path("", include(router.urls)),

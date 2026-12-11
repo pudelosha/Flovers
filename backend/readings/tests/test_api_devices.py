@@ -1,3 +1,5 @@
+from io import BytesIO
+from zipfile import ZipFile
 import pytest
 from django.contrib.auth import get_user_model
 from django.test import override_settings
@@ -305,7 +307,7 @@ def test_pump_recall_cancels_pending_manual_task():
 
 @pytest.mark.django_db
 @override_settings(SITE_URL="https://api.example.com")
-def test_code_text_returns_generated_arduino_code():
+def test_code_download_returns_universal_source_bundle():
     user = User.objects.create_user(email="test@example.com", password="strong-password-123")
     device = ReadingDevice.objects.create(
         user=user,
@@ -320,12 +322,14 @@ def test_code_text_returns_generated_arduino_code():
 
     response = client.post(reverse("reading-device-code-text", args=[device.id]), format="json")
 
-    content = response.content.decode()
     assert response.status_code == 200
-    assert response["Content-Type"].startswith("text/plain")
+    assert response["Content-Type"] == "application/zip"
+    with ZipFile(BytesIO(response.content)) as archive:
+        content = archive.read("flovers_universal/flovers_universal.ino").decode()
     assert "https://api.example.com/readings/ingest/" in content
-    assert f'const char* deviceKey = "{device.device_key}";' in content
-    assert 'const char* secret = "secret-123";' in content
+    assert device.device_key not in content
+    assert "secret-123" not in content
+    assert '#include "FloversUniversal.h"' in content
 
 
 @pytest.mark.django_db
@@ -345,7 +349,8 @@ def test_send_code_email_sends_generated_device_code(mock_send):
     mock_send.assert_called_once()
     assert mock_send.call_args.kwargs["user"] == user
     assert mock_send.call_args.kwargs["device"] == device
-    assert "secret-123" in mock_send.call_args.kwargs["code_text"]
+    from readings.firmware_bundle import build_firmware_bundle
+    assert mock_send.call_args.kwargs["bundle"] == build_firmware_bundle(device)
 
 
 @pytest.mark.django_db

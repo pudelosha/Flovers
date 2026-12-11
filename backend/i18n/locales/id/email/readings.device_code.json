@@ -1,6 +1,7 @@
 {
   "subject": "Kode perangkat Flovers Anda",
   "title": "Kode perangkat Anda sudah siap",
-  "intro_line1": "Berikut adalah kode yang dihasilkan untuk perangkat \"{device_name}\".",
-  "intro_line2": "Sebelum mengunggahnya ke ESP32, masukkan nama jaringan Wi-Fi (SSID) dan kata sandinya ke dalam kode."
+  "intro_line1": "Kirim ZIP universal ESP32-C3 ke email Anda, ekstrak, lalu unggah seluruh sketch melalui USB. Pindai QR papan dan pasangkan melalui BLE untuk mengatur Wi-Fi.",
+  "intro_line2": "Papan kosong memerlukan identitas NVS lokal yang unik, QR yang sesuai, dan pendaftaran kunci publik oleh operator. ZIP tidak berisi kunci pribadi papan; mengunggah sketch saja tidak membuat identitas.",
+  "label_hint": "Jika label asli tersedia, ZIP juga berisi device-qr.png untuk dicetak. Jaga ZIP tetap pribadi: QR memuat rahasia penyiapan BLE. Jika tidak ada, baca DEVICE_LABEL.txt; identitas pengganti tidak dibuat."
 }

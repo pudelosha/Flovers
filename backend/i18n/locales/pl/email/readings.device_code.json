@@ -1,6 +1,7 @@
 {
   "subject": "Twój kod urządzenia Flovers",
   "title": "Twój kod urządzenia jest gotowy",
-  "intro_line1": "Oto wygenerowany kod dla urządzenia \"{device_name}\".",
-  "intro_line2": "Przed wgraniem go na swoje ESP32 uzupełnij w kodzie SSID sieci WiFi i hasło."
+  "intro_line1": "Wyślij sobie ZIP z uniwersalnym kodem ESP32-C3, rozpakuj i wgraj cały szkic przez USB. Następnie zeskanuj QR płytki i sparuj ją przez BLE, aby ustawić Wi-Fi.",
+  "intro_line2": "Nowa płytka wymaga unikalnej lokalnej tożsamości NVS, zgodnego QR i rejestracji klucza publicznego przez operatora. ZIP nie zawiera prywatnych kluczy płytki; samo wgranie szkicu nie tworzy tożsamości.",
+  "label_hint": "Gdy oryginalna etykieta urządzenia jest dostępna, ZIP zawiera też device-qr.png do wydruku. Chroń ZIP: QR zawiera sekret konfiguracji BLE. Gdy etykiety brakuje, przeczytaj DEVICE_LABEL.txt; nowa tożsamość nie jest generowana."
 }

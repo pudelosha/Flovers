@@ -34,7 +34,8 @@
         "adres IP",
         "dane o orientacji urządzenia (np. by pomóc dobrać lepsze oświetlenie dla roślin)",
         "wprowadzane przez użytkownika dane o roślinach, pomiarach i odczytach z czujników IoT",
-        "zdjęcia roślin przesłane przez Użytkownika, ich powiązanie z roślinami i Kontami oraz związane z nimi informacje techniczne o obrazach"
+        "zdjęcia roślin przesłane przez Użytkownika, ich powiązanie z roślinami i Kontami oraz związane z nimi informacje techniczne o obrazach",
+        "Oryginalny QR parowania jest przechowywany w postaci zaszyfrowanej do przyszłych plików ZIP i ponownych wydruków. Chroń ZIP-y z poczty i wydrukowane etykiety."
       ],
       "note": "W celu synchronizacji i wyświetlania zdjęć Serwis przetwarza ich zawartość, powiązanie z Kontem Użytkownika i rośliną oraz informacje techniczne, takie jak wymiary obrazu, rozmiar pliku i czas przesłania. Samo zdjęcie może ujawniać dane osobowe, na przykład twarze lub szczegóły mieszkania."
     },

@@ -33,7 +33,7 @@ export default function PrivacyPolicy() {
     <article className="card prose">
       <h1 className="h1 h1-auth">{t("privacy.title")}</h1>
       <p className="muted muted-center">
-        {t("privacy.lastUpdated", { date: "2026-10-30" })}
+        {t("privacy.lastUpdated", { date: "2026-12-11" })}
       </p>
 
       <Section title={t("privacy.section1.title")}>

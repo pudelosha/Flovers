@@ -1,6 +1,7 @@
 {
   "subject": "Ihr Flovers-Gerätecode",
   "title": "Ihr Gerätecode ist bereit",
-  "intro_line1": "Hier ist der generierte Code für das Gerät \"{device_name}\".",
-  "intro_line2": "Bevor Sie ihn auf Ihren ESP32 hochladen, tragen Sie Ihre WLAN-SSID und Ihr Passwort im Code ein."
+  "intro_line1": "Sende dir das universelle ESP32-C3-ZIP per E-Mail, entpacke es und lade den vollständigen Sketch über USB hoch. Scanne dann den Platinen-QR und kopple über BLE, um WLAN einzurichten.",
+  "intro_line2": "Eine leere Platine benötigt zuerst eine eindeutige lokale NVS-Identität, einen passenden QR und die Registrierung des öffentlichen Schlüssels durch einen Betreiber. Das ZIP enthält keine privaten Platinenschlüssel; der Sketch allein erstellt keine Identität.",
+  "label_hint": "Wenn das Originaletikett verfügbar ist, enthält das ZIP auch device-qr.png zum Drucken. Halte das ZIP privat: Der QR enthält das BLE-Einrichtungsgeheimnis. Fehlt es, lies DEVICE_LABEL.txt; es wird keine Ersatzidentität erzeugt."
 }

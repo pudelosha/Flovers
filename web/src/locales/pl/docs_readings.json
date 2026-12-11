@@ -6,7 +6,7 @@
         "heading": "Do czego służą Odczyty",
         "body": [
           "W Odczytach możesz zarządzać urządzeniami przypisanymi do Twoich roślin i sprawdzać temperaturę, wilgotność powietrza, natężenie światła oraz wilgotność gleby.",
-          "Obsługiwane są dwa sposoby konfiguracji: własna płytka z wygenerowanym kodem Arduino oraz zgodna płytka ESP32 z uniwersalnym oprogramowaniem, parowana przez Bluetooth i fabryczny kod QR.",
+          "Wyślij sobie ZIP z uniwersalnym kodem ESP32-C3, rozpakuj i wgraj cały szkic przez USB. Następnie zeskanuj QR płytki i sparuj ją przez BLE, aby ustawić Wi-Fi.",
           "Flovers nie dostarcza obecnie gotowych urządzeń. Za dobór podzespołów, połączenia, kalibrację i sprawdzenie pompy odpowiada osoba budująca urządzenie.",
           "Pompa jest opcjonalna. Czas automatycznego podlewania wynosi od 1 do 300 sekund, domyślnie 20. Dla każdego ręcznego zlecenia podlewania wybierasz osobny czas, również domyślnie 20 sekund."
         ]
@@ -92,16 +92,18 @@
           "Ustawienia urządzenia pokazują stan parowania i odstęp między odczytami. Zapisz i synchronizuj wysyła ustawienia na serwer. Płytka musi je jeszcze pobrać, zastosować i potwierdzić.",
           "Jeśli płytka jest offline, synchronizacja pozostaje w toku. Sam zapis nie oznacza, że urządzenie już działa z nowymi ustawieniami.",
           "Czas pracy pompy, przerwa między automatycznymi podlewaniami i pozostałe opcje pompy są widoczne, ale nieaktywne, gdy urządzenie nie ma pompy. Próg wilgotności znajduje się pod przełącznikiem automatycznego podlewania i staje się aktywny po jego włączeniu.",
-          "W sekcji Zaawansowane znajdziesz klucz urządzenia, identyfikator sprzętu, wersję oprogramowania, ostatni kontakt, ostatni odczyt i dane diagnostyczne. Narzędzia związane z kodem Arduino i sekretem konta dotyczą starszego sposobu konfiguracji.",
+          "Zapisz czujniki, odstęp odczytów i ustawienia pompy w Konfiguracji urządzenia. Sparowana płytka online synchronizuje je bez ponownego wgrywania kodu; zmiany offline pozostają oczekujące.",
           "Wybierz Sparuj urządzenie, jeśli masz zgodną płytkę z fabrycznym kodem QR. Zmiana Wi-Fi, wymiana płytki i cofnięcie dostępu wymagają osobnego działania właściciela. Po sparowaniu lub wymianie płytki automatyczne podlewanie pozostaje wyłączone."
         ]
       },
       {
         "heading": "Szczegóły urządzenia",
         "body": [
-          "W przypadku starszego urządzenia typu „zrób to sam” otwórz informacje o urządzeniu i wybierz opcję Kod e-mail, aby otrzymać wygenerowany szkic w wiadomości e-mail oraz jako załącznik .ino.",
-          "Szkic wykorzystuje ustawienia czujnika i pompy urządzenia. Podaj dane swojej sieci Wi-Fi, sprawdź przypisania pinów i kalibrację, a następnie skompiluj i prześlij je na swoją tablicę.",
-          "Zamiast tego płyty uniwersalne używają kompatybilnego oprogramowania sprzętowego i tożsamości fabrycznej; nie potrzebują nowo przesłanego e-mailem szkicu w celu wprowadzenia obsługiwanych zmian ustawień środowiska wykonawczego."
+          "Wyślij sobie ZIP z uniwersalnym kodem ESP32-C3, rozpakuj i wgraj cały szkic przez USB. Następnie zeskanuj QR płytki i sparuj ją przez BLE, aby ustawić Wi-Fi.",
+          "Nowa płytka wymaga unikalnej lokalnej tożsamości NVS, zgodnego QR i rejestracji klucza publicznego przez operatora. ZIP nie zawiera prywatnych kluczy płytki; samo wgranie szkicu nie tworzy tożsamości.",
+          "Zapisz czujniki, odstęp odczytów i ustawienia pompy w Konfiguracji urządzenia. Sparowana płytka online synchronizuje je bez ponownego wgrywania kodu; zmiany offline pozostają oczekujące.",
+          "Dotychczasowe szkice nadal działają, lecz nie otrzymują automatycznie BLE ani zdalnej konfiguracji. Przejdź na uniwersalny kod po jednorazowym przygotowaniu tożsamości. Nie kasuj NVS przy zwykłej aktualizacji.",
+          "Gdy oryginalna etykieta urządzenia jest dostępna, ZIP zawiera też device-qr.png do wydruku. Chroń ZIP: QR zawiera sekret konfiguracji BLE. Gdy etykiety brakuje, przeczytaj DEVICE_LABEL.txt; nowa tożsamość nie jest generowana. Oryginalny QR parowania jest przechowywany w postaci zaszyfrowanej do przyszłych plików ZIP i ponownych wydruków. Chroń ZIP-y z poczty i wydrukowane etykiety."
         ]
       },
       {
@@ -119,8 +121,8 @@
       {
         "heading": "Kiedy urządzenie odbiera polecenie podlewania",
         "body": [
-          "Wygenerowany kod osobno ustala, kiedy wysyłać odczyty, a kiedy sprawdzać polecenia ręcznego podlewania.",
-          "Domyślny interwał odczytu to 60 minut. Starsze szkice kompilują ten przedział do kodu; kompatybilne płyty uniwersalne odbierają je poprzez synchronizację konfiguracji. Nawadnianie ręczne jest odpytywane oddzielnie, domyślnie raz na minutę.",
+          "Zapisz czujniki, odstęp odczytów i ustawienia pompy w Konfiguracji urządzenia. Sparowana płytka online synchronizuje je bez ponownego wgrywania kodu; zmiany offline pozostają oczekujące.",
+          "Odczyty: co 1–1440 minut, domyślnie 60. Płytka online sprawdza ręczne podlewanie i konfigurację mniej więcej co minutę. BLE jest dostępne przez około pięć minut po włączeniu.",
           "Warunki automatycznego podlewania są sprawdzane w każdym cyklu odczytów, zgodnie z ustawionym odstępem.",
           "Polecenia ręcznego podlewania sprawdza częściej: domyślnie raz na minutę.",
           "Dzięki temu szybciej reaguje na twoje polecenia bez konieczności wysyłania pomiarów co minutę.",
@@ -138,7 +140,7 @@
           "Do działania potrzebne są: aktywne urządzenie, włączona obsługa pompy, włączony czujnik wilgotności gleby, włączone automatyczne podlewanie, poprawny próg wilgotności i potwierdzenie bieżących ustawień przez serwer.",
           "Przerwę między automatycznymi podlewaniami ustawisz w formularzu urządzenia: od 1 do 32767 minut, domyślnie 60. Płytka pobiera ją przy kolejnym sprawdzeniu, a serwer również jej pilnuje. AUTO_PUMP_MIN_INTERVAL_MS to tylko wartość awaryjna w programie.",
           "Ręczne podlewanie ma pierwszeństwo. Jeśli urządzenie wykona je w danym cyklu, pominie w nim podlewanie automatyczne.",
-          "Automatyczne i ręczne podlewanie trwa domyślnie 20 sekund; dostępny zakres to 1–300 sekund. Czas automatycznego podlewania ustawisz w konfiguracji urządzenia. Uniwersalne oprogramowanie pobiera tę zmianę podczas synchronizacji, a starszy kod może wymagać ponownego wygenerowania i wgrania."
+          "Czas pracy pompy: 1–300 sekund, domyślnie 20. Podlewanie automatyczne używa ustawień urządzenia; każde zaplanowane podlewanie może mieć własny czas. Zapisz czujniki, odstęp odczytów i ustawienia pompy w Konfiguracji urządzenia. Sparowana płytka online synchronizuje je bez ponownego wgrywania kodu; zmiany offline pozostają oczekujące."
         ]
       },
       {
@@ -183,11 +185,11 @@
       {
         "heading": "Wygenerowany kod Arduino lub ESP",
         "body": [
-          "Wygenerowany kod to punkt wyjścia do przygotowania programu na płytkę, np. ESP32.",
-          "Obsługuje połączenie z Wi-Fi, synchronizację czasu, uruchamianie czujników, odczyt pomiarów i wysyłanie ich na serwer. Sprawdza też polecenia ręcznego podlewania i ustawienia podlewania automatycznego, steruje pompą i potwierdza zakończenie podlewania.",
-          "Wysyłanie odczytów i sprawdzanie poleceń ręcznego podlewania odbywa się niezależnie.",
-          "Domyślny interwał odczytu to 60 minut. Starsze szkice kompilują ten przedział do kodu; kompatybilne płyty uniwersalne odbierają je poprzez synchronizację konfiguracji. Nawadnianie ręczne jest odpytywane oddzielnie, domyślnie raz na minutę.",
-          "Przed wgraniem sprawdź dane Wi-Fi, piny, kalibrację wilgotności, PUMP_RUN_MS i odstępy sprawdzania. Przerwę między automatycznymi podlewaniami ustaw w formularzu urządzenia."
+          "Wyślij sobie ZIP z uniwersalnym kodem ESP32-C3, rozpakuj i wgraj cały szkic przez USB. Następnie zeskanuj QR płytki i sparuj ją przez BLE, aby ustawić Wi-Fi.",
+          "Nowa płytka wymaga unikalnej lokalnej tożsamości NVS, zgodnego QR i rejestracji klucza publicznego przez operatora. ZIP nie zawiera prywatnych kluczy płytki; samo wgranie szkicu nie tworzy tożsamości.",
+          "Zapisz czujniki, odstęp odczytów i ustawienia pompy w Konfiguracji urządzenia. Sparowana płytka online synchronizuje je bez ponownego wgrywania kodu; zmiany offline pozostają oczekujące.",
+          "Czas pracy pompy: 1–300 sekund, domyślnie 20. Podlewanie automatyczne używa ustawień urządzenia; każde zaplanowane podlewanie może mieć własny czas.",
+          "Dotychczasowe szkice nadal działają, lecz nie otrzymują automatycznie BLE ani zdalnej konfiguracji. Przejdź na uniwersalny kod po jednorazowym przygotowaniu tożsamości. Nie kasuj NVS przy zwykłej aktualizacji."
         ]
       },
       {

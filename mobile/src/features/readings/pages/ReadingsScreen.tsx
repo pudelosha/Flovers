@@ -1056,7 +1056,7 @@ export default function ReadingsScreen() {
                     <Text style={s.emptyText}>
                       {tr(
                         "readings.empty.description",
-                        'Devices let you ingest temperature, humidity, light, and soil moisture readings for a plant.\n\nTap “+ Add device” to choose a plant and sensors. Open Device setup from its tile menu to set the reading interval and pump options or email Arduino/ESP code. Information contains API documentation and legacy account-secret management.'
+                        'Email the universal ESP32-C3 ZIP, extract it and upload the complete sketch by USB. Then scan the board QR and pair through BLE to set up Wi-Fi.'
                       )}
                     </Text>
                   </View>

@@ -5,6 +5,8 @@ from django.conf import settings
 from core.emailing import send_templated_email
 from core.i18n import t
 
+from .firmware_bundle import FILENAME
+
 
 def _get_user_lang(user) -> str:
     default = getattr(settings, "EMAIL_DEFAULT_LANG", "en") or "en"
@@ -21,14 +23,7 @@ def _get_user_lang(user) -> str:
     return default
 
 
-def _safe_arduino_filename(device) -> str:
-    device_id = getattr(device, "id", None) or "device"
-    device_key = getattr(device, "device_key", None) or "flovers"
-
-    return f"flovers-device-{device_id}-{device_key}.ino"
-
-
-def send_device_code_email(*, user, device, code_text: str) -> bool:
+def send_device_code_email(*, user, device, bundle: bytes) -> bool:
     if not user.email:
         return False
 
@@ -43,7 +38,7 @@ def send_device_code_email(*, user, device, code_text: str) -> bool:
     intro_line2 = t(
         "readings.device_code.intro_line2",
         lang=lang,
-        default="Before uploading it to your ESP32, fill in your WiFi SSID and password in the code.",
+        default="Extract the attached ZIP and follow UPLOAD.md. Upload by USB, then pair using the board QR and BLE. Blank boards require one-time identity provisioning.",
     )
 
     return send_templated_email(
@@ -56,16 +51,15 @@ def send_device_code_email(*, user, device, code_text: str) -> bool:
             "device": device,
             "device_name": device.device_name,
             "plant_name": device.plant_name,
-            "device_key": device.device_key,
-            "code_text": code_text,
             "intro_line1": intro_line1,
             "intro_line2": intro_line2,
+            "label_hint": t("readings.device_code.label_hint", lang=lang),
         },
         attachments=[
             {
-                "filename": _safe_arduino_filename(device),
-                "content": code_text.encode("utf-8"),
-                "mimetype": "text/x-arduino",
+                "filename": FILENAME,
+                "content": bundle,
+                "mimetype": "application/zip",
             }
         ],
     )

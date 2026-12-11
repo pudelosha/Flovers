@@ -1,5 +1,5 @@
 import React from 'react';
-import { act, fireEvent, render, waitFor } from '@testing-library/react-native';
+import { act, fireEvent, render, waitFor, within } from '@testing-library/react-native';
 import {
   Image,
   PanResponder,
@@ -739,4 +739,24 @@ it("discards stale private metadata when the same entry changes plant context", 
   expect(
     view.getByTestId("journal-full-photo", { includeHiddenElements: true }).props.source.uri
   ).toContain("new-context-image");
+});
+
+
+it('shows per-plant photo counts in the expanded dropdown, independent of the selected plant', async () => {
+  const older = { ...freshEntry, id: 'older', createdAt: '2026-10-20T10:00:00Z' };
+  const other = { ...freshEntry, id: 'pilea', plantId: '10', plant: 'Pilea' };
+  (fetchJournalPhotos as jest.Mock).mockResolvedValue([freshEntry, older, other]);
+  const view = render(<ViewJournalPhotoModal visible entry={tileEntry} onClose={jest.fn()}
+    plants={[{ id: '11', name: 'Aloe' }]} />);
+  await act(async () => {});
+  fireEvent(view.getByTestId('journal-full-photo', { includeHiddenElements: true }), 'load');
+  fireEvent.press(view.getAllByText('Bird')[0]);
+  expect(within(view.getByRole('button', { name: 'Bird' })).getByText('2')).toBeTruthy();
+  expect(within(view.getByRole('button', { name: 'Pilea' })).getByText('1')).toBeTruthy();
+  expect(within(view.getByRole('button', { name: 'Aloe' })).getByText('0')).toBeTruthy();
+  fireEvent.press(view.getByRole('button', { name: 'Pilea' }));
+  await act(async () => {});
+  fireEvent.press(view.getByText('Pilea'));
+  expect(within(view.getByRole('button', { name: 'Bird' })).getByText('2')).toBeTruthy();
+  expect(fetchJournalPhotos).toHaveBeenCalledTimes(1);
 });

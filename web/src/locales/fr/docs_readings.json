@@ -6,7 +6,7 @@
         "heading": "Suivre tes appareils et les conditions de tes plantes",
         "body": [
           "Readings gère les appareils liés aux plantes que vous possédez et affiche leurs mesures de température, d'humidité, de lumière et d'humidité du sol.",
-          "Deux chemins de périphériques sont pris en charge : les anciennes cartes DIY utilisant le code Arduino généré et le micrologiciel ESP32 universel compatible fourni via Bluetooth et une étiquette QR d'usine.",
+          "Envoyez-vous le ZIP universel ESP32-C3, extrayez-le et téléversez le sketch complet par USB. Scannez ensuite le QR de la carte et associez-la par BLE pour configurer le Wi-Fi.",
           "La mise en œuvre universelle du micrologiciel ne signifie pas que Flovers fournit actuellement des cartes assemblées. Le câblage du matériel, l'étalonnage et les tests physiques de la pompe restent la responsabilité du constructeur.",
           "Une pompe est facultative. Son temps d'exécution automatique est de 1–300 secondes, par défaut 20. Une demande d'arrosage programmée manuellement a sa propre durée, également par défaut 20 secondes."
         ]
@@ -92,16 +92,18 @@
           "La configuration de l'appareil affiche l'état d'appairage suivi de l'intervalle de lecture. Enregistrer et synchroniser envoie les paramètres souhaités au backend ; la carte applique et reconnaît une version de configuration.",
           "Un tableau hors ligne peut laisser la synchronisation en attente. Un paramètre enregistré ne constitue pas une preuve que le matériel l'a déjà appliqué. Le statut distingue la configuration souhaitée et appliquée.",
           "Le temps de fonctionnement de la pompe, le temps de refroidissement et les commandes d'arrosage automatique restent visibles mais désactivés lorsque l'appareil n'a pas de pompe. Le seuil d'humidité du sol est inférieur au bouton d'arrosage automatique et est désactivé lorsque l'arrosage automatique est désactivé.",
-          "Développez Avancé pour la clé de l'appareil, l'ID du matériel, le micrologiciel, le dernier contact, la dernière lecture et l'état du diagnostic. Le code hérité et les outils secrets de compte s'appliquent aux anciens appareils DIY.",
+          "Enregistrez capteurs, intervalle et réglages de pompe dans Configuration de l'appareil. Une carte associée en ligne les synchronise sans nouveau téléversement ; les changements hors ligne restent en attente.",
           "Utilisez l'appareil Associer pour une carte compatible étiquetée en usine. La modification du Wi-Fi, le remplacement et la révocation sont des actions explicites du propriétaire. Le couplage ou le remplacement laisse l’arrosage automatique désactivé jusqu’à ce que vous l’activiez délibérément."
         ]
       },
       {
         "heading": "Les détails d’un appareil",
         "body": [
-          "Pour un appareil DIY existant, ouvrez les informations sur l'appareil et choisissez Code de courrier électronique pour recevoir un croquis généré dans l'e-mail et sous forme de pièce jointe .ino.",
-          "Le croquis utilise les paramètres du capteur et de la pompe de l'appareil. Fournissez vos détails Wi-Fi, vérifiez l'affectation des broches et l'étalonnage, puis compilez-les et téléchargez-les pour votre carte.",
-          "Les cartes universelles utilisent à la place leur micrologiciel compatible et leur identité d'usine ; ils n'ont pas besoin d'une esquisse nouvellement envoyée par courrier électronique pour les modifications des paramètres d'exécution prises en charge."
+          "Envoyez-vous le ZIP universel ESP32-C3, extrayez-le et téléversez le sketch complet par USB. Scannez ensuite le QR de la carte et associez-la par BLE pour configurer le Wi-Fi.",
+          "Une carte vierge nécessite une identité NVS locale unique, un QR correspondant et l'enregistrement de sa clé publique par un opérateur. Le ZIP ne contient aucune clé privée de carte ; téléverser le sketch ne crée pas d'identité.",
+          "Enregistrez capteurs, intervalle et réglages de pompe dans Configuration de l'appareil. Une carte associée en ligne les synchronise sans nouveau téléversement ; les changements hors ligne restent en attente.",
+          "Les anciens sketches restent pris en charge sans recevoir automatiquement BLE ou la configuration à distance. Passez au firmware universel après la préparation initiale de l'identité. N'effacez pas NVS lors d'une mise à jour normale.",
+          "Si l'étiquette originale est disponible, le ZIP contient aussi device-qr.png à imprimer. Gardez le ZIP privé : le QR contient le secret de configuration BLE. Sinon, lisez DEVICE_LABEL.txt ; aucune identité de remplacement n'est créée. Le QR d'association original est conservé chiffré pour les futurs ZIP et réimpressions. Gardez les ZIP reçus par e-mail et les étiquettes imprimées privés."
         ]
       },
       {
@@ -119,8 +121,8 @@
       {
         "heading": "À quel moment la demande est-elle exécutée ?",
         "body": [
-          "Le code généré sépare l’envoi des relevés de la recherche des demandes d’arrosage.",
-          "L'intervalle de lecture par défaut est de 60 minutes. Les esquisses héritées compilent cet intervalle dans le code ; les cartes universelles compatibles le reçoivent via la synchronisation de la configuration. L'arrosage manuel est interrogé séparément, une fois par minute par défaut.",
+          "Enregistrez capteurs, intervalle et réglages de pompe dans Configuration de l'appareil. Une carte associée en ligne les synchronise sans nouveau téléversement ; les changements hors ligne restent en attente.",
+          "Mesures : toutes les 1–1440 minutes, 60 par défaut. La carte en ligne vérifie l'arrosage manuel et la configuration environ chaque minute. L'accès BLE dure environ cinq minutes après l'allumage.",
           "Les conditions d’arrosage automatique sont vérifiées pendant le cycle de relevé configuré.",
           "Les demandes manuelles sont recherchées plus souvent : une fois par minute par défaut.",
           "Elles peuvent ainsi être exécutées rapidement sans envoyer tous les relevés chaque minute.",
@@ -138,7 +140,7 @@
           "Cela demande une pompe et un capteur d’humidité activés, le démarrage automatique autorisé, un seuil valide, un appareil actif et la confirmation du serveur.",
           "Réglez la pause d’arrosage automatique dans le formulaire de l’appareil : 1–32767 minutes, 60 par défaut. La carte la récupère lors d’une prochaine requête et le serveur la contrôle aussi. AUTO_PUMP_MIN_INTERVAL_MS est uniquement une valeur locale de secours.",
           "Une demande manuelle est prioritaire. Si elle est exécutée, l’arrosage automatique n’est pas effectué pendant ce même cycle.",
-          "Les durées automatiques et manuelles sont par défaut de 20 secondes et autorisent 1–300 secondes. Définissez le temps d'exécution automatique dans la configuration du périphérique. Le micrologiciel universel pris en charge le synchronise ; les esquisses héritées devront peut-être être régénérées et téléchargées."
+          "Durée de pompe : 1–300 secondes, 20 par défaut. La durée automatique vient des réglages de l'appareil ; chaque arrosage programmé peut avoir sa propre durée. Enregistrez capteurs, intervalle et réglages de pompe dans Configuration de l'appareil. Une carte associée en ligne les synchronise sans nouveau téléversement ; les changements hors ligne restent en attente."
         ]
       },
       {
@@ -183,11 +185,11 @@
       {
         "heading": "Le code Arduino ou ESP généré",
         "body": [
-          "Le code proposé est un point de départ à adapter aux cartes de type ESP32.",
-          "Il gère le Wi-Fi, la mise à l’heure, l’initialisation et la lecture des capteurs, l’envoi des relevés, les demandes manuelles, les réglages automatiques fournis par le serveur, la pompe et le compte rendu d’arrosage.",
-          "L’envoi des mesures et la recherche des demandes manuelles sont gérés séparément.",
-          "L'intervalle de lecture par défaut est de 60 minutes. Les esquisses héritées compilent cet intervalle dans le code ; les cartes universelles compatibles le reçoivent via la synchronisation de la configuration. L'arrosage manuel est interrogé séparément, une fois par minute par défaut.",
-          "Avant le téléversement, vérifiez le Wi-Fi, les broches, l’étalonnage d’humidité, PUMP_RUN_MS et les intervalles de requête. Réglez la pause automatique en ligne dans le formulaire de l’appareil."
+          "Envoyez-vous le ZIP universel ESP32-C3, extrayez-le et téléversez le sketch complet par USB. Scannez ensuite le QR de la carte et associez-la par BLE pour configurer le Wi-Fi.",
+          "Une carte vierge nécessite une identité NVS locale unique, un QR correspondant et l'enregistrement de sa clé publique par un opérateur. Le ZIP ne contient aucune clé privée de carte ; téléverser le sketch ne crée pas d'identité.",
+          "Enregistrez capteurs, intervalle et réglages de pompe dans Configuration de l'appareil. Une carte associée en ligne les synchronise sans nouveau téléversement ; les changements hors ligne restent en attente.",
+          "Durée de pompe : 1–300 secondes, 20 par défaut. La durée automatique vient des réglages de l'appareil ; chaque arrosage programmé peut avoir sa propre durée.",
+          "Les anciens sketches restent pris en charge sans recevoir automatiquement BLE ou la configuration à distance. Passez au firmware universel après la préparation initiale de l'identité. N'effacez pas NVS lors d'une mise à jour normale."
         ]
       },
       {

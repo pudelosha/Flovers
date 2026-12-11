@@ -136,7 +136,7 @@ export default function DeviceDetailsModal({
           <Text style={s.confirmText}>
             {tr(
               'readingsModals.deviceDetails.description',
-              'This modal shows device setup information, generated identifiers, enabled sensors, whether a water pump is linked with this device, and the account secret used by the device. You can also send an email with sample Arduino code that matches the selected device settings, including sensors and water pump configuration. The generated code is populated with this device’s dedicated Device Key and Auth Secret Key. The Auth Secret Key can be reset later from FAB → Device setup.',
+              'Email the universal ESP32-C3 ZIP, extract it and upload the complete sketch by USB. Then scan the board QR and pair through BLE to set up Wi-Fi. Save sensors, reading interval and pump settings in Device setup. An online paired board synchronizes them without reflashing; offline changes remain pending.',
             )}
           </Text>
 

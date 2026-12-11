@@ -33,12 +33,12 @@
       "rotateConfirmTitle": "¿Rotar secreto?",
       "rotateConfirmText": "Generar un nuevo secreto invalidará el actual. Actualiza la configuración de tu dispositivo después.",
       "rotate": "Rotar",
-      "overview": "Añade un dispositivo a tu planta y abre su configuración desde el menú de la tarjeta para ajustar lecturas y bomba. En modo DIY puedes recibir código Arduino/ESP por email, introducir los datos Wi-Fi y cargarlo por USB. El firmware universal compatible usará vinculación QR y BLE.",
+      "overview": "Envíate el ZIP universal ESP32-C3, extráelo y carga el sketch completo por USB. Después escanea el QR de la placa y empareja por BLE para configurar el Wi-Fi. Una placa nueva necesita una identidad NVS local única, su QR y el registro de la clave pública por un operador. El ZIP no contiene claves privadas de la placa; cargar el sketch no crea una identidad.",
       "authenticationInfo": "Los dispositivos DIY antiguos comparten un secreto de la cuenta. Renovarlo invalida el acceso de todos ellos. Los dispositivos vinculados usan credenciales individuales que nunca se muestran aquí.\n\nLas solicitudes POST heredadas envían las credenciales en el cuerpo JSON mediante HTTPS. Las solicitudes GET heredadas usan las cabeceras X-Flovers-Account-Secret y X-Flovers-Device-Key. Nunca incluyas secretos de la cuenta ni tokens del dispositivo en los parámetros URL. Las placas vinculadas usan X-Flovers-Device-Token."
     },
     "deviceDetails": {
       "title": "Configuración del dispositivo",
-      "description": "Los dispositivos DIY antiguos comparten un secreto de la cuenta. Renovarlo invalida el acceso de todos ellos. Los dispositivos vinculados usan credenciales individuales que nunca se muestran aquí.",
+      "description": "Envíate el ZIP universal ESP32-C3, extráelo y carga el sketch completo por USB. Después escanea el QR de la placa y empareja por BLE para configurar el Wi-Fi. Guarda sensores, intervalo y ajustes de la bomba en Configuración del dispositivo. Una placa emparejada y conectada los sincroniza sin recargar firmware; los cambios sin conexión quedan pendientes. Si la etiqueta original está disponible, el ZIP incluye device-qr.png para imprimir. Mantén el ZIP privado: el QR contiene el secreto de configuración BLE. Si falta, lee DEVICE_LABEL.txt; no se genera otra identidad.",
       "loading": "Cargando detalles del dispositivo...",
       "deviceName": "Nombre del dispositivo",
       "deviceKey": "Clave del dispositivo",
@@ -78,8 +78,8 @@
       "recallWatering": "Cancelar riego programado",
       "scheduleWatering": "Programar riego",
       "durationLabel": "Duración del riego (segundos)",
-      "firmwareDuration": "Se usa la duración definida en el código del dispositivo.",
-      "durationHint": "Elige entre 1 y 300 segundos. El riego automático sigue usando la duración definida en el código del dispositivo.",
+      "firmwareDuration": "Duración de la bomba: 1–300 segundos, 20 por defecto. La duración automática usa los ajustes del dispositivo; cada riego programado puede tener su propia duración.",
+      "durationHint": "Duración de la bomba: 1–300 segundos, 20 por defecto. La duración automática usa los ajustes del dispositivo; cada riego programado puede tener su propia duración.",
       "durationFirmwareRequired": "Para elegir la duración, carga el código actualizado en el dispositivo y espera a que se conecte. Hasta entonces, el riego manual usa la duración definida en el código.",
       "durationValue": "{{seconds}} s"
     },
@@ -150,7 +150,7 @@
       "authSecret": "Secreto de autenticación",
       "deviceKey": "Clave del dispositivo",
       "sendCodeViaEmail": "Enviar código por correo electrónico",
-      "saveCodeAsText": "Guardar código como texto",
+      "saveCodeAsText": "Descargar ZIP del firmware",
       "enabled": "Habilitado",
       "ingestReadingsFromDevice": "Ingerir lecturas de este dispositivo",
       "notesOptional": "Notas… (opcional)",
@@ -169,7 +169,7 @@
       "intervalHours": "Intervalo de lecturas (horas)",
       "decreaseInterval": "Reducir el intervalo de lecturas",
       "increaseInterval": "Aumentar el intervalo de lecturas",
-      "intervalFirmwareHint": "Elige de 1 a 1440 minutos (60 por defecto). Después de cambiarlo, genera el código actualizado y súbelo a la placa.",
+      "intervalFirmwareHint": "Guarda sensores, intervalo y ajustes de la bomba en Configuración del dispositivo. Una placa emparejada y conectada los sincroniza sin recargar firmware; los cambios sin conexión quedan pendientes.",
       "pumpCooldownMinutes": "Pausa entre riegos automáticos (minutos)",
       "pumpCooldownHint": "Elige entre 1 y 32767 minutos (60 por defecto). La placa recibe el ajuste del servidor en la siguiente consulta. No cambia la duración de la bomba.",
       "pumpCooldownInvalid": "Introduce un número entero entre 1 y 32767.",
@@ -179,7 +179,7 @@
       "sendPushMissingReadings": "Enviar una notificación push si no se reciben lecturas",
       "missingReadingsInfo": "En los dispositivos activos se envía un solo aviso cuando una lectura se retrasa. Una nueva lectura restablece el aviso. Estas opciones son independientes de las notificaciones de humedad del suelo y riego.",
       "pumpDurationLabel": "Tiempo de funcionamiento de la bomba (segundos)",
-      "pumpDurationHint": "Elige entre 1 y 300 segundos (20 por defecto). Este valor se incluye en el código generado para el dispositivo. Tras cambiarlo, vuelve a generar el código y súbelo a la placa. El riego programado puede tener otra duración.",
+      "pumpDurationHint": "Duración de la bomba: 1–300 segundos, 20 por defecto. La duración automática usa los ajustes del dispositivo; cada riego programado puede tener su propia duración. Guarda sensores, intervalo y ajustes de la bomba en Configuración del dispositivo. Una placa emparejada y conectada los sincroniza sin recargar firmware; los cambios sin conexión quedan pendientes.",
       "pumpDurationInvalid": "Introduce un número entero entre 1 y 300."
     },
     "configuration": {
@@ -200,11 +200,11 @@
       "applied": "Aplicada por el dispositivo",
       "rejected": "Rechazada por el dispositivo",
       "legacySaved": "Guardada en Flovers; falta la confirmación del dispositivo",
-      "legacyConfigurationHint": "En dispositivos DIY, cambiar el intervalo o la duración de la bomba requiere generar y cargar el código de nuevo. La pausa y el riego automático se actualizan cuando la placa consulta las tareas.",
+      "legacyConfigurationHint": "Los sketches antiguos siguen siendo compatibles, pero no reciben BLE ni configuración remota automáticamente. Actualiza al firmware universal tras preparar la identidad una vez. No borres NVS en una actualización normal.",
       "saveFailed": "No se pudo guardar la configuración. Los cambios siguen en el formulario; inténtalo de nuevo.",
       "saving": "Guardando…",
       "saveConfiguration": "Guardar configuración",
-      "pairingUnavailable": "La vinculación BLE y el cambio de Wi-Fi aún no están disponibles en esta versión. Puedes seguir generando código DIY más abajo.",
+      "pairingUnavailable": "El emparejamiento no está disponible aquí. Usa la aplicación actual y una placa ESP32-C3 preparada con firmware universal.",
       "pairDevice": "Vincular dispositivo",
       "continuePairing": "Continuar vinculación",
       "reconfigureWifi": "Cambiar Wi-Fi",
@@ -253,7 +253,9 @@
       },
       "revoke": "Revocar acceso a la placa",
       "revokeHint": "¿Desconectar la placa actual? Se revocará su credencial y se desactivará el riego automático. Se conservarán la planta, lecturas e intervalos de seguridad. Si perdió su credencial, puedes volver a vincularla.",
-      "confirmRevoke": "Confirmar revocación"
+      "confirmRevoke": "Confirmar revocación",
+      "labelStorageInfo": "El QR original de emparejamiento se guarda cifrado para futuros ZIP y reimpresiones. Mantén privados los ZIP recibidos y las etiquetas impresas.",
+      "labelSaveFailed": "El emparejamiento tuvo éxito, pero no se pudo guardar el QR imprimible. Usa la etiqueta original o repite la configuración Wi-Fi para conservarlo."
     }
   }
 }

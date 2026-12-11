@@ -1,6 +1,7 @@
 {
   "subject": "Your Flovers device code",
   "title": "Your device code is ready",
-  "intro_line1": "Here is the generated code for device \"{device_name}\".",
-  "intro_line2": "Before uploading it to your ESP32, fill in your WiFi SSID and password in the code."
+  "intro_line1": "Email the universal ESP32-C3 ZIP, extract it and upload the complete sketch by USB. Then scan the board QR and pair through BLE to set up Wi-Fi.",
+  "intro_line2": "A blank board first needs a unique local NVS identity, matching QR and public-key enrollment by an operator. The ZIP does not contain private board keys; uploading the sketch alone does not provision an identity.",
+  "label_hint": "When the original device label is available, the ZIP also contains device-qr.png for printing. Keep the ZIP private: the QR contains the BLE setup secret. If unavailable, read DEVICE_LABEL.txt; no replacement identity is generated."
 }

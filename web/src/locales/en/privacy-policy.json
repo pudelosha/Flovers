@@ -34,7 +34,8 @@
         "IP address",
         "device orientation data (e.g. to optimise plant light exposure)",
         "data entered by the user relating to plants, measurements, and IoT sensor readings",
-        "plant photos uploaded by the User, their links to plants and Accounts, and related technical image information"
+        "plant photos uploaded by the User, their links to plants and Accounts, and related technical image information",
+        "The original pairing QR is retained encrypted for future firmware ZIPs and label reprints. Keep emailed ZIPs and printed labels private."
       ],
       "note": "For photo synchronisation and display, the Service processes the photo content, its association with the User’s Account and plant, and technical information such as image dimensions, file size and upload time. A photo may itself reveal personal information, for example faces or details of a home."
     },

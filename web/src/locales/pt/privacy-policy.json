@@ -34,7 +34,8 @@
         "endereço IP",
         "dados relativos à orientação do dispositivo (por exemplo, para otimização da exposição das plantas à luz)",
         "dados introduzidos pelo usuário relativos a plantas, medições e sensores IoT",
-        "fotografias de plantas enviadas pelo Usuário, as suas ligações a plantas e Contas e informações técnicas relacionadas com as imagens"
+        "fotografias de plantas enviadas pelo Usuário, as suas ligações a plantas e Contas e informações técnicas relacionadas com as imagens",
+        "O QR original de emparelhamento é guardado cifrado para futuros ZIP e reimpressões. Mantenha privados os ZIP recebidos e as etiquetas impressas."
       ],
       "note": "Para sincronizar e apresentar as fotografias, o Serviço trata o conteúdo das imagens, a sua associação à Conta e à planta do Usuário e informações técnicas, como as dimensões da imagem, o tamanho do ficheiro e o momento do envio. Uma fotografia pode, por si só, revelar informações pessoais, como rostos ou pormenores de uma habitação."
     },

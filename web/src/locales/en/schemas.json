@@ -9,7 +9,7 @@
   "lead": [
     "This page documents how IoT devices integrate with Flovers.",
     "Devices can send environmental readings to the backend, check whether a manual watering job has been scheduled from the mobile app, and report completed pump runs back to Flovers.",
-    "Two paths are supported: legacy generated Arduino sketches and compatible universal ESP32 firmware with BLE provisioning.",
+    "Email the universal ESP32-C3 ZIP, extract it and upload the complete sketch by USB. Then scan the board QR and pair through BLE to set up Wi-Fi.",
     "Universal pairing uses owner-authenticated pairing sessions and a factory hardware identity. Configuration has desired and applied versions, acknowledged by the board. There is no SoftAP provisioning, OTA update or offline watering feature in this implementation.",
     "Runtime settings include the reading interval, pump duration, automatic watering state, threshold and cooldown. An offline board can leave an update pending. Pairing and replacement do not automatically enable a pump.",
     "Building a device requires checking voltage, wiring, calibration, relay behavior and protection against water. Do not rely on an untested device for unattended watering."
@@ -28,8 +28,8 @@
       "run automatic watering when soil moisture is below the configured threshold",
       "report watering completion back to the backend"
     ],
-    "defaultTiming": "By default, readings are sent once per hour. Manual watering jobs are checked more frequently, for example once per minute, so a watering request created from the mobile app can be picked up without waiting for the next hourly reading cycle.",
-    "adjustmentNote": "For legacy DIY sketches, check Wi-Fi, pins, sensor calibration and compiled timing before uploading. Universal firmware is provisioned over BLE with Security 1 and proof of possession; supported runtime settings synchronize from Device Setup. Neither path removes the need to test hardware and water safety."
+    "defaultTiming": "Readings: 1–1440 minutes, default 60. The online board checks manual watering and configuration about once per minute. BLE setup opens for about five minutes after power-on.",
+    "adjustmentNote": "A blank board first needs a unique local NVS identity, matching QR and public-key enrollment by an operator. The ZIP does not contain private board keys; uploading the sketch alone does not provision an identity. Save sensors, reading interval and pump settings in Device setup. An online paired board synchronizes them without reflashing; offline changes remain pending."
   },
   "endpoints": {
     "title": "API endpoints",
@@ -87,8 +87,8 @@
     "desc": [
       "This endpoint is used by devices with pump support.",
       "The device asks the backend whether a scheduled manual watering job exists. The backend returns:",
-      "Set supports_manual_duration to true only if the firmware reads duration_seconds and uses it for manual watering. The generated example supports this. Automatic watering keeps the sketch’s PUMP_RUN_MS duration.",
-      "Choose a manual watering duration of 1–300 seconds. Use updated generated firmware that supports this setting. Automatic watering still uses PUMP_RUN_MS from the uploaded sketch. An uncollected manual request expires after two hours."
+      "Pump duration: 1–300 seconds, default 20. Automatic duration comes from saved device settings; each scheduled watering can use its own duration.",
+      "Pump duration: 1–300 seconds, default 20. Automatic duration comes from saved device settings; each scheduled watering can use its own duration. Save sensors, reading interval and pump settings in Device setup. An online paired board synchronizes them without reflashing; offline changes remain pending."
     ],
     "items": [
       "whether the pump should run now",
@@ -125,26 +125,23 @@
     "exampleResponse": "Example response"
   },
   "generatedFirmware": {
-    "title": "Generated Arduino / ESP32 firmware",
+    "title": "ESP32-C3 / BLE / USB",
     "desc": [
-      "The app can generate firmware for the selected device.",
-      "The generated firmware includes the correct API endpoints, auth secret, device key, device ID, enabled sensors, and pump settings for that device.",
-      "Set supports_manual_duration to true only if the firmware reads duration_seconds and uses it for manual watering. The generated example supports this. Automatic watering keeps the sketch’s PUMP_RUN_MS duration.",
-      "Generated firmware sends readings every 60 minutes by default. Set an interval of 1–1440 whole minutes in the device form, then generate and upload the updated code. Manual watering checks run separately, once per minute by default."
+      "Email the universal ESP32-C3 ZIP, extract it and upload the complete sketch by USB. Then scan the board QR and pair through BLE to set up Wi-Fi.",
+      "A blank board first needs a unique local NVS identity, matching QR and public-key enrollment by an operator. The ZIP does not contain private board keys; uploading the sketch alone does not provision an identity.",
+      "Save sensors, reading interval and pump settings in Device setup. An online paired board synchronizes them without reflashing; offline changes remain pending.",
+      "Existing legacy sketches remain supported but do not gain BLE or remote configuration automatically. Upgrade to the universal firmware after one-time identity provisioning. Never erase existing NVS during a routine update.",
+      "When the original device label is available, the ZIP also contains device-qr.png for printing. Keep the ZIP private: the QR contains the BLE setup secret. If unavailable, read DEVICE_LABEL.txt; no replacement identity is generated. The original pairing QR is retained encrypted for future firmware ZIPs and label reprints. Keep emailed ZIPs and printed labels private."
     ],
-    "adjustIntro": "Review Wi-Fi credentials, pins, soil calibration, PUMP_RUN_MS and polling intervals before upload. Configure the online automatic-watering cooldown in the device form. Automatic and manual pump durations default to 20 seconds and allow 1–300 seconds. Set automatic runtime in Add/Edit device, then generate and upload new board code. Manual duration is chosen separately for each scheduled watering request.",
+    "adjustIntro": "Pump duration: 1–300 seconds, default 20. Automatic duration comes from saved device settings; each scheduled watering can use its own duration. Save sensors, reading interval and pump settings in Device setup. An online paired board synchronizes them without reflashing; offline changes remain pending.",
     "adjustItems": [
-      "Wi-Fi SSID and password",
-      "SDA_PIN and SCL_PIN",
+      "SDA_PIN / SCL_PIN",
       "SOIL_PIN",
       "PUMP_PIN",
-      "SOIL_DRY_VALUE and SOIL_WET_VALUE",
-      "PUMP_RUN_MS",
-      "SEND_INTERVAL_MS",
-      "MANUAL_PUMP_CHECK_INTERVAL_MS",
-      "AUTO_PUMP_MIN_INTERVAL_MS — local fallback only; online operation uses the device form’s cooldown"
+      "SOIL_DRY_VALUE / SOIL_WET_VALUE",
+      "Save sensors, reading interval and pump settings in Device setup. An online paired board synchronizes them without reflashing; offline changes remain pending."
     ],
-    "codeLabel": "Generated Arduino firmware: readings + water pump control"
+    "codeLabel": "flovers-universal-esp32c3.zip"
   },
   "behavior": {
     "title": "Firmware behavior summary",
@@ -195,7 +192,7 @@
         "Manual watering is scheduled from the mobile app.",
         "Manual watering intentionally ignores:",
         "This means that when the user manually schedules watering, the board treats it as an explicit request to run the pump once.",
-        "Choose a manual watering duration of 1–300 seconds. Use updated generated firmware that supports this setting. Automatic watering still uses PUMP_RUN_MS from the uploaded sketch. An uncollected manual request expires after two hours."
+        "Pump duration: 1–300 seconds, default 20. Automatic duration comes from saved device settings; each scheduled watering can use its own duration."
       ],
       "items": [
         "current soil moisture",

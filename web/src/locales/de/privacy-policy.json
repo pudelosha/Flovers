@@ -34,7 +34,8 @@
         "IP-Adresse",
         "Daten zur Ausrichtung des Geräts, etwa zur Beurteilung der Lichtverhältnisse für Pflanzen",
         "vom Benutzer eingegebene Daten zu Pflanzen, Messungen und IoT-Sensoren",
-        "vom Benutzer hochgeladene Pflanzenfotos, ihre Zuordnung zu Pflanzen und Konten sowie zugehörige technische Bildinformationen"
+        "vom Benutzer hochgeladene Pflanzenfotos, ihre Zuordnung zu Pflanzen und Konten sowie zugehörige technische Bildinformationen",
+        "Der originale Kopplungs-QR wird für spätere Firmware-ZIPs und Nachdrucke verschlüsselt gespeichert. Halte E-Mail-ZIPs und gedruckte Etiketten privat."
       ],
       "note": "Zur Synchronisierung und Anzeige von Fotos verarbeitet der Dienst den Bildinhalt, die Zuordnung zum Konto und zur Pflanze des Benutzers sowie technische Informationen wie Bildabmessungen, Dateigröße und Upload-Zeitpunkt. Ein Foto kann selbst personenbezogene Informationen offenlegen, etwa Gesichter oder Einzelheiten einer Wohnung."
     },

@@ -180,3 +180,19 @@ def device_identity(request, device_id):
             device.desired_config_version += 1
             device.save(update_fields=["automatic_pump_launch", "desired_config_version", "updated_at"])
     return Response(physical_status(device))
+
+
+@transaction.atomic
+@api_view(["POST"])
+@permission_classes([permissions.IsAuthenticated])
+@throttle_classes([PairingOwnerThrottle])
+def retain_pairing_label(request, device_id):
+    from .pairing_labels import retain_label
+    device = owned_device(request.user, device_id, lock=True)
+    physical = PhysicalDevice.objects.select_for_update().filter(logical_device=device, disabled=False).first()
+    if physical is None or not physical.credentials.filter(revoked_at__isnull=True).exists():
+        raise NotFound()
+    retain_label(physical, request.data)
+    response = Response(status=204)
+    response["Cache-Control"] = "no-store"
+    return response

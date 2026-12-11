@@ -1,3 +1,4 @@
+import { devicePairingApi } from '../../../../../api/services/device-pairing.service';
 import React from 'react';
 import { act, fireEvent, render, waitFor } from '@testing-library/react-native';
 import PairDeviceModal from '../PairDeviceModal';
@@ -9,6 +10,7 @@ jest.mock('react-i18next', () => ({ useTranslation: () => ({ t: (key: string) =>
   return key.split('.').reduce((value, part) => value?.[part], resources) ?? key;
 } }) }));
 jest.mock('../../../../../api/services/readings.service', () => ({ listReadingDevices: jest.fn() }));
+jest.mock('../../../../../api/services/device-pairing.service', () => ({ devicePairingApi: { retainLabel: jest.fn(async () => undefined) } }));
 jest.mock('../../../pairing/bleTransport', () => ({ EspressifBleTransport: jest.fn() }));
 jest.mock('../../../pairing/pairingController', () => ({
   ...jest.requireActual('../../../pairing/pairingController'), PairingController: jest.fn(),
@@ -59,4 +61,17 @@ it('keeps load failures retryable without starting BLE', async () => {
   await waitFor(() => expect(view.getByText('Could not load your devices.')).toBeTruthy());
   await act(async () => fireEvent.press(view.getByText('Try again')));
   expect(view.getByText('Choose a device')).toBeTruthy(); expect(mockRun).not.toHaveBeenCalled();
+});
+
+
+it('retains the original QR only after confirmed pairing and reports label-storage failure separately', async () => {
+  jest.mocked(devicePairingApi.retainLabel).mockRejectedValueOnce(new Error('offline'));
+  const view = render(<PairDeviceModal qr={qr} deviceId={12} onClose={jest.fn()} />);
+  await waitFor(() => expect(view.getByLabelText('Wi-Fi name (SSID)')).toBeTruthy());
+  fireEvent.changeText(view.getByLabelText('Wi-Fi name (SSID)'), 'Synthetic network');
+  fireEvent.changeText(view.getByLabelText('Wi-Fi password'), 'synthetic-password');
+  await act(async () => fireEvent.press(view.getByRole('button', { name: 'Connect' })));
+  expect(devicePairingApi.retainLabel).toHaveBeenCalledWith(12, qr);
+  expect(view.getByText('Pairing succeeded, but the printable QR could not be saved. Use the original label or retry Wi-Fi setup to retain it.')).toBeTruthy();
+  expect(JSON.stringify(view.toJSON())).not.toContain(qr.pop);
 });

@@ -8,7 +8,7 @@
   "lead": [
     "Esta página documenta como os dispositivos IoT se integram ao Flovers.",
     "Os dispositivos podem enviar leituras ambientais para o backend, verificar se um trabalho de irrigação manual foi agendado no aplicativo móvel e relatar o funcionamento da bomba concluído de volta ao Flovers.",
-    "Dois caminhos são suportados: esboços Arduino gerados herdados e firmware ESP32 universal compatível com provisionamento BLE.",
+    "Envie para si o ZIP universal ESP32-C3, extraia-o e carregue o sketch completo por USB. Depois leia o QR da placa e emparelhe por BLE para configurar o Wi-Fi.",
     "O emparelhamento universal utiliza sessões de emparelhamento autenticadas pelo proprietário e uma identidade de hardware de fábrica. A configuração possui versões desejadas e aplicadas, reconhecidas pela diretoria. Não há provisionamento SoftAP, atualização OTA ou recurso de irrigação offline nesta implementação.",
     "As configurações de tempo de execução incluem intervalo de leitura, duração da bomba, estado de irrigação automática, limite e resfriamento. Um quadro offline pode deixar uma atualização pendente. O emparelhamento e a substituição não ativam automaticamente uma bomba.",
     "A construção de um dispositivo requer verificação de tensão, fiação, calibração, comportamento do relé e proteção contra água. Não confie em um dispositivo não testado para irrigação autônoma."
@@ -27,8 +27,8 @@
       "regar automaticamente quando a umidade estiver abaixo do limite e o servidor autorizar",
       "informar a conclusão da rega"
     ],
-    "defaultTiming": "Por padrão, o programa envia leituras uma vez por hora. Os pedidos manuais são verificados separadamente, em geral a cada minuto. Assim, um pedido feito no aplicativo pode ser atendido antes do próximo envio de leituras.",
-    "adjustmentNote": "Para esboços DIY legados, verifique o Wi-Fi, os pinos, a calibração do sensor e o tempo compilado antes de fazer o upload. O firmware universal é provisionado por BLE com segurança 1 e comprovante de posse; as configurações de tempo de execução suportadas são sincronizadas na configuração do dispositivo. Nenhum dos caminhos elimina a necessidade de testar o hardware e a segurança da água."
+    "defaultTiming": "Leituras: a cada 1–1440 minutos, predefinição 60. A placa online verifica regas manuais e configuração aproximadamente a cada minuto. O BLE fica disponível cerca de cinco minutos após ligar.",
+    "adjustmentNote": "Uma placa vazia precisa primeiro de uma identidade NVS local única, QR correspondente e registo da chave pública por um operador. O ZIP não contém chaves privadas; carregar apenas o sketch não cria uma identidade. Guarde sensores, intervalo e definições da bomba na Configuração do dispositivo. Uma placa emparelhada online sincroniza sem novo carregamento; alterações offline ficam pendentes."
   },
   "endpoints": {
     "title": "Endpoints da API",
@@ -86,8 +86,8 @@
     "desc": [
       "Esse endpoint atende aos dispositivos com bomba.",
       "O dispositivo consulta se há um pedido manual feito no aplicativo. A resposta informa:",
-      "Define supports_manual_duration como true apenas se o firmware ler duration_seconds para a rega manual. O exemplo gerado suporta esta função. A rega automática mantém PUMP_RUN_MS do sketch.",
-      "Escolhe 1–300 segundos para a rega manual e usa o firmware gerado atualizado. A rega automática continua a usar PUMP_RUN_MS do sketch. Um pedido manual não recolhido expira após duas horas."
+      "Duração da bomba: 1–300 segundos, predefinição 20. A duração automática vem das definições do dispositivo; cada rega agendada pode ter a sua própria duração.",
+      "Duração da bomba: 1–300 segundos, predefinição 20. A duração automática vem das definições do dispositivo; cada rega agendada pode ter a sua própria duração. Guarde sensores, intervalo e definições da bomba na Configuração do dispositivo. Uma placa emparelhada online sincroniza sem novo carregamento; alterações offline ficam pendentes."
     ],
     "items": [
       "se a bomba deve ligar agora",
@@ -124,26 +124,23 @@
     "exampleResponse": "Exemplo de resposta"
   },
   "generatedFirmware": {
-    "title": "Código para Arduino / ESP32",
+    "title": "ESP32-C3 / BLE / USB",
     "desc": [
-      "Você pode gerar o código do dispositivo escolhido no aplicativo.",
-      "Ele inclui os endpoints da API, as credenciais (secret e device_key), o ID do dispositivo e as configurações dos sensores e da bomba.",
-      "Define supports_manual_duration como true apenas se o firmware ler duration_seconds para a rega manual. O exemplo gerado suporta esta função. A rega automática mantém PUMP_RUN_MS do sketch.",
-      "O código gerado envia leituras a cada 60 minutos por predefinição. O formulário do dispositivo permite escolher de 1 a 1440 minutos inteiros; depois, gere e carregue o código atualizado. Os pedidos de rega manual são verificados separadamente, uma vez por minuto por predefinição."
+      "Envie para si o ZIP universal ESP32-C3, extraia-o e carregue o sketch completo por USB. Depois leia o QR da placa e emparelhe por BLE para configurar o Wi-Fi.",
+      "Uma placa vazia precisa primeiro de uma identidade NVS local única, QR correspondente e registo da chave pública por um operador. O ZIP não contém chaves privadas; carregar apenas o sketch não cria uma identidade.",
+      "Guarde sensores, intervalo e definições da bomba na Configuração do dispositivo. Uma placa emparelhada online sincroniza sem novo carregamento; alterações offline ficam pendentes.",
+      "Os sketches antigos continuam suportados, mas não recebem BLE ou configuração remota automaticamente. Atualize para o firmware universal após preparar a identidade uma vez. Não apague NVS numa atualização normal.",
+      "Se a etiqueta original estiver disponível, o ZIP inclui device-qr.png para imprimir. Mantenha o ZIP privado: o QR contém o segredo de configuração BLE. Caso contrário, leia DEVICE_LABEL.txt; não é gerada outra identidade. O QR original de emparelhamento é guardado cifrado para futuros ZIP e reimpressões. Mantenha privados os ZIP recebidos e as etiquetas impressas."
     ],
-    "adjustIntro": "Antes de carregar, revê Wi-Fi, pinos, calibração de humidade, PUMP_RUN_MS e intervalos de consulta. Define a pausa automática online no formulário do dispositivo. A duração automática e manual da bomba é de 20 segundos por predefinição, entre 1 e 300 segundos. Define a duração automática no formulário do dispositivo e depois gera e carrega o novo código. A duração manual é escolhida em cada pedido.",
+    "adjustIntro": "Duração da bomba: 1–300 segundos, predefinição 20. A duração automática vem das definições do dispositivo; cada rega agendada pode ter a sua própria duração. Guarde sensores, intervalo e definições da bomba na Configuração do dispositivo. Uma placa emparelhada online sincroniza sem novo carregamento; alterações offline ficam pendentes.",
     "adjustItems": [
-      "SSID e senha do Wi-Fi",
-      "SDA_PIN e SCL_PIN",
+      "SDA_PIN / SCL_PIN",
       "SOIL_PIN",
       "PUMP_PIN",
-      "SOIL_DRY_VALUE e SOIL_WET_VALUE",
-      "PUMP_RUN_MS",
-      "SEND_INTERVAL_MS",
-      "MANUAL_PUMP_CHECK_INTERVAL_MS",
-      "AUTO_PUMP_MIN_INTERVAL_MS — apenas recurso local; online aplica-se a pausa do formulário do dispositivo"
+      "SOIL_DRY_VALUE / SOIL_WET_VALUE",
+      "Guarde sensores, intervalo e definições da bomba na Configuração do dispositivo. Uma placa emparelhada online sincroniza sem novo carregamento; alterações offline ficam pendentes."
     ],
-    "codeLabel": "Programa de exemplo: sensores e controle da bomba"
+    "codeLabel": "flovers-universal-esp32c3.zip"
   },
   "behavior": {
     "title": "Leituras e rega, passo a passo",
@@ -194,7 +191,7 @@
         "Você pede a rega manual pelo aplicativo.",
         "O pedido é executado sem verificar:",
         "A placa trata o pedido como uma ordem explícita para ligar a bomba uma vez, sem avaliar as condições da rega automática.",
-        "Escolhe 1–300 segundos para a rega manual e usa o firmware gerado atualizado. A rega automática continua a usar PUMP_RUN_MS do sketch. Um pedido manual não recolhido expira após duas horas."
+        "Duração da bomba: 1–300 segundos, predefinição 20. A duração automática vem das definições do dispositivo; cada rega agendada pode ter a sua própria duração."
       ],
       "items": [
         "umidade atual do solo",

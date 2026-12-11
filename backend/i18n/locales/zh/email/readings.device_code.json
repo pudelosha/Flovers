@@ -1,6 +1,7 @@
 {
   "subject": "您的 Flovers 设备代码",
   "title": "您的设备代码已准备好",
-  "intro_line1": "这是为设备 \"{device_name}\" 生成的代码。",
-  "intro_line2": "在将其上传到您的 ESP32 之前，请在代码中填写您的 WiFi SSID 和密码。"
+  "intro_line1": "将通用ESP32-C3 ZIP发送到自己的邮箱，解压后通过USB上传整个项目。然后扫描板卡QR，通过BLE配对并设置Wi-Fi。",
+  "intro_line2": "空白板卡须先准备唯一的本地NVS身份、对应QR，并由运营人员登记公钥。ZIP不包含板卡私钥；仅上传程序不会创建身份。",
+  "label_hint": "原始标签可用时，ZIP还包含可打印的device-qr.png。QR含有BLE设置密钥，请妥善保管ZIP。若不可用，请阅读DEVICE_LABEL.txt；系统不会创建替代身份。"
 }

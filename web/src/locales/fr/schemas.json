@@ -8,7 +8,7 @@
   "lead": [
     "Cette page documente comment les appareils IoT s'intègrent à Flovers.",
     "Les appareils peuvent envoyer des relevés environnementaux au backend, vérifier si une tâche d'arrosage manuel a été programmée à partir de l'application mobile et signaler les fonctionnements de pompe terminés à Flovers.",
-    "Deux chemins sont pris en charge : les croquis Arduino générés par les anciens et le micrologiciel ESP32 universel compatible avec l'approvisionnement BLE.",
+    "Envoyez-vous le ZIP universel ESP32-C3, extrayez-le et téléversez le sketch complet par USB. Scannez ensuite le QR de la carte et associez-la par BLE pour configurer le Wi-Fi.",
     "Le couplage universel utilise des sessions de couplage authentifiées par le propriétaire et une identité matérielle d'usine. La configuration a des versions souhaitées et appliquées, reconnues par le conseil d'administration. Il n'y a pas de provisionnement SoftAP, de mise à jour OTA ou de fonctionnalité d'arrosage hors ligne dans cette implémentation.",
     "Les paramètres d'exécution incluent l'intervalle de lecture, la durée de la pompe, l'état d'arrosage automatique, le seuil et le temps de refroidissement. Un tableau hors ligne peut laisser une mise à jour en attente. L’appairage et le remplacement n’activent pas automatiquement une pompe.",
     "La construction d'un appareil nécessite de vérifier la tension, le câblage, l'étalonnage, le comportement des relais et la protection contre l'eau. Ne comptez pas sur un appareil non testé pour un arrosage sans surveillance."
@@ -27,8 +27,8 @@
       "arrose automatiquement si l’humidité du sol passe sous le seuil et si le serveur autorise le démarrage",
       "signale la fin de l’arrosage"
     ],
-    "defaultTiming": "Par défaut, le programme envoie les relevés une fois par heure et recherche les demandes manuelles une fois par minute. Une demande faite dans l’application peut ainsi être exécutée sans attendre le prochain relevé.",
-    "adjustmentNote": "Pour les anciens croquis de bricolage, vérifiez le Wi-Fi, les broches, l'étalonnage des capteurs et le timing compilé avant de les télécharger. Le micrologiciel universel est fourni via BLE avec la sécurité 1 et une preuve de possession ; les paramètres d'exécution pris en charge se synchronisent à partir de la configuration du périphérique. Aucune des deux voies n’élimine la nécessité de tester le matériel et la sécurité de l’eau."
+    "defaultTiming": "Mesures : toutes les 1–1440 minutes, 60 par défaut. La carte en ligne vérifie l'arrosage manuel et la configuration environ chaque minute. L'accès BLE dure environ cinq minutes après l'allumage.",
+    "adjustmentNote": "Une carte vierge nécessite une identité NVS locale unique, un QR correspondant et l'enregistrement de sa clé publique par un opérateur. Le ZIP ne contient aucune clé privée de carte ; téléverser le sketch ne crée pas d'identité. Enregistrez capteurs, intervalle et réglages de pompe dans Configuration de l'appareil. Une carte associée en ligne les synchronise sans nouveau téléversement ; les changements hors ligne restent en attente."
   },
   "endpoints": {
     "title": "Adresses de l’API",
@@ -86,8 +86,8 @@
     "desc": [
       "Cette adresse est destinée aux appareils équipés d’une pompe.",
       "L’appareil demande si un arrosage manuel a été programmé. La réponse indique :",
-      "Déclarez supports_manual_duration à true uniquement si le firmware lit duration_seconds pour l’arrosage manuel. L’exemple généré le prend en charge. L’arrosage automatique conserve PUMP_RUN_MS du sketch.",
-      "Choisissez une durée manuelle de 1–300 secondes et utilisez le firmware généré à jour. L’arrosage automatique garde PUMP_RUN_MS du sketch. Une demande manuelle non récupérée expire au bout de deux heures."
+      "Durée de pompe : 1–300 secondes, 20 par défaut. La durée automatique vient des réglages de l'appareil ; chaque arrosage programmé peut avoir sa propre durée.",
+      "Durée de pompe : 1–300 secondes, 20 par défaut. La durée automatique vient des réglages de l'appareil ; chaque arrosage programmé peut avoir sa propre durée. Enregistrez capteurs, intervalle et réglages de pompe dans Configuration de l'appareil. Une carte associée en ligne les synchronise sans nouveau téléversement ; les changements hors ligne restent en attente."
     ],
     "items": [
       "si la pompe doit démarrer maintenant",
@@ -124,26 +124,23 @@
     "exampleResponse": "Exemple de réponse"
   },
   "generatedFirmware": {
-    "title": "Le code pour ta carte Arduino ou ESP32",
+    "title": "ESP32-C3 / BLE / USB",
     "desc": [
-      "L’application peut générer le programme de l’appareil sélectionné.",
-      "Il contient les adresses de l’API, les identifiants (secret et device_key), l’identifiant de l’appareil et les réglages de ses capteurs et de sa pompe.",
-      "Déclarez supports_manual_duration à true uniquement si le firmware lit duration_seconds pour l’arrosage manuel. L’exemple généré le prend en charge. L’arrosage automatique conserve PUMP_RUN_MS du sketch.",
-      "Le programme généré envoie les relevés toutes les 60 minutes par défaut. Le formulaire de l’appareil permet de choisir de 1 à 1440 minutes entières. Générez puis téléversez le nouveau code après toute modification. Les demandes d’arrosage manuel sont vérifiées séparément, chaque minute par défaut."
+      "Envoyez-vous le ZIP universel ESP32-C3, extrayez-le et téléversez le sketch complet par USB. Scannez ensuite le QR de la carte et associez-la par BLE pour configurer le Wi-Fi.",
+      "Une carte vierge nécessite une identité NVS locale unique, un QR correspondant et l'enregistrement de sa clé publique par un opérateur. Le ZIP ne contient aucune clé privée de carte ; téléverser le sketch ne crée pas d'identité.",
+      "Enregistrez capteurs, intervalle et réglages de pompe dans Configuration de l'appareil. Une carte associée en ligne les synchronise sans nouveau téléversement ; les changements hors ligne restent en attente.",
+      "Les anciens sketches restent pris en charge sans recevoir automatiquement BLE ou la configuration à distance. Passez au firmware universel après la préparation initiale de l'identité. N'effacez pas NVS lors d'une mise à jour normale.",
+      "Si l'étiquette originale est disponible, le ZIP contient aussi device-qr.png à imprimer. Gardez le ZIP privé : le QR contient le secret de configuration BLE. Sinon, lisez DEVICE_LABEL.txt ; aucune identité de remplacement n'est créée. Le QR d'association original est conservé chiffré pour les futurs ZIP et réimpressions. Gardez les ZIP reçus par e-mail et les étiquettes imprimées privés."
     ],
-    "adjustIntro": "Avant le téléversement, vérifiez le Wi-Fi, les broches, l’étalonnage d’humidité, PUMP_RUN_MS et les intervalles de requête. Réglez la pause automatique en ligne dans le formulaire de l’appareil. La pompe fonctionne par défaut pendant 20 secondes en mode automatique ou manuel, avec une durée autorisée de 1 à 300 secondes. Réglez la durée automatique dans le formulaire de l’appareil, puis générez et téléversez le nouveau code. La durée manuelle se choisit pour chaque demande.",
+    "adjustIntro": "Durée de pompe : 1–300 secondes, 20 par défaut. La durée automatique vient des réglages de l'appareil ; chaque arrosage programmé peut avoir sa propre durée. Enregistrez capteurs, intervalle et réglages de pompe dans Configuration de l'appareil. Une carte associée en ligne les synchronise sans nouveau téléversement ; les changements hors ligne restent en attente.",
     "adjustItems": [
-      "SSID et mot de passe Wi-Fi",
-      "SDA_PIN et SCL_PIN",
+      "SDA_PIN / SCL_PIN",
       "SOIL_PIN",
       "PUMP_PIN",
-      "SOIL_DRY_VALUE et SOIL_WET_VALUE",
-      "PUMP_RUN_MS",
-      "SEND_INTERVAL_MS",
-      "MANUAL_PUMP_CHECK_INTERVAL_MS",
-      "AUTO_PUMP_MIN_INTERVAL_MS — secours local uniquement ; en ligne, la pause du formulaire de l’appareil s’applique"
+      "SOIL_DRY_VALUE / SOIL_WET_VALUE",
+      "Enregistrez capteurs, intervalle et réglages de pompe dans Configuration de l'appareil. Une carte associée en ligne les synchronise sans nouveau téléversement ; les changements hors ligne restent en attente."
     ],
-    "codeLabel": "Exemple de programme : capteurs et commande de pompe"
+    "codeLabel": "flovers-universal-esp32c3.zip"
   },
   "behavior": {
     "title": "Les étapes de mesure et d’arrosage",
@@ -194,7 +191,7 @@
         "Tu demandes un arrosage manuel dans l’application.",
         "Cette demande ne tient pas compte de :",
         "La carte la traite comme un ordre explicite de faire fonctionner la pompe une fois, sans vérifier les conditions d’arrosage automatique.",
-        "Choisissez une durée manuelle de 1–300 secondes et utilisez le firmware généré à jour. L’arrosage automatique garde PUMP_RUN_MS du sketch. Une demande manuelle non récupérée expire au bout de deux heures."
+        "Durée de pompe : 1–300 secondes, 20 par défaut. La durée automatique vient des réglages de l'appareil ; chaque arrosage programmé peut avoir sa propre durée."
       ],
       "items": [
         "l’humidité actuelle du sol",

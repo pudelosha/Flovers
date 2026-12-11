@@ -6,7 +6,7 @@
         "heading": "Tujuan dari layar ini",
         "body": [
           "Pembacaan mengelola perangkat yang terhubung dengan tanaman yang Anda miliki dan menampilkan pengukuran suhu, kelembapan, cahaya, dan kelembapan tanah.",
-          "Dua jalur perangkat didukung: papan DIY lawas menggunakan kode Arduino yang dihasilkan, dan firmware ESP32 universal yang kompatibel yang disediakan melalui Bluetooth dan label QR pabrik.",
+          "Kirim ZIP universal ESP32-C3 ke email Anda, ekstrak, lalu unggah seluruh sketch melalui USB. Pindai QR papan dan pasangkan melalui BLE untuk mengatur Wi-Fi.",
           "Penerapan firmware universal tidak berarti Flovers saat ini memasok papan rakitan. Pengkabelan perangkat keras, kalibrasi, dan pengujian fisik pompa tetap menjadi tanggung jawab pembangun.",
           "Pompa adalah opsional. Waktu pengoperasian otomatisnya adalah 1–300 detik, default 20. Permintaan penyiraman yang dijadwalkan secara manual memiliki durasinya sendiri, juga defaultnya adalah 20 detik."
         ]
@@ -92,16 +92,18 @@
           "Pengaturan Perangkat menunjukkan status pemasangan diikuti dengan interval pembacaan. Simpan & sinkronisasi mengirimkan pengaturan yang diinginkan ke backend; dewan menerapkan dan mengakui versi konfigurasi.",
           "Papan offline dapat membiarkan sinkronisasi tertunda. Pengaturan yang disimpan bukan merupakan bukti bahwa perangkat keras telah menerapkannya. Status membedakan konfigurasi yang diinginkan dan diterapkan.",
           "Waktu pengoperasian pompa, waktu pendinginan, dan kontrol penyiraman otomatis tetap terlihat tetapi dinonaktifkan saat perangkat tidak memiliki pompa. Ambang batas kelembaban tanah berada di bawah tombol penyiraman otomatis dan dinonaktifkan saat penyiraman otomatis dimatikan.",
-          "Perluas Lanjutan untuk Kunci Perangkat, ID perangkat keras, firmware, kontak terakhir, pembacaan terakhir, dan status diagnostik. Kode lama dan alat rahasia akun berlaku untuk perangkat DIY lama.",
+          "Simpan sensor, interval pembacaan, dan pengaturan pompa di Pengaturan perangkat. Papan terpasang yang online menyinkronkan tanpa unggah ulang; perubahan offline tetap menunggu.",
           "Gunakan Pasangkan perangkat untuk papan berlabel pabrik yang kompatibel. Mengubah Wi-Fi, penggantian, dan pencabutan adalah tindakan eksplisit pemilik. Memasangkan atau mengganti akan menonaktifkan penyiraman otomatis hingga Anda sengaja mengaktifkannya."
         ]
       },
       {
         "heading": "Detail perangkat",
         "body": [
-          "Untuk perangkat DIY lawas, buka informasi perangkatnya dan pilih Kode email untuk menerima sketsa yang dihasilkan di email dan sebagai lampiran .ino.",
-          "Sketsa tersebut menggunakan sensor perangkat dan pengaturan pompa. Berikan detail Wi-Fi Anda, periksa penetapan pin dan kalibrasi, lalu kompilasi dan unggah ke papan Anda.",
-          "Papan universal menggunakan firmware yang kompatibel dan identitas pabriknya; mereka tidak memerlukan sketsa yang baru dikirim melalui email untuk mendukung perubahan pengaturan runtime."
+          "Kirim ZIP universal ESP32-C3 ke email Anda, ekstrak, lalu unggah seluruh sketch melalui USB. Pindai QR papan dan pasangkan melalui BLE untuk mengatur Wi-Fi.",
+          "Papan kosong memerlukan identitas NVS lokal yang unik, QR yang sesuai, dan pendaftaran kunci publik oleh operator. ZIP tidak berisi kunci pribadi papan; mengunggah sketch saja tidak membuat identitas.",
+          "Simpan sensor, interval pembacaan, dan pengaturan pompa di Pengaturan perangkat. Papan terpasang yang online menyinkronkan tanpa unggah ulang; perubahan offline tetap menunggu.",
+          "Sketch lama tetap didukung tetapi tidak otomatis mendapat BLE atau konfigurasi jarak jauh. Beralihlah ke firmware universal setelah penyiapan identitas satu kali. Jangan hapus NVS saat pembaruan biasa.",
+          "Jika label asli tersedia, ZIP juga berisi device-qr.png untuk dicetak. Jaga ZIP tetap pribadi: QR memuat rahasia penyiapan BLE. Jika tidak ada, baca DEVICE_LABEL.txt; identitas pengganti tidak dibuat. QR pemasangan asli disimpan terenkripsi untuk ZIP dan cetak ulang berikutnya. Jaga kerahasiaan ZIP dari email dan label cetak."
         ]
       },
       {
@@ -119,8 +121,8 @@
       {
         "heading": "Waktu tugas penyiraman manual",
         "body": [
-          "Kode perangkat yang dihasilkan menggunakan waktu terpisah untuk pembacaan sensor dan pemeriksaan penyiraman manual.",
-          "Interval pembacaan default adalah 60 menit. Sketsa lama mengkompilasi interval ini ke dalam kode; papan universal yang kompatibel menerimanya melalui sinkronisasi konfigurasi. Penyiraman manual dilakukan secara terpisah, secara default satu kali per menit.",
+          "Simpan sensor, interval pembacaan, dan pengaturan pompa di Pengaturan perangkat. Papan terpasang yang online menyinkronkan tanpa unggah ulang; perubahan offline tetap menunggu.",
+          "Pembacaan: setiap 1–1440 menit, bawaan 60. Papan online memeriksa penyiraman manual dan konfigurasi sekitar setiap menit. Penyiapan BLE tersedia sekitar lima menit setelah dinyalakan.",
           "Kondisi penyiraman otomatis diperiksa dalam siklus pembacaan yang telah diatur.",
           "Tugas penyiraman manual yang tertunda diperiksa lebih sering, secara default satu kali per menit.",
           "Hal ini memungkinkan permintaan penyiraman manual diambil lebih cepat tanpa mengirimkan pembacaan sensor setiap menit.",
@@ -138,7 +140,7 @@
           "Penyiraman otomatis bergantung pada dukungan pompa air yang diaktifkan, sensor kelembaban tanah yang diaktifkan, peluncuran pompa otomatis yang diaktifkan, ambang batas kelembaban tanah yang valid, perangkat yang aktif, dan konfirmasi backend dari pengaturan pompa saat ini.",
           "Atur jeda penyiraman otomatis di formulir perangkat: 1–32767 menit, bawaan 60. Papan menerima nilainya pada pemeriksaan berikutnya, dan server juga menerapkannya. AUTO_PUMP_MIN_INTERVAL_MS hanya nilai cadangan lokal.",
           "Penyiraman manual memiliki prioritas dibandingkan penyiraman otomatis dalam siklus yang sama. Jika penyiraman manual dilakukan, penyiraman otomatis dilewati untuk siklus tersebut.",
-          "Durasi otomatis dan manual ditetapkan secara default ke 20 detik dan memungkinkan 1–300 detik. Atur waktu proses otomatis di Pengaturan Perangkat. Firmware universal yang didukung menyinkronkannya; sketsa warisan mungkin perlu dibuat ulang dan diunggah."
+          "Durasi pompa: 1–300 detik, bawaan 20. Durasi otomatis berasal dari pengaturan perangkat; setiap penyiraman terjadwal dapat memakai durasi sendiri. Simpan sensor, interval pembacaan, dan pengaturan pompa di Pengaturan perangkat. Papan terpasang yang online menyinkronkan tanpa unggah ulang; perubahan offline tetap menunggu."
         ]
       },
       {
@@ -183,11 +185,11 @@
       {
         "heading": "Menghasilkan kode Arduino atau ESP",
         "body": [
-          "Kode yang dihasilkan dimaksudkan sebagai titik awal yang siap diedit untuk papan bergaya ESP32.",
-          "Ini mencakup logika untuk koneksi WiFi, sinkronisasi waktu, inisialisasi sensor, membaca sensor yang diaktifkan, mengirimkan pembacaan sensor ke backend, memeriksa tugas penyiraman manual, memeriksa pengaturan penyiraman otomatis yang dikontrol backend, menjalankan pompa bila diperlukan, dan melaporkan penyelesaian pompa.",
-          "Kode yang dihasilkan memisahkan unggahan bacaan dan pemeriksaan tugas penyiraman manual.",
-          "Interval pembacaan default adalah 60 menit. Sketsa lama mengkompilasi interval ini ke dalam kode; papan universal yang kompatibel menerimanya melalui sinkronisasi konfigurasi. Penyiraman manual dilakukan secara terpisah, secara default satu kali per menit.",
-          "Sebelum mengunggah, periksa Wi-Fi, pin, kalibrasi kelembapan, PUMP_RUN_MS, dan interval pemeriksaan. Atur jeda otomatis daring di formulir perangkat."
+          "Kirim ZIP universal ESP32-C3 ke email Anda, ekstrak, lalu unggah seluruh sketch melalui USB. Pindai QR papan dan pasangkan melalui BLE untuk mengatur Wi-Fi.",
+          "Papan kosong memerlukan identitas NVS lokal yang unik, QR yang sesuai, dan pendaftaran kunci publik oleh operator. ZIP tidak berisi kunci pribadi papan; mengunggah sketch saja tidak membuat identitas.",
+          "Simpan sensor, interval pembacaan, dan pengaturan pompa di Pengaturan perangkat. Papan terpasang yang online menyinkronkan tanpa unggah ulang; perubahan offline tetap menunggu.",
+          "Durasi pompa: 1–300 detik, bawaan 20. Durasi otomatis berasal dari pengaturan perangkat; setiap penyiraman terjadwal dapat memakai durasi sendiri.",
+          "Sketch lama tetap didukung tetapi tidak otomatis mendapat BLE atau konfigurasi jarak jauh. Beralihlah ke firmware universal setelah penyiapan identitas satu kali. Jangan hapus NVS saat pembaruan biasa."
         ]
       },
       {

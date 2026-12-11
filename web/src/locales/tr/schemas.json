@@ -9,7 +9,7 @@
   "lead": [
     "Bu sayfada IoT cihazlarının Flovers ile nasıl entegre olduğu belgelenmektedir.",
     "Cihazlar arka uca çevresel okumalar gönderebilir, mobil uygulamadan manuel bir sulama işinin planlanıp planlanmadığını kontrol edebilir ve tamamlanan pompa çalışmalarını Flovers'a rapor edebilir.",
-    "İki yol desteklenir: eski oluşturulan Arduino çizimleri ve BLE provizyonlu uyumlu evrensel ESP32 ürün yazılımı.",
+    "Evrensel ESP32-C3 ZIP dosyasını kendinize e-postalayın, çıkarın ve tüm taslağı USB ile yükleyin. Ardından kartın QR kodunu tarayıp Wi-Fi ayarı için BLE ile eşleştirin.",
     "Evrensel eşleştirme, sahibi tarafından doğrulanan eşleştirme oturumlarını ve fabrika donanım kimliğini kullanır. Konfigürasyonun yönetim kurulu tarafından onaylanan istenen ve uygulanan versiyonları vardır. Bu uygulamada SoftAP sağlama, OTA güncellemesi veya çevrimdışı sulama özelliği yoktur.",
     "Çalışma zamanı ayarları okuma aralığını, pompa süresini, otomatik sulama durumunu, eşiği ve soğumayı içerir. Çevrimdışı bir pano, bir güncellemeyi beklemede bırakabilir. Eşleştirme ve değiştirme, pompayı otomatik olarak etkinleştirmez.",
     "Bir cihazın oluşturulması voltajın, kabloların, kalibrasyonun, röle davranışının ve suya karşı korumanın kontrol edilmesini gerektirir. Gözetimsiz sulama için test edilmemiş bir cihaza güvenmeyin."
@@ -28,8 +28,8 @@
       "toprak nemi yapılandırılmış eşiğin altında olduğunda otomatik sulamayı çalıştırın",
       "Sulamanın tamamlandığını arka uca bildirin"
     ],
-    "defaultTiming": "Varsayılan olarak sensör okumaları saatte bir gönderilir. Manuel sulama işleri, örneğin dakikada bir kez daha sık kontrol edilir, böylece mobil uygulamadan oluşturulan bir sulama talebi, bir sonraki saatlik okuma döngüsünü beklemeden alınabilir.",
-    "adjustmentNote": "Eski DIY çizimleri için yüklemeden önce Wi-Fi'yi, pinleri, sensör kalibrasyonunu ve derlenmiş zamanlamayı kontrol edin. Evrensel ürün yazılımı, Güvenlik 1 ve sahiplik kanıtı ile BLE üzerinden sağlanır; desteklenen çalışma zamanı ayarları Cihaz Kurulumu'ndan senkronize edilir. Her iki yol da donanım ve su güvenliğini test etme ihtiyacını ortadan kaldırmaz."
+    "defaultTiming": "Okumalar: 1–1440 dakikada bir, varsayılan 60. Çevrimiçi kart manuel sulamayı ve ayarları yaklaşık her dakika kontrol eder. BLE kurulumu açılıştan sonra yaklaşık beş dakika kullanılabilir.",
+    "adjustmentNote": "Boş bir kart önce benzersiz yerel NVS kimliği, eşleşen QR ve operatör tarafından açık anahtar kaydı gerektirir. ZIP özel kart anahtarlarını içermez; yalnızca taslak yüklemek kimlik oluşturmaz. Cihaz kurulumunda sensörleri, okuma aralığını ve pompa ayarlarını kaydedin. Çevrimiçi eşleşmiş kart yeniden yükleme olmadan eşitler; çevrimdışı değişiklikler bekler."
   },
   "endpoints": {
     "title": "API uç noktaları",
@@ -87,8 +87,8 @@
     "desc": [
       "Bu uç nokta, pompa desteğine sahip cihazlar tarafından kullanılır.",
       "Cihaz, arka uca planlanmış bir manuel sulama işinin mevcut olup olmadığını sorar. Arka uç şunu döndürür:",
-      "supports_manual_duration değerini yalnızca firmware elle sulama için duration_seconds okuyorsa true yapın. Oluşturulan örnek bunu destekler. Otomatik sulama sketch içindeki PUMP_RUN_MS değerini korur.",
-      "Elle sulama için 1–300 saniye seçin ve güncel oluşturulan firmware’i kullanın. Otomatik sulama sketch içindeki PUMP_RUN_MS değerini kullanmayı sürdürür. Alınmayan elle sulama isteği iki saatte sona erer."
+      "Pompa süresi: 1–300 saniye, varsayılan 20. Otomatik süre cihaz ayarlarından gelir; her planlı sulamanın kendi süresi olabilir.",
+      "Pompa süresi: 1–300 saniye, varsayılan 20. Otomatik süre cihaz ayarlarından gelir; her planlı sulamanın kendi süresi olabilir. Cihaz kurulumunda sensörleri, okuma aralığını ve pompa ayarlarını kaydedin. Çevrimiçi eşleşmiş kart yeniden yükleme olmadan eşitler; çevrimdışı değişiklikler bekler."
     ],
     "items": [
       "pompanın şimdi çalıştırılıp çalıştırılmayacağı",
@@ -125,26 +125,23 @@
     "exampleResponse": "Örnek yanıt"
   },
   "generatedFirmware": {
-    "title": "Oluşturulan Arduino / ESP32 ürün yazılımı",
+    "title": "ESP32-C3 / BLE / USB",
     "desc": [
-      "Uygulama, seçilen cihaz için ürün yazılımı oluşturabilir.",
-      "Oluşturulan ürün yazılımı, söz konusu cihaz için doğru API uç noktalarını, kimlik doğrulama sırrını, cihaz anahtarını, cihaz kimliğini, etkin sensörleri ve pompa ayarlarını içerir.",
-      "supports_manual_duration değerini yalnızca firmware elle sulama için duration_seconds okuyorsa true yapın. Oluşturulan örnek bunu destekler. Otomatik sulama sketch içindeki PUMP_RUN_MS değerini korur.",
-      "Oluşturulan kod varsayılan olarak 60 dakikada bir okuma gönderir. Cihaz formunda 1–1440 tam dakika seçin, ardından güncel kodu oluşturup yükleyin. Elle sulama istekleri ayrı olarak, varsayılan olarak dakikada bir kontrol edilir."
+      "Evrensel ESP32-C3 ZIP dosyasını kendinize e-postalayın, çıkarın ve tüm taslağı USB ile yükleyin. Ardından kartın QR kodunu tarayıp Wi-Fi ayarı için BLE ile eşleştirin.",
+      "Boş bir kart önce benzersiz yerel NVS kimliği, eşleşen QR ve operatör tarafından açık anahtar kaydı gerektirir. ZIP özel kart anahtarlarını içermez; yalnızca taslak yüklemek kimlik oluşturmaz.",
+      "Cihaz kurulumunda sensörleri, okuma aralığını ve pompa ayarlarını kaydedin. Çevrimiçi eşleşmiş kart yeniden yükleme olmadan eşitler; çevrimdışı değişiklikler bekler.",
+      "Eski taslaklar desteklenir ancak BLE veya uzaktan ayar otomatik eklenmez. Bir kerelik kimlik hazırlığından sonra evrensel ürün yazılımına geçin. Normal güncellemede NVS'yi silmeyin.",
+      "Orijinal etiket varsa ZIP, yazdırmak için device-qr.png de içerir. ZIP'i gizli tutun: QR, BLE kurulum sırrını içerir. Yoksa DEVICE_LABEL.txt dosyasını okuyun; yeni kimlik oluşturulmaz. Orijinal eşleştirme QR'ı gelecekteki ZIP'ler ve yeniden baskı için şifreli saklanır. E-posta ZIP'lerini ve basılı etiketleri gizli tutun."
     ],
-    "adjustIntro": "Yüklemeden önce Wi-Fi, pinler, nem kalibrasyonu, PUMP_RUN_MS ve sorgu aralıklarını kontrol edin. Çevrimiçi otomatik sulama beklemesini cihaz formundan ayarlayın. Otomatik ve manuel pompa süresi varsayılan olarak 20 saniyedir ve 1–300 saniye olabilir. Otomatik süreyi cihaz formunda ayarlayıp yeni kodu üretin ve karta yükleyin. Manuel süre her sulama isteği için ayrı seçilir.",
+    "adjustIntro": "Pompa süresi: 1–300 saniye, varsayılan 20. Otomatik süre cihaz ayarlarından gelir; her planlı sulamanın kendi süresi olabilir. Cihaz kurulumunda sensörleri, okuma aralığını ve pompa ayarlarını kaydedin. Çevrimiçi eşleşmiş kart yeniden yükleme olmadan eşitler; çevrimdışı değişiklikler bekler.",
     "adjustItems": [
-      "Wi-Fi SSID ve şifre",
-      "SDA_PIN ve SCL_PIN",
+      "SDA_PIN / SCL_PIN",
       "SOIL_PIN",
       "PUMP_PIN",
-      "SOIL_DRY_VALUE ve SOIL_WET_VALUE",
-      "PUMP_RUN_MS",
-      "SEND_INTERVAL_MS",
-      "MANUAL_PUMP_CHECK_INTERVAL_MS",
-      "AUTO_PUMP_MIN_INTERVAL_MS — yalnızca yerel yedek; çevrimiçiyken cihaz formundaki bekleme kullanılır"
+      "SOIL_DRY_VALUE / SOIL_WET_VALUE",
+      "Cihaz kurulumunda sensörleri, okuma aralığını ve pompa ayarlarını kaydedin. Çevrimiçi eşleşmiş kart yeniden yükleme olmadan eşitler; çevrimdışı değişiklikler bekler."
     ],
-    "codeLabel": "Oluşturulan Arduino ürün yazılımı: sensör okumaları + su pompası kontrolü"
+    "codeLabel": "flovers-universal-esp32c3.zip"
   },
   "behavior": {
     "title": "Ürün yazılımı davranışı özeti",
@@ -195,7 +192,7 @@
         "Manuel sulama mobil uygulamadan planlanır.",
         "Manuel sulama kasıtlı olarak şunları göz ardı eder:",
         "Bu, kullanıcı sulamayı manuel olarak planladığında, kartın bunu pompanın bir kez çalıştırılması yönünde açık bir talep olarak değerlendirdiği anlamına gelir.",
-        "Elle sulama için 1–300 saniye seçin ve güncel oluşturulan firmware’i kullanın. Otomatik sulama sketch içindeki PUMP_RUN_MS değerini kullanmayı sürdürür. Alınmayan elle sulama isteği iki saatte sona erer."
+        "Pompa süresi: 1–300 saniye, varsayılan 20. Otomatik süre cihaz ayarlarından gelir; her planlı sulamanın kendi süresi olabilir."
       ],
       "items": [
         "mevcut toprak nemi",

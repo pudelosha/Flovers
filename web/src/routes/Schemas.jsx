@@ -2,7 +2,6 @@ import React, { useEffect, useMemo, useState } from "react";
 import { useTranslation } from "react-i18next";
 import sketch1 from "../assets/Sketch_1.jpg";
 import "../styles/schemas.css";
-import firmwareExample from "../assets/firmware-example.ino?raw";
 
 const INGEST_ENDPOINT = "https://api.flovers.app/readings/ingest/";
 const PUMP_NEXT_TASK_ENDPOINT = "https://api.flovers.app/readings/pump-next-task/";
@@ -495,7 +494,6 @@ digitalWrite(PUMP_PIN, LOW);`,
     []
   );
 
-  const generatedFirmwareSample = firmwareExample;
 
   return (
     <>
@@ -612,7 +610,7 @@ digitalWrite(PUMP_PIN, LOW);`,
 
               <CodeBlock
                 label={t("generatedFirmware.codeLabel")}
-                text={generatedFirmwareSample}
+                text={"flovers-universal-esp32c3.zip\n  flovers_universal/\n    flovers_universal.ino\n    FloversUniversal.h\n    FloversValidation.h\n  UPLOAD.md\n  build.json"}
               />
             </section>
 

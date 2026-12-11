@@ -1,6 +1,7 @@
 {
   "subject": "Votre code d'appareil Flovers",
   "title": "Le code de votre appareil est prêt",
-  "intro_line1": "Voici le code généré pour l'appareil \"{device_name}\".",
-  "intro_line2": "Avant de le téléverser sur votre ESP32, renseignez votre SSID WiFi et votre mot de passe dans le code."
+  "intro_line1": "Envoyez-vous le ZIP universel ESP32-C3, extrayez-le et téléversez le sketch complet par USB. Scannez ensuite le QR de la carte et associez-la par BLE pour configurer le Wi-Fi.",
+  "intro_line2": "Une carte vierge nécessite une identité NVS locale unique, un QR correspondant et l'enregistrement de sa clé publique par un opérateur. Le ZIP ne contient aucune clé privée de carte ; téléverser le sketch ne crée pas d'identité.",
+  "label_hint": "Si l'étiquette originale est disponible, le ZIP contient aussi device-qr.png à imprimer. Gardez le ZIP privé : le QR contient le secret de configuration BLE. Sinon, lisez DEVICE_LABEL.txt ; aucune identité de remplacement n'est créée."
 }

@@ -151,6 +151,14 @@ export default function PlantsScreen() {
     latin?: string;
   }>({});
 
+  // A new navigation request replaces old filters, including a previous search.
+  const incomingLocationFilter = route.params?.locationFilter;
+  useEffect(() => {
+    if (!incomingLocationFilter) return;
+    setActiveFilters({ location: incomingLocationFilter.name });
+    setSearchQuery('');
+  }, [incomingLocationFilter]);
+
   const [qrVisible, setQrVisible] = useState(false);
   const [imagePlantId, setImagePlantId] = useState<string | null>(null);
   const [qrValue, setQrValue] = useState('');
