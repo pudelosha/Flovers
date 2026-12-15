@@ -19,7 +19,8 @@
         "ensuring proper operation of the application and the website",
         "providing reminders, tasks, and notifications related to plant care",
         "ensuring system security and maintaining technical logs",
-        "storing, synchronising and displaying plant photos to the User and people to whom the User grants plant-sharing access"
+        "storing, synchronising and displaying plant photos to the User and people to whom the User grants plant-sharing access",
+        "providing QR scanning, push delivery and technical diagnostics of mobile software components (SDKs)"
       ],
       "legalBasis": "The legal basis for data processing is Article 6(1)(b) GDPR (performance of a contract), Article 6(1)(c) GDPR (legal obligation), and Article 6(1)(f) GDPR (legitimate interest of the Controller)."
     },
@@ -35,7 +36,8 @@
         "device orientation data (e.g. to optimise plant light exposure)",
         "data entered by the user relating to plants, measurements, and IoT sensor readings",
         "plant photos uploaded by the User, their links to plants and Accounts, and related technical image information",
-        "The original pairing QR is retained encrypted for future firmware ZIPs and label reprints. Keep emailed ZIPs and printed labels private."
+        "The original pairing QR is retained encrypted for future firmware ZIPs and label reprints. Keep emailed ZIPs and printed labels private.",
+        "app-installation identifiers (including Firebase installation ID/FID), push-registration tokens, SDK usage and diagnostic metrics"
       ],
       "note": "For photo synchronisation and display, the Service processes the photo content, its association with the User’s Account and plant, and technical information such as image dimensions, file size and upload time. A photo may itself reveal personal information, for example faces or details of a home."
     },
@@ -56,19 +58,24 @@
       "title": "§ 6. Cookies and similar technologies",
       "p1": "The Flovers website may use cookies necessary for the proper functioning of the website.",
       "p2": "Cookies are used solely for technical and functional purposes.",
-      "p3": "The website does not use third-party analytics or marketing tools."
+      "p3": "The website does not use third-party analytics or marketing tools.",
+      "p4": "The Android QR scanner uses Google ML Kit. ML Kit processes camera images and decoded results on the phone and does not send them to Google. Flovers may use a decoded code to retrieve a plant or begin device pairing. Plant-photo uploads and Plant Recognition are separate features described below.",
+      "p5": "ML Kit automatically sends Google technical metrics, including per-installation identifiers, device model and operating system, app and SDK versions, processing times, usage events, image format/size and error codes. Google uses these metrics to diagnose, maintain and improve its APIs and detect abuse. These installation identifiers are not advertising IDs or permanent physical-device identifiers; Flovers does not use them for advertising.",
+      "p6": "Firebase Cloud Messaging and Firebase Installations can automatically generate and process a Firebase installation ID (FID), technical app/device information and push-registration tokens for service operation and notification delivery. Flovers associates a registered push token with the signed-in Account. Denying or disabling system notifications does not itself disable all SDK telemetry or installation identifiers."
     },
     "section7": {
       "title": "§ 7. Data recipients and place of processing",
       "p1": "Account data and stored plant photos are hosted on the Controller’s servers in the European Union.",
       "p2": "The server infrastructure is provided by Hetzner Online GmbH.",
       "p3": "The Controller may use Firebase services for the purpose of handling push notifications.",
-      "p4": "Firebase Cloud Messaging operates on global infrastructure and may process notification-related data outside the European Economic Area. This does not change where plant-photo files are stored. Information about the applicable provider arrangements can be requested from the Controller."
+      "p4": "Firebase Cloud Messaging operates on global infrastructure and may process notification-related data outside the European Economic Area. This does not change where plant-photo files are stored. Information about the applicable provider arrangements can be requested from the Controller.",
+      "p5": "Google ML Kit and Firebase process SDK technical data on Google's global infrastructure, which may include processing outside the European Economic Area. SDK data is encrypted in transit using HTTPS. This is separate from the storage of plant photos described in this Policy."
     },
     "section8": {
       "title": "§ 8. Data retention period",
       "p1": "Personal data are stored for the duration of the user account.",
-      "p2": "After account deletion, data are permanently deleted or anonymised, unless retention is required by applicable law."
+      "p2": "After account deletion, data are permanently deleted or anonymised, unless retention is required by applicable law.",
+      "p3": "The account-deletion rules above concern data held by Flovers. Google's retention periods and installation-identifier lifecycles follow the provider documentation linked below; deleting a Flovers Account does not guarantee immediate deletion of all provider-side technical data. Requests about these data can also be sent to the Controller."
     },
     "section9": {
       "title": "§ 9. Rights of data subjects",
@@ -101,6 +108,13 @@
         "The Application keeps a temporary, session-scoped cache of downloaded plant photos and clears that cache on sign-out. Sharing expiry or revocation prevents further authorised downloads, but cannot erase screenshots, saved copies or original photos already held on another device.",
         "Photos sent solely for Plant Recognition are processed to identify the plant and are not automatically stored as plant photos. Saving a plant photo does not automatically submit it for recognition or use it to train recognition models."
       ]
+    },
+    "sdkLinks": {
+      "title": "Provider information",
+      "mlKitPrivacy": "ML Kit: privacy",
+      "mlKitData": "ML Kit: data collection",
+      "firebaseData": "Firebase: data collection",
+      "firebasePrivacy": "Firebase: privacy and retention"
     }
   }
 }

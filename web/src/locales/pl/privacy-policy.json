@@ -19,7 +19,8 @@
         "zapewnić prawidłowe działanie aplikacji i strony",
         "obsługiwać przypomnienia, zadania i powiadomienia związane z pielęgnacją roślin",
         "dbać o bezpieczeństwo systemu i prowadzić logi techniczne",
-        "przechowywanie, synchronizacja i wyświetlanie zdjęć roślin Użytkownikowi oraz osobom, którym udzielił dostępu przez udostępnienie rośliny"
+        "przechowywanie, synchronizacja i wyświetlanie zdjęć roślin Użytkownikowi oraz osobom, którym udzielił dostępu przez udostępnienie rośliny",
+        "obsługa skanowania QR, dostarczania powiadomień push i diagnostyki technicznej komponentów aplikacji mobilnej (SDK)"
       ],
       "legalBasis": "Podstawą prawną przetwarzania danych jest art. 6 ust. 1 lit. b RODO (wykonanie umowy), art. 6 ust. 1 lit. c RODO (obowiązek prawny) oraz art. 6 ust. 1 lit. f RODO (prawnie uzasadniony interes Administratora)."
     },
@@ -35,7 +36,8 @@
         "dane o orientacji urządzenia (np. by pomóc dobrać lepsze oświetlenie dla roślin)",
         "wprowadzane przez użytkownika dane o roślinach, pomiarach i odczytach z czujników IoT",
         "zdjęcia roślin przesłane przez Użytkownika, ich powiązanie z roślinami i Kontami oraz związane z nimi informacje techniczne o obrazach",
-        "Oryginalny QR parowania jest przechowywany w postaci zaszyfrowanej do przyszłych plików ZIP i ponownych wydruków. Chroń ZIP-y z poczty i wydrukowane etykiety."
+        "Oryginalny QR parowania jest przechowywany w postaci zaszyfrowanej do przyszłych plików ZIP i ponownych wydruków. Chroń ZIP-y z poczty i wydrukowane etykiety.",
+        "identyfikatory instalacji aplikacji (w tym Firebase installation ID/FID), tokeny rejestracji push oraz dane diagnostyczne i metryki użycia SDK"
       ],
       "note": "W celu synchronizacji i wyświetlania zdjęć Serwis przetwarza ich zawartość, powiązanie z Kontem Użytkownika i rośliną oraz informacje techniczne, takie jak wymiary obrazu, rozmiar pliku i czas przesłania. Samo zdjęcie może ujawniać dane osobowe, na przykład twarze lub szczegóły mieszkania."
     },
@@ -56,19 +58,24 @@
       "title": "§ 6. Pliki cookies i podobne technologie",
       "p1": "Strona Flovers może używać plików cookies niezbędnych do jej prawidłowego działania.",
       "p2": "Pliki cookies służą wyłącznie celom technicznym i obsłudze funkcji strony.",
-      "p3": "Strona nie korzysta z zewnętrznych narzędzi analitycznych ani marketingowych."
+      "p3": "Strona nie korzysta z zewnętrznych narzędzi analitycznych ani marketingowych.",
+      "p4": "Skaner QR w Androidzie korzysta z Google ML Kit. ML Kit przetwarza obrazy z aparatu i odczytane wyniki na telefonie, bez wysyłania ich do Google. Flovers może wykorzystać odczytany kod do wyświetlenia rośliny lub rozpoczęcia parowania urządzenia. Przesyłanie zdjęć roślin i Rozpoznawanie roślin to odrębne funkcje opisane poniżej.",
+      "p5": "ML Kit automatycznie przesyła Google dane techniczne, m.in. identyfikatory instalacji, model urządzenia i system operacyjny, wersje aplikacji i SDK, czas przetwarzania, zdarzenia użycia, format i rozmiar obrazu oraz kody błędów. Google wykorzystuje te metryki do diagnostyki, utrzymania i ulepszania interfejsów oraz wykrywania nadużyć. Identyfikatory instalacji nie są identyfikatorami reklamowymi ani trwałymi identyfikatorami fizycznego urządzenia; Flovers nie używa ich do reklam.",
+      "p6": "Firebase Cloud Messaging i Firebase Installations mogą automatycznie tworzyć i przetwarzać identyfikator instalacji Firebase (FID), informacje techniczne o aplikacji i urządzeniu oraz tokeny rejestracji push w celu działania usług i dostarczania powiadomień. Flovers wiąże zarejestrowany token push z zalogowanym Kontem. Odmowa lub wyłączenie powiadomień systemowych nie wyłącza samo w sobie całej telemetrii SDK ani identyfikatorów instalacji."
     },
     "section7": {
       "title": "§ 7. Odbiorcy danych i miejsce przetwarzania",
       "p1": "Dane Konta i zapisane zdjęcia roślin są przechowywane na serwerach Administratora w Unii Europejskiej.",
       "p2": "Dostawcą serwerów jest Hetzner Online GmbH.",
       "p3": "Do obsługi powiadomień push Administrator może korzystać z usług Firebase.",
-      "p4": "Firebase Cloud Messaging korzysta z infrastruktury globalnej i może przetwarzać dane związane z powiadomieniami poza Europejskim Obszarem Gospodarczym. Nie zmienia to miejsca przechowywania plików zdjęć roślin. Informacje o właściwych ustaleniach z dostawcą można uzyskać od Administratora."
+      "p4": "Firebase Cloud Messaging korzysta z infrastruktury globalnej i może przetwarzać dane związane z powiadomieniami poza Europejskim Obszarem Gospodarczym. Nie zmienia to miejsca przechowywania plików zdjęć roślin. Informacje o właściwych ustaleniach z dostawcą można uzyskać od Administratora.",
+      "p5": "Google ML Kit i Firebase przetwarzają dane techniczne SDK w globalnej infrastrukturze Google, także potencjalnie poza Europejskim Obszarem Gospodarczym. Dane SDK są szyfrowane podczas przesyłania przez HTTPS. Jest to odrębne od opisanego w Polityce przechowywania zdjęć roślin."
     },
     "section8": {
       "title": "§ 8. Okres przechowywania danych",
       "p1": "Dane osobowe są przechowywane tak długo, jak istnieje konto użytkownika.",
-      "p2": "Po usunięciu konta dane są trwale usuwane lub anonimizowane, chyba że przepisy prawa wymagają ich dalszego przechowywania."
+      "p2": "Po usunięciu konta dane są trwale usuwane lub anonimizowane, chyba że przepisy prawa wymagają ich dalszego przechowywania.",
+      "p3": "Powyższe zasady usuwania konta dotyczą danych przechowywanych przez Flovers. Okresy przechowywania danych Google i cykl życia identyfikatorów instalacji wynikają z dokumentacji dostawcy podlinkowanej poniżej; usunięcie Konta Flovers nie gwarantuje natychmiastowego usunięcia wszystkich danych technicznych u dostawcy. Wnioski dotyczące tych danych można również kierować do Administratora."
     },
     "section9": {
       "title": "§ 9. Prawa osób, których dane dotyczą",
@@ -101,6 +108,13 @@
         "Aplikacja tymczasowo przechowuje pobrane zdjęcia roślin w pamięci podręcznej powiązanej z sesją i czyści ją przy wylogowaniu. Wygaśnięcie lub cofnięcie udostępnienia blokuje dalsze uprawnione pobieranie zdjęć, ale nie usuwa zrzutów ekranu, zapisanych kopii ani oryginałów znajdujących się już na innym urządzeniu.",
         "Zdjęcia przesłane wyłącznie do Rozpoznawania roślin są przetwarzane w celu identyfikacji rośliny i nie są automatycznie zapisywane jako jej zdjęcia. Zapisanie zdjęcia rośliny nie powoduje automatycznego przesłania go do rozpoznawania ani wykorzystania do trenowania modeli rozpoznawania."
       ]
+    },
+    "sdkLinks": {
+      "title": "Informacje dostawców",
+      "mlKitPrivacy": "ML Kit: prywatność",
+      "mlKitData": "ML Kit: zbieranie danych",
+      "firebaseData": "Firebase: zbieranie danych",
+      "firebasePrivacy": "Firebase: prywatność i przechowywanie"
     }
   }
 }

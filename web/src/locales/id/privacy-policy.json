@@ -19,7 +19,8 @@
         "memastikan pengoperasian aplikasi dan situs web dengan benar",
         "memberikan pengingat, tugas, dan pemberitahuan terkait perawatan tanaman hias",
         "memastikan keamanan sistem dan memelihara log teknis",
-        "menyimpan, menyinkronkan, dan menampilkan foto tanaman kepada Pengguna dan orang yang diberi akses oleh Pengguna melalui berbagi tanaman"
+        "menyimpan, menyinkronkan, dan menampilkan foto tanaman kepada Pengguna dan orang yang diberi akses oleh Pengguna melalui berbagi tanaman",
+        "menyediakan pemindaian QR, pengiriman notifikasi push, dan diagnostik teknis komponen seluler (SDK)"
       ],
       "legalBasis": "Dasar hukum pemrosesan data adalah Pasal 6(1)(b) GDPR (pelaksanaan kontrak), Pasal 6(1)(c) GDPR (kewajiban hukum), dan Pasal 6(1)(f) GDPR (kepentingan sah Pengendali)."
     },
@@ -35,7 +36,8 @@
         "data orientasi perangkat (misalnya untuk mengoptimalkan paparan cahaya tanaman hias)",
         "data yang dimasukkan oleh pengguna terkait tanaman hias, pengukuran, dan pembacaan sensor IoT",
         "foto tanaman yang diunggah Pengguna, kaitannya dengan tanaman dan Akun, serta informasi teknis gambar yang terkait",
-        "QR pemasangan asli disimpan terenkripsi untuk ZIP dan cetak ulang berikutnya. Jaga kerahasiaan ZIP dari email dan label cetak."
+        "QR pemasangan asli disimpan terenkripsi untuk ZIP dan cetak ulang berikutnya. Jaga kerahasiaan ZIP dari email dan label cetak.",
+        "pengenal instalasi aplikasi (termasuk Firebase installation ID/FID), token pendaftaran push, serta metrik penggunaan dan diagnostik SDK"
       ],
       "note": "Untuk menyinkronkan dan menampilkan foto, Layanan memproses isi foto, kaitannya dengan Akun dan tanaman milik Pengguna, serta informasi teknis seperti dimensi gambar, ukuran file, dan waktu unggahan. Foto itu sendiri dapat mengungkap informasi pribadi, misalnya wajah atau detail rumah."
     },
@@ -56,19 +58,24 @@
       "title": "§ 6. Cookie dan teknologi serupa",
       "p1": "Situs web Flovers mungkin menggunakan cookie yang diperlukan agar situs web berfungsi dengan baik.",
       "p2": "Cookies digunakan semata-mata untuk tujuan teknis dan fungsional.",
-      "p3": "Situs web ini tidak menggunakan analisis atau alat pemasaran pihak ketiga."
+      "p3": "Situs web ini tidak menggunakan analisis atau alat pemasaran pihak ketiga.",
+      "p4": "Pemindai QR Android menggunakan Google ML Kit. ML Kit memproses gambar kamera dan hasilnya di ponsel tanpa mengirimkannya ke Google. Flovers dapat memakai kode yang dibaca untuk menampilkan tanaman atau memulai pemasangan perangkat. Unggah foto dan Pengenalan tanaman merupakan fitur terpisah yang dijelaskan di bawah.",
+      "p5": "ML Kit otomatis mengirim metrik teknis ke Google, termasuk pengenal instalasi, model dan sistem operasi, versi aplikasi dan SDK, waktu pemrosesan, peristiwa penggunaan, format/ukuran gambar, serta kode kesalahan. Google memakainya untuk diagnosis, pemeliharaan dan peningkatan API, serta mendeteksi penyalahgunaan. Pengenal ini bukan ID iklan atau pengenal permanen perangkat fisik; Flovers tidak memakainya untuk iklan.",
+      "p6": "Firebase Cloud Messaging dan Firebase Installations dapat otomatis membuat dan memproses Firebase installation ID (FID), informasi teknis aplikasi/perangkat, dan token push untuk menjalankan layanan serta mengirim notifikasi. Flovers mengaitkan token terdaftar dengan Akun yang masuk. Menolak atau mematikan notifikasi sistem tidak dengan sendirinya menonaktifkan seluruh telemetri SDK atau pengenal instalasi."
     },
     "section7": {
       "title": "§ 7. Penerima data dan tempat pengolahannya",
       "p1": "Data Akun dan foto tanaman yang disimpan dihosting di server Pengendali yang berlokasi di Uni Eropa.",
       "p2": "Infrastruktur server disediakan oleh Hetzner Online GmbH.",
       "p3": "Pengontrol dapat menggunakan layanan Firebase untuk tujuan menangani notifikasi push.",
-      "p4": "Firebase Cloud Messaging beroperasi melalui infrastruktur global dan dapat memproses data terkait notifikasi di luar Wilayah Ekonomi Eropa. Hal ini tidak mengubah lokasi penyimpanan file foto tanaman. Informasi mengenai pengaturan yang berlaku dengan penyedia layanan dapat diminta kepada Pengendali."
+      "p4": "Firebase Cloud Messaging beroperasi melalui infrastruktur global dan dapat memproses data terkait notifikasi di luar Wilayah Ekonomi Eropa. Hal ini tidak mengubah lokasi penyimpanan file foto tanaman. Informasi mengenai pengaturan yang berlaku dengan penyedia layanan dapat diminta kepada Pengendali.",
+      "p5": "Google ML Kit dan Firebase memproses data teknis SDK pada infrastruktur global Google, yang dapat mencakup wilayah di luar Wilayah Ekonomi Eropa. Data dienkripsi saat dikirim melalui HTTPS. Pemrosesan ini terpisah dari penyimpanan foto tanaman yang dijelaskan di sini."
     },
     "section8": {
       "title": "§ 8. Periode penyimpanan data",
       "p1": "Data pribadi disimpan selama akun pengguna.",
-      "p2": "Setelah penghapusan akun, data akan dihapus secara permanen atau dianonimkan, kecuali penyimpanan diwajibkan oleh hukum yang berlaku."
+      "p2": "Setelah penghapusan akun, data akan dihapus secara permanen atau dianonimkan, kecuali penyimpanan diwajibkan oleh hukum yang berlaku.",
+      "p3": "Aturan penghapusan akun di atas berlaku untuk data yang disimpan Flovers. Masa penyimpanan Google dan siklus pengenal mengikuti dokumentasi di bawah. Menghapus Akun Flovers tidak menjamin penghapusan segera seluruh data teknis di penyedia. Permintaan terkait data ini juga dapat diajukan kepada Pengendali."
     },
     "section9": {
       "title": "§ 9. Hak subjek data",
@@ -101,6 +108,13 @@
         "Aplikasi menyimpan foto tanaman yang diunduh dalam cache sementara yang terkait dengan sesi dan membersihkan cache tersebut saat keluar. Berakhirnya atau dicabutnya akses berbagi mencegah pengunduhan berikutnya yang memerlukan izin, tetapi tidak dapat menghapus tangkapan layar, salinan tersimpan, atau foto asli yang sudah ada di perangkat lain.",
         "Foto yang dikirim khusus untuk Pengenalan Tanaman diproses untuk mengidentifikasi tanaman dan tidak otomatis disimpan sebagai foto tanaman. Menyimpan foto tanaman tidak secara otomatis mengirimkannya untuk pengenalan atau menggunakannya untuk melatih model pengenalan."
       ]
+    },
+    "sdkLinks": {
+      "title": "Informasi penyedia",
+      "mlKitPrivacy": "ML Kit: privasi",
+      "mlKitData": "ML Kit: pengumpulan data",
+      "firebaseData": "Firebase: pengumpulan data",
+      "firebasePrivacy": "Firebase: privasi dan penyimpanan"
     }
   }
 }

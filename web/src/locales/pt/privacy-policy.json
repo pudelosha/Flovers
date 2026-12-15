@@ -19,7 +19,8 @@
         "garantia do correto funcionamento do aplicativo e do serviço",
         "execução de lembretes, tarefas e notificações relacionadas com o cuidado das plantas",
         "garantia da segurança do sistema e manutenção de registros técnicos",
-        "armazenamento, sincronização e apresentação de fotografias das plantas ao Usuário e às pessoas a quem este concede acesso através da partilha de plantas"
+        "armazenamento, sincronização e apresentação de fotografias das plantas ao Usuário e às pessoas a quem este concede acesso através da partilha de plantas",
+        "disponibilização de leitura QR, entrega de notificações push e diagnóstico técnico de componentes móveis (SDK)"
       ],
       "legalBasis": "A base legal para o tratamento dos dados é o artigo 6.º, n.º 1, alínea b) do RGPD (execução de um contrato), o artigo 6.º, n.º 1, alínea c) do RGPD (obrigação legal) e o artigo 6.º, n.º 1, alínea f) do RGPD (interesse legítimo do Administrador)."
     },
@@ -35,7 +36,8 @@
         "dados relativos à orientação do dispositivo (por exemplo, para otimização da exposição das plantas à luz)",
         "dados introduzidos pelo usuário relativos a plantas, medições e sensores IoT",
         "fotografias de plantas enviadas pelo Usuário, as suas ligações a plantas e Contas e informações técnicas relacionadas com as imagens",
-        "O QR original de emparelhamento é guardado cifrado para futuros ZIP e reimpressões. Mantenha privados os ZIP recebidos e as etiquetas impressas."
+        "O QR original de emparelhamento é guardado cifrado para futuros ZIP e reimpressões. Mantenha privados os ZIP recebidos e as etiquetas impressas.",
+        "identificadores de instalação (incluindo Firebase installation ID/FID), tokens push e métricas de utilização e diagnóstico dos SDK"
       ],
       "note": "Para sincronizar e apresentar as fotografias, o Serviço trata o conteúdo das imagens, a sua associação à Conta e à planta do Usuário e informações técnicas, como as dimensões da imagem, o tamanho do ficheiro e o momento do envio. Uma fotografia pode, por si só, revelar informações pessoais, como rostos ou pormenores de uma habitação."
     },
@@ -56,19 +58,24 @@
       "title": "§ 6. Cookies e tecnologias semelhantes",
       "p1": "O serviço web Flovers pode utilizar cookies necessários para o correto funcionamento do site.",
       "p2": "Os cookies são utilizados exclusivamente para fins técnicos e funcionais.",
-      "p3": "O serviço não utiliza ferramentas analíticas nem de marketing de terceiros."
+      "p3": "O serviço não utiliza ferramentas analíticas nem de marketing de terceiros.",
+      "p4": "O leitor QR Android utiliza Google ML Kit. O ML Kit processa imagens e resultados no telemóvel, sem os enviar à Google. O Flovers pode usar o código lido para apresentar uma planta ou iniciar o emparelhamento de um dispositivo. O envio de fotografias e o Reconhecimento de plantas são funções distintas descritas abaixo.",
+      "p5": "O ML Kit envia automaticamente à Google métricas técnicas: identificadores de instalação, modelo e sistema operativo, versões da aplicação e SDK, tempos de processamento, eventos de utilização, formato/tamanho de imagem e códigos de erro. A Google usa-as para diagnosticar, manter e melhorar as API e detetar abusos. Não são identificadores publicitários nem permanentes do dispositivo físico; o Flovers não os usa para publicidade.",
+      "p6": "Firebase Cloud Messaging e Firebase Installations podem criar e tratar automaticamente um identificador de instalação Firebase (FID), informações técnicas e tokens push para operar os serviços e entregar notificações. O Flovers associa um token registado à Conta com sessão iniciada. Recusar ou desativar notificações do sistema não desativa, por si só, toda a telemetria nem os identificadores de instalação dos SDK."
     },
     "section7": {
       "title": "§ 7. Destinatários dos dados e local de tratamento",
       "p1": "Os dados das Contas e as fotografias das plantas guardadas são alojados nos servidores do Administrador na União Europeia.",
       "p2": "A infraestrutura de servidores é mantida pela Hetzner Online GmbH.",
       "p3": "O Administrador pode utilizar os serviços do Firebase no âmbito da gestão de notificações push.",
-      "p4": "O Firebase Cloud Messaging utiliza uma infraestrutura global e pode tratar dados relacionados com notificações fora do Espaço Económico Europeu. Isto não altera o local onde são guardados os ficheiros das fotografias das plantas. É possível solicitar ao Administrador informações sobre os acordos aplicáveis com o prestador."
+      "p4": "O Firebase Cloud Messaging utiliza uma infraestrutura global e pode tratar dados relacionados com notificações fora do Espaço Económico Europeu. Isto não altera o local onde são guardados os ficheiros das fotografias das plantas. É possível solicitar ao Administrador informações sobre os acordos aplicáveis com o prestador.",
+      "p5": "Google ML Kit e Firebase tratam dados técnicos dos SDK na infraestrutura global da Google, podendo incluir tratamento fora do Espaço Económico Europeu. Os dados são cifrados em trânsito por HTTPS. É um tratamento separado do armazenamento de fotografias descrito nesta Política."
     },
     "section8": {
       "title": "§ 8. Período de conservação dos dados",
       "p1": "Os dados pessoais são conservados durante o período de existência da conta do usuário.",
-      "p2": "Após a eliminação da conta, os dados são eliminados de forma permanente ou anonimizados, salvo disposição legal em contrário."
+      "p2": "Após a eliminação da conta, os dados são eliminados de forma permanente ou anonimizados, salvo disposição legal em contrário.",
+      "p3": "As regras de eliminação de conta acima referem-se aos dados do Flovers. Os prazos da Google e o ciclo dos identificadores seguem a documentação abaixo. Eliminar uma Conta Flovers não garante a eliminação imediata de todos os dados técnicos do fornecedor. Os pedidos podem também ser dirigidos ao Responsável."
     },
     "section9": {
       "title": "§ 9. Direitos das pessoas titulares dos dados",
@@ -101,6 +108,13 @@
         "A Aplicação mantém uma cache temporária, associada à sessão, das fotografias de plantas descarregadas e limpa-a quando a sessão é terminada. A expiração ou revogação da partilha impede novos descarregamentos autorizados, mas não permite apagar capturas de ecrã, cópias guardadas ou fotografias originais já existentes noutro dispositivo.",
         "As fotografias enviadas exclusivamente para o Reconhecimento de plantas são tratadas para identificar a planta e não são automaticamente guardadas como fotografias das plantas. Guardar uma fotografia de uma planta não implica o seu envio automático para reconhecimento nem a sua utilização no treino de modelos de reconhecimento."
       ]
+    },
+    "sdkLinks": {
+      "title": "Informações dos fornecedores",
+      "mlKitPrivacy": "ML Kit: privacidade",
+      "mlKitData": "ML Kit: recolha de dados",
+      "firebaseData": "Firebase: recolha de dados",
+      "firebasePrivacy": "Firebase: privacidade e conservação"
     }
   }
 }
