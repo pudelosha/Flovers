@@ -74,15 +74,6 @@ export default function PrivacyPolicy() {
         <Para>{t("privacy.section6.p4")}</Para>
         <Para>{t("privacy.section6.p5")}</Para>
         <Para>{t("privacy.section6.p6")}</Para>
-        <p>{t("privacy.sdkLinks.title")}</p>
-        <ul className="policy-list">
-          {[
-            ["mlKitPrivacy", "https://developers.google.com/ml-kit/terms"],
-            ["mlKitData", "https://developers.google.com/ml-kit/android-data-disclosure"],
-            ["firebaseData", "https://firebase.google.com/docs/android/play-data-disclosure"],
-            ["firebasePrivacy", "https://firebase.google.com/support/privacy"],
-          ].map(([key, href]) => <li key={key}><a href={href}>{t(`privacy.sdkLinks.${key}`)}</a></li>)}
-        </ul>
       </Section>
 
       <Section title={t("privacy.section7.title")}>
@@ -97,6 +88,15 @@ export default function PrivacyPolicy() {
         <Para>{t("privacy.section8.p1")}</Para>
         <Para>{t("privacy.section8.p2")}</Para>
         <Para>{t("privacy.section8.p3")}</Para>
+        <p>{t("privacy.sdkLinks.title")}</p>
+        <ul className="policy-list">
+          {[
+            ["mlKitPrivacy", "https://developers.google.com/ml-kit/terms"],
+            ["mlKitData", "https://developers.google.com/ml-kit/android-data-disclosure"],
+            ["firebaseData", "https://firebase.google.com/docs/android/play-data-disclosure"],
+            ["firebasePrivacy", "https://firebase.google.com/support/privacy"],
+          ].map(([key, href]) => <li key={key}><a href={href}>{t(`privacy.sdkLinks.${key}`)}</a></li>)}
+        </ul>
       </Section>
 
       <Section title={t("privacy.section9.title")}>
