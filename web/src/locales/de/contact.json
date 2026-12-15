@@ -30,5 +30,12 @@
     "scope": "Gelöscht werden dein Konto, deine eigenen Pflanzen, Aufgaben, Journaleinträge und hochgeladenen Fotos im aktiven Dienst. Das Entfernen der Fotodateien kann länger dauern; mögliche Sicherungskopien verfallen gemäß der Aufbewahrungsrichtlinie. Die Löschung lässt sich in der App nicht rückgängig machen.",
     "verification": "Wir können vor der Löschung prüfen, ob das Konto dir gehört. Sende niemals dein Passwort. Wir bestätigen den Eingang und informieren über die voraussichtliche Bearbeitungszeit und mögliche Aufbewahrungsausnahmen.",
     "email": "Löschung per E-Mail beantragen"
+  },
+  "dataDeletion": {
+    "title": "Ausgewählte Daten löschen, ohne dein Konto zu löschen",
+    "instructions": "Um ausgewählte Flovers-Daten löschen zu lassen und dein Konto zu behalten, nutze das Formular unten oder schreibe von der für dein Konto registrierten E-Mail-Adresse an info@flovers.app. Gib ausdrücklich an, dass nur ausgewählte Daten gelöscht werden sollen und dein Konto bestehen bleiben soll.",
+    "scope": "Nenne die Pflanzen, Fotos, Verlaufseinträge oder den Zeitraum, die gelöscht werden sollen. Beim Löschen einer Pflanze werden auch die zugehörigen Fotos und Tagebucheinträge gelöscht. Dein Konto bleibt aktiv; Daten außerhalb des vereinbarten Löschumfangs bleiben erhalten.",
+    "retention": "Die Bereinigung der Fotodateien kann länger dauern. Kopien in etwaigen Wiederherstellungssicherungen werden gemäß der geltenden Aufbewahrungsregelung entfernt.",
+    "email": "Löschung ausgewählter Daten per E-Mail anfordern"
   }
 }

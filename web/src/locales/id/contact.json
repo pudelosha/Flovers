@@ -30,5 +30,12 @@
     "scope": "Penghapusan menghapus akun, tanaman milikmu, tugas, catatan jurnal, dan foto unggahan dari layanan aktif. Penghapusan berkas foto bisa memerlukan waktu lebih lama; cadangan yang ada kedaluwarsa sesuai kebijakan penyimpanan. Penghapusan tidak dapat dibatalkan di aplikasi.",
     "verification": "Kami dapat memverifikasi kepemilikan akun sebelum menghapusnya. Jangan pernah mengirim kata sandi. Kami akan mengonfirmasi penerimaan serta menjelaskan perkiraan waktu dan pengecualian penyimpanan yang berlaku.",
     "email": "Minta penghapusan melalui email"
+  },
+  "dataDeletion": {
+    "title": "Hapus data tertentu tanpa menghapus akun Anda",
+    "instructions": "Untuk meminta penghapusan data Flovers tertentu sambil mempertahankan akun Anda, gunakan formulir di bawah atau kirim email ke info@flovers.app dari alamat email yang terdaftar pada akun. Nyatakan dengan jelas bahwa Anda hanya ingin menghapus data tertentu dan tetap mempertahankan akun.",
+    "scope": "Sebutkan tanaman, foto, entri riwayat, atau rentang tanggal yang ingin dihapus. Menghapus tanaman juga menghapus foto dan entri jurnal yang terkait. Akun Anda tetap aktif; data di luar cakupan penghapusan yang disepakati tetap disimpan.",
+    "retention": "Pembersihan berkas foto dapat memerlukan waktu lebih lama. Salinan dalam cadangan pemulihan, jika ada, akan dihapus sesuai kebijakan penyimpanan yang berlaku.",
+    "email": "Minta penghapusan data tertentu melalui email"
   }
 }

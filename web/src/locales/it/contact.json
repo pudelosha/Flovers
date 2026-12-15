@@ -30,5 +30,12 @@
     "scope": "L’eliminazione rimuove dal servizio attivo l’account, le tue piante, le attività, le voci del diario e le foto caricate. La rimozione dei file fotografici può richiedere più tempo; eventuali backup scadono secondo la politica di conservazione. Nell’app non è possibile annullare l’eliminazione.",
     "verification": "Potremmo verificare che l’account ti appartenga. Non inviare mai la password. Confermeremo la ricezione indicando i tempi previsti e le eventuali eccezioni alla cancellazione.",
     "email": "Richiedi l’eliminazione via email"
+  },
+  "dataDeletion": {
+    "title": "Elimina i dati selezionati senza eliminare il tuo account",
+    "instructions": "Per richiedere l’eliminazione di dati selezionati di Flovers mantenendo il tuo account, usa il modulo qui sotto oppure scrivi a info@flovers.app dall’indirizzo e-mail associato all’account. Specifica chiaramente che vuoi eliminare solo i dati indicati e mantenere l’account.",
+    "scope": "Indica le piante, le foto, le voci della cronologia o l’intervallo di date da eliminare. Eliminando una pianta vengono eliminate anche le foto e le voci del diario associate. Il tuo account rimane attivo e i dati al di fuori dell’ambito di eliminazione concordato vengono conservati.",
+    "retention": "La rimozione dei file delle foto può richiedere più tempo. Le copie presenti in eventuali backup di ripristino vengono eliminate secondo la politica di conservazione applicabile.",
+    "email": "Richiedi via e-mail l’eliminazione dei dati selezionati"
   }
 }

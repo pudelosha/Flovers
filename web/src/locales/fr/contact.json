@@ -30,5 +30,12 @@
     "scope": "La suppression retire du service actif votre compte, vos plantes, tâches, entrées du journal et photos importées. La suppression des fichiers photo peut prendre plus de temps ; les éventuelles sauvegardes expirent selon la politique de conservation. La suppression ne peut pas être annulée dans l’application.",
     "verification": "Nous pouvons vérifier que le compte vous appartient avant de le supprimer. N’envoyez jamais votre mot de passe. Nous confirmerons la réception et préciserons le délai prévu ainsi que les éventuelles exceptions de conservation.",
     "email": "Demander la suppression par e-mail"
+  },
+  "dataDeletion": {
+    "title": "Supprimer certaines données sans supprimer votre compte",
+    "instructions": "Pour demander la suppression de certaines données Flovers tout en conservant votre compte, utilisez le formulaire ci-dessous ou écrivez à info@flovers.app depuis l’adresse e-mail associée à votre compte. Précisez que vous souhaitez supprimer uniquement les données indiquées et conserver votre compte.",
+    "scope": "Indiquez les plantes, photos, entrées de l’historique ou la période à supprimer. La suppression d’une plante entraîne aussi celle des photos et entrées du journal associées. Votre compte reste actif ; les données hors du périmètre de suppression convenu sont conservées.",
+    "retention": "La suppression des fichiers photo peut prendre plus de temps. Les copies présentes dans d’éventuelles sauvegardes de récupération sont supprimées conformément à la politique de conservation applicable.",
+    "email": "Demander la suppression de certaines données par e-mail"
   }
 }

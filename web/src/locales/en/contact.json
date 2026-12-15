@@ -30,5 +30,12 @@
     "scope": "Deletion removes your account, owned plants, tasks, journal entries and uploaded photos from the live service. Photo-file cleanup may take longer; any recovery-backup copies expire under the retention policy. Deletion cannot be undone in the app.",
     "verification": "We may verify account ownership before deletion. Never send your password. We will confirm receipt and explain the expected processing time and any applicable retention exceptions.",
     "email": "Request deletion by email"
+  },
+  "dataDeletion": {
+    "title": "Delete selected data without deleting your account",
+    "instructions": "To request deletion of selected Flovers data while keeping your account, use the form below or email info@flovers.app from the email address registered to your account. Clearly state that you want to delete selected data and keep your account.",
+    "scope": "Specify the plants, photos, history entries or date range to delete. Deleting a plant also removes its associated photos and journal entries. Your account stays active; data outside the agreed deletion scope is kept.",
+    "retention": "Photo-file cleanup may take longer. Copies in any recovery backups expire under the applicable retention policy.",
+    "email": "Request selected-data deletion by email"
   }
 }

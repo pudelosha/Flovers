@@ -30,5 +30,12 @@
     "scope": "Silme işlemi hesabını, sana ait bitkileri, görevleri, günlük kayıtlarını ve yüklenen fotoğrafları aktif hizmetten kaldırır. Fotoğraf dosyalarının silinmesi daha uzun sürebilir; varsa yedekler saklama politikasına göre sona erer. Silme işlemi uygulamada geri alınamaz.",
     "verification": "Silmeden önce hesabın sana ait olduğunu doğrulayabiliriz. Şifreni asla gönderme. Talebin alındığını onaylayıp tahmini işlem süresini ve varsa saklama istisnalarını bildireceğiz.",
     "email": "E-posta ile silme talebi gönder"
+  },
+  "dataDeletion": {
+    "title": "Hesabınızı silmeden seçili verileri silin",
+    "instructions": "Hesabınızı koruyarak seçili Flovers verilerinin silinmesini istemek için aşağıdaki formu kullanın veya hesabınıza kayıtlı e-posta adresinden info@flovers.app adresine yazın. Yalnızca seçili verilerin silinmesini ve hesabınızın korunmasını istediğinizi açıkça belirtin.",
+    "scope": "Silinecek bitkileri, fotoğrafları, geçmiş kayıtlarını veya tarih aralığını belirtin. Bir bitkinin silinmesi, ilişkili fotoğrafları ve günlük kayıtlarını da siler. Hesabınız etkin kalır; üzerinde anlaşılan silme kapsamı dışındaki veriler korunur.",
+    "retention": "Fotoğraf dosyalarının temizlenmesi daha uzun sürebilir. Varsa kurtarma yedeklerindeki kopyalar, geçerli saklama politikasına göre silinir.",
+    "email": "Seçili verilerin silinmesini e-postayla isteyin"
   }
 }

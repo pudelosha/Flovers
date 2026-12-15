@@ -30,5 +30,12 @@
     "scope": "Usunięcie obejmuje konto, Twoje rośliny, zadania, wpisy w dzienniku i przesłane zdjęcia w działającej usłudze. Usunięcie plików zdjęć może potrwać dłużej, a ewentualne kopie zapasowe wygasają zgodnie z zasadami przechowywania. W aplikacji nie można cofnąć usunięcia.",
     "verification": "Przed usunięciem możemy zweryfikować, czy konto należy do Ciebie. Nigdy nie wysyłaj hasła. Potwierdzimy otrzymanie prośby i podamy przewidywany czas realizacji oraz ewentualne wyjątki dotyczące przechowywania danych.",
     "email": "Poproś o usunięcie e-mailem"
+  },
+  "dataDeletion": {
+    "title": "Usuń wybrane dane bez usuwania konta",
+    "instructions": "Aby poprosić o usunięcie wybranych danych Flovers i zachować konto, skorzystaj z formularza poniżej lub napisz na info@flovers.app z adresu przypisanego do konta. Wyraźnie zaznacz, że chcesz usunąć wybrane dane, ale zachować konto.",
+    "scope": "Wskaż rośliny, zdjęcia, wpisy historii lub zakres dat do usunięcia. Usunięcie rośliny obejmuje także powiązane zdjęcia i wpisy w dzienniku. Konto pozostanie aktywne, a dane poza uzgodnionym zakresem usunięcia zostaną zachowane.",
+    "retention": "Usunięcie plików zdjęć może potrwać dłużej. Ewentualne kopie zapasowe są usuwane zgodnie z obowiązującymi zasadami przechowywania.",
+    "email": "Poproś e-mailem o usunięcie wybranych danych"
   }
 }
