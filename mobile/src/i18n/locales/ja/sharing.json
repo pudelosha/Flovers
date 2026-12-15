@@ -173,7 +173,10 @@
       "contactsInvitationCancelled": "招待を取り消しました。",
       "contactsContactUpdated": "連絡先の名前を更新しました。",
       "contactsContactDeleted": "連絡先を削除しました。",
-      "sharingDeleted": "すべての連絡先との共有を解除しました。"
+      "sharingDeleted": "すべての連絡先との共有を解除しました。",
+      "contactsUserBlocked": "ユーザーをブロックし、双方の共有を解除しました。",
+      "contactsUserUnblocked": "ユーザーのブロックを解除しました。",
+      "contactsUserReported": "報告を受け付けました。"
     },
     "errors": {
       "invalid": "有効なメールアドレスまたは Flovers ID を入力してください。",
@@ -183,7 +186,8 @@
       "alreadyPending": "このユーザーにはすでに招待を送信しています。",
       "throttled": "リクエストが多すぎます。少し待ってから再試行してください。",
       "unavailable": "接続できませんでした。もう一度お試しください。",
-      "alreadyRegistered": "このメールアドレスは登録済みです。「連絡先を追加」を使ってください。"
+      "alreadyRegistered": "このメールアドレスは登録済みです。「連絡先を追加」を使ってください。",
+      "invitationUnavailable": "招待を送信できませんでした。ご自身が設定したブロックは解除されました。相手側も連絡を許可する必要があります。"
     },
     "access": {
       "sharedBy": "{{name}}さんが共有",
@@ -210,6 +214,31 @@
       "alreadyRegistered": "このメールアドレスは登録済みです。「連絡先を追加」を使ってください。",
       "language": "招待メールの言語",
       "email": "メールアドレス"
+    },
+    "safety": {
+      "block": "ユーザーをブロック",
+      "blockTitle": "このユーザーをブロックしますか？",
+      "blockBody": "{{name}} さんをブロックしますか？連絡先と双方向の植物共有が解除されます。新しい招待で解除されるのは、ご自身が設定したブロックだけです。",
+      "blockedTitle": "ブロックしたユーザー",
+      "blockedEmpty": "ブロックしたユーザーはいません",
+      "blockedHint": "ブロックを解除しても連絡先や共有は復元されません。新しい招待を送ることもできます。",
+      "unblock": "ブロック解除",
+      "inviteHint": "新しい招待は、ご自身がこの相手に設定したブロックを解除します。相手が設定したブロックは解除しません。",
+      "report": "ユーザーを報告",
+      "reason": "理由",
+      "chooseReason": "理由を選択",
+      "description": "報告内容",
+      "placeholder": "何が起きたかを説明し、必要に応じて該当する植物を記載してください。",
+      "reportHint": "内容はサポートチームに送信され、報告対象の相手には送信されません。",
+      "reportInvalid": "理由を選び、10～2000文字で内容を入力してください。",
+      "sendReport": "報告を送信",
+      "reasons": {
+        "sexual": "ヌードや性的な内容",
+        "harassment": "嫌がらせや脅迫",
+        "violence": "暴力や不快な内容",
+        "spam": "迷惑行為や詐欺",
+        "other": "その他"
+      }
     }
   }
 }

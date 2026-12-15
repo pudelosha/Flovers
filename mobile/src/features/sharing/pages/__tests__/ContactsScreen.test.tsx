@@ -25,6 +25,8 @@ jest.mock("../../../../api/client", () => ({ getAuthSessionId: () => 1 }));
 jest.mock("../../../../app/providers/useAuth", () => ({ useAuth: () => ({ user: { id: 1, email: "owner@example.test" } }) }));
 jest.mock("@react-native-clipboard/clipboard", () => ({ __esModule: true, default: { setString: jest.fn() } }));
 jest.mock("../../../../api/services/contacts.service", () => ({
+  blockContact: jest.fn(), unblockContact: jest.fn(), reportContact: jest.fn(),
+  newUserReportRequestId: jest.fn(() => "aa7a7f51-22da-4c33-87d1-f019c8e2a732"),
   sendEmailInvitation: jest.fn(), fetchContacts: jest.fn(), sendContactInvitation: jest.fn(), acceptContactInvitation: jest.fn(), dismissContactInvitation: jest.fn(), renameContact: jest.fn(), deleteContact: jest.fn(),
   contactsErrorCode: (error: any) => error.reason || "unavailable", isContactIdentifier: (value: string) => value.includes("@") || value.startsWith("FL-"),
 }));
@@ -112,6 +114,49 @@ describe("real Contacts screen", () => {
     await view.findByText("Could not connect. Please try again."); expect(view.getByText("Delete contact?")).toBeTruthy(); fireEvent.press(view.getByRole("button", { name: "Delete" })); await view.findByText("No contacts yet"); expect(view.queryByText("Delete contact?")).toBeNull();
   });
   it("copies the permanent public ID", async () => { const view = await setup(); fireEvent.press(view.getByRole("button", { name: "Copy ID" })); expect(Clipboard.setString).toHaveBeenCalledWith(person(1, "Owner").floversId); expect(view.getByRole("button", { name: "ID copied" })).toBeTruthy(); });
+  it("keeps delete separate and blocks only after server confirmation, retaining failures", async () => {
+    (api.blockContact as jest.Mock).mockRejectedValueOnce(new Error("offline"))
+      .mockResolvedValueOnce({ ...snapshot([], []), blockedContacts: [bob] });
+    const view = await setup();
+    fireEvent.press(view.getByRole("button", { name: "Actions for Bob" }));
+    expect(view.getByRole("button", { name: "Delete" })).toBeTruthy();
+    expect(view.getByRole("button", { name: "Report user" })).toBeTruthy();
+    fireEvent.press(view.getByRole("button", { name: "Block user" }));
+    expect(api.blockContact).not.toHaveBeenCalled();
+    fireEvent.press(view.getByRole("button", { name: "Block user" }));
+    await view.findByText("Could not connect. Please try again.");
+    expect(view.getByRole("button", { name: "Actions for Bob", includeHiddenElements: true })).toBeTruthy();
+    fireEvent.press(view.getByRole("button", { name: "Block user" }));
+    await view.findByText("No contacts yet");
+    await waitFor(() => expect(view.queryByText("Block this user?")).toBeNull());
+    expect(api.blockContact).toHaveBeenLastCalledWith("2");
+    expect(api.deleteContact).not.toHaveBeenCalled();
+    fireEvent.press(view.getByText("plus")); fireEvent.press(view.getByText("Blocked users"));
+    await view.findByText("Bob");
+    expect(view.getByRole("button", { name: "Unblock" })).toBeTruthy();
+    expect(view.getByRole("button", { name: "Send invitation" })).toBeTruthy();
+  });
+  it("validates report details, keeps them on failure, and reuses the same retry key", async () => {
+    (api.reportContact as jest.Mock).mockRejectedValueOnce(new Error("offline")).mockResolvedValueOnce(undefined);
+    const view = await setup(); fireEvent.press(view.getByRole("button", { name: "Actions for Bob" }));
+    fireEvent.press(view.getByRole("button", { name: "Report user" }));
+    fireEvent.press(view.getByRole("button", { name: "Send report" }));
+    expect(api.reportContact).not.toHaveBeenCalled();
+    fireEvent.press(view.getByText("Choose a reason"));
+    fireEvent.press(view.getByText("Nudity or sexual content"));
+    const field = view.getByLabelText("Complaint description");
+    fireEvent.changeText(field, "A contact shared an inappropriate plant photo.");
+    await act(async () => { fireEvent.press(view.getByRole("button", { name: "Send report" })); });
+    await view.findByText("Could not connect. Please try again.");
+    expect(view.getByLabelText("Complaint description").props.value).toBe("A contact shared an inappropriate plant photo.");
+    const submitted = (api.reportContact as jest.Mock).mock.calls[0];
+    expect(submitted).toEqual(["2", "sexual", "A contact shared an inappropriate plant photo.", expect.any(String)]);
+    await act(async () => { fireEvent.press(view.getByRole("button", { name: "Send report" })); });
+    expect(api.reportContact).toHaveBeenCalledTimes(2);
+    await waitFor(() => expect(view.queryByLabelText("Complaint description")).toBeNull());
+    expect((api.reportContact as jest.Mock).mock.calls[1]).toEqual(submitted);
+    expect(view.getByRole("button", { name: "Actions for Bob" })).toBeTruthy();
+  });
   it("closes dialogs on blur and honors the configured FAB position", async () => {
     mockFabPosition = "left"; const view = await setup(); expect(view.UNSAFE_getByType(FAB).props.position).toBe("left"); await openAdd(view); mockFocused = false; view.rerender(tree()); expect(view.queryByLabelText("Email or Flovers ID")).toBeNull(); expect(view.UNSAFE_queryAllByType(FAB)).toHaveLength(0);
   });

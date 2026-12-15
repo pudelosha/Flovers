@@ -33,7 +33,7 @@ export default function PrivacyPolicy() {
     <article className="card prose">
       <h1 className="h1 h1-auth">{t("privacy.title")}</h1>
       <p className="muted muted-center">
-        {t("privacy.lastUpdated", { date: "2026-12-11" })}
+        {t("privacy.lastUpdated", { date: "2026-12-15" })}
       </p>
 
       <Section title={t("privacy.section1.title")}>
@@ -100,6 +100,10 @@ export default function PrivacyPolicy() {
 
       <Section title={t("privacy.section11.title")}>
         <Bullets items={t("privacy.section11.items", { returnObjects: true })} />
+      </Section>
+      <Section title={t("privacy.section12.title")}>
+        <Para>{t("privacy.section12.p1")}</Para>
+        <Para>{t("privacy.section12.p2")}</Para>
       </Section>
     </article>
   );

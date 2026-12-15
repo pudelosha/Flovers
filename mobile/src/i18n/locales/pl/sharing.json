@@ -173,7 +173,10 @@
       "contactsInvitationCancelled": "Anulowano zaproszenie.",
       "contactsContactUpdated": "Zapisano nazwę kontaktu.",
       "contactsContactDeleted": "Usunięto kontakt.",
-      "sharingDeleted": "Udostępnianie usunięte dla wszystkich kontaktów."
+      "sharingDeleted": "Udostępnianie usunięte dla wszystkich kontaktów.",
+      "contactsUserBlocked": "Użytkownik zablokowany. Zakończono udostępnianie.",
+      "contactsUserUnblocked": "Użytkownik odblokowany.",
+      "contactsUserReported": "Przyjęliśmy Twoje zgłoszenie."
     },
     "errors": {
       "invalid": "Wpisz poprawny adres e-mail lub identyfikator Flovers.",
@@ -183,7 +186,8 @@
       "alreadyPending": "Zaproszenie dla tej osoby już oczekuje na odpowiedź.",
       "throttled": "Za dużo prób. Odczekaj chwilę i spróbuj ponownie.",
       "unavailable": "Nie udało się połączyć. Spróbuj ponownie.",
-      "alreadyRegistered": "Ten adres e-mail jest już zarejestrowany. Użyj opcji Dodaj kontakt."
+      "alreadyRegistered": "Ten adres e-mail jest już zarejestrowany. Użyj opcji Dodaj kontakt.",
+      "invitationUnavailable": "Nie udało się wysłać zaproszenia. Twoja blokada została cofnięta, jeśli była ustawiona. Druga osoba musi także zezwolić na kontakt."
     },
     "access": {
       "sharedBy": "Udostępnia: {{name}}",
@@ -210,6 +214,31 @@
       "alreadyRegistered": "Ten adres e-mail jest już zarejestrowany. Użyj opcji Dodaj kontakt.",
       "language": "Język zaproszenia",
       "email": "Adres e-mail"
+    },
+    "safety": {
+      "block": "Zablokuj użytkownika",
+      "blockTitle": "Zablokować użytkownika?",
+      "blockBody": "Zablokować {{name}}? Usuniemy kontakt i udostępnienia roślin w obie strony. Nowe zaproszenie cofnie wyłącznie Twoją blokadę.",
+      "blockedTitle": "Zablokowani użytkownicy",
+      "blockedEmpty": "Nie masz zablokowanych użytkowników",
+      "blockedHint": "Odblokowanie nie przywraca kontaktu ani udostępnień. Możesz też wysłać nowe zaproszenie.",
+      "unblock": "Odblokuj",
+      "inviteHint": "Nowe zaproszenie cofa Twoją blokadę tej osoby. Nie cofa blokady ustawionej przez nią.",
+      "report": "Zgłoś użytkownika",
+      "reason": "Powód",
+      "chooseReason": "Wybierz powód",
+      "description": "Treść skargi",
+      "placeholder": "Opisz, co się stało, i w razie potrzeby wskaż roślinę.",
+      "reportHint": "Opis otrzyma zespół wsparcia. Nie wysyłamy go zgłoszonej osobie.",
+      "reportInvalid": "Wybierz powód i wpisz opis (10–2000 znaków).",
+      "sendReport": "Wyślij zgłoszenie",
+      "reasons": {
+        "sexual": "Nagość lub treści seksualne",
+        "harassment": "Nękanie lub groźby",
+        "violence": "Przemoc lub obraźliwe treści",
+        "spam": "Spam lub oszustwo",
+        "other": "Inny"
+      }
     }
   }
 }

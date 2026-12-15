@@ -12,6 +12,7 @@ from django.utils import timezone
 
 from core.emailing import send_templated_email
 from .models import EmailInvitation, InvitationEmailDelivery
+from .report_tasks import cleanup_closed_user_reports, deliver_user_report_emails  # noqa: F401
 
 logger = logging.getLogger(__name__)
 LEASE = timedelta(minutes=15)  # SMTP timeout is capped at 120 seconds.

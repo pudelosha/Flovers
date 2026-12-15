@@ -101,6 +101,11 @@
         "Aplikasi menyimpan foto tanaman yang diunduh dalam cache sementara yang terkait dengan sesi dan membersihkan cache tersebut saat keluar. Berakhirnya atau dicabutnya akses berbagi mencegah pengunduhan berikutnya yang memerlukan izin, tetapi tidak dapat menghapus tangkapan layar, salinan tersimpan, atau foto asli yang sudah ada di perangkat lain.",
         "Foto yang dikirim khusus untuk Pengenalan Tanaman diproses untuk mengidentifikasi tanaman dan tidak otomatis disimpan sebagai foto tanaman. Menyimpan foto tanaman tidak secara otomatis mengirimkannya untuk pengenalan atau menggunakannya untuk melatih model pengenalan."
       ]
+    },
+    "section12": {
+      "title": "§ 12. Pemblokiran dan laporan",
+      "p1": "Blokir disimpan hingga dibuka atau akun dihapus. Laporan berisi pengenal kedua pihak, kategori, dan uraian, yang dapat diakses dukungan Flovers yang menerima pemberitahuan email. Uraian tidak dikirim kepada orang yang dilaporkan.",
+      "p2": "Laporan dalam basis data disimpan hingga ditutup dan 90 hari berikutnya untuk menyelidiki penyalahgunaan. Penghapusan akun menghapus tautan akun, tetapi belum tentu data pribadi dalam uraian. Salinan email mengikuti aturan penyimpanan korespondensi umum dalam kebijakan ini."
     }
   }
 }

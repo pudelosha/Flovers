@@ -48,7 +48,7 @@ for (const language of LANGS) {
         assert.ok(typeof paragraph === "string" && paragraph.trim());
         assert.ok(markup.includes(renderToStaticMarkup(React.createElement("li", null, paragraph))));
       }
-      assert.ok(markup.includes(namespace === "privacy-policy" ? "2026-12-11" : "2026-10-30"));
+      assert.ok(markup.includes("2026-12-15"));
       assert.ok(!markup.includes(`${prefix}.${section}`));
       assert.ok(!markup.includes("ec.europa.eu/consumers/odr"));
     }
@@ -56,5 +56,17 @@ for (const language of LANGS) {
     assert.ok(resources.terms.terms.section6.p3.trim());
     assert.ok(resources["privacy-policy"].privacy.section7.p4.includes("Firebase Cloud Messaging"));
     assert.ok(resources["privacy-policy"].privacy.section3.list.length >= 8);
+    for (const [Component, namespace, prefix, section] of [
+      [Terms, "terms", "terms", "section19"],
+      [PrivacyPolicy, "privacy-policy", "privacy", "section12"],
+    ]) {
+      const content = resources[namespace][prefix][section];
+      const markup = renderToStaticMarkup(React.createElement(I18nextProvider, { i18n }, React.createElement(Component)));
+      for (const key of ["title", "p1", "p2"]) {
+        assert.ok(typeof content[key] === "string" && content[key].trim());
+        assert.ok(markup.includes(renderToStaticMarkup(React.createElement(key === "title" ? "h2" : "p", null, content[key])).replace(/^<[^>]+>|<\/[^>]+>$/g, "")));
+      }
+      assert.ok(!markup.includes(`${prefix}.${section}`));
+    }
   });
 }

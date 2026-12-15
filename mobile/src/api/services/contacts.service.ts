@@ -1,15 +1,15 @@
 import { ApiError, request } from "../client";
-import type { ContactsErrorCode, ContactsSnapshot } from "../../features/sharing/types/contacts.types";
+import type { ContactsErrorCode, ContactsSnapshot, UserReportReason } from "../../features/sharing/types/contacts.types";
 import type { ContactInvitation, SharingContact } from "../../features/sharing/types/sharing.types";
 
 export class ContactsServiceError extends Error {
-  constructor(public reason: ContactsErrorCode) {
+  constructor(public reason: ContactsErrorCode, public snapshot?: ContactsSnapshot) {
     super(reason);
     this.name = "ContactsServiceError";
   }
 }
 
-const errorCodes: ContactsErrorCode[] = ["invalid", "notFound", "self", "alreadyContact", "alreadyPending", "alreadyRegistered", "throttled", "unavailable"];
+const errorCodes: ContactsErrorCode[] = ["invalid", "notFound", "self", "alreadyContact", "alreadyPending", "alreadyRegistered", "throttled", "unavailable", "invitationUnavailable"];
 
 export function contactsErrorCode(error: unknown): ContactsErrorCode {
   if (error instanceof ContactsServiceError) return error.reason;
@@ -39,6 +39,8 @@ export function parseContactsSnapshot(response: unknown): ContactsSnapshot {
   const data = record(envelope.data);
   if (!Array.isArray(data.contacts) || !Array.isArray(data.invitations)) throw new ContactsServiceError("unavailable");
   const contacts = data.contacts.map(person);
+  if (data.blocked_contacts !== undefined && !Array.isArray(data.blocked_contacts)) throw new ContactsServiceError("unavailable");
+  const blockedContacts = Array.isArray(data.blocked_contacts) ? data.blocked_contacts.map(person) : [];
   const invitations: ContactInvitation[] = data.invitations.map((raw) => {
     const item = record(raw);
     if (typeof item.id !== "string" || !item.id || (item.direction !== "incoming" && item.direction !== "outgoing")) {
@@ -64,7 +66,7 @@ export function parseContactsSnapshot(response: unknown): ContactsSnapshot {
     }
   }
   return {
-    currentUser: person(data.current_user), contacts, invitations,
+    currentUser: person(data.current_user), contacts, invitations, blockedContacts,
     counts: { contacts: contacts.length, incoming, outgoing: invitations.length - incoming },
   };
 }
@@ -73,6 +75,9 @@ async function contactsRequest(path: string, method: "GET" | "POST" | "PATCH" | 
   try {
     return parseContactsSnapshot(await request<unknown>(path, method, body, timeoutMs ? { auth: true, timeoutMs } : { auth: true }));
   } catch (error) {
+    if (error instanceof ApiError && error.body?.code === "invitationUnavailable" && error.body?.data) {
+      throw new ContactsServiceError("invitationUnavailable", parseContactsSnapshot({ status: "success", data: error.body.data }));
+    }
     throw new ContactsServiceError(contactsErrorCode(error));
   }
 }
@@ -91,3 +96,25 @@ export const dismissContactInvitation = (id: string) => id.startsWith("email:")
 export const sendEmailInvitation = (email: string, language: string) => contactsRequest("/contacts/email-invitations/", "POST", { email: email.trim(), language }, 60000);
 export const renameContact = (id: string, name: string) => contactsRequest(`/contacts/${encodeURIComponent(id)}/`, "PATCH", { name: name.trim() });
 export const deleteContact = (id: string) => contactsRequest(`/contacts/${encodeURIComponent(id)}/`, "DELETE");
+export const blockContact = (id: string) => contactsRequest(`/contacts/${encodeURIComponent(id)}/block/`, "POST", {});
+export const unblockContact = (id: string) => contactsRequest(`/contacts/${encodeURIComponent(id)}/block/`, "DELETE");
+
+export function newUserReportRequestId(): string {
+  return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, character => {
+    const value = Math.floor(Math.random() * 16);
+    return (character === "x" ? value : (value & 3) | 8).toString(16);
+  });
+}
+
+export async function reportContact(id: string, reason: UserReportReason, description: string, requestId: string): Promise<void> {
+  try {
+    const envelope = record(await request<unknown>(`/contacts/${encodeURIComponent(id)}/reports/`, "POST",
+      { reason, description: description.trim(), request_id: requestId }, { auth: true }));
+    const data = record(envelope.data);
+    if (envelope.status !== "success" || data.status !== "received" || typeof data.id !== "string") {
+      throw new ContactsServiceError("unavailable");
+    }
+  } catch (error) {
+    throw new ContactsServiceError(contactsErrorCode(error));
+  }
+}

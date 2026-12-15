@@ -14,6 +14,9 @@ import InviteByEmailModal from "../components/InviteByEmailModal";
 import AddContactModal from "../components/AddContactModal";
 import ContactDetailsModal from "../components/ContactDetailsModal";
 import DeleteContactModal from "../components/DeleteContactModal";
+import BlockContactModal from "../components/BlockContactModal";
+import ReportUserModal from "../components/ReportUserModal";
+import BlockedContactsModal from "../components/BlockedContactsModal";
 import { SharingButton, SharingPage, sharingStyles as s } from "../components/SharingUI";
 import { useSharingPreview } from "../state/SharingPreviewProvider";
 import { useContacts } from "../state/ContactsProvider";
@@ -43,9 +46,12 @@ export default function ContactsScreen() {
   const [addVisible, setAddVisible] = useState(false);
   const [selectedContactId, setSelectedContactId] = useState<string | null>(null);
   const [deletingContactId, setDeletingContactId] = useState<string | null>(null);
+  const [blockingContact, setBlockingContact] = useState<SharingContact | null>(null);
+  const [reportingContact, setReportingContact] = useState<SharingContact | null>(null);
+  const [blockedVisible, setBlockedVisible] = useState(false);
   const [menuOpenId, setMenuOpenId] = useState<string | null>(null);
   const [menuAnchor, setMenuAnchor] = useState<MenuAnchor | null>(null);
-  const [menuHeight, setMenuHeight] = useState(72);
+  const [menuHeight, setMenuHeight] = useState(164);
   const [fabCloseSignal, setFabCloseSignal] = useState(0);
   const [copied, setCopied] = useState(false);
   const pageRef = useRef<View | null>(null);
@@ -120,14 +126,17 @@ export default function ContactsScreen() {
       setEmailInviteVisible(false);
       setSelectedContactId(null);
       setDeletingContactId(null);
+      setBlockingContact(null);
+      setReportingContact(null);
+      setBlockedVisible(false);
       closeMenu();
     }
   }, [isFocused, closeMenu]);
   useEffect(() => {
-    if (!isFocused || emailInviteVisible || addVisible || selectedContactId || deletingContactId) {
+    if (!isFocused || emailInviteVisible || addVisible || selectedContactId || deletingContactId || blockingContact || reportingContact || blockedVisible) {
       setFabCloseSignal((value) => value + 1);
     }
-  }, [isFocused, emailInviteVisible, addVisible, selectedContactId, deletingContactId]);
+  }, [isFocused, emailInviteVisible, addVisible, selectedContactId, deletingContactId, blockingContact, reportingContact, blockedVisible]);
   useEffect(() => {
     if (menuOpenId && !contacts.some((contact) => contact.id === menuOpenId)) closeMenu();
   }, [contacts, menuOpenId, closeMenu]);
@@ -274,7 +283,7 @@ export default function ContactsScreen() {
         </GlassCard>}
         </>}
       </SharingPage>
-      {isFocused && !entryLoading && !!snapshot && !emailInviteVisible && !addVisible && !selectedContact && !deletingContact && (
+      {isFocused && !entryLoading && !!snapshot && !emailInviteVisible && !addVisible && !selectedContact && !deletingContact && !blockingContact && !reportingContact && !blockedVisible && (
         <FAB
           position={settings.fabPosition}
           closeSignal={fabCloseSignal}
@@ -288,6 +297,10 @@ export default function ContactsScreen() {
             key: "invite-by-email", icon: "email-plus-outline",
             label: t("sharing.emailInvite.title"),
             onPress: () => { closeMenu(); setEmailInviteVisible(true); },
+          }, {
+            key: "blocked-contacts", icon: "account-cancel-outline",
+            label: t("sharing.safety.blockedTitle"),
+            onPress: () => { closeMenu(); setBlockedVisible(true); },
           }]}
         />
       )}
@@ -307,6 +320,18 @@ export default function ContactsScreen() {
               <Text style={plantDetailStyles.menuItemText}>{t("sharing.contacts.edit", { defaultValue: "Edit" })}</Text>
             </Pressable>
             <Pressable accessibilityRole="button" style={plantDetailStyles.menuItem}
+              accessibilityLabel={t("sharing.safety.report")}
+              onPress={() => { closeMenu(); setReportingContact(menuContact); }}>
+              <MaterialCommunityIcons name="flag-outline" size={18} color="#FFFFFF" style={{ marginRight: 8 }} />
+              <Text style={plantDetailStyles.menuItemText}>{t("sharing.safety.report")}</Text>
+            </Pressable>
+            <Pressable accessibilityRole="button" style={plantDetailStyles.menuItem}
+              accessibilityLabel={t("sharing.safety.block")}
+              onPress={() => { closeMenu(); setBlockingContact(menuContact); }}>
+              <MaterialCommunityIcons name="account-cancel-outline" size={18} color="#FF6B6B" style={{ marginRight: 8 }} />
+              <Text style={[plantDetailStyles.menuItemText, local.dangerText]}>{t("sharing.safety.block")}</Text>
+            </Pressable>
+            <Pressable accessibilityRole="button" style={plantDetailStyles.menuItem}
               accessibilityLabel={t("sharing.contacts.delete", { defaultValue: "Delete" })}
               onPress={() => { closeMenu(); setDeletingContactId(menuContact.id); }}>
               <MaterialCommunityIcons name="trash-can-outline" size={18} color="#FF6B6B" style={{ marginRight: 8 }} />
@@ -320,6 +345,10 @@ export default function ContactsScreen() {
       <AddContactModal visible={isFocused && addVisible} onClose={() => setAddVisible(false)} />
       <ContactDetailsModal contact={isFocused ? selectedContact : null} onClose={() => setSelectedContactId(null)} />
       <DeleteContactModal contact={isFocused ? deletingContact : null} onClose={() => setDeletingContactId(null)} />
+      <BlockContactModal contact={isFocused ? blockingContact : null} onClose={() => setBlockingContact(null)} />
+      <ReportUserModal contact={isFocused ? reportingContact : null} onClose={() => setReportingContact(null)} />
+      <BlockedContactsModal visible={isFocused && blockedVisible} onClose={() => setBlockedVisible(false)}
+        onReport={contact => { setBlockedVisible(false); setReportingContact(contact); }} />
       </AppModalHost>
     </View>
   );

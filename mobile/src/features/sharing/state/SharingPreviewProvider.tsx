@@ -3,6 +3,7 @@ import { AppState } from "react-native";
 import { getAuthSessionId } from "../../../api/client";
 import { fetchSharing, deletePlantShare, sharingErrorCode, updatePlantSharing } from "../../../api/services/sharing.service";
 import { useAuth } from "../../../app/providers/useAuth";
+import { clearPlantPhotoCache } from "../../../api/services/plant-photos.service";
 import type {
   PlantSharingUpdate, ShareablePlant, SharePlantDraft, SharingRecipient, SharingSnapshot,
   SharingErrorCode, SharingMutationResult, SharingToast, SharingToastKind, SharingToastVariant,
@@ -16,6 +17,7 @@ type SharingContextValue = SharingState & {
   versions: SharingSnapshot["versions"];
   shareDraft: SharePlantDraft | null;
   refresh: () => Promise<SharingSnapshot | null>;
+  revokeContactLocally: (id: string) => void;
   openSharePlant: (plant?: ShareablePlant, contactId?: string) => void;
   closeSharePlant: () => void;
   savePlantSharing: (plant: ShareablePlant, recipients: SharingRecipient[]) => Promise<SharingMutationResult>;
@@ -105,11 +107,25 @@ function SharingSession({ identity, session, children }: { identity: string | nu
     }
   }, [identity, session, isCurrent, notify]);
 
+  const revokeContactLocally = useCallback((id: string) => {
+    if (!mounted.current || getAuthSessionId() !== session) return;
+    sequence.current += 1;
+    refreshing.current = null;
+    clearPlantPhotoCache();
+    setShareDraft(current => current?.contactId === id ? null : current);
+    setState(previous => ({ ...previous, loading: false, pending: null,
+      snapshot: previous.snapshot ? { ...previous.snapshot,
+        contacts: previous.snapshot.contacts.filter(contact => contact.id !== id),
+        shares: previous.snapshot.shares.filter(share => share.contactId !== id),
+      } : null,
+    }));
+  }, [session]);
+
   const value = useMemo<SharingContextValue>(() => ({
     ...state,
     contacts: state.snapshot?.contacts ?? [], shares: state.snapshot?.shares ?? [],
     currentUser: state.snapshot?.currentUser ?? null, versions: state.snapshot?.versions ?? {},
-    shareDraft, refresh,
+    shareDraft, refresh, revokeContactLocally,
     openSharePlant: (plant, contactId) => setShareDraft({ plant, contactId }),
     closeSharePlant: () => setShareDraft(null),
     savePlantSharing: (plant, recipients) => mutate("save", () => updatePlantSharing([{ plant, recipients }], stateRef.current.snapshot?.versions ?? {}), "sharingSaved"),
@@ -131,7 +147,7 @@ function SharingSession({ identity, session, children }: { identity: string | nu
     },
     resetPreview: () => { void refresh(); },
     toast, notify, dismissToast: (id) => setToast((current) => current?.id === id ? null : current),
-  }), [state, shareDraft, refresh, mutate, toast, notify]);
+  }), [state, shareDraft, refresh, revokeContactLocally, mutate, toast, notify]);
   return <SharingContext.Provider value={value}>{children}</SharingContext.Provider>;
 }
 

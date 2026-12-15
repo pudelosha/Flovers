@@ -101,6 +101,11 @@
         "The Application keeps a temporary, session-scoped cache of downloaded plant photos and clears that cache on sign-out. Sharing expiry or revocation prevents further authorised downloads, but cannot erase screenshots, saved copies or original photos already held on another device.",
         "Photos sent solely for Plant Recognition are processed to identify the plant and are not automatically stored as plant photos. Saving a plant photo does not automatically submit it for recognition or use it to train recognition models."
       ]
+    },
+    "section12": {
+      "title": "§ 12. Blocking and reports",
+      "p1": "Blocks are stored until unblocking or account deletion. Reports contain the parties' identifiers, a category and a description, accessible to Flovers support, which receives an email notification. We do not send the description to the reported person.",
+      "p2": "Database reports are retained until closure and for another 90 days to investigate abuse. Account deletion removes the account link, but not necessarily personal data within the description. Email copies follow this policy's general correspondence retention rules."
     }
   }
 }

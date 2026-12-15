@@ -302,6 +302,14 @@ CELERY_BEAT_SCHEDULE = {
         "task": "contacts.tasks.deliver_invitation_emails",
         "schedule": crontab(),
     },
+    "deliver-user-reports-every-minute": {
+        "task": "contacts.report_tasks.deliver_user_report_emails",
+        "schedule": crontab(),
+    },
+    "cleanup-closed-user-reports-daily": {
+        "task": "contacts.report_tasks.cleanup_closed_user_reports",
+        "schedule": crontab(hour=3, minute=43),
+    },
     "cleanup-private-plant-photos-every-hour": {
         "task": "plant_instances.tasks.cleanup_private_plant_photos",
         "schedule": crontab(minute=17),

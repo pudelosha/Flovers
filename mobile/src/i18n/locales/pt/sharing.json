@@ -173,7 +173,10 @@
       "contactsInvitationCancelled": "Convite cancelado.",
       "contactsContactUpdated": "Nome do contato atualizado.",
       "contactsContactDeleted": "Contato excluído.",
-      "sharingDeleted": "Partilha removida para todos os contactos."
+      "sharingDeleted": "Partilha removida para todos os contactos.",
+      "contactsUserBlocked": "Utilizador bloqueado. As partilhas entre vocês terminaram.",
+      "contactsUserUnblocked": "Utilizador desbloqueado.",
+      "contactsUserReported": "Recebemos a tua denúncia."
     },
     "errors": {
       "invalid": "Digite um endereço de email ou ID Flovers válido.",
@@ -183,7 +186,8 @@
       "alreadyPending": "Já existe um convite pendente para esta pessoa.",
       "throttled": "Muitas solicitações. Espere um pouco e tente novamente.",
       "unavailable": "Não foi possível conectar. Tente novamente.",
-      "alreadyRegistered": "Este email já está registado. Usa Adicionar contacto."
+      "alreadyRegistered": "Este email já está registado. Usa Adicionar contacto.",
+      "invitationUnavailable": "Não foi possível enviar o convite. O teu próprio bloqueio foi removido, se existia. A outra pessoa também tem de permitir o contacto."
     },
     "access": {
       "sharedBy": "Partilhada por {{name}}",
@@ -210,6 +214,31 @@
       "alreadyRegistered": "Este email já está registado. Usa Adicionar contacto.",
       "language": "Idioma do convite",
       "email": "Endereço de email"
+    },
+    "safety": {
+      "block": "Bloquear utilizador",
+      "blockTitle": "Bloquear este utilizador?",
+      "blockBody": "Bloquear {{name}}? O contacto e as partilhas de plantas serão removidos nos dois sentidos. Um novo convite remove apenas o teu próprio bloqueio.",
+      "blockedTitle": "Utilizadores bloqueados",
+      "blockedEmpty": "Não há utilizadores bloqueados",
+      "blockedHint": "Desbloquear não restaura o contacto nem as partilhas. Também podes enviar um novo convite.",
+      "unblock": "Desbloquear",
+      "inviteHint": "Um novo convite remove o teu bloqueio desta pessoa, mas nunca o bloqueio definido por ela.",
+      "report": "Denunciar utilizador",
+      "reason": "Motivo",
+      "chooseReason": "Escolhe um motivo",
+      "description": "Descrição da denúncia",
+      "placeholder": "Descreve o que aconteceu e indica a planta relevante, se necessário.",
+      "reportHint": "A descrição é enviada à equipa de apoio, não à pessoa denunciada.",
+      "reportInvalid": "Escolhe um motivo e escreve uma descrição (10–2000 caracteres).",
+      "sendReport": "Enviar denúncia",
+      "reasons": {
+        "sexual": "Nudez ou conteúdo sexual",
+        "harassment": "Assédio ou ameaças",
+        "violence": "Violência ou conteúdo ofensivo",
+        "spam": "Spam ou fraude",
+        "other": "Outro"
+      }
     }
   }
 }

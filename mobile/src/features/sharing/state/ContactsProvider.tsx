@@ -5,8 +5,9 @@ import { useAuth } from "../../../app/providers/useAuth";
 import {
   acceptContactInvitation, contactsErrorCode, deleteContact, dismissContactInvitation,
   fetchContacts, isContactIdentifier, renameContact, sendContactInvitation, sendEmailInvitation,
+  blockContact, unblockContact, reportContact,
 } from "../../../api/services/contacts.service";
-import type { ContactsErrorCode, ContactsMutationResult, ContactsSnapshot } from "../types/contacts.types";
+import type { ContactsErrorCode, ContactsMutationResult, ContactsSnapshot, UserReportReason } from "../types/contacts.types";
 import type { SharingToastKind } from "../types/sharing.types";
 import { useSharingPreview } from "./SharingPreviewProvider";
 
@@ -18,13 +19,16 @@ type ContactsContextValue = ContactsState & {
   acceptInvitation: (id: string) => Promise<ContactsMutationResult>;
   dismissInvitation: (id: string) => Promise<ContactsMutationResult>;
   removeContact: (id: string) => Promise<ContactsMutationResult>;
+  blockUser: (id: string) => Promise<ContactsMutationResult>;
+  unblockUser: (id: string) => Promise<ContactsMutationResult>;
+  reportUser: (id: string, reason: UserReportReason, description: string, requestId: string) => Promise<ContactsMutationResult>;
   updateContactName: (id: string, name: string) => Promise<ContactsMutationResult>;
 };
 
 const ContactsContext = createContext<ContactsContextValue | null>(null);
 
 function ContactsSession({ identity, session, children }: { identity: string | null; session: number; children: React.ReactNode }) {
-  const { notify } = useSharingPreview();
+  const { notify, revokeContactLocally } = useSharingPreview();
   const [state, setState] = useState<ContactsState>({ snapshot: null, loading: identity !== null, error: null, pending: null });
   const stateRef = useRef(state);
   stateRef.current = state;
@@ -60,7 +64,7 @@ function ContactsSession({ identity, session, children }: { identity: string | n
     return () => { mounted.current = false; sequence.current += 1; refreshing.current = null; subscription.remove(); };
   }, [refresh]);
 
-  const mutate = useCallback(async (key: string, operation: () => Promise<ContactsSnapshot>, toast: SharingToastKind): Promise<ContactsMutationResult> => {
+  const mutate = useCallback(async (key: string, operation: () => Promise<ContactsSnapshot>, toast: SharingToastKind, revokeId?: string): Promise<ContactsMutationResult> => {
     if (!mounted.current || identity === null || getAuthSessionId() !== session) return { ok: false, reason: "staleSession" };
     if (mutating.current) return { ok: false, reason: "busy" };
     if (!stateRef.current.snapshot) return { ok: false, reason: "unavailable" };
@@ -71,16 +75,21 @@ function ContactsSession({ identity, session, children }: { identity: string | n
       const snapshot = await operation();
       if (!isCurrent(request)) return { ok: false, reason: "staleSession" };
       setState({ snapshot, loading: false, error: null, pending: key });
+      if (revokeId) revokeContactLocally(revokeId);
       notify(toast);
       return { ok: true };
     } catch (error) {
       if (!isCurrent(request)) return { ok: false, reason: "staleSession" };
+      const failedSnapshot = (error as { snapshot?: ContactsSnapshot } | null)?.snapshot;
+      if (failedSnapshot?.currentUser.id === stateRef.current.snapshot?.currentUser.id) {
+        setState(previous => ({ ...previous, snapshot: failedSnapshot }));
+      }
       return { ok: false, reason: contactsErrorCode(error) };
     } finally {
       mutating.current = false;
       if (isCurrent(request)) setState((previous) => ({ ...previous, loading: false, pending: null }));
     }
-  }, [identity, session, isCurrent, notify]);
+  }, [identity, session, isCurrent, notify, revokeContactLocally]);
 
   const value = useMemo<ContactsContextValue>(() => ({
     ...state, refresh,
@@ -94,7 +103,14 @@ function ContactsSession({ identity, session, children }: { identity: string | n
     dismissInvitation: (id) => mutate(`dismiss:${id}`, () => dismissContactInvitation(id),
       stateRef.current.snapshot?.invitations.find((invitation) => invitation.id === id)?.direction === "incoming"
         ? "contactsInvitationDeclined" : "contactsInvitationCancelled"),
-    removeContact: (id) => mutate(`delete:${id}`, () => deleteContact(id), "contactsContactDeleted"),
+    removeContact: (id) => mutate(`delete:${id}`, () => deleteContact(id), "contactsContactDeleted", id),
+    blockUser: (id) => mutate(`block:${id}`, () => blockContact(id), "contactsUserBlocked", id),
+    unblockUser: (id) => mutate(`unblock:${id}`, () => unblockContact(id), "contactsUserUnblocked"),
+    reportUser: (id, reason, description, requestId) => mutate(`report:${id}`, async () => {
+      const snapshot = stateRef.current.snapshot!;
+      await reportContact(id, reason, description, requestId);
+      return snapshot;
+    }, "contactsUserReported"),
     updateContactName: (id, name) => !name.trim() || name.trim().length > 80
       ? Promise.resolve({ ok: false, reason: "invalid" })
       : mutate(`rename:${id}`, () => renameContact(id, name), "contactsContactUpdated"),

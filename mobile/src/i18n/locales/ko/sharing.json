@@ -173,7 +173,10 @@
       "contactsInvitationCancelled": "초대를 취소했어요.",
       "contactsContactUpdated": "연락처 이름을 수정했어요.",
       "contactsContactDeleted": "연락처를 삭제했어요.",
-      "sharingDeleted": "모든 연락처와의 공유가 해제되었습니다."
+      "sharingDeleted": "모든 연락처와의 공유가 해제되었습니다.",
+      "contactsUserBlocked": "사용자를 차단하고 양방향 공유를 종료했습니다.",
+      "contactsUserUnblocked": "사용자 차단을 해제했습니다.",
+      "contactsUserReported": "신고가 접수되었습니다."
     },
     "errors": {
       "invalid": "올바른 이메일 주소 또는 Flovers ID를 입력해 주세요.",
@@ -183,7 +186,8 @@
       "alreadyPending": "이미 초대를 보냈으며 응답을 기다리고 있어요.",
       "throttled": "요청이 너무 많아요. 잠시 후 다시 시도해 주세요.",
       "unavailable": "연결하지 못했어요. 다시 시도해 주세요.",
-      "alreadyRegistered": "이미 등록된 이메일입니다. 연락처 추가 기능을 이용해 주세요."
+      "alreadyRegistered": "이미 등록된 이메일입니다. 연락처 추가 기능을 이용해 주세요.",
+      "invitationUnavailable": "초대를 보내지 못했습니다. 내가 설정한 차단은 해제되었습니다. 상대방도 연락을 허용해야 합니다."
     },
     "access": {
       "sharedBy": "{{name}}님이 공유함",
@@ -210,6 +214,31 @@
       "alreadyRegistered": "이미 등록된 이메일입니다. 연락처 추가 기능을 이용해 주세요.",
       "language": "초대 언어",
       "email": "이메일 주소"
+    },
+    "safety": {
+      "block": "사용자 차단",
+      "blockTitle": "이 사용자를 차단할까요?",
+      "blockBody": "{{name}}님을 차단할까요? 연락처와 양방향 식물 공유가 삭제됩니다. 새 초대는 내가 설정한 차단만 해제합니다.",
+      "blockedTitle": "차단한 사용자",
+      "blockedEmpty": "차단한 사용자가 없습니다",
+      "blockedHint": "차단을 해제해도 연락처나 공유는 복원되지 않습니다. 새 초대를 보낼 수도 있습니다.",
+      "unblock": "차단 해제",
+      "inviteHint": "새 초대는 내가 이 사람에게 설정한 차단만 해제하며, 상대방이 설정한 차단은 해제하지 않습니다.",
+      "report": "사용자 신고",
+      "reason": "사유",
+      "chooseReason": "사유 선택",
+      "description": "신고 내용",
+      "placeholder": "무슨 일이 있었는지 설명하고 필요한 경우 관련 식물을 알려 주세요.",
+      "reportHint": "내용은 지원팀에 전달되며 신고 대상자에게는 전달되지 않습니다.",
+      "reportInvalid": "사유를 선택하고 내용을 10~2000자로 입력해 주세요.",
+      "sendReport": "신고 보내기",
+      "reasons": {
+        "sexual": "나체 또는 성적인 콘텐츠",
+        "harassment": "괴롭힘 또는 협박",
+        "violence": "폭력 또는 불쾌한 콘텐츠",
+        "spam": "스팸 또는 사기",
+        "other": "기타"
+      }
     }
   }
 }

@@ -173,7 +173,10 @@
       "contactsInvitationCancelled": "已取消邀请。",
       "contactsContactUpdated": "已更新联系人名称。",
       "contactsContactDeleted": "已删除联系人。",
-      "sharingDeleted": "已取消与所有联系人的共享。"
+      "sharingDeleted": "已取消与所有联系人的共享。",
+      "contactsUserBlocked": "已屏蔽用户，双方的共享已结束。",
+      "contactsUserUnblocked": "已解除屏蔽。",
+      "contactsUserReported": "已收到您的举报。"
     },
     "errors": {
       "invalid": "请输入有效的邮箱地址或 Flovers ID。",
@@ -183,7 +186,8 @@
       "alreadyPending": "已向对方发出邀请，正在等待回应。",
       "throttled": "请求过多，请稍等片刻后重试。",
       "unavailable": "无法连接，请重试。",
-      "alreadyRegistered": "此邮箱已注册，请使用“添加联系人”。"
+      "alreadyRegistered": "此邮箱已注册，请使用“添加联系人”。",
+      "invitationUnavailable": "无法发送邀请。您设置的屏蔽已解除（如有）。对方也需要允许联系。"
     },
     "access": {
       "sharedBy": "由 {{name}} 共享",
@@ -210,6 +214,31 @@
       "alreadyRegistered": "此邮箱已注册，请使用“添加联系人”。",
       "language": "邀请语言",
       "email": "邮箱地址"
+    },
+    "safety": {
+      "block": "屏蔽用户",
+      "blockTitle": "屏蔽此用户？",
+      "blockBody": "要屏蔽 {{name}} 吗？这会移除联系人关系及双方的植物共享。发送新邀请只会解除您自己设置的屏蔽。",
+      "blockedTitle": "已屏蔽的用户",
+      "blockedEmpty": "没有已屏蔽的用户",
+      "blockedHint": "解除屏蔽不会恢复联系人关系或共享。您也可以发送新邀请。",
+      "unblock": "解除屏蔽",
+      "inviteHint": "发送新邀请会解除您对此人的屏蔽，但不会解除对方设置的屏蔽。",
+      "report": "举报用户",
+      "reason": "原因",
+      "chooseReason": "选择原因",
+      "description": "投诉内容",
+      "placeholder": "请描述发生的情况，并在需要时注明相关植物。",
+      "reportHint": "描述将发送给支持团队，不会发送给被举报者。",
+      "reportInvalid": "请选择原因并输入10–2000个字符的描述。",
+      "sendReport": "提交举报",
+      "reasons": {
+        "sexual": "裸露或色情内容",
+        "harassment": "骚扰或威胁",
+        "violence": "暴力或冒犯性内容",
+        "spam": "垃圾信息或诈骗",
+        "other": "其他"
+      }
     }
   }
 }

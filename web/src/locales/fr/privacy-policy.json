@@ -101,6 +101,11 @@
         "L’Application conserve temporairement les photos des plantes téléchargées dans un cache lié à la session, qu’elle efface à la déconnexion. L’expiration ou la révocation du partage empêche tout nouveau téléchargement autorisé, mais ne peut pas effacer les captures d’écran, copies enregistrées ou photos originales déjà présentes sur un autre appareil.",
         "Les photos envoyées uniquement pour la Reconnaissance des plantes sont traitées pour identifier la plante et ne sont pas automatiquement enregistrées comme photos des plantes. L’enregistrement d’une photo de plante ne déclenche pas automatiquement son envoi pour reconnaissance ni son utilisation pour entraîner des modèles de reconnaissance."
       ]
+    },
+    "section12": {
+      "title": "§ 12. Blocages et signalements",
+      "p1": "Les blocages sont conservés jusqu'au déblocage ou à la suppression du compte. Les signalements comprennent les identifiants des personnes, une catégorie et une description, accessibles à l'assistance Flovers qui reçoit un courriel. La description n'est pas transmise à la personne signalée.",
+      "p2": "Les signalements en base sont conservés jusqu'à leur clôture puis 90 jours pour examiner les abus. La suppression du compte retire son lien, mais pas nécessairement les données personnelles de la description. Les copies par courriel suivent les règles générales de conservation de cette politique."
     }
   }
 }
