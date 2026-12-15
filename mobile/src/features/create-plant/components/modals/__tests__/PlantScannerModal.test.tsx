@@ -1,6 +1,6 @@
 import React from 'react';
 import { act, fireEvent, render, waitFor } from '@testing-library/react-native';
-import { PermissionsAndroid, Platform } from 'react-native';
+import { Alert, PermissionsAndroid, Platform } from 'react-native';
 import { launchCamera, launchImageLibrary } from 'react-native-image-picker';
 import PlantScannerModal from '../PlantScannerModal';
 
@@ -48,4 +48,63 @@ it.each([
     assetRepresentationMode: 'compatible',
   })));
   expect(view.getByText('Recognize plant')).toBeDisabled();
+});
+
+it.each([28, 32, 33, 36])('selects a recognition photo on Android %s without camera or gallery permission', async version => {
+  jest.spyOn(Platform, 'Version', 'get').mockReturnValue(version);
+  const request = jest.spyOn(PermissionsAndroid, 'request').mockResolvedValue(PermissionsAndroid.RESULTS.DENIED);
+  const requestMultiple = jest.spyOn(PermissionsAndroid, 'requestMultiple').mockResolvedValue({} as Awaited<ReturnType<typeof PermissionsAndroid.requestMultiple>>);
+  (launchImageLibrary as jest.Mock).mockResolvedValue({ assets: [{ uri: 'content://picker/plant.jpg' }] });
+  const view = render(<PlantScannerModal visible onClose={jest.fn()} />);
+
+  await act(async () => { fireEvent.press(view.getByText('From gallery')); });
+
+  expect(request).not.toHaveBeenCalled();
+  expect(requestMultiple).not.toHaveBeenCalled();
+  expect(launchImageLibrary).toHaveBeenCalledWith(expect.objectContaining({ mediaType: 'photo', selectionLimit: 1 }));
+  expect(launchCamera).not.toHaveBeenCalled();
+  expect(view.getByText('Recognize plant')).toBeEnabled();
+});
+
+it('requests only camera permission before taking a private recognition photo', async () => {
+  const view = render(<PlantScannerModal visible onClose={jest.fn()} />);
+  (launchCamera as jest.Mock).mockResolvedValue({ assets: [{ uri: 'file:///camera/plant.jpg' }] });
+
+  await act(async () => { fireEvent.press(view.getByText('Take a photo')); });
+
+  expect(PermissionsAndroid.requestMultiple).toHaveBeenCalledWith([PermissionsAndroid.PERMISSIONS.CAMERA]);
+  expect(launchCamera).toHaveBeenCalledWith(expect.objectContaining({ saveToPhotos: false }));
+  expect(view.getByText('Recognize plant')).toBeEnabled();
+});
+
+it('explains camera denial while still allowing a photo from the system picker', async () => {
+  const permission = PermissionsAndroid.PERMISSIONS.CAMERA;
+  jest.spyOn(PermissionsAndroid, 'requestMultiple').mockResolvedValue({ [permission]: PermissionsAndroid.RESULTS.DENIED } as Awaited<ReturnType<typeof PermissionsAndroid.requestMultiple>>);
+  const alert = jest.spyOn(Alert, 'alert').mockImplementation(() => {});
+  const view = render(<PlantScannerModal visible onClose={jest.fn()} />);
+
+  await act(async () => { fireEvent.press(view.getByText('Take a photo')); });
+
+  expect(launchCamera).not.toHaveBeenCalled();
+  expect(alert).toHaveBeenCalledWith('Permission required', 'Please allow camera access to take a photo.');
+  expect(view.getByText('Recognize plant')).toBeDisabled();
+
+  (launchImageLibrary as jest.Mock).mockResolvedValue({ assets: [{ uri: 'content://picker/plant.jpg' }] });
+  await act(async () => { fireEvent.press(view.getByText('From gallery')); });
+
+  expect(PermissionsAndroid.requestMultiple).toHaveBeenCalledTimes(1);
+  expect(view.getByText('Recognize plant')).toBeEnabled();
+});
+
+it('keeps the previous selection when the user cancels the system picker', async () => {
+  (launchImageLibrary as jest.Mock)
+    .mockResolvedValueOnce({ assets: [{ uri: 'content://picker/plant.jpg' }] })
+    .mockResolvedValueOnce({ didCancel: true });
+  const view = render(<PlantScannerModal visible onClose={jest.fn()} />);
+
+  await act(async () => { fireEvent.press(view.getByText('From gallery')); });
+  await act(async () => { fireEvent.press(view.getByText('From gallery')); });
+
+  expect(view.getByText('Recognize plant')).toBeEnabled();
+  expect(PermissionsAndroid.requestMultiple).not.toHaveBeenCalled();
 });

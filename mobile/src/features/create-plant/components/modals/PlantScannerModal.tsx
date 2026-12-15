@@ -20,7 +20,6 @@ import { fetchPlantProfile } from '../../../../api/services/plant-definitions.se
 import { wiz } from '../../styles/wizard.styles';
 import { s as remindersStyles } from '../../../reminders/styles/reminders.styles';
 import type { Suggestion } from '../../types/create-plant.types';
-import type { Permission } from 'react-native';
 import {
   recognizePlantFromUri,
   RECOGNITION_PHOTO_OPTIONS,
@@ -35,18 +34,12 @@ type Props = {
   onPlantDetected?: (plant: Suggestion) => void;
 };
 
-async function ensureAndroidPermissionCameraAndRead(): Promise<boolean> {
+async function ensureAndroidCameraPermission(): Promise<boolean> {
   if (Platform.OS !== 'android') return true;
 
-  const perms: Permission[] = [
-    PermissionsAndroid.PERMISSIONS.CAMERA,
-    Number(Platform.Version) >= 33
-      ? PermissionsAndroid.PERMISSIONS.READ_MEDIA_IMAGES
-      : PermissionsAndroid.PERMISSIONS.READ_EXTERNAL_STORAGE,
-  ];
-
-  const results = await PermissionsAndroid.requestMultiple(perms);
-  return perms.every(p => results[p] === PermissionsAndroid.RESULTS.GRANTED);
+  const permission = PermissionsAndroid.PERMISSIONS.CAMERA;
+  const results = await PermissionsAndroid.requestMultiple([permission]);
+  return results[permission] === PermissionsAndroid.RESULTS.GRANTED;
 }
 
 function toPercent(prob01: number | undefined | null): string | null {
@@ -147,15 +140,7 @@ export default function PlantScannerModal({ visible, onClose, onPlantDetected }:
       ),
       cameraPermissionMessage: getTranslation(
         'createPlant.scannerModal.cameraPermissionMessage',
-        'Please grant camera and media permissions to take a photo.',
-      ),
-      libraryRequired: getTranslation(
-        'createPlant.scannerModal.libraryRequired',
-        'Permission required',
-      ),
-      libraryPermissionMessage: getTranslation(
-        'createPlant.scannerModal.libraryPermissionMessage',
-        'Please grant media permissions to pick a photo.',
+        'Please allow camera access to take a photo.',
       ),
       cameraError: getTranslation('createPlant.scannerModal.cameraError', 'Camera error'),
       libraryError: getTranslation('createPlant.scannerModal.libraryError', 'Picker error'),
@@ -263,7 +248,7 @@ export default function PlantScannerModal({ visible, onClose, onPlantDetected }:
       setCandidates(null);
       setIsPicking(true);
 
-      const ok = await ensureAndroidPermissionCameraAndRead();
+      const ok = await ensureAndroidCameraPermission();
 
       if (!ok) {
         Alert.alert(i18nText.cameraRequired, i18nText.cameraPermissionMessage);
@@ -272,6 +257,7 @@ export default function PlantScannerModal({ visible, onClose, onPlantDetected }:
 
       const res = await launchCamera({
         mediaType: 'photo',
+        saveToPhotos: false,
         includeBase64: false,
         ...RECOGNITION_PHOTO_OPTIONS,
       });
@@ -301,13 +287,6 @@ export default function PlantScannerModal({ visible, onClose, onPlantDetected }:
       setError(null);
       setCandidates(null);
       setIsPicking(true);
-
-      const ok = await ensureAndroidPermissionCameraAndRead();
-
-      if (!ok) {
-        Alert.alert(i18nText.libraryRequired, i18nText.libraryPermissionMessage);
-        return;
-      }
 
       const res = await launchImageLibrary({
         mediaType: 'photo',
