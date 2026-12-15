@@ -45,6 +45,10 @@ def block_user(actor, other_id):
 
 @transaction.atomic
 def unblock_user(actor, other_id):
+    # Idempotent removal of only our own block must not reveal whether an
+    # unrelated account exists or is active.
+    if not UserBlock.objects.filter(blocker=actor, blocked_id=other_id).exists():
+        return contact_snapshot(actor)
     _lock_pair(actor.pk, other_id)
     UserBlock.objects.filter(blocker=actor, blocked_id=other_id).delete()
     # Contact consent and old sharing grants are never restored by unblocking.

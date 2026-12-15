@@ -117,6 +117,28 @@ def test_strangers_cannot_report_or_block_arbitrary_accounts(people):
     assert not UserBlock.objects.exists() and not UserReport.objects.exists()
 
 
+def test_unblock_does_not_reveal_stranger_or_inactive_accounts(people):
+    original = UserBlock.objects.create(blocker=people.owner, blocked=people.recipient)
+    missing_id = max(people.owner.pk, people.recipient.pk, people.outsider.pk, people.inactive.pk) + 1000
+    responses = [people.c.delete(f"/contacts/{target}/block/") for target in (
+        people.recipient.pk, people.inactive.pk, missing_id,
+    )]
+    assert [response.status_code for response in responses] == [200, 200, 200]
+    assert responses[0].json() == responses[1].json() == responses[2].json()
+    assert UserBlock.objects.filter(pk=original.pk).exists()
+
+
+def test_repeated_unblock_removes_only_the_callers_block(people):
+    UserBlock.objects.create(blocker=people.owner, blocked=people.recipient)
+    other = UserBlock.objects.create(blocker=people.recipient, blocked=people.owner)
+    first = people.a.delete(f"/contacts/{people.recipient.pk}/block/")
+    repeated = people.a.delete(f"/contacts/{people.recipient.pk}/block/")
+    assert first.status_code == repeated.status_code == 200
+    assert first.json() == repeated.json()
+    assert not UserBlock.objects.filter(blocker=people.owner).exists()
+    assert UserBlock.objects.filter(pk=other.pk).exists()
+
+
 @override_settings(SUPPORT_INBOX_EMAIL="operator@example.test")
 def test_report_is_private_idempotent_and_notifies_only_operator(people, mailoutbox, django_capture_on_commit_callbacks):
     connect(people)
