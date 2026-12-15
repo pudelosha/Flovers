@@ -115,6 +115,10 @@ export default function PrivacyPolicy() {
       <Section title={t("privacy.section11.title")}>
         <Bullets items={t("privacy.section11.items", { returnObjects: true })} />
       </Section>
+      <Section title={t("privacy.section12.title")}>
+        <Para>{t("privacy.section12.p1")}</Para>
+        <Para>{t("privacy.section12.p2")}</Para>
+      </Section>
     </article>
   );
 }

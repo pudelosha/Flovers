@@ -150,6 +150,11 @@
         "Replacing or removing a photo, or deleting the associated plant or Account, ends access to the old photo through the Service and schedules deletion from active storage. Failed cleanup is retried. Any separately maintained recovery backups may retain copies until their applicable backup rotation.",
         "Photo uploads are optional. Format, file-size, storage and rate limits apply; rejected uploads do not replace the current photo."
       ]
+    },
+    "section19": {
+      "title": "§ 19. Contact safety",
+      "p1": "Pornography, harassment, threats, scams and unlawful content are prohibited. Contacts lets you report or block a user. Support reviews reports and may remove prohibited content or restrict an account.",
+      "p2": "Blocking ends the contact and sharing in both directions. A new invitation withdraws only your own block; the other person must remove theirs. Sharing must be set up again."
     }
   }
 }

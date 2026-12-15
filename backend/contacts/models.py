@@ -82,3 +82,46 @@ class InvitationEmailDelivery(models.Model):
 
     class Meta:
         indexes = [models.Index(fields=["status","next_attempt_at"], name="invite_delivery_due")]
+
+
+class UserBlock(models.Model):
+    blocker = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="contact_blocks")
+    blocked = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="blocked_by_contacts")
+    display_name = models.CharField(max_length=254, blank=True)
+    created_at = models.DateTimeField(default=timezone.now)
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(fields=["blocker", "blocked"], name="contacts_unique_block"),
+            models.CheckConstraint(condition=~Q(blocker=F("blocked")), name="contacts_no_self_block"),
+        ]
+
+
+class UserReport(models.Model):
+    REASONS = [(key, label) for key, label in (
+        ("sexual", "Nudity or sexual content"), ("harassment", "Harassment or threats"),
+        ("violence", "Violence or offensive content"), ("spam", "Spam or scam"), ("other", "Other"),
+    )]
+    STATUSES = [(key, key.title()) for key in ("new", "reviewing", "resolved", "dismissed")]
+    id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
+    reporter = models.ForeignKey(settings.AUTH_USER_MODEL, null=True, on_delete=models.SET_NULL, related_name="submitted_user_reports")
+    reported_user = models.ForeignKey(settings.AUTH_USER_MODEL, null=True, on_delete=models.SET_NULL, related_name="received_user_reports")
+    request_id = models.UUIDField()
+    reason = models.CharField(max_length=16, choices=REASONS)
+    description = models.TextField(max_length=2000)
+    status = models.CharField(max_length=12, choices=STATUSES, default="new")
+    resolution = models.TextField(blank=True, max_length=2000)
+    created_at = models.DateTimeField(default=timezone.now, editable=False)
+    closed_at = models.DateTimeField(null=True, blank=True)
+    email_status = models.CharField(max_length=8, default="pending", choices=[(s, s.title()) for s in ("pending", "sending", "sent", "failed")])
+    email_attempts = models.PositiveSmallIntegerField(default=0)
+    email_next_attempt_at = models.DateTimeField(default=timezone.now)
+    email_lease_expires_at = models.DateTimeField(null=True)
+    email_claim_token = models.CharField(max_length=32, blank=True, default="")
+    email_sent_at = models.DateTimeField(null=True)
+    email_last_error = models.CharField(max_length=80, blank=True, default="")
+
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=["reporter", "request_id"], name="contacts_report_request_once")]
+        indexes = [models.Index(fields=["email_status", "email_next_attempt_at"], name="report_email_due")]
+        ordering = ["-created_at"]

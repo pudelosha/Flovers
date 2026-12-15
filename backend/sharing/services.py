@@ -9,7 +9,7 @@ from django.http import Http404
 from django.utils import timezone
 from rest_framework.exceptions import APIException
 
-from contacts.models import Connection
+from contacts.models import Connection, UserBlock
 from contacts.services import contact_identity, contact_snapshot
 from plant_definitions.serializers import _abs_media_url
 from plant_instances.models import PlantInstance
@@ -88,6 +88,10 @@ def update_sharing(user, updates, request=None):
     for row in Connection.objects.filter(Q(user_low=user) | Q(user_high=user), status=Connection.Status.ACCEPTED):
         connections[row.user_high_id if row.user_low_id == user.pk else row.user_low_id] = row
     if not requested_ids.issubset(connections):
+        raise SharingError("notContact", "Choose an accepted contact.")
+    if UserBlock.objects.filter(
+        Q(blocker=user, blocked_id__in=requested_ids) | Q(blocked=user, blocker_id__in=requested_ids)
+    ).exists():
         raise SharingError("notContact", "Choose an accepted contact.")
     owner_zone = _owner_timezone(user)
     today = timezone.localtime(timezone.now(), owner_zone).date()

@@ -33,7 +33,7 @@ export default function Terms() {
     <article className="card prose">
       <h1 className="h1 h1-auth">{t("terms.title")}</h1>
       <p className="muted muted-center">
-        {t("terms.lastUpdated", { date: "2026-10-30" })}
+        {t("terms.lastUpdated", { date: "2026-12-15" })}
       </p>
 
       <Section title={t("terms.section1.title")}>
@@ -137,6 +137,10 @@ export default function Terms() {
 
       <Section title={t("terms.section18.title")}>
         <Bullets items={t("terms.section18.items", { returnObjects: true })} />
+      </Section>
+      <Section title={t("terms.section19.title")}>
+        <Para>{t("terms.section19.p1")}</Para>
+        <Para>{t("terms.section19.p2")}</Para>
       </Section>
     </article>
   );

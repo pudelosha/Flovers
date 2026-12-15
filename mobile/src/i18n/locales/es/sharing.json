@@ -173,7 +173,10 @@
       "contactsInvitationCancelled": "Invitación cancelada.",
       "contactsContactUpdated": "Nombre del contacto actualizado.",
       "contactsContactDeleted": "Contacto eliminado.",
-      "sharingDeleted": "Se ha dejado de compartir con todos los contactos."
+      "sharingDeleted": "Se ha dejado de compartir con todos los contactos.",
+      "contactsUserBlocked": "Usuario bloqueado. Se han cancelado las plantas compartidas entre ambos.",
+      "contactsUserUnblocked": "Usuario desbloqueado.",
+      "contactsUserReported": "Hemos recibido tu denuncia."
     },
     "errors": {
       "invalid": "Introduce una dirección de correo o un ID de Flovers válido.",
@@ -183,7 +186,8 @@
       "alreadyPending": "Ya hay una invitación pendiente para esta persona.",
       "throttled": "Demasiadas solicitudes. Espera un poco y vuelve a intentarlo.",
       "unavailable": "No se ha podido conectar. Vuelve a intentarlo.",
-      "alreadyRegistered": "Este correo ya está registrado. Usa Añadir contacto."
+      "alreadyRegistered": "Este correo ya está registrado. Usa Añadir contacto.",
+      "invitationUnavailable": "No se pudo enviar la invitación. Se ha retirado tu propio bloqueo, si lo había. La otra persona también debe permitir el contacto."
     },
     "access": {
       "sharedBy": "Compartida por {{name}}",
@@ -210,6 +214,31 @@
       "alreadyRegistered": "Este correo ya está registrado. Usa Añadir contacto.",
       "language": "Idioma de la invitación",
       "email": "Correo electrónico"
+    },
+    "safety": {
+      "block": "Bloquear usuario",
+      "blockTitle": "¿Bloquear a este usuario?",
+      "blockBody": "¿Bloquear a {{name}}? Se eliminarán el contacto y las plantas compartidas en ambos sentidos. Una nueva invitación solo retirará tu propio bloqueo.",
+      "blockedTitle": "Usuarios bloqueados",
+      "blockedEmpty": "No hay usuarios bloqueados",
+      "blockedHint": "Desbloquear no restaura el contacto ni las plantas compartidas. También puedes enviar una nueva invitación.",
+      "unblock": "Desbloquear",
+      "inviteHint": "Una nueva invitación retira tu bloqueo de esa persona, pero nunca el bloqueo que haya establecido ella.",
+      "report": "Denunciar usuario",
+      "reason": "Motivo",
+      "chooseReason": "Elige un motivo",
+      "description": "Descripción de la denuncia",
+      "placeholder": "Describe lo ocurrido e indica la planta correspondiente, si procede.",
+      "reportHint": "La descripción se envía al equipo de soporte, no a la persona denunciada.",
+      "reportInvalid": "Elige un motivo e introduce una descripción (10–2000 caracteres).",
+      "sendReport": "Enviar denuncia",
+      "reasons": {
+        "sexual": "Desnudos o contenido sexual",
+        "harassment": "Acoso o amenazas",
+        "violence": "Violencia o contenido ofensivo",
+        "spam": "Spam o estafa",
+        "other": "Otro"
+      }
     }
   }
 }

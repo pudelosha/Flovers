@@ -173,7 +173,10 @@
       "contactsInvitationCancelled": "Einladung zurückgezogen.",
       "contactsContactUpdated": "Kontaktname aktualisiert.",
       "contactsContactDeleted": "Kontakt gelöscht.",
-      "sharingDeleted": "Freigabe für alle Kontakte aufgehoben."
+      "sharingDeleted": "Freigabe für alle Kontakte aufgehoben.",
+      "contactsUserBlocked": "Nutzer blockiert. Freigaben zwischen euch wurden beendet.",
+      "contactsUserUnblocked": "Blockierung aufgehoben.",
+      "contactsUserReported": "Deine Meldung ist eingegangen."
     },
     "errors": {
       "invalid": "Gib eine gültige E-Mail-Adresse oder Flovers-ID ein.",
@@ -183,7 +186,8 @@
       "alreadyPending": "Für diese Person gibt es bereits eine offene Einladung.",
       "throttled": "Zu viele Anfragen. Warte kurz und versuche es erneut.",
       "unavailable": "Verbindung fehlgeschlagen. Bitte versuche es erneut.",
-      "alreadyRegistered": "Diese E-Mail-Adresse ist bereits registriert. Nutze Kontakt hinzufügen."
+      "alreadyRegistered": "Diese E-Mail-Adresse ist bereits registriert. Nutze Kontakt hinzufügen.",
+      "invitationUnavailable": "Die Einladung konnte nicht gesendet werden. Deine eigene Blockierung wurde aufgehoben, falls vorhanden. Die andere Person muss den Kontakt ebenfalls zulassen."
     },
     "access": {
       "sharedBy": "Geteilt von {{name}}",
@@ -210,6 +214,31 @@
       "alreadyRegistered": "Diese E-Mail-Adresse ist bereits registriert. Nutze Kontakt hinzufügen.",
       "language": "Sprache der Einladung",
       "email": "E-Mail-Adresse"
+    },
+    "safety": {
+      "block": "Nutzer blockieren",
+      "blockTitle": "Diesen Nutzer blockieren?",
+      "blockBody": "{{name}} blockieren? Dadurch werden der Kontakt und Pflanzenfreigaben in beide Richtungen entfernt. Eine neue Einladung hebt nur deine eigene Blockierung auf.",
+      "blockedTitle": "Blockierte Nutzer",
+      "blockedEmpty": "Keine blockierten Nutzer",
+      "blockedHint": "Das Aufheben einer Blockierung stellt Kontakte oder Freigaben nicht wieder her. Du kannst auch eine neue Einladung senden.",
+      "unblock": "Blockierung aufheben",
+      "inviteHint": "Eine neue Einladung hebt deine Blockierung dieser Person auf. Ihre eigene Blockierung bleibt bestehen.",
+      "report": "Nutzer melden",
+      "reason": "Grund",
+      "chooseReason": "Grund auswählen",
+      "description": "Beschreibung der Beschwerde",
+      "placeholder": "Beschreibe den Vorfall und nenne gegebenenfalls die betroffene Pflanze.",
+      "reportHint": "Deine Beschreibung geht an das Supportteam, nicht an die gemeldete Person.",
+      "reportInvalid": "Wähle einen Grund und gib eine Beschreibung ein (10–2000 Zeichen).",
+      "sendReport": "Meldung senden",
+      "reasons": {
+        "sexual": "Nacktheit oder sexuelle Inhalte",
+        "harassment": "Belästigung oder Drohungen",
+        "violence": "Gewalt oder beleidigende Inhalte",
+        "spam": "Spam oder Betrug",
+        "other": "Sonstiges"
+      }
     }
   }
 }
