@@ -19,7 +19,8 @@
         "Uygulamanın ve web sitesinin düzgün çalışmasını sağlamak",
         "ev bitkisi bakımıyla ilgili hatırlatıcılar, görevler ve bildirimler sağlamak",
         "Sistem güvenliğinin sağlanması ve teknik günlüklerin tutulması",
-        "bitki fotoğraflarını saklamak, eşitlemek ve Kullanıcıya ve Kullanıcının bitki paylaşımı yoluyla erişim verdiği kişilere göstermek"
+        "bitki fotoğraflarını saklamak, eşitlemek ve Kullanıcıya ve Kullanıcının bitki paylaşımı yoluyla erişim verdiği kişilere göstermek",
+        "QR tarama, push bildirimi iletimi ve mobil yazılım bileşenlerinin (SDK) teknik tanılamasını sağlama"
       ],
       "legalBasis": "Veri işlemenin yasal dayanağı, GDPR Madde 6(1)(b) (sözleşmenin ifası), Madde 6(1)(c) GDPR (yasal yükümlülük) ve GDPR Madde 6(1)(f)'dir (Denetleyicinin meşru menfaati)."
     },
@@ -35,7 +36,8 @@
         "cihaz yönlendirme verileri (örn. ev bitkilerinin ışığa maruz kalmasını optimize etmek için)",
         "ev bitkileri, ölçümler ve IoT sensör okumalarıyla ilgili olarak kullanıcı tarafından girilen veriler",
         "Kullanıcının yüklediği bitki fotoğrafları, bunların bitkiler ve Hesaplarla ilişkileri ve görsellerle ilgili teknik bilgiler",
-        "Orijinal eşleştirme QR'ı gelecekteki ZIP'ler ve yeniden baskı için şifreli saklanır. E-posta ZIP'lerini ve basılı etiketleri gizli tutun."
+        "Orijinal eşleştirme QR'ı gelecekteki ZIP'ler ve yeniden baskı için şifreli saklanır. E-posta ZIP'lerini ve basılı etiketleri gizli tutun.",
+        "uygulama kurulum kimlikleri (Firebase installation ID/FID dahil), push kayıt belirteçleri, SDK kullanım ve tanılama ölçümleri"
       ],
       "note": "Fotoğrafları eşitlemek ve görüntülemek için Hizmet, fotoğrafın içeriğini, Kullanıcının Hesabı ve bitkisiyle ilişkisini, ayrıca görsel boyutları, dosya boyutu ve yükleme zamanı gibi teknik bilgileri işler. Fotoğrafın kendisi de yüzler veya evin ayrıntıları gibi kişisel bilgileri ortaya çıkarabilir."
     },
@@ -56,19 +58,24 @@
       "title": "§ 6. Çerezler ve benzeri teknolojiler",
       "p1": "Flovers web sitesi, web sitesinin düzgün çalışması için gerekli çerezleri kullanabilir.",
       "p2": "Çerezler yalnızca teknik ve işlevsel amaçlarla kullanılır.",
-      "p3": "Web sitesi üçüncü taraf analizlerini veya pazarlama araçlarını kullanmaz."
+      "p3": "Web sitesi üçüncü taraf analizlerini veya pazarlama araçlarını kullanmaz.",
+      "p4": "Android QR tarayıcısı Google ML Kit kullanır. ML Kit kamera görüntülerini ve sonuçları telefonda işler, Google'a göndermez. Flovers okunan kodu bir bitkiyi açmak veya cihaz eşleştirmesini başlatmak için kullanabilir. Fotoğraf yükleme ve Bitki Tanıma, aşağıda açıklanan ayrı özelliklerdir.",
+      "p5": "ML Kit, kurulum kimlikleri, cihaz modeli ve işletim sistemi, uygulama ve SDK sürümleri, işlem süreleri, kullanım olayları, görüntü biçimi/boyutu ve hata kodları gibi teknik ölçümleri Google'a otomatik gönderir. Google bunları API tanılaması, bakımı, iyileştirilmesi ve kötüye kullanım tespiti için kullanır. Bunlar reklam kimliği veya fiziksel cihazın kalıcı kimliği değildir; Flovers bunları reklam için kullanmaz.",
+      "p6": "Firebase Cloud Messaging ve Firebase Installations, hizmetlerin çalışması ve bildirim iletimi için Firebase kurulum kimliği (FID), teknik uygulama/cihaz bilgileri ve push kayıt belirteçlerini otomatik oluşturup işleyebilir. Flovers kayıtlı belirteci oturum açılan Hesapla ilişkilendirir. Sistem bildirimlerini reddetmek veya kapatmak tek başına tüm SDK telemetrisini veya kurulum kimliklerini devre dışı bırakmaz."
     },
     "section7": {
       "title": "§ 7. Veri alıcıları ve işlenme yeri",
       "p1": "Hesap verileri ve kaydedilen bitki fotoğrafları, Denetleyicinin Avrupa Birliği içinde bulunan sunucularında barındırılır.",
       "p2": "Sunucu altyapısı Hetzner Online GmbH tarafından sağlanmaktadır.",
       "p3": "Denetleyici, anlık bildirimleri işlemek amacıyla Firebase hizmetlerini kullanabilir.",
-      "p4": "Firebase Cloud Messaging küresel bir altyapı üzerinden çalışır ve bildirimlerle ilgili verileri Avrupa Ekonomik Alanı dışında işleyebilir. Bu durum bitki fotoğrafı dosyalarının saklandığı yeri değiştirmez. Hizmet sağlayıcıyla geçerli olan düzenlemeler hakkında Denetleyiciden bilgi istenebilir."
+      "p4": "Firebase Cloud Messaging küresel bir altyapı üzerinden çalışır ve bildirimlerle ilgili verileri Avrupa Ekonomik Alanı dışında işleyebilir. Bu durum bitki fotoğrafı dosyalarının saklandığı yeri değiştirmez. Hizmet sağlayıcıyla geçerli olan düzenlemeler hakkında Denetleyiciden bilgi istenebilir.",
+      "p5": "Google ML Kit ve Firebase, SDK teknik verilerini Avrupa Ekonomik Alanı dışını da içerebilen Google'ın küresel altyapısında işler. Veriler aktarım sırasında HTTPS ile şifrelenir. Bu, burada açıklanan bitki fotoğrafı depolamasından ayrıdır."
     },
     "section8": {
       "title": "§ 8. Veri saklama süresi",
       "p1": "Kişisel veriler kullanıcı hesabının süresi boyunca saklanır.",
-      "p2": "Hesabın silinmesinden sonra, yürürlükteki kanunlarca saklanması gerekmediği sürece veriler kalıcı olarak silinir veya anonimleştirilir."
+      "p2": "Hesabın silinmesinden sonra, yürürlükteki kanunlarca saklanması gerekmediği sürece veriler kalıcı olarak silinir veya anonimleştirilir.",
+      "p3": "Yukarıdaki hesap silme kuralları Flovers'ın tuttuğu verilerle ilgilidir. Google'ın saklama süreleri ve kimlik yaşam döngüsü aşağıdaki belgelere tabidir. Flovers Hesabını silmek sağlayıcıdaki tüm teknik verilerin hemen silinmesini garanti etmez. Bu verilerle ilgili talepler Veri Sorumlusuna da iletilebilir."
     },
     "section9": {
       "title": "§ 9. Veri sahiplerinin hakları",
@@ -101,6 +108,13 @@
         "Uygulama, indirilen bitki fotoğraflarını oturuma bağlı geçici bir önbellekte tutar ve oturum kapatıldığında bu önbelleği temizler. Paylaşımın süresinin dolması veya iptal edilmesi, sonraki yetkili indirmeleri engeller; ancak başka bir cihazda zaten bulunan ekran görüntülerini, kaydedilmiş kopyaları veya orijinal fotoğrafları silemez.",
         "Yalnızca Bitki Tanıma için gönderilen fotoğraflar bitkiyi belirlemek amacıyla işlenir ve otomatik olarak bitki fotoğrafı olarak saklanmaz. Bir bitki fotoğrafının kaydedilmesi, fotoğrafın otomatik olarak tanıma işlemine gönderilmesine veya tanıma modellerinin eğitiminde kullanılmasına yol açmaz."
       ]
+    },
+    "sdkLinks": {
+      "title": "Sağlayıcı bilgileri",
+      "mlKitPrivacy": "ML Kit: gizlilik",
+      "mlKitData": "ML Kit: veri toplama",
+      "firebaseData": "Firebase: veri toplama",
+      "firebasePrivacy": "Firebase: gizlilik ve saklama"
     }
   }
 }

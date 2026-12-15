@@ -19,7 +19,8 @@
         "Sicherstellung des ordnungsgemäßen Betriebs der App und der Website",
         "Bereitstellung von Erinnerungen, Aufgaben und Benachrichtigungen zur Pflanzenpflege",
         "Gewährleistung der Systemsicherheit und Führung technischer Protokolle",
-        "Speicherung, Synchronisierung und Anzeige von Pflanzenfotos für den Benutzer und für Personen, denen er über die Pflanzenfreigabe Zugang gewährt"
+        "Speicherung, Synchronisierung und Anzeige von Pflanzenfotos für den Benutzer und für Personen, denen er über die Pflanzenfreigabe Zugang gewährt",
+        "Bereitstellung von QR-Scans, Push-Zustellung und technischer Diagnose mobiler Softwarekomponenten (SDKs)"
       ],
       "legalBasis": "Rechtsgrundlagen der Verarbeitung sind Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung), Art. 6 Abs. 1 lit. c DSGVO (gesetzliche Verpflichtung) und Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse des Verantwortlichen)."
     },
@@ -35,7 +36,8 @@
         "Daten zur Ausrichtung des Geräts, etwa zur Beurteilung der Lichtverhältnisse für Pflanzen",
         "vom Benutzer eingegebene Daten zu Pflanzen, Messungen und IoT-Sensoren",
         "vom Benutzer hochgeladene Pflanzenfotos, ihre Zuordnung zu Pflanzen und Konten sowie zugehörige technische Bildinformationen",
-        "Der originale Kopplungs-QR wird für spätere Firmware-ZIPs und Nachdrucke verschlüsselt gespeichert. Halte E-Mail-ZIPs und gedruckte Etiketten privat."
+        "Der originale Kopplungs-QR wird für spätere Firmware-ZIPs und Nachdrucke verschlüsselt gespeichert. Halte E-Mail-ZIPs und gedruckte Etiketten privat.",
+        "App-Installationskennungen (einschließlich Firebase installation ID/FID), Push-Registrierungstoken sowie SDK-Nutzungs- und Diagnosedaten"
       ],
       "note": "Zur Synchronisierung und Anzeige von Fotos verarbeitet der Dienst den Bildinhalt, die Zuordnung zum Konto und zur Pflanze des Benutzers sowie technische Informationen wie Bildabmessungen, Dateigröße und Upload-Zeitpunkt. Ein Foto kann selbst personenbezogene Informationen offenlegen, etwa Gesichter oder Einzelheiten einer Wohnung."
     },
@@ -56,19 +58,24 @@
       "title": "§ 6. Cookies und ähnliche Technologien",
       "p1": "Die Flovers-Website kann Cookies verwenden, die für ihren ordnungsgemäßen Betrieb erforderlich sind.",
       "p2": "Cookies werden ausschließlich zu technischen und funktionalen Zwecken verwendet.",
-      "p3": "Der Dienst nutzt keine Analyse- oder Marketingtools von Drittanbietern."
+      "p3": "Der Dienst nutzt keine Analyse- oder Marketingtools von Drittanbietern.",
+      "p4": "Der Android-QR-Scanner nutzt Google ML Kit. ML Kit verarbeitet Kamerabilder und erkannte Ergebnisse auf dem Telefon, ohne sie an Google zu senden. Flovers kann den gelesenen Code zum Abrufen einer Pflanze oder zum Starten der Gerätekopplung verwenden. Pflanzenfoto-Uploads und Pflanzenerkennung sind separate, unten beschriebene Funktionen.",
+      "p5": "ML Kit sendet Google automatisch technische Messwerte, darunter Installationskennungen, Gerätemodell und Betriebssystem, App- und SDK-Versionen, Verarbeitungszeiten, Nutzungsereignisse, Bildformat/-größe und Fehlercodes. Google nutzt sie zur Diagnose, Wartung und Verbesserung seiner APIs und zur Missbrauchserkennung. Diese Kennungen sind weder Werbe-IDs noch dauerhafte Kennungen eines physischen Geräts; Flovers nutzt sie nicht für Werbung.",
+      "p6": "Firebase Cloud Messaging und Firebase Installations können automatisch eine Firebase-Installationskennung (FID), technische App-/Geräteinformationen und Push-Registrierungstoken für den Dienstbetrieb und die Zustellung von Mitteilungen erzeugen und verarbeiten. Flovers verknüpft einen registrierten Push-Token mit dem angemeldeten Konto. Das Ablehnen oder Ausschalten von Systembenachrichtigungen deaktiviert allein nicht die gesamte SDK-Telemetrie oder alle Installationskennungen."
     },
     "section7": {
       "title": "§ 7. Datenempfänger und Verarbeitungsort",
       "p1": "Kontodaten und gespeicherte Pflanzenfotos werden auf den Servern des Verantwortlichen in der Europäischen Union gehostet.",
       "p2": "Die Serverinfrastruktur wird von Hetzner Online GmbH bereitgestellt.",
       "p3": "Der Verantwortliche kann Firebase-Dienste für Push-Benachrichtigungen nutzen.",
-      "p4": "Firebase Cloud Messaging nutzt eine weltweite Infrastruktur und kann benachrichtigungsbezogene Daten außerhalb des Europäischen Wirtschaftsraums verarbeiten. Dies ändert nichts am Speicherort der Pflanzenfotos. Informationen zu den geltenden Vereinbarungen mit dem Anbieter können beim Verantwortlichen angefordert werden."
+      "p4": "Firebase Cloud Messaging nutzt eine weltweite Infrastruktur und kann benachrichtigungsbezogene Daten außerhalb des Europäischen Wirtschaftsraums verarbeiten. Dies ändert nichts am Speicherort der Pflanzenfotos. Informationen zu den geltenden Vereinbarungen mit dem Anbieter können beim Verantwortlichen angefordert werden.",
+      "p5": "Google ML Kit und Firebase verarbeiten technische SDK-Daten in Googles globaler Infrastruktur, möglicherweise auch außerhalb des Europäischen Wirtschaftsraums. SDK-Daten werden bei der Übertragung über HTTPS verschlüsselt. Dies ist von der hier beschriebenen Speicherung der Pflanzenfotos getrennt."
     },
     "section8": {
       "title": "§ 8. Speicherdauer",
       "p1": "Personenbezogene Daten werden gespeichert, solange das Benutzerkonto besteht.",
-      "p2": "Nach der Kontolöschung werden die Daten dauerhaft gelöscht oder anonymisiert, soweit gesetzliche Vorschriften nichts anderes verlangen."
+      "p2": "Nach der Kontolöschung werden die Daten dauerhaft gelöscht oder anonymisiert, soweit gesetzliche Vorschriften nichts anderes verlangen.",
+      "p3": "Die obigen Regeln zur Kontolöschung betreffen Daten bei Flovers. Googles Speicherfristen und der Lebenszyklus von Installationskennungen richten sich nach der unten verlinkten Dokumentation. Die Löschung eines Flovers-Kontos garantiert nicht die sofortige Löschung aller technischen Daten beim Anbieter. Anfragen dazu können auch an den Verantwortlichen gerichtet werden."
     },
     "section9": {
       "title": "§ 9. Rechte der betroffenen Personen",
@@ -101,6 +108,13 @@
         "Die Anwendung speichert heruntergeladene Pflanzenfotos vorübergehend in einem sitzungsbezogenen Cache und leert diesen beim Abmelden. Wenn eine Freigabe abläuft oder widerrufen wird, sind keine weiteren autorisierten Downloads möglich. Screenshots, gespeicherte Kopien oder Originalfotos, die sich bereits auf einem anderen Gerät befinden, können dadurch jedoch nicht gelöscht werden.",
         "Fotos, die ausschließlich zur Pflanzenbestimmung gesendet werden, werden zur Identifizierung der Pflanze verarbeitet und nicht automatisch als Pflanzenfotos gespeichert. Das Speichern eines Pflanzenfotos führt weder automatisch zu einer Pflanzenbestimmung noch zu einer Verwendung für das Training von Erkennungsmodellen."
       ]
+    },
+    "sdkLinks": {
+      "title": "Anbieterinformationen",
+      "mlKitPrivacy": "ML Kit: Datenschutz",
+      "mlKitData": "ML Kit: Datenerhebung",
+      "firebaseData": "Firebase: Datenerhebung",
+      "firebasePrivacy": "Firebase: Datenschutz und Speicherung"
     }
   }
 }
