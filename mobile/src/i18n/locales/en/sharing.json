@@ -173,7 +173,10 @@
       "contactsInvitationCancelled": "Invitation cancelled.",
       "contactsContactUpdated": "Contact name updated.",
       "contactsContactDeleted": "Contact deleted.",
-      "sharingDeleted": "Sharing removed for all contacts."
+      "sharingDeleted": "Sharing removed for all contacts.",
+      "contactsUserBlocked": "User blocked. Sharing between you has ended.",
+      "contactsUserUnblocked": "User unblocked.",
+      "contactsUserReported": "Your report has been received."
     },
     "errors": {
       "invalid": "Enter a valid email address or Flovers ID.",
@@ -183,7 +186,8 @@
       "alreadyPending": "An invitation for this person is already pending.",
       "throttled": "Too many requests. Wait a little and try again.",
       "unavailable": "Could not connect. Please try again.",
-      "alreadyRegistered": "This email is already registered. Use Add contact instead."
+      "alreadyRegistered": "This email is already registered. Use Add contact instead.",
+      "invitationUnavailable": "The invitation could not be sent. Any block you set has been removed. The other person must also allow contact."
     },
     "access": {
       "sharedBy": "Shared by {{name}}",
@@ -210,6 +214,31 @@
       "alreadyRegistered": "This email is already registered. Use Add contact instead.",
       "language": "Invitation language",
       "email": "Email address"
+    },
+    "safety": {
+      "block": "Block user",
+      "blockTitle": "Block this user?",
+      "blockBody": "Block {{name}}? This removes your contact and plant sharing in both directions. A new invitation withdraws only your own block.",
+      "blockedTitle": "Blocked users",
+      "blockedEmpty": "No blocked users",
+      "blockedHint": "Unblocking does not restore contacts or sharing. You can also send a new invitation.",
+      "unblock": "Unblock",
+      "inviteHint": "A new invitation withdraws your block of this person. It never withdraws a block they set.",
+      "report": "Report user",
+      "reason": "Reason",
+      "chooseReason": "Choose a reason",
+      "description": "Complaint description",
+      "placeholder": "Describe what happened and identify the relevant plant, if applicable.",
+      "reportHint": "Your description goes to the support team. It is not sent to the reported person.",
+      "reportInvalid": "Choose a reason and enter a description (10–2000 characters).",
+      "sendReport": "Send report",
+      "reasons": {
+        "sexual": "Nudity or sexual content",
+        "harassment": "Harassment or threats",
+        "violence": "Violence or offensive content",
+        "spam": "Spam or scam",
+        "other": "Other"
+      }
     }
   }
 }

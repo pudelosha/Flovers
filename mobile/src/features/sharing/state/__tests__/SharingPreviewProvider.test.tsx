@@ -3,6 +3,9 @@ import { AppState, Text } from "react-native";
 import { act, render } from "@testing-library/react-native";
 import { SharingPreviewProvider, useSharingPreview } from "../SharingPreviewProvider";
 import * as api from "../../../../api/services/sharing.service";
+import { clearPlantPhotoCache } from "../../../../api/services/plant-photos.service";
+
+jest.mock("../../../../api/services/plant-photos.service", () => ({ clearPlantPhotoCache: jest.fn() }));
 
 let mockSession = 1;
 let mockUser = { id: 1, email: "owner@example.test" };
@@ -94,6 +97,17 @@ it("does not let an older GET overwrite an accepted mutation", async () => {
   render(tree()); await load(); const old = deferred(); (api.fetchSharing as jest.Mock).mockReturnValueOnce(old.promise); let work: any;
   act(() => { work = context.refresh(); }); (api.updatePlantSharing as jest.Mock).mockResolvedValue(snapshot("1", [], 9));
   await act(async () => { await context.savePlantsSharing(updates); }); await act(async () => { old.resolve(snapshot()); await work; }); expect(context.versions["10"]).toBe(9); expect(context.shares).toEqual([]);
+});
+
+it("immediately revokes both sharing directions and cached photos without allowing an older GET to restore them", async () => {
+  render(tree()); await load(); act(() => context.openSharePlant(plant, "2"));
+  const old = deferred(); (api.fetchSharing as jest.Mock).mockReturnValueOnce(old.promise);
+  let work: any; act(() => { work = context.refresh(); });
+  act(() => context.revokeContactLocally("2"));
+  expect(context.contacts).toEqual([]); expect(context.shares).toEqual([]);
+  expect(context.shareDraft).toBeNull(); expect(clearPlantPhotoCache).toHaveBeenCalledTimes(1);
+  await act(async () => { old.resolve(snapshot()); await work; });
+  expect(context.shares).toEqual([]); expect(context.contacts).toEqual([]);
 });
 it("serializes repeated save taps", async () => {
   render(tree()); await load(); const pending = deferred(); (api.updatePlantSharing as jest.Mock).mockReturnValue(pending.promise); let work: any, result: any;

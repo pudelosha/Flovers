@@ -173,7 +173,10 @@
       "contactsInvitationCancelled": "Invito annullato.",
       "contactsContactUpdated": "Nome del contatto aggiornato.",
       "contactsContactDeleted": "Contatto eliminato.",
-      "sharingDeleted": "Condivisione rimossa per tutti i contatti."
+      "sharingDeleted": "Condivisione rimossa per tutti i contatti.",
+      "contactsUserBlocked": "Utente bloccato. Le condivisioni tra voi sono terminate.",
+      "contactsUserUnblocked": "Utente sbloccato.",
+      "contactsUserReported": "La tua segnalazione è stata ricevuta."
     },
     "errors": {
       "invalid": "Inserisci un indirizzo email o un ID Flovers valido.",
@@ -183,7 +186,8 @@
       "alreadyPending": "C'è già un invito in sospeso per questa persona.",
       "throttled": "Troppe richieste. Attendi un momento e riprova.",
       "unavailable": "Connessione non riuscita. Riprova.",
-      "alreadyRegistered": "Questa email è già registrata. Usa Aggiungi contatto."
+      "alreadyRegistered": "Questa email è già registrata. Usa Aggiungi contatto.",
+      "invitationUnavailable": "Impossibile inviare l’invito. Il tuo blocco è stato annullato, se presente. Anche l’altra persona deve consentire il contatto."
     },
     "access": {
       "sharedBy": "Condivisa da {{name}}",
@@ -210,6 +214,31 @@
       "alreadyRegistered": "Questa email è già registrata. Usa Aggiungi contatto.",
       "language": "Lingua dell’invito",
       "email": "Indirizzo email"
+    },
+    "safety": {
+      "block": "Blocca utente",
+      "blockTitle": "Bloccare questo utente?",
+      "blockBody": "Bloccare {{name}}? Il contatto e le condivisioni di piante saranno rimossi in entrambe le direzioni. Un nuovo invito annulla solo il tuo blocco.",
+      "blockedTitle": "Utenti bloccati",
+      "blockedEmpty": "Nessun utente bloccato",
+      "blockedHint": "Sbloccare non ripristina il contatto né le condivisioni. Puoi anche inviare un nuovo invito.",
+      "unblock": "Sblocca",
+      "inviteHint": "Un nuovo invito annulla il tuo blocco di questa persona, ma non quello che ha impostato lei.",
+      "report": "Segnala utente",
+      "reason": "Motivo",
+      "chooseReason": "Scegli un motivo",
+      "description": "Descrizione della segnalazione",
+      "placeholder": "Descrivi l’accaduto e indica la pianta interessata, se necessario.",
+      "reportHint": "La descrizione viene inviata all’assistenza, non alla persona segnalata.",
+      "reportInvalid": "Scegli un motivo e inserisci una descrizione (10–2000 caratteri).",
+      "sendReport": "Invia segnalazione",
+      "reasons": {
+        "sexual": "Nudità o contenuti sessuali",
+        "harassment": "Molestie o minacce",
+        "violence": "Violenza o contenuti offensivi",
+        "spam": "Spam o truffa",
+        "other": "Altro"
+      }
     }
   }
 }

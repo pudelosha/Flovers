@@ -173,7 +173,10 @@
       "contactsInvitationCancelled": "Undangan dibatalkan.",
       "contactsContactUpdated": "Nama kontak diperbarui.",
       "contactsContactDeleted": "Kontak dihapus.",
-      "sharingDeleted": "Berbagi dengan semua kontak telah dihentikan."
+      "sharingDeleted": "Berbagi dengan semua kontak telah dihentikan.",
+      "contactsUserBlocked": "Pengguna diblokir. Berbagi di antara Anda telah diakhiri.",
+      "contactsUserUnblocked": "Blokir pengguna dibuka.",
+      "contactsUserReported": "Laporan Anda telah diterima."
     },
     "errors": {
       "invalid": "Masukkan alamat email yang valid atau ID Flovers.",
@@ -183,7 +186,8 @@
       "alreadyPending": "Undangan untuk orang ini sudah menunggu keputusan.",
       "throttled": "Terlalu banyak permintaan. Tunggu sebentar dan coba lagi.",
       "unavailable": "Tidak dapat terhubung. Silakan coba lagi.",
-      "alreadyRegistered": "Email ini sudah terdaftar. Gunakan Tambah kontak."
+      "alreadyRegistered": "Email ini sudah terdaftar. Gunakan Tambah kontak.",
+      "invitationUnavailable": "Undangan tidak dapat dikirim. Blokir yang Anda pasang telah dicabut, jika ada. Orang tersebut juga harus mengizinkan kontak."
     },
     "access": {
       "sharedBy": "Dibagikan oleh {{name}}",
@@ -210,6 +214,31 @@
       "alreadyRegistered": "Email ini sudah terdaftar. Gunakan Tambah kontak.",
       "language": "Bahasa undangan",
       "email": "Alamat email"
+    },
+    "safety": {
+      "block": "Blokir pengguna",
+      "blockTitle": "Blokir pengguna ini?",
+      "blockBody": "Blokir {{name}}? Kontak dan berbagi tanaman akan dihapus dalam kedua arah. Undangan baru hanya mencabut blokir yang Anda pasang sendiri.",
+      "blockedTitle": "Pengguna diblokir",
+      "blockedEmpty": "Tidak ada pengguna diblokir",
+      "blockedHint": "Membuka blokir tidak memulihkan kontak atau berbagi tanaman. Anda juga dapat mengirim undangan baru.",
+      "unblock": "Buka blokir",
+      "inviteHint": "Undangan baru mencabut blokir Anda terhadap orang ini, bukan blokir yang dipasang olehnya.",
+      "report": "Laporkan pengguna",
+      "reason": "Alasan",
+      "chooseReason": "Pilih alasan",
+      "description": "Uraian keluhan",
+      "placeholder": "Jelaskan kejadiannya dan sebutkan tanaman terkait jika perlu.",
+      "reportHint": "Uraian dikirim ke tim dukungan, bukan kepada orang yang dilaporkan.",
+      "reportInvalid": "Pilih alasan dan masukkan uraian (10–2000 karakter).",
+      "sendReport": "Kirim laporan",
+      "reasons": {
+        "sexual": "Ketelanjangan atau konten seksual",
+        "harassment": "Pelecehan atau ancaman",
+        "violence": "Kekerasan atau konten menyinggung",
+        "spam": "Spam atau penipuan",
+        "other": "Lainnya"
+      }
     }
   }
 }

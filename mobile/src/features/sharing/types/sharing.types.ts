@@ -91,7 +91,8 @@ export type SharingToastKind =
   | "contactUpdated" | "contactDeleted" | "sharingSaved" | "sharingDeleted" | "accessRemoved"
   | "plantLeft" | "idCopied" | "copyFailed" | "previewReset"
   | "contactsInvitationAdded" | "contactsInvitationAccepted" | "contactsInvitationDeclined"
-  | "contactsInvitationCancelled" | "contactsContactUpdated" | "contactsContactDeleted";
+  | "contactsInvitationCancelled" | "contactsContactUpdated" | "contactsContactDeleted"
+  | "contactsUserBlocked" | "contactsUserUnblocked" | "contactsUserReported";
 
 export type SharingToastVariant = "default" | "success" | "error";
 

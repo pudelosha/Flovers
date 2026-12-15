@@ -3,22 +3,27 @@ from contextlib import contextmanager
 
 from django.contrib.auth import get_user_model
 from django.db import transaction
-from django.db.models import F, Q
+from django.db.models import Exists, F, OuterRef, Q
 from django.http import Http404
 from django.utils import timezone
 
-from contacts.models import Connection
+from contacts.models import Connection, UserBlock
 from plant_instances.models import PlantInstance
 from .models import PlantShare
 
 
 def active_shares(now=None):
-    return PlantShare.objects.filter(
+    blocked = UserBlock.objects.filter(
+        Q(blocker_id=OuterRef("plant__user_id"), blocked_id=OuterRef("recipient_id")) |
+        Q(blocker_id=OuterRef("recipient_id"), blocked_id=OuterRef("plant__user_id"))
+    )
+    return PlantShare.objects.annotate(_relationship_blocked=Exists(blocked)).filter(
         Q(expires_at__isnull=True) | Q(expires_at__gt=now or timezone.now()),
         Q(connection__user_low_id=F("plant__user_id"), connection__user_high_id=F("recipient_id")) |
         Q(connection__user_high_id=F("plant__user_id"), connection__user_low_id=F("recipient_id")),
         connection__status=Connection.Status.ACCEPTED,
         recipient__is_active=True, plant__user__is_active=True,
+        _relationship_blocked=False,
     )
 
 

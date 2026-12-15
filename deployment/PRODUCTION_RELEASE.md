@@ -221,9 +221,12 @@ use these files before approving the first hardened release.
   manually before recovery. Infrastructure is not stopped or deleted.
 - **Cleanup fails after readiness:** emit maintenance warning, keep healthy release.
 
-Owner chooses forward repair or rollback. Check the 14 migrations with no-op
-reverse handlers in [the migration safety assessment](../staging/README.md).
+Owner chooses forward repair or rollback. Check migrations with no-op reverse
+handlers in the staging `migration-risk-inventory.json` report described in
+[the migration safety assessment](../staging/README.md).
 Do not equate Django reversing migration state with restoring those records.
+`plant_definitions.0007_correct_indonesian_common_names` intentionally retains the
+three corrected labels on rollback instead of restoring known mistranslations.
 Keep writers stopped throughout recovery.
 
 If schema/data compatibility is explicitly demonstrated, construct a private

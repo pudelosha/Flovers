@@ -1,5 +1,6 @@
 import React from "react";
 import { act, fireEvent, render, waitFor } from "@testing-library/react-native";
+import { PermissionsAndroid, Platform } from "react-native";
 import { launchCamera, launchImageLibrary } from "react-native-image-picker";
 import JournalPhotoModal from "../JournalPhotoModal";
 import { createJournalPhoto, fetchJournalPhoto, fetchJournalPhotoAvailability, updateJournalPhoto } from "../../../../../api/services/journal-photos.service";
@@ -35,6 +36,7 @@ beforeEach(() => {
   create.mockResolvedValue(entry); update.mockResolvedValue(entry);
   (fetchJournalPhoto as jest.Mock).mockResolvedValue(entry);
 });
+afterEach(() => { jest.restoreAllMocks(); });
 async function open(extra: any = {}) {
   const onSaved = jest.fn(), onClose = jest.fn();
   const view = render(<JournalPhotoModal visible plantOptions={plants} onSaved={onSaved} onClose={onClose} {...extra} />);
@@ -47,6 +49,36 @@ async function pick(view: ReturnType<typeof render>) {
 async function save(view: ReturnType<typeof render>) {
   await act(async () => fireEvent.press(view.getByText("taskHistory.photo.save")));
 }
+
+it("selects and saves a journal photo without camera or broad gallery permission", async () => {
+  jest.replaceProperty(Platform, "OS", "android");
+  const request = jest.spyOn(PermissionsAndroid, "request").mockResolvedValue(PermissionsAndroid.RESULTS.DENIED);
+  const requestMultiple = jest.spyOn(PermissionsAndroid, "requestMultiple").mockResolvedValue({} as Awaited<ReturnType<typeof PermissionsAndroid.requestMultiple>>);
+  const { view, onSaved } = await open();
+
+  await pick(view);
+  expect(request).not.toHaveBeenCalled();
+  expect(requestMultiple).not.toHaveBeenCalled();
+  expect(view.getByTestId("journal-photo-preview").props.source.uri).toBe("file:///photo.jpg");
+  await save(view);
+  expect(create).toHaveBeenCalledWith("7", "file:///photo.jpg", expect.any(String), expect.any(Object));
+  expect(onSaved).toHaveBeenCalledTimes(1);
+});
+
+it("does not open the camera after permission denial and still permits a gallery selection", async () => {
+  jest.replaceProperty(Platform, "OS", "android");
+  const request = jest.spyOn(PermissionsAndroid, "request").mockResolvedValue(PermissionsAndroid.RESULTS.DENIED);
+  const { view } = await open();
+
+  await act(async () => fireEvent.press(view.getByText("taskHistory.photo.takePhoto")));
+  expect(request).toHaveBeenCalledWith(PermissionsAndroid.PERMISSIONS.CAMERA);
+  expect(launchCamera).not.toHaveBeenCalled();
+  expect(view.getByText("taskHistory.photo.cameraDenied")).toBeTruthy();
+
+  await pick(view);
+  expect(view.getByTestId("journal-photo-preview").props.source.uri).toBe("file:///photo.jpg");
+  expect(request).toHaveBeenCalledTimes(1);
+});
 
 it("keeps the form hidden until owner availability has loaded", async () => {
   let finish: any; available.mockReturnValueOnce(new Promise(resolve => { finish = resolve; }));

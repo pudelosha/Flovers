@@ -41,6 +41,19 @@ it("preserves data and emits no success toast for a failed mutation", async () =
   let result: any; await act(async () => { result = await context.removeContact("2"); });
   expect(result).toEqual({ ok: false, reason: "unavailable" }); expect(context.snapshot?.contacts).toHaveLength(1); expect(view.getByTestId("state").props.children).not.toContain("contactsContactDeleted");
 });
+
+it("keeps the server-confirmed own unblock even when the new invitation cannot be delivered", async () => {
+  (api.fetchContacts as jest.Mock).mockResolvedValueOnce({ ...snapshot("1", []), blockedContacts: [person("2")] });
+  const view = render(tree()); await waitFor(() => expect(context.loading).toBe(false));
+  (api.sendContactInvitation as jest.Mock).mockRejectedValue({ reason: "invitationUnavailable",
+    snapshot: { ...snapshot("1", []), blockedContacts: [] } });
+  let result: any;
+  await act(async () => { result = await context.inviteContact(person("2").floversId); });
+  expect(result.ok).toBe(false);
+  expect(context.snapshot?.blockedContacts).toEqual([]);
+  expect(context.snapshot?.contacts).toEqual([]);
+  expect(view.getByTestId("state").props.children).not.toContain("contactsInvitationAdded");
+});
 it("discards an old account response across login boundaries", async () => {
   const old = deferred(); (api.fetchContacts as jest.Mock).mockReturnValueOnce(old.promise).mockResolvedValueOnce(snapshot("9", ["8"]));
   const view = render(tree()); mockSession = 2; mockUser = { id: 9, email: "nine@example.test" }; view.rerender(tree());

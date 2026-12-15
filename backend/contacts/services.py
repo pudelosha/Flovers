@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import logging
 import uuid
+from dataclasses import dataclass
 
 from django.contrib.auth import get_user_model
 from django.core.exceptions import ValidationError
@@ -12,7 +13,7 @@ from django.db.models import F, Q
 from django.utils import timezone
 from rest_framework.exceptions import APIException
 
-from .models import Connection, EmailInvitation, InvitationEmailDelivery, InvitationRecipientLock
+from .models import Connection, EmailInvitation, InvitationEmailDelivery, InvitationRecipientLock, UserBlock
 
 User = get_user_model()
 logger = logging.getLogger(__name__)
@@ -43,7 +44,11 @@ def contact_identity(user, alias="", *, include_email=True):
 
 def contact_snapshot(user):
     contacts, invitations = [], []
-    rows = Connection.objects.filter(Q(user_low=user) | Q(user_high=user)).filter(
+    blocks = list(UserBlock.objects.filter(Q(blocker=user) | Q(blocked=user)).select_related("blocked"))
+    blocked_ids = {row.blocked_id if row.blocker_id == user.pk else row.blocker_id for row in blocks}
+    rows = Connection.objects.filter(Q(user_low=user) | Q(user_high=user)).exclude(
+        Q(user_low_id__in=blocked_ids) | Q(user_high_id__in=blocked_ids)
+    ).filter(
         user_low__is_active=True, user_high__is_active=True,
     ).select_related("user_low", "user_high").order_by("created_at", "pk")
     # One relationship query gives consistent membership and derived counts.
@@ -63,6 +68,8 @@ def contact_snapshot(user):
     incoming = sum(item["direction"] == "incoming" for item in invitations)
     return {
         "current_user": contact_identity(user), "contacts": contacts, "invitations": invitations,
+        "blocked_contacts": [contact_identity(row.blocked, row.display_name, include_email=False)
+                             for row in blocks if row.blocker_id == user.pk],
         "email_invitations": [{"id": str(row.pk), "email": row.email, "language": row.language,
                                "expires_at": row.expires_at.isoformat()}
             for row in EmailInvitation.objects.filter(sender=user, closed=False, expires_at__gt=timezone.now())],
@@ -109,12 +116,23 @@ def _lock_pair(actor_id, other_id):
     return low_id, high_id
 
 
+@dataclass(frozen=True)
+class InvitationNotDelivered:
+    snapshot: dict
+
+
 @transaction.atomic
 def invite_contact(actor, identifier):
     target = _resolve_identifier(identifier)
     if target.pk == actor.pk:
         raise ContactError("self", "You cannot invite yourself.")
     low, high = _lock_pair(actor.pk, target.pk)
+    # Explicitly inviting someone withdraws only the sender's own block.
+    UserBlock.objects.filter(blocker=actor, blocked=target).delete()
+    if UserBlock.objects.filter(blocker=target, blocked=actor).exists():
+        # Return normally so the deliberate unblock commits, including when both
+        # people blocked each other. A failed delivery never withdraws their block.
+        return InvitationNotDelivered(contact_snapshot(actor))
     existing = Connection.objects.filter(user_low_id=low, user_high_id=high).first()
     if existing:
         if existing.status == Connection.Status.ACCEPTED:
@@ -142,6 +160,11 @@ def accept_invitation(actor, invitation_id):
     _lock_pair(existing.user_low_id, existing.user_high_id)
     row = Connection.objects.select_for_update().filter(pk=existing.pk).first()
     if row is None:
+        raise _missing()
+    if UserBlock.objects.filter(
+        Q(blocker_id=existing.user_low_id, blocked_id=existing.user_high_id) |
+        Q(blocker_id=existing.user_high_id, blocked_id=existing.user_low_id)
+    ).exists():
         raise _missing()
     if row.status == Connection.Status.PENDING:
         row.status = Connection.Status.ACCEPTED
@@ -212,6 +235,9 @@ def claim_email_invitations(user):
         if invitation.sender_id not in active:
             continue
         low, high = sorted((user.pk, invitation.sender_id))
+        if UserBlock.objects.filter(Q(blocker_id=low, blocked_id=high) | Q(blocker_id=high, blocked_id=low)).exists():
+            EmailInvitation.objects.filter(pk=invitation.pk).update(closed=True)
+            continue
         row = EmailInvitation.objects.select_for_update().filter(pk=invitation.pk, closed=False,
                   expires_at__gt=timezone.now()).first()
         if row is None:

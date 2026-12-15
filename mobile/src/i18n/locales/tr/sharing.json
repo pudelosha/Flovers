@@ -173,7 +173,10 @@
       "contactsInvitationCancelled": "Davet iptal edildi.",
       "contactsContactUpdated": "Kişi adı güncellendi.",
       "contactsContactDeleted": "Kişi silindi.",
-      "sharingDeleted": "Tüm kişiler için paylaşım kaldırıldı."
+      "sharingDeleted": "Tüm kişiler için paylaşım kaldırıldı.",
+      "contactsUserBlocked": "Kullanıcı engellendi. Aranızdaki paylaşımlar sona erdi.",
+      "contactsUserUnblocked": "Kullanıcının engeli kaldırıldı.",
+      "contactsUserReported": "Şikâyetiniz alındı."
     },
     "errors": {
       "invalid": "Geçerli bir e-posta adresi veya Flovers kimliği girin.",
@@ -183,7 +186,8 @@
       "alreadyPending": "Bu kişi için bir davetiye zaten beklemede.",
       "throttled": "Çok fazla istek var. Biraz bekleyip tekrar deneyin.",
       "unavailable": "Bağlantı kurulamadı. Lütfen tekrar deneyin.",
-      "alreadyRegistered": "Bu e-posta adresi zaten kayıtlı. Bunun yerine Kişi ekle seçeneğini kullanın."
+      "alreadyRegistered": "Bu e-posta adresi zaten kayıtlı. Bunun yerine Kişi ekle seçeneğini kullanın.",
+      "invitationUnavailable": "Davet gönderilemedi. Koyduğunuz engel varsa kaldırıldı. Diğer kişinin de iletişime izin vermesi gerekir."
     },
     "access": {
       "sharedBy": "{{name}} tarafından paylaşıldı",
@@ -210,6 +214,31 @@
       "alreadyRegistered": "Bu e-posta adresi zaten kayıtlı. Bunun yerine Kişi ekle seçeneğini kullanın.",
       "language": "Davet dili",
       "email": "E-posta adresi"
+    },
+    "safety": {
+      "block": "Kullanıcıyı engelle",
+      "blockTitle": "Bu kullanıcı engellensin mi?",
+      "blockBody": "{{name}} engellensin mi? Kişi kaydı ve iki yönlü bitki paylaşımı kaldırılır. Yeni bir davet yalnızca sizin koyduğunuz engeli kaldırır.",
+      "blockedTitle": "Engellenen kullanıcılar",
+      "blockedEmpty": "Engellenen kullanıcı yok",
+      "blockedHint": "Engeli kaldırmak kişi kaydını veya paylaşımları geri getirmez. Yeni bir davet de gönderebilirsiniz.",
+      "unblock": "Engeli kaldır",
+      "inviteHint": "Yeni bir davet, bu kişiye koyduğunuz engeli kaldırır; onun koyduğu engeli kaldırmaz.",
+      "report": "Kullanıcıyı şikâyet et",
+      "reason": "Neden",
+      "chooseReason": "Bir neden seçin",
+      "description": "Şikâyet açıklaması",
+      "placeholder": "Ne olduğunu açıklayın ve gerekirse ilgili bitkiyi belirtin.",
+      "reportHint": "Açıklamanız destek ekibine gönderilir; şikâyet edilen kişiye gönderilmez.",
+      "reportInvalid": "Bir neden seçin ve açıklama girin (10–2000 karakter).",
+      "sendReport": "Şikâyeti gönder",
+      "reasons": {
+        "sexual": "Çıplaklık veya cinsel içerik",
+        "harassment": "Taciz veya tehdit",
+        "violence": "Şiddet veya rahatsız edici içerik",
+        "spam": "Spam veya dolandırıcılık",
+        "other": "Diğer"
+      }
     }
   }
 }

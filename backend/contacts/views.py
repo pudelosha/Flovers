@@ -4,8 +4,8 @@ from rest_framework.response import Response
 from rest_framework.throttling import AnonRateThrottle, UserRateThrottle
 from rest_framework.views import APIView
 
-from . import services
-from .serializers import ContactNameSerializer, InvitationSerializer, EmailInvitationSerializer
+from . import safety, services
+from .serializers import ContactNameSerializer, InvitationSerializer, EmailInvitationSerializer, UserReportSerializer
 
 
 class ActiveAccountPermission(BasePermission):
@@ -47,7 +47,12 @@ class InvitationCreateView(ContactsBaseView):
 
     def post(self, request):
         data = validated(InvitationSerializer, request.data)
-        return ok(services.invite_contact(request.user, data["identifier"]), "Invitation sent.", status.HTTP_201_CREATED)
+        result = services.invite_contact(request.user, data["identifier"])
+        if isinstance(result, services.InvitationNotDelivered):
+            return Response({"status": "error", "code": "invitationUnavailable",
+                "message": "Invitation could not be sent. Any block you set has been removed.",
+                "data": result.snapshot}, status=status.HTTP_409_CONFLICT)
+        return ok(result, "Invitation sent.", status.HTTP_201_CREATED)
 
 
 class InvitationAcceptView(ContactsBaseView):
@@ -79,3 +84,18 @@ class EmailInvitationCreateView(InvitationCreateView):
 class EmailInvitationCancelView(ContactsBaseView):
     def delete(self, request, invitation_id):
         return ok(services.cancel_email_invitation(request.user, invitation_id), "Invitation cancelled.")
+
+
+class UserBlockView(ContactsBaseView):
+    def post(self, request, user_id):
+        return ok(safety.block_user(request.user, user_id), "User blocked.")
+
+    def delete(self, request, user_id):
+        return ok(safety.unblock_user(request.user, user_id), "User unblocked.")
+
+
+class UserReportView(ContactsBaseView):
+    def post(self, request, user_id):
+        data = validated(UserReportSerializer, request.data)
+        report = safety.report_user(request.user, user_id, **data)
+        return ok({"id": str(report.pk), "status": "received"}, "Report received.", status.HTTP_201_CREATED)

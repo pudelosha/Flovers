@@ -24,6 +24,9 @@ export const SHARING_TOAST_MESSAGES: Record<SharingToastKind, string> = {
   contactsInvitationCancelled: "Invitation cancelled.",
   contactsContactUpdated: "Contact name updated.",
   contactsContactDeleted: "Contact deleted.",
+  contactsUserBlocked: "User blocked. Sharing between you has ended.",
+  contactsUserUnblocked: "User unblocked. Old contacts and sharing have not been restored.",
+  contactsUserReported: "Your report has been received.",
 };
 
 export default function SharingToastHost() {
