@@ -2,6 +2,6 @@
   "subject": "O código do seu dispositivo Flovers",
   "title": "O código do seu dispositivo está pronto",
   "intro_line1": "Envie para si o ZIP universal ESP32-C3, extraia-o e carregue o sketch completo por USB. Depois leia o QR da placa e emparelhe por BLE para configurar o Wi-Fi.",
-  "intro_line2": "Uma placa vazia precisa primeiro de uma identidade NVS local única, QR correspondente e registo da chave pública por um operador. O ZIP não contém chaves privadas; carregar apenas o sketch não cria uma identidade.",
-  "label_hint": "Se a etiqueta original estiver disponível, o ZIP inclui device-qr.png para imprimir. Mantenha o ZIP privado: o QR contém o segredo de configuração BLE. Caso contrário, leia DEVICE_LABEL.txt; não é gerada outra identidade."
+  "intro_line2": "Para uma placa DIY, o ZIP já contém a identidade, chave e QR deste dispositivo. Carregue o sketch completo por USB; a primeira inicialização configura a NVS. Não é necessário um registo separado. Introduza o Wi-Fi durante o emparelhamento BLE. As placas de fábrica mantêm a sua identidade.",
+  "label_hint": "O ZIP DIY inclui device-qr.png para imprimir e uma identidade privada da placa no sketch. Use-o apenas numa placa e mantenha todo o ZIP privado. As placas de fábrica recebem o QR original quando disponível; consulte DEVICE_LABEL.txt."
 }

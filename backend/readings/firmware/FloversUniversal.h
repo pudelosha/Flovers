@@ -100,6 +100,9 @@ inline bool applyBinding(const String& raw) {
     if (deserializeJson(json, raw) || json["hardware_id"] != factoryId || !json["device_id"].is<int>() || json["device_id"].as<int>() <= 0 ||
             !json["device_key"].is<const char*>() || !json["device_token"].is<const char*>()) return false;
     String key = json["device_key"].as<String>(), token = json["device_token"].as<String>();
+#ifdef FLOVERS_PERSONALIZED_DEVICE_ID
+    if (json["device_id"].as<int>() != FLOVERS_PERSONALIZED_DEVICE_ID || key != FLOVERS_PERSONALIZED_DEVICE_KEY) return false;
+#endif
     if (!key.length() || key.length() > 16 || token.length() != 64) return false;
     for (size_t i = 0; i < key.length(); ++i) if (!isalnum(key[i])) return false;
     for (size_t i = 0; i < token.length(); ++i) if (!isalnum(token[i]) && token[i] != '_' && token[i] != '-') return false;
@@ -176,6 +179,9 @@ inline String signClaim(JsonVariantConst command) {
             !proof["device_id"].is<int>() || proof["device_id"].as<int>() <= 0 ||
             !proof["generation"].is<uint32_t>() || !proof["challenge"].is<const char*>() ||
             proof["challenge"].as<String>().length() != 43 || !hexSeed(factorySeed, seed)) return "";
+#ifdef FLOVERS_PERSONALIZED_DEVICE_ID
+    if (proof["device_id"].as<int>() != FLOVERS_PERSONALIZED_DEVICE_ID) { memset(seed, 0, sizeof(seed)); return ""; }
+#endif
     Ed25519::derivePublicKey(publicKey, seed);
     Ed25519::sign(signature, seed, publicKey, decoded, size);
     memset(seed, 0, sizeof(seed));
@@ -305,6 +311,19 @@ inline bool ready() { return factoryValid && bindingValid && configurationApplie
 
 inline void begin() {
     WiFi.persistent(false); WiFi.setAutoReconnect(false); WiFi.STA.begin(false); esp_wifi_set_storage(WIFI_STORAGE_RAM);
+#ifdef FLOVERS_PERSONALIZED_DEVICE_ID
+    // Personalized email delivery bootstraps a blank identity once, without an
+    // NVS erase, factory utility or changes to network/binding/pump safety records.
+    Preferences storage;
+    if (!initializeIdentity(storage, String(FLOVERS_PERSONALIZED_IDENTITY), []() {
+            Preferences readback;
+            if (!readback.begin("flovers-factory", true)) return false;
+            String stored = readback.getString("identity", ""); readback.end();
+            return stored == FLOVERS_PERSONALIZED_IDENTITY;
+        })) {
+        state = "personalization-conflict-or-storage-error"; return;
+    }
+#endif
     factoryValid = loadFactory();
     if (!factoryValid) { state = "factory-identity-required"; return; }
     commands = xQueueCreate(1, sizeof(Command));

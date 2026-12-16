@@ -91,6 +91,8 @@ def start_pairing(user, device_id, hardware_id, replaces_hardware_id=""):
         physical = PhysicalDevice.objects.select_for_update().get(hardware_id=hardware_id, disabled=False)
     except PhysicalDevice.DoesNotExist:
         raise NotFound()
+    if physical.identity_source == "diy" and physical.personalization_device_id != device.pk:
+        raise NotFound()  # A leaked personal QR cannot claim another owner's device entry.
     if not physical.bootstrap_public_key or not physical.provisioning_pop_digest or (
             physical.manufacturing_batch_id and physical.manufacturing_status != "ready"):
         raise Conflict("Hardware is not ready for pairing.")
@@ -140,6 +142,7 @@ def complete_pairing(session_id, claim, signature):
             not session.user.is_active or device.user_id != session.user_id or
             device.plant.user_id != session.user_id or not device.is_active or physical.disabled or
             not physical.bootstrap_public_key or not physical.provisioning_pop_digest or
+            (physical.identity_source == "diy" and physical.personalization_device_id != device.pk) or
             (physical.manufacturing_batch_id and physical.manufacturing_status != "ready") or
             physical.logical_device_id is not None or physical.binding_generation != session.binding_generation or
             not secrets.compare_digest(session.claim_digest, digest(claim))):

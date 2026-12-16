@@ -2,6 +2,6 @@
   "subject": "Ihr Flovers-Gerätecode",
   "title": "Ihr Gerätecode ist bereit",
   "intro_line1": "Sende dir das universelle ESP32-C3-ZIP per E-Mail, entpacke es und lade den vollständigen Sketch über USB hoch. Scanne dann den Platinen-QR und kopple über BLE, um WLAN einzurichten.",
-  "intro_line2": "Eine leere Platine benötigt zuerst eine eindeutige lokale NVS-Identität, einen passenden QR und die Registrierung des öffentlichen Schlüssels durch einen Betreiber. Das ZIP enthält keine privaten Platinenschlüssel; der Sketch allein erstellt keine Identität.",
-  "label_hint": "Wenn das Originaletikett verfügbar ist, enthält das ZIP auch device-qr.png zum Drucken. Halte das ZIP privat: Der QR enthält das BLE-Einrichtungsgeheimnis. Fehlt es, lies DEVICE_LABEL.txt; es wird keine Ersatzidentität erzeugt."
+  "intro_line2": "Für eine DIY-Platine enthält die ZIP bereits Identität, Schlüssel und QR-Code dieses Geräts. Lade den vollständigen Sketch per USB hoch; beim ersten Start wird NVS initialisiert. Eine separate Registrierung ist nicht nötig. WLAN wird beim BLE-Koppeln eingerichtet. Werksplatinen behalten ihre Identität.",
+  "label_hint": "Die DIY-ZIP enthält device-qr.png zum Drucken und eine private Platinenidentität im Sketch. Verwende sie nur für eine Platine und halte die gesamte ZIP privat. Werksplatinen erhalten ihren ursprünglichen QR-Code, falls verfügbar; siehe DEVICE_LABEL.txt."
 }

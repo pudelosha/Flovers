@@ -100,10 +100,10 @@
         "heading": "Les détails d’un appareil",
         "body": [
           "Envoyez-vous le ZIP universel ESP32-C3, extrayez-le et téléversez le sketch complet par USB. Scannez ensuite le QR de la carte et associez-la par BLE pour configurer le Wi-Fi.",
-          "Une carte vierge nécessite une identité NVS locale unique, un QR correspondant et l'enregistrement de sa clé publique par un opérateur. Le ZIP ne contient aucune clé privée de carte ; téléverser le sketch ne crée pas d'identité.",
+          "Pour une carte DIY, le ZIP contient déjà l'identité, la clé et le QR de cet appareil. Téléversez le sketch complet par USB ; le premier démarrage initialise NVS. Aucune inscription séparée n'est nécessaire. Configurez le Wi-Fi lors de l'appairage BLE. Les cartes d'usine conservent leur identité.",
           "Enregistrez capteurs, intervalle et réglages de pompe dans Configuration de l'appareil. Une carte associée en ligne les synchronise sans nouveau téléversement ; les changements hors ligne restent en attente.",
-          "Les anciens sketches restent pris en charge sans recevoir automatiquement BLE ou la configuration à distance. Passez au firmware universel après la préparation initiale de l'identité. N'effacez pas NVS lors d'une mise à jour normale.",
-          "Si l'étiquette originale est disponible, le ZIP contient aussi device-qr.png à imprimer. Gardez le ZIP privé : le QR contient le secret de configuration BLE. Sinon, lisez DEVICE_LABEL.txt ; aucune identité de remplacement n'est créée. Le QR d'association original est conservé chiffré pour les futurs ZIP et réimpressions. Gardez les ZIP reçus par e-mail et les étiquettes imprimées privés."
+          "Les anciens sketches DIY restent compatibles. Pour ajouter BLE et les réglages à distance, demandez le ZIP personnalisé de cet appareil et téléversez-le par USB. N'effacez jamais NVS lors d'une mise à jour normale.",
+          "Le ZIP DIY inclut device-qr.png à imprimer et une identité privée de la carte dans le sketch. Utilisez-le pour une seule carte et gardez tout le ZIP privé. Les cartes d'usine reçoivent leur QR d'origine si disponible ; voir DEVICE_LABEL.txt. Le QR d'association original est conservé chiffré pour les futurs ZIP et réimpressions. Gardez les ZIP reçus par e-mail et les étiquettes imprimées privés."
         ]
       },
       {
@@ -186,10 +186,10 @@
         "heading": "Le code Arduino ou ESP généré",
         "body": [
           "Envoyez-vous le ZIP universel ESP32-C3, extrayez-le et téléversez le sketch complet par USB. Scannez ensuite le QR de la carte et associez-la par BLE pour configurer le Wi-Fi.",
-          "Une carte vierge nécessite une identité NVS locale unique, un QR correspondant et l'enregistrement de sa clé publique par un opérateur. Le ZIP ne contient aucune clé privée de carte ; téléverser le sketch ne crée pas d'identité.",
+          "Pour une carte DIY, le ZIP contient déjà l'identité, la clé et le QR de cet appareil. Téléversez le sketch complet par USB ; le premier démarrage initialise NVS. Aucune inscription séparée n'est nécessaire. Configurez le Wi-Fi lors de l'appairage BLE. Les cartes d'usine conservent leur identité.",
           "Enregistrez capteurs, intervalle et réglages de pompe dans Configuration de l'appareil. Une carte associée en ligne les synchronise sans nouveau téléversement ; les changements hors ligne restent en attente.",
           "Durée de pompe : 1–300 secondes, 20 par défaut. La durée automatique vient des réglages de l'appareil ; chaque arrosage programmé peut avoir sa propre durée.",
-          "Les anciens sketches restent pris en charge sans recevoir automatiquement BLE ou la configuration à distance. Passez au firmware universel après la préparation initiale de l'identité. N'effacez pas NVS lors d'une mise à jour normale."
+          "Les anciens sketches DIY restent compatibles. Pour ajouter BLE et les réglages à distance, demandez le ZIP personnalisé de cet appareil et téléversez-le par USB. N'effacez jamais NVS lors d'une mise à jour normale."
         ]
       },
       {

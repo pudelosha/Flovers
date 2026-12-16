@@ -6,18 +6,24 @@ Email code and the owner-only POST `devices/{id}/code.txt/` endpoint deliver
 `flovers-universal-esp32c3.zip` (application/zip), built by
 `backend/readings/firmware_bundle.py`. Despite the retained legacy route name,
 this is a complete multi-file sketch, not plain text. Both delivery methods use
-identical deterministic bytes for the same board and retained label. There is one pump-capable source for all users;
+identical deterministic bytes for the same board and retained label. Unpaired DIY
+tiles additionally receive a private FloversPersonalization.h with their reserved
+identity, ID/key and matching QR. First boot initializes missing factory NVS; no
+operator enrollment is needed. See [personalized DIY delivery](../docs/devices/PERSONALIZED_DIY_FIRMWARE.md).
+There is one shared pump-capable implementation for all users;
 `pump_included` and automatic watering remain backend-controlled and fail closed.
-No account secrets, logical device IDs, Wi-Fi credentials, seed or PoP are embedded
-in the firmware source. An owner ZIP may additionally contain device-qr.png with
+Generic factory firmware contains no account secrets, logical device IDs, Wi-Fi
+credentials, seed or PoP. A personalized DIY header contains its signing seed,
+PoP and ID/key, never an account secret, Wi-Fi password or active device token.
+An owner ZIP may additionally contain device-qr.png with
 the original BLE PoP; treat that ZIP as private possession material.
 The existing legacy generator and protocol tests remain for installed-client
 compatibility, but no app endpoint generates the old hardcoded sketch.
 
 Extract and follow UPLOAD.md. Already provisioned boards keep their NVS identity.
-Blank/legacy boards require the existing offline identity/NVS/QR workflow and
-operator public-key enrollment before BLE pairing; email does not fabricate or
-send private identities. The original factory custody boundaries remain unchanged.
+Blank/legacy DIY boards can use their tile's personalized ZIP. Batch boards retain
+the offline identity/NVS/QR workflow and operator public-key enrollment; factory
+keys are never generated or sent by the email service.
 There is no automatic firmware OTA update or implicit factory reset. Verify the
 partition map before changing partition schemes; never overwrite persistent pump
 receipts/cooldown as part of an ordinary firmware upgrade.
@@ -63,7 +69,8 @@ verification receipts. Private factory identities stay off the VPS.
 
 ## Unique factory records
 
-An empty universal board refuses operation without its unique factory NVS identity.
+An empty generic universal board refuses operation without its unique factory NVS
+identity. A personalized DIY build first initializes only its own reserved identity.
 The binary contains no customer Wi-Fi password, account secret, bootstrap seed or
 device token. `factory/create_identity.py --output <new-directory-outside-git>`
 generates a random Ed25519 seed and independent 256-bit BLE PoP, private factory

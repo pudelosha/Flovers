@@ -38,7 +38,7 @@ def send_device_code_email(*, user, device, bundle: bytes) -> bool:
     intro_line2 = t(
         "readings.device_code.intro_line2",
         lang=lang,
-        default="Extract the attached ZIP and follow UPLOAD.md. Upload by USB, then pair using the board QR and BLE. Blank boards require one-time identity provisioning.",
+        default="The DIY ZIP contains this device's identity, key and QR. Upload the complete sketch by USB; first boot initializes NVS. Then pair via BLE to enter Wi-Fi. No separate registration is needed.",
     )
 
     return send_templated_email(

@@ -6,6 +6,22 @@ from urllib.parse import urlsplit
 from . import codegen as core
 
 
+def personalize_firmware(files: dict[str, str], identity: dict) -> dict[str, str]:
+    """Use the shared runtime with an owner-specific, first-boot-only NVS seed."""
+    result = dict(files)
+    encoded = json.dumps(identity, sort_keys=True, separators=(",", ":"))
+    result["FloversPersonalization.h"] = (
+        "#pragma once\n// PRIVATE: initialize one DIY board only. Do not publish this sketch.\n"
+        f"#define FLOVERS_PERSONALIZED_DEVICE_ID {int(identity['device_id'])}\n"
+        f"#define FLOVERS_PERSONALIZED_DEVICE_KEY {json.dumps(identity['device_key'])}\n"
+        f"#define FLOVERS_PERSONALIZED_IDENTITY {json.dumps(encoded)}\n"
+    )
+    result["flovers_universal.ino"] = result["flovers_universal.ino"].replace(
+        '#include "FloversUniversal.h"', '#include "FloversPersonalization.h"\n#include "FloversUniversal.h"',
+    )
+    return result
+
+
 def generate_universal_firmware(*, base_url: str, pump_included: bool = False, tls_ca_cert: str | None = None) -> dict[str, str]:
     base = base_url.rstrip("/")
     parsed = urlsplit(base)

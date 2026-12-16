@@ -610,7 +610,7 @@ digitalWrite(PUMP_PIN, LOW);`,
 
               <CodeBlock
                 label={t("generatedFirmware.codeLabel")}
-                text={"flovers-universal-esp32c3.zip\n  flovers_universal/\n    flovers_universal.ino\n    FloversUniversal.h\n    FloversValidation.h\n  UPLOAD.md\n  build.json"}
+                text={"flovers-universal-esp32c3.zip\n  flovers_universal/\n    flovers_universal.ino\n    FloversUniversal.h\n    FloversValidation.h\n    FloversPersonalization.h (DIY)\n  device-qr.png\n  UPLOAD.md\n  build.json"}
               />
             </section>
 

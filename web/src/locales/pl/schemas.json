@@ -28,7 +28,7 @@
       "potwierdza zakończenie podlewania"
     ],
     "defaultTiming": "Odczyty: co 1–1440 minut, domyślnie 60. Płytka online sprawdza ręczne podlewanie i konfigurację mniej więcej co minutę. BLE jest dostępne przez około pięć minut po włączeniu.",
-    "adjustmentNote": "Nowa płytka wymaga unikalnej lokalnej tożsamości NVS, zgodnego QR i rejestracji klucza publicznego przez operatora. ZIP nie zawiera prywatnych kluczy płytki; samo wgranie szkicu nie tworzy tożsamości. Zapisz czujniki, odstęp odczytów i ustawienia pompy w Konfiguracji urządzenia. Sparowana płytka online synchronizuje je bez ponownego wgrywania kodu; zmiany offline pozostają oczekujące."
+    "adjustmentNote": "Dla płytki DIY ZIP zawiera już tożsamość tego urządzenia, klucz i kod QR. Wgraj cały szkic przez USB; pierwsze uruchomienie zapisze tożsamość w NVS. Osobna rejestracja nie jest potrzebna. Dane Wi-Fi podasz podczas parowania BLE. Płytki fabryczne zachowują swoją tożsamość. Zapisz czujniki, odstęp odczytów i ustawienia pompy w Konfiguracji urządzenia. Sparowana płytka online synchronizuje je bez ponownego wgrywania kodu; zmiany offline pozostają oczekujące."
   },
   "endpoints": {
     "title": "Adresy API",
@@ -127,10 +127,10 @@
     "title": "ESP32-C3 / BLE / USB",
     "desc": [
       "Wyślij sobie ZIP z uniwersalnym kodem ESP32-C3, rozpakuj i wgraj cały szkic przez USB. Następnie zeskanuj QR płytki i sparuj ją przez BLE, aby ustawić Wi-Fi.",
-      "Nowa płytka wymaga unikalnej lokalnej tożsamości NVS, zgodnego QR i rejestracji klucza publicznego przez operatora. ZIP nie zawiera prywatnych kluczy płytki; samo wgranie szkicu nie tworzy tożsamości.",
+      "Dla płytki DIY ZIP zawiera już tożsamość tego urządzenia, klucz i kod QR. Wgraj cały szkic przez USB; pierwsze uruchomienie zapisze tożsamość w NVS. Osobna rejestracja nie jest potrzebna. Dane Wi-Fi podasz podczas parowania BLE. Płytki fabryczne zachowują swoją tożsamość.",
       "Zapisz czujniki, odstęp odczytów i ustawienia pompy w Konfiguracji urządzenia. Sparowana płytka online synchronizuje je bez ponownego wgrywania kodu; zmiany offline pozostają oczekujące.",
-      "Dotychczasowe szkice nadal działają, lecz nie otrzymują automatycznie BLE ani zdalnej konfiguracji. Przejdź na uniwersalny kod po jednorazowym przygotowaniu tożsamości. Nie kasuj NVS przy zwykłej aktualizacji.",
-      "Gdy oryginalna etykieta urządzenia jest dostępna, ZIP zawiera też device-qr.png do wydruku. Chroń ZIP: QR zawiera sekret konfiguracji BLE. Gdy etykiety brakuje, przeczytaj DEVICE_LABEL.txt; nowa tożsamość nie jest generowana. Oryginalny QR parowania jest przechowywany w postaci zaszyfrowanej do przyszłych plików ZIP i ponownych wydruków. Chroń ZIP-y z poczty i wydrukowane etykiety."
+      "Starsze szkice DIY nadal działają. Aby dodać BLE i zdalne ustawienia, zamów spersonalizowany ZIP dla tego urządzenia i wgraj go przez USB. Nigdy nie kasuj NVS podczas zwykłej aktualizacji.",
+      "ZIP dla DIY zawiera plik device-qr.png do wydruku oraz prywatną tożsamość płytki w szkicu. Użyj go tylko dla jednej płytki i chroń cały ZIP. Dla płytek fabrycznych dołączamy oryginalny QR, jeśli jest dostępny; sprawdź DEVICE_LABEL.txt. Oryginalny QR parowania jest przechowywany w postaci zaszyfrowanej do przyszłych plików ZIP i ponownych wydruków. Chroń ZIP-y z poczty i wydrukowane etykiety."
     ],
     "adjustIntro": "Czas pracy pompy: 1–300 sekund, domyślnie 20. Podlewanie automatyczne używa ustawień urządzenia; każde zaplanowane podlewanie może mieć własny czas. Zapisz czujniki, odstęp odczytów i ustawienia pompy w Konfiguracji urządzenia. Sparowana płytka online synchronizuje je bez ponownego wgrywania kodu; zmiany offline pozostają oczekujące.",
     "adjustItems": [

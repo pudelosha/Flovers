@@ -15,7 +15,7 @@ from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
 import pytest
 
 from readings import codegen
-from readings.universal_codegen import generate_universal_firmware
+from readings.universal_codegen import generate_universal_firmware, personalize_firmware
 
 
 @pytest.mark.parametrize("pump", [False, True])
@@ -180,14 +180,20 @@ def test_factory_records_have_unique_keys_and_only_public_enrollment(tmp_path):
 
 
 @pytest.mark.firmware_compile
-@pytest.mark.parametrize("pump", [False, True], ids=["sensors-only", "with-pump"])
-def test_universal_sketch_compiles_for_esp32c3(tmp_path, pump):
+@pytest.mark.parametrize("pump,personalized", [(False, False), (True, False), (True, True)],
+                         ids=["sensors-only", "with-pump", "personalized-diy"])
+def test_universal_sketch_compiles_for_esp32c3(tmp_path, pump, personalized):
     cli = os.environ.get("FLOVERS_TEST_ARDUINO_CLI")
     if not cli: pytest.fail("Universal compilation requires the pinned Arduino CLI")
-    variant = "universal-pump" if pump else "universal-sensors"
+    variant = "personalized-diy" if personalized else ("universal-pump" if pump else "universal-sensors")
     artifacts = Path(os.environ.get("FLOVERS_TEST_ARDUINO_ARTIFACTS", str(tmp_path))) / variant
     sketch = artifacts / "flovers_universal"; sketch.mkdir(parents=True, exist_ok=True)
-    for name, contents in generate_universal_firmware(base_url="https://api.example.com", pump_included=pump).items():
+    files = generate_universal_firmware(base_url="https://api.example.com", pump_included=pump)
+    if personalized:
+        files = personalize_firmware(files, {"hardware_id": "DIY-SYNTHETIC_0001", "seed": "12" * 32,
+            "pop": "synthetic-proof-of-possession-for-compile-test", "hardware_profile": "esp32-c3-flovers-v1",
+            "hardware_revision": "1", "device_id": 1, "device_key": "TEST0001"})
+    for name, contents in files.items():
         (sketch / name).write_text(contents, encoding="utf-8")
     command = [cli]
     if os.environ.get("FLOVERS_TEST_ARDUINO_CONFIG"): command += ["--config-file", os.environ["FLOVERS_TEST_ARDUINO_CONFIG"]]

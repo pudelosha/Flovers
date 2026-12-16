@@ -6,6 +6,11 @@ or enable watering. A real factory run is an explicit local operator operation.
 
 ## Boundaries and identity custody
 
+These are FACTORY custody boundaries. Owner-requested DIY ZIPs use a separate
+[personalized delivery](PERSONALIZED_DIY_FIRMWARE.md) path with an encrypted,
+owner-scoped initialization record. It does not import/change factory secrets,
+batches, station manifests or readiness requirements.
+
 The backend allocates inventory and stores public enrollment keys, PoP SHA-256 digests,
 serial numbers, batch information and public verification receipts. The public inventory/enrollment operations never accept
 bootstrap private keys, raw PoPs, QR payloads or NVS images. A separate owner-label

@@ -100,10 +100,10 @@
         "heading": "Detail perangkat",
         "body": [
           "Kirim ZIP universal ESP32-C3 ke email Anda, ekstrak, lalu unggah seluruh sketch melalui USB. Pindai QR papan dan pasangkan melalui BLE untuk mengatur Wi-Fi.",
-          "Papan kosong memerlukan identitas NVS lokal yang unik, QR yang sesuai, dan pendaftaran kunci publik oleh operator. ZIP tidak berisi kunci pribadi papan; mengunggah sketch saja tidak membuat identitas.",
+          "Untuk papan DIY, ZIP sudah berisi identitas, kunci, dan QR perangkat ini. Unggah seluruh sketsa melalui USB; saat pertama menyala, NVS diinisialisasi. Tidak perlu pendaftaran terpisah. Masukkan Wi-Fi saat penyandingan BLE. Papan pabrik tetap memakai identitasnya.",
           "Simpan sensor, interval pembacaan, dan pengaturan pompa di Pengaturan perangkat. Papan terpasang yang online menyinkronkan tanpa unggah ulang; perubahan offline tetap menunggu.",
-          "Sketch lama tetap didukung tetapi tidak otomatis mendapat BLE atau konfigurasi jarak jauh. Beralihlah ke firmware universal setelah penyiapan identitas satu kali. Jangan hapus NVS saat pembaruan biasa.",
-          "Jika label asli tersedia, ZIP juga berisi device-qr.png untuk dicetak. Jaga ZIP tetap pribadi: QR memuat rahasia penyiapan BLE. Jika tidak ada, baca DEVICE_LABEL.txt; identitas pengganti tidak dibuat. QR pemasangan asli disimpan terenkripsi untuk ZIP dan cetak ulang berikutnya. Jaga kerahasiaan ZIP dari email dan label cetak."
+          "Sketsa DIY lama tetap didukung. Untuk menambahkan BLE dan pengaturan jarak jauh, minta ZIP khusus perangkat ini lalu unggah melalui USB. Jangan pernah menghapus NVS saat pembaruan biasa.",
+          "ZIP DIY menyertakan device-qr.png untuk dicetak dan identitas pribadi papan dalam sketsa. Gunakan hanya untuk satu papan dan jaga kerahasiaan seluruh ZIP. Papan pabrik mendapat QR aslinya jika tersedia; lihat DEVICE_LABEL.txt. QR pemasangan asli disimpan terenkripsi untuk ZIP dan cetak ulang berikutnya. Jaga kerahasiaan ZIP dari email dan label cetak."
         ]
       },
       {
@@ -186,10 +186,10 @@
         "heading": "Menghasilkan kode Arduino atau ESP",
         "body": [
           "Kirim ZIP universal ESP32-C3 ke email Anda, ekstrak, lalu unggah seluruh sketch melalui USB. Pindai QR papan dan pasangkan melalui BLE untuk mengatur Wi-Fi.",
-          "Papan kosong memerlukan identitas NVS lokal yang unik, QR yang sesuai, dan pendaftaran kunci publik oleh operator. ZIP tidak berisi kunci pribadi papan; mengunggah sketch saja tidak membuat identitas.",
+          "Untuk papan DIY, ZIP sudah berisi identitas, kunci, dan QR perangkat ini. Unggah seluruh sketsa melalui USB; saat pertama menyala, NVS diinisialisasi. Tidak perlu pendaftaran terpisah. Masukkan Wi-Fi saat penyandingan BLE. Papan pabrik tetap memakai identitasnya.",
           "Simpan sensor, interval pembacaan, dan pengaturan pompa di Pengaturan perangkat. Papan terpasang yang online menyinkronkan tanpa unggah ulang; perubahan offline tetap menunggu.",
           "Durasi pompa: 1–300 detik, bawaan 20. Durasi otomatis berasal dari pengaturan perangkat; setiap penyiraman terjadwal dapat memakai durasi sendiri.",
-          "Sketch lama tetap didukung tetapi tidak otomatis mendapat BLE atau konfigurasi jarak jauh. Beralihlah ke firmware universal setelah penyiapan identitas satu kali. Jangan hapus NVS saat pembaruan biasa."
+          "Sketsa DIY lama tetap didukung. Untuk menambahkan BLE dan pengaturan jarak jauh, minta ZIP khusus perangkat ini lalu unggah melalui USB. Jangan pernah menghapus NVS saat pembaruan biasa."
         ]
       },
       {

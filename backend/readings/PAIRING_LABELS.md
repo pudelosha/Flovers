@@ -1,6 +1,11 @@
 # Owner pairing-label reprints
 
-Universal code is identical for every device; an optional device-qr.png inside
+The shared universal runtime has an optional private initialization header for
+DIY email requests; see docs/devices/PERSONALIZED_DIY_FIRMWARE.md. The boundaries
+below describe ORIGINAL FACTORY LABEL retention; factory signing seeds remain
+offline. DIY personalization is a separate, explicitly owner-scoped encrypted record.
+
+For factory boards, an optional device-qr.png inside
 the owner ZIP is specific to its currently bound board. This changes the previous
 public-only storage boundary for BLE LABEL material only. Private Ed25519 signing
 seeds, NVS images, Wi-Fi passwords and backend device tokens are never imported.
@@ -39,7 +44,8 @@ or the board's private-key signature. Treat PNGs, ZIPs and printed labels as pri
 If no original label exists, DEVICE_LABEL.txt explains recovery; no misleading QR
 is created. A corrupt or undecryptable retained record fails closed with HTTP 503.
 Existing boards need their original QR re-scanned during setup or explicitly
-imported. A blank board still needs initial offline identity/NVS/QR provisioning.
+imported. A blank FACTORY board still needs offline identity/NVS/QR provisioning;
+an owner-requested personalized DIY ZIP initializes its identity on first boot.
 
 Migration readings.0013 adds the optional encrypted column; it invents no QR data
 and performs no hardware operation. Deploy it before the updated mobile app.
