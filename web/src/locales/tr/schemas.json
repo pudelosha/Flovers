@@ -29,7 +29,7 @@
       "Sulamanın tamamlandığını arka uca bildirin"
     ],
     "defaultTiming": "Okumalar: 1–1440 dakikada bir, varsayılan 60. Çevrimiçi kart manuel sulamayı ve ayarları yaklaşık her dakika kontrol eder. BLE kurulumu açılıştan sonra yaklaşık beş dakika kullanılabilir.",
-    "adjustmentNote": "Boş bir kart önce benzersiz yerel NVS kimliği, eşleşen QR ve operatör tarafından açık anahtar kaydı gerektirir. ZIP özel kart anahtarlarını içermez; yalnızca taslak yüklemek kimlik oluşturmaz. Cihaz kurulumunda sensörleri, okuma aralığını ve pompa ayarlarını kaydedin. Çevrimiçi eşleşmiş kart yeniden yükleme olmadan eşitler; çevrimdışı değişiklikler bekler."
+    "adjustmentNote": "DIY kart için ZIP, bu cihazın kimliğini, anahtarını ve QR kodunu zaten içerir. Tam taslağı USB ile yükleyin; ilk açılış NVS'yi başlatır. Ayrı kayıt gerekmez. Wi-Fi bilgilerini BLE eşleştirmesi sırasında girin. Fabrika kartları mevcut kimliklerini korur. Cihaz kurulumunda sensörleri, okuma aralığını ve pompa ayarlarını kaydedin. Çevrimiçi eşleşmiş kart yeniden yükleme olmadan eşitler; çevrimdışı değişiklikler bekler."
   },
   "endpoints": {
     "title": "API uç noktaları",
@@ -128,10 +128,10 @@
     "title": "ESP32-C3 / BLE / USB",
     "desc": [
       "Evrensel ESP32-C3 ZIP dosyasını kendinize e-postalayın, çıkarın ve tüm taslağı USB ile yükleyin. Ardından kartın QR kodunu tarayıp Wi-Fi ayarı için BLE ile eşleştirin.",
-      "Boş bir kart önce benzersiz yerel NVS kimliği, eşleşen QR ve operatör tarafından açık anahtar kaydı gerektirir. ZIP özel kart anahtarlarını içermez; yalnızca taslak yüklemek kimlik oluşturmaz.",
+      "DIY kart için ZIP, bu cihazın kimliğini, anahtarını ve QR kodunu zaten içerir. Tam taslağı USB ile yükleyin; ilk açılış NVS'yi başlatır. Ayrı kayıt gerekmez. Wi-Fi bilgilerini BLE eşleştirmesi sırasında girin. Fabrika kartları mevcut kimliklerini korur.",
       "Cihaz kurulumunda sensörleri, okuma aralığını ve pompa ayarlarını kaydedin. Çevrimiçi eşleşmiş kart yeniden yükleme olmadan eşitler; çevrimdışı değişiklikler bekler.",
-      "Eski taslaklar desteklenir ancak BLE veya uzaktan ayar otomatik eklenmez. Bir kerelik kimlik hazırlığından sonra evrensel ürün yazılımına geçin. Normal güncellemede NVS'yi silmeyin.",
-      "Orijinal etiket varsa ZIP, yazdırmak için device-qr.png de içerir. ZIP'i gizli tutun: QR, BLE kurulum sırrını içerir. Yoksa DEVICE_LABEL.txt dosyasını okuyun; yeni kimlik oluşturulmaz. Orijinal eşleştirme QR'ı gelecekteki ZIP'ler ve yeniden baskı için şifreli saklanır. E-posta ZIP'lerini ve basılı etiketleri gizli tutun."
+      "Eski DIY taslakları desteklenmeye devam eder. BLE ve uzaktan ayarlar için bu cihazın kişiselleştirilmiş ZIP'ini isteyin ve USB ile yükleyin. Normal güncellemede mevcut NVS'yi asla silmeyin.",
+      "DIY ZIP, yazdırılabilir device-qr.png dosyasını ve taslakta kartın özel kimliğini içerir. Yalnızca tek kartta kullanın ve ZIP'in tamamını gizli tutun. Fabrika kartlarına varsa orijinal QR eklenir; DEVICE_LABEL.txt dosyasına bakın. Orijinal eşleştirme QR'ı gelecekteki ZIP'ler ve yeniden baskı için şifreli saklanır. E-posta ZIP'lerini ve basılı etiketleri gizli tutun."
     ],
     "adjustIntro": "Pompa süresi: 1–300 saniye, varsayılan 20. Otomatik süre cihaz ayarlarından gelir; her planlı sulamanın kendi süresi olabilir. Cihaz kurulumunda sensörleri, okuma aralığını ve pompa ayarlarını kaydedin. Çevrimiçi eşleşmiş kart yeniden yükleme olmadan eşitler; çevrimdışı değişiklikler bekler.",
     "adjustItems": [

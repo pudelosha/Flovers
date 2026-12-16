@@ -2,6 +2,18 @@
 #include <ArduinoJson.h>
 #include <cmath>
 namespace Flovers {
+template<class Store, class Text, class Verifier>
+inline bool initializeIdentity(Store& storage, const Text& expected, Verifier verify) {
+    if (!storage.begin("flovers-factory", false)) return false;
+    bool exists = storage.isKey("identity");
+    Text existing = storage.getString("identity", "");
+    // A routine upload must never replace a different or corrupt stored identity.
+    if (exists) { storage.end(); return existing == expected; }
+    bool written = storage.putString("identity", expected) > 0;
+    storage.end();
+    return written && verify();
+}
+
 inline int pumpThresholdCeiling(double percent) {
     // Soil ADC percentages are integers: < ceil(threshold) preserves fractional backend thresholds exactly.
     return static_cast<int>(std::ceil(percent));

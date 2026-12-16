@@ -100,10 +100,10 @@
         "heading": "Device details",
         "body": [
           "Email the universal ESP32-C3 ZIP, extract it and upload the complete sketch by USB. Then scan the board QR and pair through BLE to set up Wi-Fi.",
-          "A blank board first needs a unique local NVS identity, matching QR and public-key enrollment by an operator. The ZIP does not contain private board keys; uploading the sketch alone does not provision an identity.",
+          "For a DIY board, the ZIP already contains this device's identity, key and QR. Upload the complete sketch by USB; first boot initializes NVS. No separate registration is needed. Enter Wi-Fi during BLE pairing. Factory boards keep their existing identity.",
           "Save sensors, reading interval and pump settings in Device setup. An online paired board synchronizes them without reflashing; offline changes remain pending.",
-          "Existing legacy sketches remain supported but do not gain BLE or remote configuration automatically. Upgrade to the universal firmware after one-time identity provisioning. Never erase existing NVS during a routine update.",
-          "When the original device label is available, the ZIP also contains device-qr.png for printing. Keep the ZIP private: the QR contains the BLE setup secret. If unavailable, read DEVICE_LABEL.txt; no replacement identity is generated. The original pairing QR is retained encrypted for future firmware ZIPs and label reprints. Keep emailed ZIPs and printed labels private."
+          "Old DIY sketches remain supported. To add BLE and remote settings, request this device's personalized ZIP and upload it by USB. Never erase existing NVS during a routine update.",
+          "The DIY ZIP includes device-qr.png for printing and a private board identity in the sketch. Use it for one board only and keep the entire ZIP private. Factory boards receive their original QR when available; see DEVICE_LABEL.txt. The original pairing QR is retained encrypted for future firmware ZIPs and label reprints. Keep emailed ZIPs and printed labels private."
         ]
       },
       {
@@ -186,10 +186,10 @@
         "heading": "Generated Arduino or ESP code",
         "body": [
           "Email the universal ESP32-C3 ZIP, extract it and upload the complete sketch by USB. Then scan the board QR and pair through BLE to set up Wi-Fi.",
-          "A blank board first needs a unique local NVS identity, matching QR and public-key enrollment by an operator. The ZIP does not contain private board keys; uploading the sketch alone does not provision an identity.",
+          "For a DIY board, the ZIP already contains this device's identity, key and QR. Upload the complete sketch by USB; first boot initializes NVS. No separate registration is needed. Enter Wi-Fi during BLE pairing. Factory boards keep their existing identity.",
           "Save sensors, reading interval and pump settings in Device setup. An online paired board synchronizes them without reflashing; offline changes remain pending.",
           "Pump duration: 1–300 seconds, default 20. Automatic duration comes from saved device settings; each scheduled watering can use its own duration.",
-          "Existing legacy sketches remain supported but do not gain BLE or remote configuration automatically. Upgrade to the universal firmware after one-time identity provisioning. Never erase existing NVS during a routine update."
+          "Old DIY sketches remain supported. To add BLE and remote settings, request this device's personalized ZIP and upload it by USB. Never erase existing NVS during a routine update."
         ]
       },
       {

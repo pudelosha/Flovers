@@ -100,10 +100,10 @@
         "heading": "Detalhes do dispositivo",
         "body": [
           "Envie para si o ZIP universal ESP32-C3, extraia-o e carregue o sketch completo por USB. Depois leia o QR da placa e emparelhe por BLE para configurar o Wi-Fi.",
-          "Uma placa vazia precisa primeiro de uma identidade NVS local única, QR correspondente e registo da chave pública por um operador. O ZIP não contém chaves privadas; carregar apenas o sketch não cria uma identidade.",
+          "Para uma placa DIY, o ZIP já contém a identidade, chave e QR deste dispositivo. Carregue o sketch completo por USB; a primeira inicialização configura a NVS. Não é necessário um registo separado. Introduza o Wi-Fi durante o emparelhamento BLE. As placas de fábrica mantêm a sua identidade.",
           "Guarde sensores, intervalo e definições da bomba na Configuração do dispositivo. Uma placa emparelhada online sincroniza sem novo carregamento; alterações offline ficam pendentes.",
-          "Os sketches antigos continuam suportados, mas não recebem BLE ou configuração remota automaticamente. Atualize para o firmware universal após preparar a identidade uma vez. Não apague NVS numa atualização normal.",
-          "Se a etiqueta original estiver disponível, o ZIP inclui device-qr.png para imprimir. Mantenha o ZIP privado: o QR contém o segredo de configuração BLE. Caso contrário, leia DEVICE_LABEL.txt; não é gerada outra identidade. O QR original de emparelhamento é guardado cifrado para futuros ZIP e reimpressões. Mantenha privados os ZIP recebidos e as etiquetas impressas."
+          "Os sketches DIY antigos continuam suportados. Para adicionar BLE e definições remotas, peça o ZIP personalizado deste dispositivo e carregue-o por USB. Nunca apague a NVS numa atualização normal.",
+          "O ZIP DIY inclui device-qr.png para imprimir e uma identidade privada da placa no sketch. Use-o apenas numa placa e mantenha todo o ZIP privado. As placas de fábrica recebem o QR original quando disponível; consulte DEVICE_LABEL.txt. O QR original de emparelhamento é guardado cifrado para futuros ZIP e reimpressões. Mantenha privados os ZIP recebidos e as etiquetas impressas."
         ]
       },
       {
@@ -186,10 +186,10 @@
         "heading": "Código gerado para Arduino ou ESP",
         "body": [
           "Envie para si o ZIP universal ESP32-C3, extraia-o e carregue o sketch completo por USB. Depois leia o QR da placa e emparelhe por BLE para configurar o Wi-Fi.",
-          "Uma placa vazia precisa primeiro de uma identidade NVS local única, QR correspondente e registo da chave pública por um operador. O ZIP não contém chaves privadas; carregar apenas o sketch não cria uma identidade.",
+          "Para uma placa DIY, o ZIP já contém a identidade, chave e QR deste dispositivo. Carregue o sketch completo por USB; a primeira inicialização configura a NVS. Não é necessário um registo separado. Introduza o Wi-Fi durante o emparelhamento BLE. As placas de fábrica mantêm a sua identidade.",
           "Guarde sensores, intervalo e definições da bomba na Configuração do dispositivo. Uma placa emparelhada online sincroniza sem novo carregamento; alterações offline ficam pendentes.",
           "Duração da bomba: 1–300 segundos, predefinição 20. A duração automática vem das definições do dispositivo; cada rega agendada pode ter a sua própria duração.",
-          "Os sketches antigos continuam suportados, mas não recebem BLE ou configuração remota automaticamente. Atualize para o firmware universal após preparar a identidade uma vez. Não apague NVS numa atualização normal."
+          "Os sketches DIY antigos continuam suportados. Para adicionar BLE e definições remotas, peça o ZIP personalizado deste dispositivo e carregue-o por USB. Nunca apague a NVS numa atualização normal."
         ]
       },
       {

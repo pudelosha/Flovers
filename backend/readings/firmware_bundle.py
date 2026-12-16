@@ -5,15 +5,18 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 from django.conf import settings
 from rest_framework.exceptions import APIException
+from django.views.decorators.debug import sensitive_variables
 
-from .universal_codegen import generate_universal_firmware
+from .universal_codegen import generate_universal_firmware, personalize_firmware
+from .firmware_personalization import personalization_for
 
 FILENAME = "flovers-universal-esp32c3.zip"
 
 
+@sensitive_variables()
 def build_firmware_bundle(device=None) -> bytes:
-    # Always pump-capable: inclusion/activation is negotiated from runtime config.
-    # Never embed a user's secret, logical device ID, Wi-Fi or physical identity.
+    # One shared pump-capable implementation; activation stays runtime-controlled.
+    # DIY delivery includes initial owner-scoped identity, never account/Wi-Fi credentials.
     try:
         files = generate_universal_firmware(
             base_url=settings.SITE_URL,
@@ -23,13 +26,14 @@ def build_firmware_bundle(device=None) -> bytes:
     except ValueError as error:
         raise FirmwareUnavailable() from error
     support = Path(__file__).with_name("firmware")
+    physical, personalization = personalization_for(device) if device is not None else (None, None)
+    if personalization is not None:
+        files = personalize_firmware(files, personalization)
     files = {f"flovers_universal/{name}": contents for name, contents in files.items()}
     files["UPLOAD.md"] = (support / "UPLOAD.md").read_text(encoding="utf-8")
     files["build.json"] = (support / "build.json").read_text(encoding="utf-8")
     if device is not None:
-        from .models import PhysicalDevice
         from .pairing_labels import original_label, render_label_png
-        physical = PhysicalDevice.objects.filter(logical_device=device, disabled=False).first()
         payload = original_label(physical) if physical else None
         if payload:
             files["device-qr.png"] = render_label_png(payload)
@@ -39,7 +43,8 @@ def build_firmware_bundle(device=None) -> bytes:
                 "Keep the white border; do not crop or stretch it. Scan-test before attaching.\n"
                 "This image contains the BLE setup proof of possession. Keep this ZIP and\n"
                 "label private; do not publish or share them with untrusted people.\n"
-                "It contains no account password, backend device token or signing seed.\n"
+                "It contains no account password, backend device token or Wi-Fi password.\n"
+                "A personalized DIY sketch contains its board signing identity; protect the whole ZIP.\n"
                 "Requesting this ZIP does not change board identity or pairing.\n"
             )
         else:

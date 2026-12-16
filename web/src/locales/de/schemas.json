@@ -28,7 +28,7 @@
       "meldet den Abschluss des Gießvorgangs"
     ],
     "defaultTiming": "Messungen: alle 1–1440 Minuten, Standard 60. Die Online-Platine prüft manuelle Bewässerung und Konfiguration etwa jede Minute. BLE-Einrichtung ist nach dem Einschalten ungefähr fünf Minuten verfügbar.",
-    "adjustmentNote": "Eine leere Platine benötigt zuerst eine eindeutige lokale NVS-Identität, einen passenden QR und die Registrierung des öffentlichen Schlüssels durch einen Betreiber. Das ZIP enthält keine privaten Platinenschlüssel; der Sketch allein erstellt keine Identität. Speichere Sensoren, Messintervall und Pumpeneinstellungen in der Geräteeinrichtung. Eine gekoppelte Online-Platine synchronisiert sie ohne erneutes Flashen; Offline-Änderungen bleiben ausstehend."
+    "adjustmentNote": "Für eine DIY-Platine enthält die ZIP bereits Identität, Schlüssel und QR-Code dieses Geräts. Lade den vollständigen Sketch per USB hoch; beim ersten Start wird NVS initialisiert. Eine separate Registrierung ist nicht nötig. WLAN wird beim BLE-Koppeln eingerichtet. Werksplatinen behalten ihre Identität. Speichere Sensoren, Messintervall und Pumpeneinstellungen in der Geräteeinrichtung. Eine gekoppelte Online-Platine synchronisiert sie ohne erneutes Flashen; Offline-Änderungen bleiben ausstehend."
   },
   "endpoints": {
     "title": "API-Adressen",
@@ -127,10 +127,10 @@
     "title": "ESP32-C3 / BLE / USB",
     "desc": [
       "Sende dir das universelle ESP32-C3-ZIP per E-Mail, entpacke es und lade den vollständigen Sketch über USB hoch. Scanne dann den Platinen-QR und kopple über BLE, um WLAN einzurichten.",
-      "Eine leere Platine benötigt zuerst eine eindeutige lokale NVS-Identität, einen passenden QR und die Registrierung des öffentlichen Schlüssels durch einen Betreiber. Das ZIP enthält keine privaten Platinenschlüssel; der Sketch allein erstellt keine Identität.",
+      "Für eine DIY-Platine enthält die ZIP bereits Identität, Schlüssel und QR-Code dieses Geräts. Lade den vollständigen Sketch per USB hoch; beim ersten Start wird NVS initialisiert. Eine separate Registrierung ist nicht nötig. WLAN wird beim BLE-Koppeln eingerichtet. Werksplatinen behalten ihre Identität.",
       "Speichere Sensoren, Messintervall und Pumpeneinstellungen in der Geräteeinrichtung. Eine gekoppelte Online-Platine synchronisiert sie ohne erneutes Flashen; Offline-Änderungen bleiben ausstehend.",
-      "Installierte ältere Sketches bleiben unterstützt, erhalten aber nicht automatisch BLE oder Fernkonfiguration. Stelle nach einmaliger Identitätsbereitstellung auf die universelle Firmware um. Lösche NVS nicht bei normalen Updates.",
-      "Wenn das Originaletikett verfügbar ist, enthält das ZIP auch device-qr.png zum Drucken. Halte das ZIP privat: Der QR enthält das BLE-Einrichtungsgeheimnis. Fehlt es, lies DEVICE_LABEL.txt; es wird keine Ersatzidentität erzeugt. Der originale Kopplungs-QR wird für spätere Firmware-ZIPs und Nachdrucke verschlüsselt gespeichert. Halte E-Mail-ZIPs und gedruckte Etiketten privat."
+      "Ältere DIY-Sketches bleiben unterstützt. Fordere für BLE und Ferneinstellungen die personalisierte ZIP dieses Geräts an und lade sie per USB hoch. Lösche NVS niemals bei einem normalen Update.",
+      "Die DIY-ZIP enthält device-qr.png zum Drucken und eine private Platinenidentität im Sketch. Verwende sie nur für eine Platine und halte die gesamte ZIP privat. Werksplatinen erhalten ihren ursprünglichen QR-Code, falls verfügbar; siehe DEVICE_LABEL.txt. Der originale Kopplungs-QR wird für spätere Firmware-ZIPs und Nachdrucke verschlüsselt gespeichert. Halte E-Mail-ZIPs und gedruckte Etiketten privat."
     ],
     "adjustIntro": "Pumpenlaufzeit: 1–300 Sekunden, Standard 20. Die automatische Dauer stammt aus den Geräteeinstellungen; jede geplante Bewässerung kann eine eigene Dauer haben. Speichere Sensoren, Messintervall und Pumpeneinstellungen in der Geräteeinrichtung. Eine gekoppelte Online-Platine synchronisiert sie ohne erneutes Flashen; Offline-Änderungen bleiben ausstehend.",
     "adjustItems": [

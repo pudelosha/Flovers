@@ -16,6 +16,9 @@ for (const language of LANGS) {
     assert.match(email.intro_line1, /USB/);
     assert.match(email.intro_line1, /BLE/);
     assert.match(email.intro_line2, /NVS/);
+    assert.match(email.intro_line2, /DIY/);
+    assert.match(email.intro_line2, /BLE/);
+    assert.match(email.label_hint, /device-qr\.png/);
     assert.equal(schemas.generatedFirmware.desc[0], email.intro_line1);
     assert.equal(schemas.generatedFirmware.codeLabel, 'flovers-universal-esp32c3.zip');
   });
@@ -25,5 +28,6 @@ test('Schemas shows a complete bundle rather than a hardcoded legacy sketch', as
   const source = await readFile(new URL('../src/routes/Schemas.jsx', import.meta.url), 'utf8');
   assert.ok(source.includes('FloversUniversal.h'));
   assert.ok(source.includes('FloversValidation.h'));
+  assert.ok(source.includes('FloversPersonalization.h'));
   assert.ok(!source.includes('firmware-example.ino?raw'));
 });

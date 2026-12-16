@@ -6,11 +6,13 @@ New devices default to 20 seconds. Migration `readings.0010` gives existing devi
 older app clients leave the saved value unchanged. Shared viewers cannot edit it.
 
 App code download and email now deliver the same universal ESP32-C3 source ZIP,
-not a device-specific sketch. `readings.firmware_bundle.build_firmware_bundle`
+with a private initialization header for an unpaired DIY tile.
+`readings.firmware_bundle.build_firmware_bundle`
 uses the pump-capable universal generator for all device configurations. The
 paired board receives `pump_duration_seconds` via versioned runtime configuration;
 changing it no longer requires reflashing. An offline change stays pending until
-acknowledged. Initial pairing still requires a provisioned physical identity.
+acknowledged. A personalized DIY sketch initializes its reserved identity on first
+boot; factory boards keep their separate offline provisioning process.
 
 Previously installed legacy sketches retain their compiled duration until upgraded.
 Their authentication and existing protocol remain supported; they are not generated

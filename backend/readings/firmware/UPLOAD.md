@@ -1,8 +1,9 @@
 # Flovers universal ESP32-C3 firmware
 
-The universal source code is the same with or without a pump. The optional
-printable label is specific to the currently associated physical board.
-It contains no account secret, device token, Wi-Fi password or private board key.
+The shared runtime supports devices with or without a pump. A ZIP requested from
+an unpaired DIY device tile includes FloversPersonalization.h and device-qr.png.
+That private header contains this device's key, ID and initial signing identity.
+It contains no account secret, operational device token or Wi-Fi password.
 Use the entire flovers_universal folder: the .ino alone will not compile.
 
 ## 1. Before uploading
@@ -14,9 +15,14 @@ and select ESP32C3 Dev Module, 160 MHz, 4 MB, USB CDC On Boot enabled,
 Huge APP (3 MB, no OTA). Review wiring and soil-sensor calibration in the sketch.
 Keep the pump disconnected during installation and initial testing.
 
-A board also needs its own flovers-factory NVS identity and matching QR label,
-with its public identity enrolled in the backend. A normal sketch upload does
-not create these. Do not copy one identity to multiple boards.
+A personalized DIY ZIP already has its public identity registered in the backend.
+On first boot the sketch writes its unique identity to empty flovers-factory NVS.
+No factory utility, separate NVS image or operator registration is needed.
+Upload this ZIP to ONE board only. Keep the ZIP, header and QR private: sharing
+them shares the board signing identity and BLE setup secret.
+Repeated email/download requests reuse the same identity; they do not rotate it.
+If the board contains another identity (including a corrupt nonempty record),
+startup stops instead of overwriting it. Do not erase NVS to force a mismatch.
 
 Already provisioned board: keep its identity, binding, Wi-Fi, configuration and
 pump safety NVS records. Do not erase all flash or overwrite NVS during an upgrade.
@@ -24,20 +30,22 @@ If changing from the old partition layout, have an operator inspect the actual
 partition table first. Do not guess an NVS offset or blindly flash an NVS image:
 this can destroy settings, identity or persistent pump safety records.
 
-Blank/legacy DIY board: complete one-time local identity provisioning first.
+Factory/batch boards without a personalized header retain their offline identity
+provisioning process; email never generates or replaces a factory signing key.
 In the Flovers repository, firmware/factory/create_identity.py creates private
 identity/NVS material, device-qr.json and public-enrollment.json outside Git.
 Follow firmware/README.md and docs/devices/MANUFACTURING.md. An operator must
 use the existing enroll_physical_device command to import only the public record.
 The local NVS generation/flashing step must use the board's verified partition
 layout. Do not send the private identity/seed/PoP to the backend or by email.
-This ZIP is source code, not a pre-provisioned board or a complete factory kit.
+This separate process is for factory/batch boards, not a tile-requested DIY ZIP.
 
 ## 2. Upload by USB
 
 Extract the ZIP, open flovers_universal/flovers_universal.ino and upload the whole
-sketch using the settings in build.json. No Wi-Fi credentials or plant ID need
-to be edited in the source. Never erase existing NVS as a routine upload step.
+sketch using the settings in build.json. Keep FloversPersonalization.h with the
+other files if present. No credentials or plant ID need editing. Never erase
+existing NVS as a routine upload step. Existing network/binding/pump records stay.
 
 ## 3. Pair in the app
 

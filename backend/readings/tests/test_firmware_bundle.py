@@ -30,7 +30,9 @@ def test_bundle_contains_the_actual_complete_universal_pump_build_and_pinned_dep
         assert build["board"] == lock["board"]["fqbn"].replace("PartitionScheme=default", "PartitionScheme=huge_app")
         assert build["esp32_core"] == lock["board"]["platform"]["version"]
         assert build["libraries"] == {item["name"]: item["version"] for item in lock["libraries"]}
-        assert "one-time local identity provisioning" in archive.read("UPLOAD.md").decode()
+        instructions = archive.read("UPLOAD.md").decode()
+        assert "No factory utility, separate NVS image or operator registration is needed" in instructions
+        assert "Factory/batch boards without a personalized header" in instructions
         assert len(archive.namelist()) == 5
 
 
@@ -42,7 +44,7 @@ def test_bundle_rejects_unsafe_origin(origin):
 
 @pytest.mark.django_db
 @override_settings(SITE_URL="https://api.example.test", EMAIL_BACKEND="django.core.mail.backends.locmem.EmailBackend")
-def test_real_email_attaches_the_downloaded_bundle_without_user_or_board_secrets(device):
+def test_real_email_attaches_the_downloaded_bundle_without_account_credentials(device):
     api = APIClient(); api.force_authenticate(device.user)
     secret_count = AccountSecret.objects.count()
     downloaded = api.post(reverse("reading-device-code-text", args=[device.pk]))

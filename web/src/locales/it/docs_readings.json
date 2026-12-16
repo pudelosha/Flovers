@@ -100,10 +100,10 @@
         "heading": "Dettagli dispositivo",
         "body": [
           "Inviati lo ZIP universale ESP32-C3, estrailo e carica lo sketch completo tramite USB. Poi scansiona il QR della scheda e abbinala via BLE per configurare il Wi-Fi.",
-          "Una scheda vuota richiede un'identità NVS locale univoca, il relativo QR e la registrazione della chiave pubblica da parte di un operatore. Lo ZIP non contiene chiavi private; il solo sketch non crea un'identità.",
+          "Per una scheda DIY, lo ZIP contiene già identità, chiave e QR di questo dispositivo. Carica lo sketch completo tramite USB; il primo avvio inizializza NVS. Non serve una registrazione separata. Inserisci il Wi-Fi durante l'abbinamento BLE. Le schede di fabbrica mantengono la propria identità.",
           "Salva sensori, intervallo e impostazioni della pompa in Configurazione dispositivo. Una scheda abbinata online li sincronizza senza ricaricare il firmware; le modifiche offline restano in attesa.",
-          "Gli sketch precedenti restano supportati ma non acquisiscono automaticamente BLE o configurazione remota. Passa al firmware universale dopo la preparazione iniziale dell'identità. Non cancellare NVS durante gli aggiornamenti ordinari.",
-          "Se l'etichetta originale è disponibile, lo ZIP include device-qr.png da stampare. Mantieni privato lo ZIP: il QR contiene il segreto di configurazione BLE. Altrimenti leggi DEVICE_LABEL.txt; non viene creata un'altra identità. Il QR originale di abbinamento viene conservato cifrato per i futuri ZIP e le ristampe. Mantieni privati ZIP ricevuti ed etichette stampate."
+          "I vecchi sketch DIY restano supportati. Per aggiungere BLE e impostazioni remote, richiedi lo ZIP personalizzato di questo dispositivo e caricalo tramite USB. Non cancellare mai NVS durante un normale aggiornamento.",
+          "Lo ZIP DIY include device-qr.png da stampare e un'identità privata della scheda nello sketch. Usalo per una sola scheda e conserva l'intero ZIP in modo riservato. Le schede di fabbrica ricevono il QR originale se disponibile; vedi DEVICE_LABEL.txt. Il QR originale di abbinamento viene conservato cifrato per i futuri ZIP e le ristampe. Mantieni privati ZIP ricevuti ed etichette stampate."
         ]
       },
       {
@@ -186,10 +186,10 @@
         "heading": "Codice Arduino o ESP generato",
         "body": [
           "Inviati lo ZIP universale ESP32-C3, estrailo e carica lo sketch completo tramite USB. Poi scansiona il QR della scheda e abbinala via BLE per configurare il Wi-Fi.",
-          "Una scheda vuota richiede un'identità NVS locale univoca, il relativo QR e la registrazione della chiave pubblica da parte di un operatore. Lo ZIP non contiene chiavi private; il solo sketch non crea un'identità.",
+          "Per una scheda DIY, lo ZIP contiene già identità, chiave e QR di questo dispositivo. Carica lo sketch completo tramite USB; il primo avvio inizializza NVS. Non serve una registrazione separata. Inserisci il Wi-Fi durante l'abbinamento BLE. Le schede di fabbrica mantengono la propria identità.",
           "Salva sensori, intervallo e impostazioni della pompa in Configurazione dispositivo. Una scheda abbinata online li sincronizza senza ricaricare il firmware; le modifiche offline restano in attesa.",
           "Durata pompa: 1–300 secondi, predefinita 20. La durata automatica usa le impostazioni del dispositivo; ogni irrigazione programmata può avere una durata propria.",
-          "Gli sketch precedenti restano supportati ma non acquisiscono automaticamente BLE o configurazione remota. Passa al firmware universale dopo la preparazione iniziale dell'identità. Non cancellare NVS durante gli aggiornamenti ordinari."
+          "I vecchi sketch DIY restano supportati. Per aggiungere BLE e impostazioni remote, richiedi lo ZIP personalizzato di questo dispositivo e caricalo tramite USB. Non cancellare mai NVS durante un normale aggiornamento."
         ]
       },
       {

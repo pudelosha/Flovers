@@ -8,11 +8,17 @@ Manufacture, enrollment and flashing are separate operations; see
 
 ## User flow
 
+For a blank/legacy DIY board, first request the personalized ZIP from its device
+tile and upload the full sketch by USB. The included header initializes its
+reserved identity and the included PNG is its matching QR. No separate factory
+registration is needed; see [DIY delivery](PERSONALIZED_DIY_FIRMWARE.md).
+
 1. Create a logical device in Readings and associate it with an owned plant.
 2. Open Device Setup > Pair device. This opens the shared Scanner with both plant
    and device QR instructions. A target device can constrain the pairing operation;
    the instructions and camera layout remain shared.
-3. Scan the factory JSON QR. Choose an owned logical device if scanning normally.
+3. Scan the device JSON QR (factory label or the personalized ZIP's PNG). Choose
+   the original owned logical device if scanning a personalized DIY QR normally.
 4. Power on the board to open its five-minute BLE window. Enter a 2.4 GHz SSID and
    password (empty only for an open network). No phone Wi-Fi password discovery.
 5. The app authenticates the BLE channel with Security 1 and the factory PoP,
