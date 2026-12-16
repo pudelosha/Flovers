@@ -207,8 +207,9 @@ export default function DeviceSetupModal({ visible, loading = false, sending = f
 
         <>
           <Pressable accessibilityRole="button" accessibilityState={{ expanded: advanced }} onPress={toggleAdvanced}
-            style={[pr.promptBtn, { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }]}>
-            <Text style={[pr.promptBtnText, { flex: 1 }]}>{text('advanced')}</Text>
+            style={[pr.promptBtn, { flexDirection: 'row', alignItems: 'center', backgroundColor: 'rgba(11,114,133,0.24)' }]}>
+            <View style={{ width: 22 }} />
+            <Text style={[pr.promptBtnText, { flex: 1, textAlign: 'center' }]}>{text('advanced')}</Text>
             <MaterialCommunityIcons name={advanced ? 'chevron-up' : 'chevron-down'} size={22} color="#fff" />
           </Pressable>
           {advanced && <View testID="device-setup-advanced" style={{ gap: 14 }}>
